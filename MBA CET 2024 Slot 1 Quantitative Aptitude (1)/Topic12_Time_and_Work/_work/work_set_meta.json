@@ -1,0 +1,8 @@
+{
+ "pattern": "PYQ Q18 (2 marks): man-hours with a relative efficiency (B is a fraction as efficient as A, works different hours per day). Medium questions use efficiency ratios, hours-per-day changes, M1D1H1 = M2D2H2, joining/leaving workers and wages shared by work done.",
+ "times": {
+  "easy": 30,
+  "medium": 50,
+  "difficult": 80
+ }
+}

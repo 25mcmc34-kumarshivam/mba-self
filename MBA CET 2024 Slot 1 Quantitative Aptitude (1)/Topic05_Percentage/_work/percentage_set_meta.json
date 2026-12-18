@@ -1,0 +1,8 @@
+{
+ "pattern": "PYQ Q7 and Q8 (2 marks): 'a number exceeds p% of itself by k' and an expression whose value is matched to options written as 'x percent of y'. Medium questions use base changes, successive changes, elections, pass marks, consumption and error questions; options are numbers, percentages and 'x percent of y'.",
+ "times": {
+  "easy": 30,
+  "medium": 50,
+  "difficult": 80
+ }
+}

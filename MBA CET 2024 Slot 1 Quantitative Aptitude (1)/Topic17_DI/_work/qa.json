@@ -1,0 +1,628 @@
+{
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "rows": [
+  {
+   "n": 1,
+   "tid": "TB-total",
+   "sol": "1476",
+   "hit": [
+    "A"
+   ],
+   "key": "A",
+   "ok": true
+  },
+  {
+   "n": 2,
+   "tid": "TB-pctinc",
+   "sol": "20.0",
+   "hit": [
+    "E"
+   ],
+   "key": "E",
+   "ok": true
+  },
+  {
+   "n": 3,
+   "tid": "TB-diff",
+   "sol": "150",
+   "hit": [
+    "C"
+   ],
+   "key": "C",
+   "ok": true
+  },
+  {
+   "n": 4,
+   "tid": "TB-avg",
+   "sol": "270.0",
+   "hit": [
+    "D"
+   ],
+   "key": "D",
+   "ok": true
+  },
+  {
+   "n": 5,
+   "tid": "TB-ratio",
+   "sol": "(360, 162)",
+   "hit": [
+    "A"
+   ],
+   "key": "A",
+   "ok": true
+  },
+  {
+   "n": 6,
+   "tid": "PP-amount",
+   "sol": "18000.0",
+   "hit": [
+    "D"
+   ],
+   "key": "D",
+   "ok": true
+  },
+  {
+   "n": 7,
+   "tid": "PP-angle",
+   "sol": "54.0",
+   "hit": [
+    "E"
+   ],
+   "key": "E",
+   "ok": true
+  },
+  {
+   "n": 8,
+   "tid": "PP-diff",
+   "sol": "9000.0",
+   "hit": [
+    "D"
+   ],
+   "key": "D",
+   "ok": true
+  },
+  {
+   "n": 9,
+   "tid": "PP-ratio",
+   "sol": "(12, 15)",
+   "hit": [
+    "A"
+   ],
+   "key": "A",
+   "ok": true
+  },
+  {
+   "n": 10,
+   "tid": "PP-pctof",
+   "sol": "33.33333333333333",
+   "hit": [
+    "C"
+   ],
+   "key": "C",
+   "ok": true
+  },
+  {
+   "n": 11,
+   "tid": "BK-amount",
+   "sol": "22500.0",
+   "hit": [
+    "B"
+   ],
+   "key": "B",
+   "ok": true
+  },
+  {
+   "n": 12,
+   "tid": "BK-pctmore",
+   "sol": "50.0",
+   "hit": [
+    "E"
+   ],
+   "key": "E",
+   "ok": true
+  },
+  {
+   "n": 13,
+   "tid": "BK-mp",
+   "sol": "112.5",
+   "hit": [
+    "B"
+   ],
+   "key": "B",
+   "ok": true
+  },
+  {
+   "n": 14,
+   "tid": "BK-same",
+   "sol": "SET:Royalty|Transport",
+   "hit": [
+    "D"
+   ],
+   "key": "D",
+   "ok": true
+  },
+  {
+   "n": 15,
+   "tid": "BK-newangle",
+   "sol": "75.78947368421052",
+   "hit": [
+    "C"
+   ],
+   "key": "C",
+   "ok": true
+  },
+  {
+   "n": 16,
+   "tid": "PD-amount",
+   "sol": "10.799999999999999",
+   "hit": [
+    "B"
+   ],
+   "key": "B",
+   "ok": true
+  },
+  {
+   "n": 17,
+   "tid": "PD-pctof",
+   "sol": "41.66666666666667",
+   "hit": [
+    "B"
+   ],
+   "key": "B",
+   "ok": true
+  },
+  {
+   "n": 18,
+   "tid": "PD-combo",
+   "sol": "SET:Marketing+Transport",
+   "hit": [
+    "D"
+   ],
+   "key": "D",
+   "ok": true
+  },
+  {
+   "n": 19,
+   "tid": "PD-newangle",
+   "sol": "67.5",
+   "hit": [
+    "C"
+   ],
+   "key": "C",
+   "ok": true
+  },
+  {
+   "n": 20,
+   "tid": "PD-diff",
+   "sol": "12.6",
+   "hit": [
+    "A"
+   ],
+   "key": "A",
+   "ok": true
+  },
+  {
+   "n": 21,
+   "tid": "CR-area",
+   "sol": "400.0",
+   "hit": [
+    "B"
+   ],
+   "key": "B",
+   "ok": true
+  },
+  {
+   "n": 22,
+   "tid": "CR-prod",
+   "sol": "6000.0",
+   "hit": [
+    "D"
+   ],
+   "key": "D",
+   "ok": true
+  },
+  {
+   "n": 23,
+   "tid": "CR-pct",
+   "sol": "120.0",
+   "hit": [
+    "B"
+   ],
+   "key": "B",
+   "ok": true
+  },
+  {
+   "n": 24,
+   "tid": "CR-least",
+   "sol": "Pulses",
+   "hit": [
+    "E"
+   ],
+   "key": "E",
+   "ok": true
+  },
+  {
+   "n": 25,
+   "tid": "CR-yield",
+   "sol": "72.0",
+   "hit": [
+    "C"
+   ],
+   "key": "C",
+   "ok": true
+  },
+  {
+   "n": 26,
+   "tid": "IE-maxpct",
+   "sol": "2018",
+   "hit": [
+    "B"
+   ],
+   "key": "B",
+   "ok": true
+  },
+  {
+   "n": 27,
+   "tid": "IE-avg",
+   "sol": "88.8",
+   "hit": [
+    "A"
+   ],
+   "key": "A",
+   "ok": true
+  },
+  {
+   "n": 28,
+   "tid": "IE-pctinc",
+   "sol": "87.5",
+   "hit": [
+    "C"
+   ],
+   "key": "C",
+   "ok": true
+  },
+  {
+   "n": 29,
+   "tid": "IE-count",
+   "sol": "3",
+   "hit": [
+    "C"
+   ],
+   "key": "C",
+   "ok": true
+  },
+  {
+   "n": 30,
+   "tid": "IE-ratio",
+   "sol": "(176, 220)",
+   "hit": [
+    "D"
+   ],
+   "key": "D",
+   "ok": true
+  },
+  {
+   "n": 31,
+   "tid": "SB-avg",
+   "sol": "160.0",
+   "hit": [
+    "E"
+   ],
+   "key": "E",
+   "ok": true
+  },
+  {
+   "n": 32,
+   "tid": "SB-above",
+   "sol": "3",
+   "hit": [
+    "C"
+   ],
+   "key": "C",
+   "ok": true
+  },
+  {
+   "n": 33,
+   "tid": "SB-pctdec",
+   "sol": "10.0",
+   "hit": [
+    "E"
+   ],
+   "key": "E",
+   "ok": true
+  },
+  {
+   "n": 34,
+   "tid": "SB-maxpct",
+   "sol": "2018",
+   "hit": [
+    "A"
+   ],
+   "key": "A",
+   "ok": true
+  },
+  {
+   "n": 35,
+   "tid": "SB-ratio",
+   "sol": "(270, 375)",
+   "hit": [
+    "C"
+   ],
+   "key": "C",
+   "ok": true
+  },
+  {
+   "n": 36,
+   "tid": "GB-ratioavg",
+   "sol": "(51.666666666666664, 58.333333333333336)",
+   "hit": [
+    "A"
+   ],
+   "key": "A",
+   "ok": true
+  },
+  {
+   "n": 37,
+   "tid": "GB-pctinc",
+   "sol": "100.0",
+   "hit": [
+    "E"
+   ],
+   "key": "E",
+   "ok": true
+  },
+  {
+   "n": 38,
+   "tid": "GB-tie",
+   "sol": "TIE:P,Q",
+   "hit": [
+    "C"
+   ],
+   "key": "C",
+   "ok": true
+  },
+  {
+   "n": 39,
+   "tid": "GB-unit",
+   "sol": "('THOUSAND', 30000)",
+   "hit": [
+    "A"
+   ],
+   "key": "A",
+   "ok": true
+  },
+  {
+   "n": 40,
+   "tid": "GB-maxpct",
+   "sol": "2019",
+   "hit": [
+    "D"
+   ],
+   "key": "D",
+   "ok": true
+  },
+  {
+   "n": 41,
+   "tid": "GB-avg",
+   "sol": "1400.0",
+   "hit": [
+    "D"
+   ],
+   "key": "D",
+   "ok": true
+  },
+  {
+   "n": 42,
+   "tid": "GB-count",
+   "sol": "2",
+   "hit": [
+    "B"
+   ],
+   "key": "B",
+   "ok": true
+  },
+  {
+   "n": 43,
+   "tid": "GB-yrpct",
+   "sol": "150.0",
+   "hit": [
+    "A"
+   ],
+   "key": "A",
+   "ok": true
+  },
+  {
+   "n": 44,
+   "tid": "GB-yratio",
+   "sol": "(36, 50)",
+   "hit": [
+    "E"
+   ],
+   "key": "E",
+   "ok": true
+  },
+  {
+   "n": 45,
+   "tid": "GB-share",
+   "sol": "40.0",
+   "hit": [
+    "A"
+   ],
+   "key": "A",
+   "ok": true
+  },
+  {
+   "n": 46,
+   "tid": "PR-girls",
+   "sol": "320.0",
+   "hit": [
+    "D"
+   ],
+   "key": "D",
+   "ok": true
+  },
+  {
+   "n": 47,
+   "tid": "PR-diffin",
+   "sol": "100.0",
+   "hit": [
+    "C"
+   ],
+   "key": "C",
+   "ok": true
+  },
+  {
+   "n": 48,
+   "tid": "PR-sum",
+   "sol": "630.0",
+   "hit": [
+    "B"
+   ],
+   "key": "B",
+   "ok": true
+  },
+  {
+   "n": 49,
+   "tid": "PR-most",
+   "sol": "Arts",
+   "hit": [
+    "E"
+   ],
+   "key": "E",
+   "ok": true
+  },
+  {
+   "n": 50,
+   "tid": "PR-pct",
+   "sol": "66.66666666666666",
+   "hit": [
+    "D"
+   ],
+   "key": "D",
+   "ok": true
+  },
+  {
+   "n": 51,
+   "tid": "LG-chain",
+   "sol": "250.79999999999998",
+   "hit": [
+    "D"
+   ],
+   "key": "D",
+   "ok": true
+  },
+  {
+   "n": 52,
+   "tid": "LG-fall",
+   "sol": "SET:2022",
+   "hit": [
+    "B"
+   ],
+   "key": "B",
+   "ok": true
+  },
+  {
+   "n": 53,
+   "tid": "LG-overall",
+   "sol": "23.750000000000004",
+   "hit": [
+    "E"
+   ],
+   "key": "E",
+   "ok": true
+  },
+  {
+   "n": 54,
+   "tid": "LG-ratio",
+   "sol": "(264.0, 300.0)",
+   "hit": [
+    "A"
+   ],
+   "key": "A",
+   "ok": true
+  },
+  {
+   "n": 55,
+   "tid": "LG-count",
+   "sol": "0",
+   "hit": [
+    "E"
+   ],
+   "key": "E",
+   "ok": true
+  },
+  {
+   "n": 56,
+   "tid": "EM-femalepct",
+   "sol": "38.75",
+   "hit": [
+    "B"
+   ],
+   "key": "B",
+   "ok": true
+  },
+  {
+   "n": 57,
+   "tid": "EM-diff",
+   "sol": "360.0",
+   "hit": [
+    "E"
+   ],
+   "key": "E",
+   "ok": true
+  },
+  {
+   "n": 58,
+   "tid": "EM-share",
+   "sol": "HR",
+   "hit": [
+    "C"
+   ],
+   "key": "C",
+   "ok": true
+  },
+  {
+   "n": 59,
+   "tid": "EM-angle",
+   "sol": "103.49999999999999",
+   "hit": [
+    "B"
+   ],
+   "key": "B",
+   "ok": true
+  },
+  {
+   "n": 60,
+   "tid": "EM-ratio",
+   "sol": "(1860.0, 2940.0)",
+   "hit": [
+    "A"
+   ],
+   "key": "A",
+   "ok": true
+  }
+ ],
+ "skeleton_max": 1,
+ "skeleton_over": {},
+ "sim_max": [
+  34,
+  0.593,
+  45
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2
+}

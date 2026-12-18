@@ -1,0 +1,33 @@
+{
+ "topic": "Compound Interest",
+ "slug": "Topic09_Compound_Interest",
+ "pdf": "Compound_Interest_60_Practice.pdf",
+ "pages": 16,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  25,
+  0.591,
+  36
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "PYQ Q3 (2 marks): compound interest for a part-year period with quarterly compounding (rate per quarter, number of quarters). Medium questions use half-yearly/quarterly compounding, CI − SI gaps, amounts after two periods, rate from growth and equal instalments, with clean powers.",
+ "skel_by_rule": false
+}

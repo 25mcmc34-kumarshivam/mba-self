@@ -1,0 +1,8 @@
+{
+ "pattern": "PYQ Q12 (2 marks): a set of identical filling pipes and emptying pipes; given the time to fill with all open, find how many are of each kind. Medium questions use net rates with inlets and leaks, pipes opened or closed part-way, capacity from flow rates and pipes compared by efficiency.",
+ "times": {
+  "easy": 30,
+  "medium": 50,
+  "difficult": 80
+ }
+}

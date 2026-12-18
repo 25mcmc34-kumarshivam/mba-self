@@ -1,0 +1,8 @@
+{
+ "pattern": "PYQ Q36 (2 marks): present worth of a sum due after some years at simple interest. Medium questions use present worth / true discount in new structures plus the core SI relations: amount after two periods, rate changes, doubling time, split investments and instalments.",
+ "times": {
+  "easy": 30,
+  "medium": 50,
+  "difficult": 80
+ }
+}

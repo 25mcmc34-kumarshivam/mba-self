@@ -1,0 +1,2962 @@
+[
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Fraction left",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A can complete a task in 16 days. What fraction of the task is left after he works for 4 days?",
+  "correct": "3/4",
+  "wrong": [
+   [
+    "1/4",
+    "gave the part done"
+   ],
+   [
+    "3",
+    "divided by the days worked"
+   ],
+   [
+    "1/3",
+    "compared done with left"
+   ],
+   [
+    "11/16",
+    "slipped by a day"
+   ]
+  ],
+  "method": "Done = 4/16; left = 3/4.",
+  "p": {
+   "a": 16,
+   "t": 4
+  },
+  "no": 1,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "3/4",
+   "B": "1/4",
+   "C": "11/16",
+   "D": "3",
+   "E": "1/3"
+  },
+  "why": {
+   "B": "gave the part done",
+   "C": "slipped by a day",
+   "D": "divided by the days worked",
+   "E": "compared done with left"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Twice as fast",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A takes 18 days to do a job. B works 3 times as fast as A. How long does B take alone?",
+  "correct": "6 days",
+  "wrong": [
+   [
+    "54 days",
+    "multiplied"
+   ],
+   [
+    "15 days",
+    "subtracted"
+   ],
+   [
+    "8 days",
+    "slipped by 2"
+   ],
+   [
+    "21 days",
+    "added"
+   ]
+  ],
+  "method": "B's time = 18/3 = 6 days.",
+  "p": {
+   "a": 18,
+   "k": 3
+  },
+  "no": 2,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "15 days",
+   "B": "21 days",
+   "C": "8 days",
+   "D": "54 days",
+   "E": "6 days"
+  },
+  "why": {
+   "A": "subtracted",
+   "B": "added",
+   "C": "slipped by 2",
+   "D": "multiplied"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "More workers, fewer days",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "8 workers can build a wall in 21 days. How many days will 14 workers take?",
+  "correct": "12 days",
+  "wrong": [
+   [
+    "15 days",
+    "subtracted the extra workers"
+   ],
+   [
+    "13 days",
+    "slipped by 1"
+   ],
+   [
+    "11 days",
+    "slipped by 1"
+   ],
+   [
+    "9 days",
+    "slipped by 3"
+   ]
+  ],
+  "method": "8 × 21 = 168 worker-days; ÷ 14 = 12 days.",
+  "p": {
+   "m": 8,
+   "d": 21,
+   "m2": 14
+  },
+  "no": 3,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "9 days",
+   "B": "13 days",
+   "C": "12 days",
+   "D": "15 days",
+   "E": "11 days"
+  },
+  "why": {
+   "A": "slipped by 3",
+   "B": "slipped by 1",
+   "D": "subtracted the extra workers",
+   "E": "slipped by 1"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "One alone from together",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A and B together finish a job in 12 days. A alone takes 20 days. How long does B take alone?",
+  "correct": "30 days",
+  "wrong": [
+   [
+    "8 days",
+    "subtracted the days"
+   ],
+   [
+    "32 days",
+    "added the days"
+   ],
+   [
+    "33 days",
+    "slipped by 3"
+   ],
+   [
+    "24 days",
+    "doubled the joint time"
+   ]
+  ],
+  "method": "1/12 − 1/20 = 1/30 → B = 30 days.",
+  "p": {
+   "a": 20,
+   "together": 12
+  },
+  "no": 4,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "8 days",
+   "B": "32 days",
+   "C": "33 days",
+   "D": "30 days",
+   "E": "24 days"
+  },
+  "why": {
+   "A": "subtracted the days",
+   "B": "added the days",
+   "C": "slipped by 3",
+   "E": "doubled the joint time"
+  }
+ },
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Fraction left",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A can complete a task in 25 days. What fraction of the task is left after he works for 5 days?",
+  "correct": "4/5",
+  "wrong": [
+   [
+    "1/5",
+    "gave the part done"
+   ],
+   [
+    "4",
+    "divided by the days worked"
+   ],
+   [
+    "1/4",
+    "compared done with left"
+   ],
+   [
+    "19/25",
+    "slipped by a day"
+   ]
+  ],
+  "method": "Done = 5/25; left = 4/5.",
+  "p": {
+   "a": 25,
+   "t": 5
+  },
+  "no": 5,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "4/5",
+   "B": "1/5",
+   "C": "19/25",
+   "D": "4",
+   "E": "1/4"
+  },
+  "why": {
+   "B": "gave the part done",
+   "C": "slipped by a day",
+   "D": "divided by the days worked",
+   "E": "compared done with left"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Two together",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "P can finish a job in 15 days and Q in 10 days. How long will they take working together?",
+  "correct": "6 days",
+  "wrong": [
+   [
+    "25 days",
+    "added the days"
+   ],
+   [
+    "5 days",
+    "took the difference"
+   ],
+   [
+    "8 days",
+    "slipped by 2"
+   ],
+   [
+    "30 days",
+    "subtracted the rates"
+   ]
+  ],
+  "method": "1/15 + 1/10 = 1/6 per day → 6 days.",
+  "p": {
+   "a": 15,
+   "b": 10
+  },
+  "no": 6,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "30 days",
+   "B": "25 days",
+   "C": "5 days",
+   "D": "6 days",
+   "E": "8 days"
+  },
+  "why": {
+   "A": "subtracted the rates",
+   "B": "added the days",
+   "C": "took the difference",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "One alone from together",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A and B together finish a job in 6 days. A alone takes 10 days. How long does B take alone?",
+  "correct": "15 days",
+  "wrong": [
+   [
+    "4 days",
+    "subtracted the days"
+   ],
+   [
+    "16 days",
+    "added the days"
+   ],
+   [
+    "18 days",
+    "slipped by 3"
+   ],
+   [
+    "12 days",
+    "doubled the joint time"
+   ]
+  ],
+  "method": "1/6 − 1/10 = 1/15 → B = 15 days.",
+  "p": {
+   "a": 10,
+   "together": 6
+  },
+  "no": 7,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "4 days",
+   "B": "16 days",
+   "C": "12 days",
+   "D": "18 days",
+   "E": "15 days"
+  },
+  "why": {
+   "A": "subtracted the days",
+   "B": "added the days",
+   "C": "doubled the joint time",
+   "D": "slipped by 3"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "More workers, fewer days",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "12 workers can build a wall in 15 days. How many days will 20 workers take?",
+  "correct": "9 days",
+  "wrong": [
+   [
+    "25 days",
+    "used direct proportion"
+   ],
+   [
+    "7 days",
+    "subtracted the extra workers"
+   ],
+   [
+    "10 days",
+    "slipped by 1"
+   ],
+   [
+    "8 days",
+    "slipped by 1"
+   ]
+  ],
+  "method": "12 × 15 = 180 worker-days; ÷ 20 = 9 days.",
+  "p": {
+   "m": 12,
+   "d": 15,
+   "m2": 20
+  },
+  "no": 8,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "25 days",
+   "B": "7 days",
+   "C": "10 days",
+   "D": "9 days",
+   "E": "8 days"
+  },
+  "why": {
+   "A": "used direct proportion",
+   "B": "subtracted the extra workers",
+   "C": "slipped by 1",
+   "E": "slipped by 1"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Two together",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "P can finish a job in 12 days and Q in 24 days. How long will they take working together?",
+  "correct": "8 days",
+  "wrong": [
+   [
+    "18 days",
+    "averaged the days"
+   ],
+   [
+    "36 days",
+    "added the days"
+   ],
+   [
+    "12 days",
+    "took the difference"
+   ],
+   [
+    "10 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "1/12 + 1/24 = 1/8 per day → 8 days.",
+  "p": {
+   "a": 12,
+   "b": 24
+  },
+  "no": 9,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "8 days",
+   "B": "12 days",
+   "C": "10 days",
+   "D": "18 days",
+   "E": "36 days"
+  },
+  "why": {
+   "B": "took the difference",
+   "C": "slipped by 2",
+   "D": "averaged the days",
+   "E": "added the days"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Twice as fast",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A takes 20 days to do a job. B works 2 times as fast as A. How long does B take alone?",
+  "correct": "10 days",
+  "wrong": [
+   [
+    "40 days",
+    "multiplied"
+   ],
+   [
+    "18 days",
+    "subtracted"
+   ],
+   [
+    "12 days",
+    "slipped by 2"
+   ],
+   [
+    "22 days",
+    "added"
+   ]
+  ],
+  "method": "B's time = 20/2 = 10 days.",
+  "p": {
+   "a": 20,
+   "k": 2
+  },
+  "no": 10,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "18 days",
+   "B": "22 days",
+   "C": "10 days",
+   "D": "40 days",
+   "E": "12 days"
+  },
+  "why": {
+   "A": "subtracted",
+   "B": "added",
+   "D": "multiplied",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Work with length",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "10 workers dig a 60 m trench in 12 days. How many days will 15 workers take to dig a 90 m trench?",
+  "correct": "12 days",
+  "wrong": [
+   [
+    "18 days",
+    "ignored the workers"
+   ],
+   [
+    "8 days",
+    "ignored the lengths"
+   ],
+   [
+    "14 days",
+    "slipped by 2"
+   ],
+   [
+    "10 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Days ∝ length/workers: 12 × (90/60) × (10/15) = 12.",
+  "p": {
+   "m1": 10,
+   "d1": 12,
+   "l1": 60,
+   "m2": 15,
+   "l2": 90
+  },
+  "no": 11,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "18 days",
+   "B": "12 days",
+   "C": "8 days",
+   "D": "14 days",
+   "E": "10 days"
+  },
+  "why": {
+   "A": "ignored the workers",
+   "C": "ignored the lengths",
+   "D": "slipped by 2",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Efficiency ratio, together given",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A is 2 times as efficient as B. Together they finish a job in 24 days. How long will B take alone?",
+  "correct": "72 days",
+  "wrong": [
+   [
+    "36 days",
+    "gave A's time"
+   ],
+   [
+    "48 days",
+    "multiplied by k"
+   ],
+   [
+    "26 days",
+    "added"
+   ],
+   [
+    "76 days",
+    "slipped by 4"
+   ]
+  ],
+  "method": "Rates A : B = 2 : 1; B does 1/3 of the joint rate → B alone = 24 × 3 = 72 days.",
+  "p": {
+   "a": 24,
+   "k": 2
+  },
+  "no": 12,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "48 days",
+   "B": "26 days",
+   "C": "76 days",
+   "D": "36 days",
+   "E": "72 days"
+  },
+  "why": {
+   "A": "multiplied by k",
+   "B": "added",
+   "C": "slipped by 4",
+   "D": "gave A's time"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Hours per day for a slower worker",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "P finishes a job in 12 days working 6 hours a day. Q is only 3/4 as efficient as P but must finish the same job in 12 days. How many hours a day must Q work?",
+  "correct": "8 hours",
+  "wrong": [
+   [
+    "6 hours",
+    "ignored the efficiency"
+   ],
+   [
+    "9 hours",
+    "slipped by 1"
+   ],
+   [
+    "10 hours",
+    "slipped by 2"
+   ],
+   [
+    "7 hours",
+    "slipped by 1"
+   ]
+  ],
+  "method": "P needs 72 hours; Q needs 72 ÷ 3/4 = 96 hours; over 12 days → 8 hours a day.",
+  "p": {
+   "a": 12,
+   "ha": 6,
+   "eff": [
+    3,
+    4
+   ],
+   "D": 12
+  },
+  "no": 13,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "10 hours",
+   "B": "8 hours",
+   "C": "6 hours",
+   "D": "9 hours",
+   "E": "7 hours"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "C": "ignored the efficiency",
+   "D": "slipped by 1",
+   "E": "slipped by 1"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Men and women",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "One man does as much work as two women. 6 men and 8 women finish a job in 10 days. How long will 2 men and 6 women take?",
+  "correct": "20 days",
+  "wrong": [
+   [
+    "22 days",
+    "slipped by 2"
+   ],
+   [
+    "18 days",
+    "slipped by 2"
+   ],
+   [
+    "5 days",
+    "inverted"
+   ],
+   [
+    "24 days",
+    "slipped by 4"
+   ]
+  ],
+  "method": "In women-units: (6 × 2 + 8) × 10 = (2 × 2 + 6) × D → D = 20.",
+  "p": {
+   "m1": 6,
+   "w1": 8,
+   "d1": 10,
+   "m2": 2,
+   "w2": 6
+  },
+  "no": 14,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "5 days",
+   "B": "22 days",
+   "C": "24 days",
+   "D": "20 days",
+   "E": "18 days"
+  },
+  "why": {
+   "A": "inverted",
+   "B": "slipped by 2",
+   "C": "slipped by 4",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Wages shared by work",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A can do a job in 6 days and B in 8 days. They do it together and are paid Rs 2,800. What is A's share?",
+  "correct": "Rs 1,600",
+  "wrong": [
+   [
+    "Rs 1,200",
+    "gave B's share"
+   ],
+   [
+    "Rs 1,400",
+    "split equally"
+   ],
+   [
+    "Rs 1,700",
+    "slipped by 100"
+   ],
+   [
+    "Rs 1,500",
+    "slipped by 100"
+   ]
+  ],
+  "method": "Shares ∝ rates 1/6 : 1/8 = 8 : 6; A = 8/14 × 2800 = Rs 1,600.",
+  "p": {
+   "a": 6,
+   "b": 8,
+   "W": 2800
+  },
+  "no": 15,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "Rs 1,500",
+   "B": "Rs 1,700",
+   "C": "Rs 1,600",
+   "D": "Rs 1,400",
+   "E": "Rs 1,200"
+  },
+  "why": {
+   "A": "slipped by 100",
+   "B": "slipped by 100",
+   "D": "split equally",
+   "E": "gave B's share"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "One leaves before the end",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A, B and C can do a job in 10, 18 and 30 days. All three start together, but C leaves 4 days before the job is finished. How long does the job take?",
+  "correct": "6 days",
+  "wrong": [
+   [
+    "7 days",
+    "slipped by 1"
+   ],
+   [
+    "5 days",
+    "slipped by 1"
+   ],
+   [
+    "8 days",
+    "slipped by 2"
+   ],
+   [
+    "4 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "A and B work T days, C works T − 4: T(7/45) + (T − 4)/30 = 1 → T = 6.",
+  "p": {
+   "a": 10,
+   "b": 18,
+   "c": 30,
+   "lv": 4
+  },
+  "no": 16,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "4 days",
+   "B": "6 days",
+   "C": "5 days",
+   "D": "7 days",
+   "E": "8 days"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "C": "slipped by 1",
+   "D": "slipped by 1",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Pairs given, all three",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A and B can do a job in 12 days, B and C in 15 days, and C and A in 20 days. How long will A, B and C take together?",
+  "correct": "10 days",
+  "wrong": [
+   [
+    "5 days",
+    "forgot to halve"
+   ],
+   [
+    "20 days",
+    "doubled"
+   ],
+   [
+    "12 days",
+    "slipped by 2"
+   ],
+   [
+    "14 days",
+    "slipped by 4"
+   ]
+  ],
+  "method": "2(A + B + C) = 1/12 + 1/15 + 1/20 = 1/5 → A + B + C = 1/10 → 10 days.",
+  "p": {
+   "ab": 12,
+   "bc": 15,
+   "ca": 20
+  },
+  "no": 17,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "12 days",
+   "B": "10 days",
+   "C": "20 days",
+   "D": "14 days",
+   "E": "5 days"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "C": "doubled",
+   "D": "slipped by 4",
+   "E": "forgot to halve"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Three together",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A, B and C can do a job in 10, 15 and 30 days respectively. How long will all three take together?",
+  "correct": "5 days",
+  "wrong": [
+   [
+    "6 days",
+    "left out C"
+   ],
+   [
+    "10 days",
+    "doubled"
+   ],
+   [
+    "8 days",
+    "slipped by 3"
+   ],
+   [
+    "9 days",
+    "slipped by 4"
+   ]
+  ],
+  "method": "1/10 + 1/15 + 1/30 = 1/5 → 5 days.",
+  "p": {
+   "a": 10,
+   "b": 15,
+   "c": 30
+  },
+  "no": 18,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "9 days",
+   "B": "6 days",
+   "C": "8 days",
+   "D": "5 days",
+   "E": "10 days"
+  },
+  "why": {
+   "A": "slipped by 4",
+   "B": "left out C",
+   "C": "slipped by 3",
+   "E": "doubled"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "One leaves",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A and B can do a job in 20 and 30 days. They work together for 6 days, then A leaves. How many more days does B need?",
+  "correct": "15 days",
+  "wrong": [
+   [
+    "24 days",
+    "subtracted the days"
+   ],
+   [
+    "6 days",
+    "subtracted from the joint time"
+   ],
+   [
+    "21 days",
+    "counted only A's work"
+   ],
+   [
+    "17 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Done together = 6 × 1/12 = 1/2; left 1/2 × 30 = 15 days.",
+  "p": {
+   "a": 20,
+   "b": 30,
+   "t": 6
+  },
+  "no": 19,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "17 days",
+   "B": "6 days",
+   "C": "15 days",
+   "D": "21 days",
+   "E": "24 days"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "subtracted from the joint time",
+   "D": "counted only A's work",
+   "E": "subtracted the days"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Efficiency ratio from times",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "A takes 15 days and B takes 10 days to do the same job. What is the ratio of A's efficiency to B's?",
+  "correct": "2 : 3",
+  "wrong": [
+   [
+    "3 : 2",
+    "used the times directly"
+   ],
+   [
+    "5 : 2",
+    "added"
+   ],
+   [
+    "9 : 4",
+    "squared"
+   ],
+   [
+    "1 : 3",
+    "used the gap"
+   ]
+  ],
+  "method": "Efficiency ∝ 1/time → 10 : 15 = 2 : 3.",
+  "p": {
+   "a": 15,
+   "b": 10
+  },
+  "no": 20,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "2 : 3",
+   "B": "5 : 2",
+   "C": "9 : 4",
+   "D": "3 : 2",
+   "E": "1 : 3"
+  },
+  "why": {
+   "B": "added",
+   "C": "squared",
+   "D": "used the times directly",
+   "E": "used the gap"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Pairs given, all three",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A and B can do a job in 10 days, B and C in 12 days, and C and A in 15 days. How long will A, B and C take together?",
+  "correct": "8 days",
+  "wrong": [
+   [
+    "4 days",
+    "forgot to halve"
+   ],
+   [
+    "16 days",
+    "doubled"
+   ],
+   [
+    "10 days",
+    "slipped by 2"
+   ],
+   [
+    "12 days",
+    "slipped by 4"
+   ]
+  ],
+  "method": "2(A + B + C) = 1/10 + 1/12 + 1/15 = 1/4 → A + B + C = 1/8 → 8 days.",
+  "p": {
+   "ab": 10,
+   "bc": 12,
+   "ca": 15
+  },
+  "no": 21,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "16 days",
+   "B": "8 days",
+   "C": "12 days",
+   "D": "4 days",
+   "E": "10 days"
+  },
+  "why": {
+   "A": "doubled",
+   "C": "slipped by 4",
+   "D": "forgot to halve",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Workers join midway",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "30 men can finish a job in 40 days. After 16 days, 10 more men join. In how many days in all is the job finished?",
+  "correct": "34 days",
+  "wrong": [
+   [
+    "30 days",
+    "assumed they joined at the start"
+   ],
+   [
+    "40 days",
+    "ignored the new men"
+   ],
+   [
+    "18 days",
+    "gave the days after joining"
+   ],
+   [
+    "36 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Left after 16 days: 720 man-days; with 40 men: 18 days; total 34.",
+  "p": {
+   "m": 30,
+   "d": 40,
+   "after": 16,
+   "extra": 10
+  },
+  "no": 22,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "40 days",
+   "B": "30 days",
+   "C": "36 days",
+   "D": "34 days",
+   "E": "18 days"
+  },
+  "why": {
+   "A": "ignored the new men",
+   "B": "assumed they joined at the start",
+   "C": "slipped by 2",
+   "E": "gave the days after joining"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "One leaves",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A and B can do a job in 18 and 24 days. They work together for 6 days, then A leaves. How many more days does B need?",
+  "correct": "10 days",
+  "wrong": [
+   [
+    "18 days",
+    "subtracted the days"
+   ],
+   [
+    "16 days",
+    "counted only A's work"
+   ],
+   [
+    "12 days",
+    "slipped by 2"
+   ],
+   [
+    "8 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Done together = 6 × 7/72 = 7/12; left 5/12 × 24 = 10 days.",
+  "p": {
+   "a": 18,
+   "b": 24,
+   "t": 6
+  },
+  "no": 23,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "18 days",
+   "B": "10 days",
+   "C": "8 days",
+   "D": "16 days",
+   "E": "12 days"
+  },
+  "why": {
+   "A": "subtracted the days",
+   "C": "slipped by 2",
+   "D": "counted only A's work",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "One leaves before the end",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A, B and C can do a job in 10, 12 and 24 days. All three start together, but C leaves 3 days before the job is finished. How long does the job take?",
+  "correct": "5 days",
+  "wrong": [
+   [
+    "6 days",
+    "slipped by 1"
+   ],
+   [
+    "4 days",
+    "slipped by 1"
+   ],
+   [
+    "7 days",
+    "slipped by 2"
+   ],
+   [
+    "3 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "A and B work T days, C works T − 3: T(11/60) + (T − 3)/24 = 1 → T = 5.",
+  "p": {
+   "a": 10,
+   "b": 12,
+   "c": 24,
+   "lv": 3
+  },
+  "no": 24,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "7 days",
+   "B": "6 days",
+   "C": "4 days",
+   "D": "3 days",
+   "E": "5 days"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 1",
+   "C": "slipped by 1",
+   "D": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Share of work done together",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A and B, who can do a job alone in 20 and 30 days, finish it together. What fraction of the job does A do?",
+  "correct": "3/5",
+  "wrong": [
+   [
+    "2/5",
+    "used A's days"
+   ],
+   [
+    "1/2",
+    "assumed half"
+   ],
+   [
+    "1/20",
+    "gave one day's work"
+   ],
+   [
+    "1/3",
+    "used the gap"
+   ]
+  ],
+  "method": "Work ∝ rate: A : B = 30 : 20; A does 3/5.",
+  "p": {
+   "a": 20,
+   "b": 30
+  },
+  "no": 25,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "1/3",
+   "B": "1/20",
+   "C": "3/5",
+   "D": "1/2",
+   "E": "2/5"
+  },
+  "why": {
+   "A": "used the gap",
+   "B": "gave one day's work",
+   "D": "assumed half",
+   "E": "used A's days"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Pairs given, one alone",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A and B together take 10 days, B and C 12 days, and C and A 15 days to do a job. How long will C alone take?",
+  "correct": "40 days",
+  "wrong": [
+   [
+    "8 days",
+    "gave all three together"
+   ],
+   [
+    "20 days",
+    "halved"
+   ],
+   [
+    "45 days",
+    "slipped by 5"
+   ],
+   [
+    "12 days",
+    "forgot to halve"
+   ]
+  ],
+  "method": "A + B + C = 1/8; C = 1/8 − 1/10 = 1/40 → 40 days.",
+  "p": {
+   "ab": 10,
+   "bc": 12,
+   "ca": 15,
+   "who": "C"
+  },
+  "no": 26,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "8 days",
+   "B": "40 days",
+   "C": "20 days",
+   "D": "45 days",
+   "E": "12 days"
+  },
+  "why": {
+   "A": "gave all three together",
+   "C": "halved",
+   "D": "slipped by 5",
+   "E": "forgot to halve"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Work with length",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "8 workers dig a 40 m trench in 15 days. How many days will 12 workers take to dig a 72 m trench?",
+  "correct": "18 days",
+  "wrong": [
+   [
+    "27 days",
+    "ignored the workers"
+   ],
+   [
+    "10 days",
+    "ignored the lengths"
+   ],
+   [
+    "20 days",
+    "slipped by 2"
+   ],
+   [
+    "16 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Days ∝ length/workers: 15 × (72/40) × (8/12) = 18.",
+  "p": {
+   "m1": 8,
+   "d1": 15,
+   "l1": 40,
+   "m2": 12,
+   "l2": 72
+  },
+  "no": 27,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "18 days",
+   "B": "27 days",
+   "C": "16 days",
+   "D": "20 days",
+   "E": "10 days"
+  },
+  "why": {
+   "B": "ignored the workers",
+   "C": "slipped by 2",
+   "D": "slipped by 2",
+   "E": "ignored the lengths"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Double the work, double the men",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "8 people can paint 8 rooms in 15 days. How many days will 16 people take to paint 16 rooms?",
+  "correct": "15 days",
+  "wrong": [
+   [
+    "30 days",
+    "doubled the days"
+   ],
+   [
+    "60 days",
+    "multiplied by 4"
+   ],
+   [
+    "17 days",
+    "slipped by 2"
+   ],
+   [
+    "13 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Each person paints one room in 15 days, so 15 days.",
+  "p": {
+   "n": 8,
+   "d": 15
+  },
+  "no": 28,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "17 days",
+   "B": "60 days",
+   "C": "15 days",
+   "D": "30 days",
+   "E": "13 days"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "multiplied by 4",
+   "D": "doubled the days",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Three together",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A, B and C can do a job in 12, 18 and 36 days respectively. How long will all three take together?",
+  "correct": "6 days",
+  "wrong": [
+   [
+    "22 days",
+    "averaged the days"
+   ],
+   [
+    "7 days",
+    "slipped by 1"
+   ],
+   [
+    "12 days",
+    "doubled"
+   ],
+   [
+    "9 days",
+    "slipped by 3"
+   ]
+  ],
+  "method": "1/12 + 1/18 + 1/36 = 1/6 → 6 days.",
+  "p": {
+   "a": 12,
+   "b": 18,
+   "c": 36
+  },
+  "no": 29,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "12 days",
+   "B": "9 days",
+   "C": "6 days",
+   "D": "22 days",
+   "E": "7 days"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 3",
+   "D": "averaged the days",
+   "E": "slipped by 1"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Third worker's wage",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A and B can do a job in 12 and 20 days. They work together for 5 days and C finishes the rest. The total pay is Rs 3,000, shared by work done. What does C get?",
+  "correct": "Rs 1,000",
+  "wrong": [
+   [
+    "Rs 2,000",
+    "gave A and B's pay"
+   ],
+   [
+    "Rs 1,250",
+    "gave A's pay"
+   ],
+   [
+    "Rs 1,200",
+    "slipped by 200"
+   ],
+   [
+    "Rs 800",
+    "slipped by 200"
+   ]
+  ],
+  "method": "A + B did 5 × 2/15 = 2/3; C did 1/3 → Rs 1,000.",
+  "p": {
+   "a": 12,
+   "b": 20,
+   "W": 3000,
+   "days_done": 5
+  },
+  "no": 30,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 1,250",
+   "B": "Rs 800",
+   "C": "Rs 2,000",
+   "D": "Rs 1,000",
+   "E": "Rs 1,200"
+  },
+  "why": {
+   "A": "gave A's pay",
+   "B": "slipped by 200",
+   "C": "gave A and B's pay",
+   "E": "slipped by 200"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Efficiency ratio from times",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "A takes 8 days and B takes 12 days to do the same job. What is the ratio of A's efficiency to B's?",
+  "correct": "3 : 2",
+  "wrong": [
+   [
+    "2 : 3",
+    "used the times directly"
+   ],
+   [
+    "5 : 3",
+    "added"
+   ],
+   [
+    "4 : 9",
+    "squared"
+   ],
+   [
+    "1 : 2",
+    "used the gap"
+   ]
+  ],
+  "method": "Efficiency ∝ 1/time → 12 : 8 = 3 : 2.",
+  "p": {
+   "a": 8,
+   "b": 12
+  },
+  "no": 31,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "1 : 2",
+   "B": "5 : 3",
+   "C": "4 : 9",
+   "D": "2 : 3",
+   "E": "3 : 2"
+  },
+  "why": {
+   "A": "used the gap",
+   "B": "added",
+   "C": "squared",
+   "D": "used the times directly"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "M1D1H1 = M2D2H2",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "12 men working 10 hours a day finish a road in 18 days. In how many days will 9 men finish it working 8 hours a day?",
+  "correct": "30 days",
+  "wrong": [
+   [
+    "24 days",
+    "ignored the hours"
+   ],
+   [
+    "32 days",
+    "slipped by 2"
+   ],
+   [
+    "28 days",
+    "slipped by 2"
+   ],
+   [
+    "34 days",
+    "slipped by 4"
+   ]
+  ],
+  "method": "12 × 18 × 10 = 9 × D × 8 → D = 30.",
+  "p": {
+   "m1": 12,
+   "d1": 18,
+   "h1": 10,
+   "m2": 9,
+   "h2": 8
+  },
+  "no": 32,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "32 days",
+   "B": "28 days",
+   "C": "30 days",
+   "D": "34 days",
+   "E": "24 days"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 2",
+   "D": "slipped by 4",
+   "E": "ignored the hours"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Alternate days",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A can do a job in 10 days and B in 15 days. They work on alternate days, A starting. In how many days is the job finished?",
+  "correct": "12 days",
+  "wrong": [
+   [
+    "6 days",
+    "worked them together"
+   ],
+   [
+    "13 days",
+    "slipped by 1"
+   ],
+   [
+    "11 days",
+    "slipped by 1"
+   ],
+   [
+    "14 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Each 2-day pair does 1/6; after 12 days 1 is done; the rest takes 0 more day(s) → 12 days.",
+  "p": {
+   "a": 10,
+   "b": 15
+  },
+  "no": 33,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "11 days",
+   "B": "14 days",
+   "C": "13 days",
+   "D": "6 days",
+   "E": "12 days"
+  },
+  "why": {
+   "A": "slipped by 1",
+   "B": "slipped by 2",
+   "C": "slipped by 1",
+   "D": "worked them together"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Share of work done together",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A and B, who can do a job alone in 36 and 45 days, finish it together. What fraction of the job does A do?",
+  "correct": "5/9",
+  "wrong": [
+   [
+    "4/9",
+    "used A's days"
+   ],
+   [
+    "1/2",
+    "assumed half"
+   ],
+   [
+    "1/36",
+    "gave one day's work"
+   ],
+   [
+    "1/5",
+    "used the gap"
+   ]
+  ],
+  "method": "Work ∝ rate: A : B = 45 : 36; A does 5/9.",
+  "p": {
+   "a": 36,
+   "b": 45
+  },
+  "no": 34,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "5/9",
+   "B": "1/5",
+   "C": "1/2",
+   "D": "4/9",
+   "E": "1/36"
+  },
+  "why": {
+   "B": "used the gap",
+   "C": "assumed half",
+   "D": "used A's days",
+   "E": "gave one day's work"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Men and women",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "One man does as much work as two women. 4 men and 6 women finish a job in 8 days. How long will 1 men and 5 women take?",
+  "correct": "16 days",
+  "wrong": [
+   [
+    "18 days",
+    "slipped by 2"
+   ],
+   [
+    "14 days",
+    "slipped by 2"
+   ],
+   [
+    "4 days",
+    "inverted"
+   ],
+   [
+    "20 days",
+    "slipped by 4"
+   ]
+  ],
+  "method": "In women-units: (4 × 2 + 6) × 8 = (1 × 2 + 5) × D → D = 16.",
+  "p": {
+   "m1": 4,
+   "w1": 6,
+   "d1": 8,
+   "m2": 1,
+   "w2": 5
+  },
+  "no": 35,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "4 days",
+   "B": "20 days",
+   "C": "16 days",
+   "D": "14 days",
+   "E": "18 days"
+  },
+  "why": {
+   "A": "inverted",
+   "B": "slipped by 4",
+   "D": "slipped by 2",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Finish what was left",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A can finish a job in 30 days. He works for 9 days and B completes the rest in 14 days. How long would B take to do the whole job alone?",
+  "correct": "20 days",
+  "wrong": [
+   [
+    "23 days",
+    "added the days"
+   ],
+   [
+    "24 days",
+    "slipped by 4"
+   ],
+   [
+    "14 days",
+    "gave B's days on the rest"
+   ],
+   [
+    "35 days",
+    "mixed the days"
+   ]
+  ],
+  "method": "A does 9/30 = 3/10; B does 7/10 in 14 days → whole in 20 days.",
+  "p": {
+   "a": 30,
+   "t": 9,
+   "k": 14
+  },
+  "no": 36,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "20 days",
+   "B": "23 days",
+   "C": "14 days",
+   "D": "24 days",
+   "E": "35 days"
+  },
+  "why": {
+   "B": "added the days",
+   "C": "gave B's days on the rest",
+   "D": "slipped by 4",
+   "E": "mixed the days"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Alternate days",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A can do a job in 12 days and B in 24 days. They work on alternate days, A starting. In how many days is the job finished?",
+  "correct": "16 days",
+  "wrong": [
+   [
+    "8 days",
+    "worked them together"
+   ],
+   [
+    "18 days",
+    "averaged"
+   ],
+   [
+    "17 days",
+    "slipped by 1"
+   ],
+   [
+    "15 days",
+    "slipped by 1"
+   ]
+  ],
+  "method": "Each 2-day pair does 1/8; after 16 days 1 is done; the rest takes 0 more day(s) → 16 days.",
+  "p": {
+   "a": 12,
+   "b": 24
+  },
+  "no": 37,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "17 days",
+   "B": "18 days",
+   "C": "8 days",
+   "D": "15 days",
+   "E": "16 days"
+  },
+  "why": {
+   "A": "slipped by 1",
+   "B": "averaged",
+   "C": "worked them together",
+   "D": "slipped by 1"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Finish what was left",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A can finish a job in 24 days. He works for 6 days and B completes the rest in 9 days. How long would B take to do the whole job alone?",
+  "correct": "12 days",
+  "wrong": [
+   [
+    "15 days",
+    "added the days"
+   ],
+   [
+    "18 days",
+    "scaled the wrong part"
+   ],
+   [
+    "16 days",
+    "slipped by 4"
+   ],
+   [
+    "9 days",
+    "gave B's days on the rest"
+   ]
+  ],
+  "method": "A does 6/24 = 1/4; B does 3/4 in 9 days → whole in 12 days.",
+  "p": {
+   "a": 24,
+   "t": 6,
+   "k": 9
+  },
+  "no": 38,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "16 days",
+   "B": "15 days",
+   "C": "12 days",
+   "D": "9 days",
+   "E": "18 days"
+  },
+  "why": {
+   "A": "slipped by 4",
+   "B": "added the days",
+   "D": "gave B's days on the rest",
+   "E": "scaled the wrong part"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Pairs given, one alone",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A and B together take 12 days, B and C 15 days, and C and A 20 days to do a job. How long will A alone take?",
+  "correct": "30 days",
+  "wrong": [
+   [
+    "10 days",
+    "gave all three together"
+   ],
+   [
+    "16 days",
+    "averaged two pair times"
+   ],
+   [
+    "15 days",
+    "halved"
+   ],
+   [
+    "35 days",
+    "slipped by 5"
+   ]
+  ],
+  "method": "A + B + C = 1/10; A = 1/10 − 1/15 = 1/30 → 30 days.",
+  "p": {
+   "ab": 12,
+   "bc": 15,
+   "ca": 20,
+   "who": "A"
+  },
+  "no": 39,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "30 days",
+   "B": "15 days",
+   "C": "16 days",
+   "D": "10 days",
+   "E": "35 days"
+  },
+  "why": {
+   "B": "halved",
+   "C": "averaged two pair times",
+   "D": "gave all three together",
+   "E": "slipped by 5"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Third worker's wage",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A and B can do a job in 15 and 30 days. They work together for 6 days and C finishes the rest. The total pay is Rs 4,500, shared by work done. What does C get?",
+  "correct": "Rs 1,800",
+  "wrong": [
+   [
+    "Rs 1,500",
+    "split three ways"
+   ],
+   [
+    "Rs 2,700",
+    "gave A and B's pay"
+   ],
+   [
+    "Rs 2,000",
+    "slipped by 200"
+   ],
+   [
+    "Rs 1,600",
+    "slipped by 200"
+   ]
+  ],
+  "method": "A + B did 6 × 1/10 = 3/5; C did 2/5 → Rs 1,800.",
+  "p": {
+   "a": 15,
+   "b": 30,
+   "W": 4500,
+   "days_done": 6
+  },
+  "no": 40,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 2,000",
+   "B": "Rs 1,500",
+   "C": "Rs 1,600",
+   "D": "Rs 1,800",
+   "E": "Rs 2,700"
+  },
+  "why": {
+   "A": "slipped by 200",
+   "B": "split three ways",
+   "C": "slipped by 200",
+   "E": "gave A and B's pay"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Find the original workforce",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "A group of men can finish a job in 40 days. If 15 more men join, it takes 10 fewer days. How many men were there at first?",
+  "correct": "45",
+  "wrong": [
+   [
+    "60",
+    "gave the larger group"
+   ],
+   [
+    "15",
+    "gave the extra men"
+   ],
+   [
+    "50",
+    "slipped by 5"
+   ],
+   [
+    "90",
+    "doubled"
+   ]
+  ],
+  "method": "x × 40 = (x + 15)(30) → x = 45.",
+  "p": {
+   "d1": 40,
+   "more": 15,
+   "less": 10
+  },
+  "no": 41,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "15",
+   "B": "50",
+   "C": "90",
+   "D": "45",
+   "E": "60"
+  },
+  "why": {
+   "A": "gave the extra men",
+   "B": "slipped by 5",
+   "C": "doubled",
+   "E": "gave the larger group"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Workers join midway",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "20 men can finish a job in 30 days. After 10 days, 5 more men join. In how many days in all is the job finished?",
+  "correct": "26 days",
+  "wrong": [
+   [
+    "24 days",
+    "assumed they joined at the start"
+   ],
+   [
+    "30 days",
+    "ignored the new men"
+   ],
+   [
+    "16 days",
+    "gave the days after joining"
+   ],
+   [
+    "28 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Left after 10 days: 400 man-days; with 25 men: 16 days; total 26.",
+  "p": {
+   "m": 20,
+   "d": 30,
+   "after": 10,
+   "extra": 5
+  },
+  "no": 42,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "28 days",
+   "B": "26 days",
+   "C": "30 days",
+   "D": "24 days",
+   "E": "16 days"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "C": "ignored the new men",
+   "D": "assumed they joined at the start",
+   "E": "gave the days after joining"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Hours per day for a slower worker",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "P finishes a job in 9 days working 10 hours a day. Q is only 5/6 as efficient as P but must finish the same job in 12 days. How many hours a day must Q work?",
+  "correct": "9 hours",
+  "wrong": [
+   [
+    "10 hours",
+    "kept P's hours"
+   ],
+   [
+    "11 hours",
+    "slipped by 2"
+   ],
+   [
+    "8 hours",
+    "slipped by 1"
+   ],
+   [
+    "12 hours",
+    "slipped by 3"
+   ]
+  ],
+  "method": "P needs 90 hours; Q needs 90 ÷ 5/6 = 108 hours; over 12 days → 9 hours a day.",
+  "p": {
+   "a": 9,
+   "ha": 10,
+   "eff": [
+    5,
+    6
+   ],
+   "D": 12
+  },
+  "no": 43,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "9 hours",
+   "B": "12 hours",
+   "C": "10 hours",
+   "D": "11 hours",
+   "E": "8 hours"
+  },
+  "why": {
+   "B": "slipped by 3",
+   "C": "kept P's hours",
+   "D": "slipped by 2",
+   "E": "slipped by 1"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "B leaves before the end",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A and B can do a job in 18 and 24 days. They start together, but B leaves 4 days before the work is over. How long does the job take?",
+  "correct": "12 days",
+  "wrong": [
+   [
+    "14 days",
+    "subtracted the days from A's time"
+   ],
+   [
+    "13 days",
+    "slipped by 1"
+   ],
+   [
+    "11 days",
+    "slipped by 1"
+   ],
+   [
+    "10 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "T/18 + (T − 4)/24 = 1 → T = 12.",
+  "p": {
+   "a": 18,
+   "b": 24,
+   "early": 4
+  },
+  "no": 44,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "13 days",
+   "B": "11 days",
+   "C": "14 days",
+   "D": "10 days",
+   "E": "12 days"
+  },
+  "why": {
+   "A": "slipped by 1",
+   "B": "slipped by 1",
+   "C": "subtracted the days from A's time",
+   "D": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "M1D1H1 = M2D2H2",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "15 men working 8 hours a day finish a road in 24 days. In how many days will 20 men finish it working 9 hours a day?",
+  "correct": "16 days",
+  "wrong": [
+   [
+    "36 days",
+    "inverted the proportion"
+   ],
+   [
+    "18 days",
+    "ignored the hours"
+   ],
+   [
+    "14 days",
+    "slipped by 2"
+   ],
+   [
+    "20 days",
+    "slipped by 4"
+   ]
+  ],
+  "method": "15 × 24 × 8 = 20 × D × 9 → D = 16.",
+  "p": {
+   "m1": 15,
+   "d1": 24,
+   "h1": 8,
+   "m2": 20,
+   "h2": 9
+  },
+  "no": 45,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "16 days",
+   "B": "14 days",
+   "C": "20 days",
+   "D": "36 days",
+   "E": "18 days"
+  },
+  "why": {
+   "B": "slipped by 2",
+   "C": "slipped by 4",
+   "D": "inverted the proportion",
+   "E": "ignored the hours"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "B leaves before the end",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A and B can do a job in 12 and 15 days. They start together, but B leaves 3 days before the work is over. How long does the job take?",
+  "correct": "8 days",
+  "wrong": [
+   [
+    "9 days",
+    "subtracted the days from A's time"
+   ],
+   [
+    "7 days",
+    "slipped by 1"
+   ],
+   [
+    "10 days",
+    "slipped by 2"
+   ],
+   [
+    "6 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "T/12 + (T − 3)/15 = 1 → T = 8.",
+  "p": {
+   "a": 12,
+   "b": 15,
+   "early": 3
+  },
+  "no": 46,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "10 days",
+   "B": "6 days",
+   "C": "7 days",
+   "D": "8 days",
+   "E": "9 days"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 2",
+   "C": "slipped by 1",
+   "E": "subtracted the days from A's time"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Efficiency ratio, together given",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A is 3 times as efficient as B. Together they finish a job in 30 days. How long will B take alone?",
+  "correct": "120 days",
+  "wrong": [
+   [
+    "40 days",
+    "gave A's time"
+   ],
+   [
+    "90 days",
+    "multiplied by k"
+   ],
+   [
+    "33 days",
+    "added"
+   ],
+   [
+    "124 days",
+    "slipped by 4"
+   ]
+  ],
+  "method": "Rates A : B = 3 : 1; B does 1/4 of the joint rate → B alone = 30 × 4 = 120 days.",
+  "p": {
+   "a": 30,
+   "k": 3
+  },
+  "no": 47,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "40 days",
+   "B": "124 days",
+   "C": "120 days",
+   "D": "90 days",
+   "E": "33 days"
+  },
+  "why": {
+   "A": "gave A's time",
+   "B": "slipped by 4",
+   "D": "multiplied by k",
+   "E": "added"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Find the original workforce",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "A group of men can finish a job in 30 days. If 10 more men join, it takes 6 fewer days. How many men were there at first?",
+  "correct": "40",
+  "wrong": [
+   [
+    "50",
+    "gave the larger group"
+   ],
+   [
+    "10",
+    "gave the extra men"
+   ],
+   [
+    "45",
+    "slipped by 5"
+   ],
+   [
+    "80",
+    "doubled"
+   ]
+  ],
+  "method": "x × 30 = (x + 10)(24) → x = 40.",
+  "p": {
+   "d1": 30,
+   "more": 10,
+   "less": 6
+  },
+  "no": 48,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "80",
+   "B": "40",
+   "C": "10",
+   "D": "50",
+   "E": "45"
+  },
+  "why": {
+   "A": "doubled",
+   "C": "gave the extra men",
+   "D": "gave the larger group",
+   "E": "slipped by 5"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Wages shared by work",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A can do a job in 10 days and B in 15 days. They do it together and are paid Rs 4,500. What is A's share?",
+  "correct": "Rs 2,700",
+  "wrong": [
+   [
+    "Rs 1,800",
+    "gave B's share"
+   ],
+   [
+    "Rs 2,250",
+    "split equally"
+   ],
+   [
+    "Rs 2,800",
+    "slipped by 100"
+   ],
+   [
+    "Rs 2,600",
+    "slipped by 100"
+   ]
+  ],
+  "method": "Shares ∝ rates 1/10 : 1/15 = 15 : 10; A = 15/25 × 4500 = Rs 2,700.",
+  "p": {
+   "a": 10,
+   "b": 15,
+   "W": 4500
+  },
+  "no": 49,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "Rs 2,600",
+   "B": "Rs 2,250",
+   "C": "Rs 1,800",
+   "D": "Rs 2,800",
+   "E": "Rs 2,700"
+  },
+  "why": {
+   "A": "slipped by 100",
+   "B": "split equally",
+   "C": "gave B's share",
+   "D": "slipped by 100"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Double the work, double the men",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "5 people can paint 5 rooms in 12 days. How many days will 10 people take to paint 10 rooms?",
+  "correct": "12 days",
+  "wrong": [
+   [
+    "24 days",
+    "doubled the days"
+   ],
+   [
+    "6 days",
+    "halved the days"
+   ],
+   [
+    "48 days",
+    "multiplied by 4"
+   ],
+   [
+    "14 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Each person paints one room in 12 days, so 12 days.",
+  "p": {
+   "n": 5,
+   "d": 12
+  },
+  "no": 50,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "14 days",
+   "B": "48 days",
+   "C": "24 days",
+   "D": "12 days",
+   "E": "6 days"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "multiplied by 4",
+   "C": "doubled the days",
+   "E": "halved the days"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Workers leave midway",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "24 workers can finish a job in 20 days. After 8 days, 8 workers leave. How many more days are needed?",
+  "correct": "18 days",
+  "wrong": [
+   [
+    "12 days",
+    "ignored the workers leaving"
+   ],
+   [
+    "30 days",
+    "assumed they left at the start"
+   ],
+   [
+    "26 days",
+    "gave the total time"
+   ],
+   [
+    "20 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Left: 24 × 12 = 288 worker-days; ÷ 16 = 18 days.",
+  "p": {
+   "m": 24,
+   "d": 20,
+   "quit_after": 8,
+   "quit_n": 8
+  },
+  "no": 51,
+  "key": "D",
+  "time": 80,
+  "options": {
+   "A": "26 days",
+   "B": "30 days",
+   "C": "20 days",
+   "D": "18 days",
+   "E": "12 days"
+  },
+  "why": {
+   "A": "gave the total time",
+   "B": "assumed they left at the start",
+   "C": "slipped by 2",
+   "E": "ignored the workers leaving"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Helper's wage",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A and B can do a job in 24 and 40 days. With C's help they finish it in 12 days and are paid Rs 3,000 in all. What is C's share, if pay is by work done?",
+  "correct": "Rs 600",
+  "wrong": [
+   [
+    "Rs 1,000",
+    "split three ways"
+   ],
+   [
+    "Rs 1,500",
+    "gave A's share"
+   ],
+   [
+    "Rs 900",
+    "gave B's share"
+   ],
+   [
+    "Rs 700",
+    "slipped by 100"
+   ]
+  ],
+  "method": "A does 12/24, B does 12/40; C does the rest 1/5 → Rs 600.",
+  "p": {
+   "a": 24,
+   "b": 40,
+   "W": 3000,
+   "total_days": 12
+  },
+  "no": 52,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "Rs 900",
+   "B": "Rs 600",
+   "C": "Rs 700",
+   "D": "Rs 1,000",
+   "E": "Rs 1,500"
+  },
+  "why": {
+   "A": "gave B's share",
+   "C": "slipped by 100",
+   "D": "split three ways",
+   "E": "gave A's share"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "One worker undoes work",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A can build a wall in 10 days and B in 15 days, but C can knock the same wall down in 30 days. If all three work at the same time, how long will the wall take to build?",
+  "correct": "7.5 days",
+  "wrong": [
+   [
+    "5 days",
+    "added C's rate"
+   ],
+   [
+    "6 days",
+    "ignored C"
+   ],
+   [
+    "9.5 days",
+    "slipped by 2"
+   ],
+   [
+    "15 days",
+    "doubled"
+   ]
+  ],
+  "method": "1/10 + 1/15 − 1/30 = 2/15 → 7.5 days.",
+  "p": {
+   "a": 10,
+   "b": 15,
+   "c": 30
+  },
+  "no": 53,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "9.5 days",
+   "B": "15 days",
+   "C": "6 days",
+   "D": "5 days",
+   "E": "7.5 days"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "doubled",
+   "C": "ignored C",
+   "D": "added C's rate"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Workers leave midway",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "30 workers can finish a job in 18 days. After 6 days, 10 workers leave. How many more days are needed?",
+  "correct": "18 days",
+  "wrong": [
+   [
+    "12 days",
+    "ignored the workers leaving"
+   ],
+   [
+    "27 days",
+    "assumed they left at the start"
+   ],
+   [
+    "24 days",
+    "gave the total time"
+   ],
+   [
+    "20 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Left: 30 × 12 = 360 worker-days; ÷ 20 = 18 days.",
+  "p": {
+   "m": 30,
+   "d": 18,
+   "quit_after": 6,
+   "quit_n": 10
+  },
+  "no": 54,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "18 days",
+   "B": "24 days",
+   "C": "12 days",
+   "D": "27 days",
+   "E": "20 days"
+  },
+  "why": {
+   "B": "gave the total time",
+   "C": "ignored the workers leaving",
+   "D": "assumed they left at the start",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Different efficiencies and hours, together",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A finishes a job in 10 days working 6 hours a day. B is 4/5 as efficient as A and works 5 hours a day. Working together (each on his own hours), how many days will they take?",
+  "correct": "6 days",
+  "wrong": [
+   [
+    "5 days",
+    "halved A's time"
+   ],
+   [
+    "8 days",
+    "slipped by 2"
+   ],
+   [
+    "12 days",
+    "doubled"
+   ],
+   [
+    "4 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "A does 1/10 per day; B does 1/15 per day; total 1/6 → 6 days.",
+  "p": {
+   "a": 10,
+   "eff": [
+    4,
+    5
+   ],
+   "ha": 6,
+   "hb": 5
+  },
+  "no": 55,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "12 days",
+   "B": "4 days",
+   "C": "5 days",
+   "D": "8 days",
+   "E": "6 days"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 2",
+   "C": "halved A's time",
+   "D": "slipped by 2"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "n cats, n mice (trap)",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "6 hens lay 6 eggs in 6 days. How many eggs will 12 hens lay in 12 days?",
+  "correct": "24",
+  "wrong": [
+   [
+    "12",
+    "doubled only once"
+   ],
+   [
+    "6",
+    "kept the same"
+   ],
+   [
+    "48",
+    "doubled three times"
+   ],
+   [
+    "18",
+    "added the doublings"
+   ]
+  ],
+  "method": "Twice the hens and twice the days → 4 × 6 = 24 eggs.",
+  "p": {
+   "n": 6,
+   "d": 6
+  },
+  "no": 56,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "18",
+   "B": "24",
+   "C": "48",
+   "D": "6",
+   "E": "12"
+  },
+  "why": {
+   "A": "added the doublings",
+   "C": "doubled three times",
+   "D": "kept the same",
+   "E": "doubled only once"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Different efficiencies and hours, together",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A finishes a job in 10 days working 8 hours a day. B is 3/2 as efficient as A and works 8 hours a day. Working together (each on his own hours), how many days will they take?",
+  "correct": "4 days",
+  "wrong": [
+   [
+    "5 days",
+    "ignored B's efficiency"
+   ],
+   [
+    "6 days",
+    "slipped by 2"
+   ],
+   [
+    "8 days",
+    "doubled"
+   ],
+   [
+    "2 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "A does 1/10 per day; B does 3/20 per day; total 1/4 → 4 days.",
+  "p": {
+   "a": 10,
+   "eff": [
+    3,
+    2
+   ],
+   "ha": 8,
+   "hb": 8
+  },
+  "no": 57,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "5 days",
+   "B": "2 days",
+   "C": "8 days",
+   "D": "6 days",
+   "E": "4 days"
+  },
+  "why": {
+   "A": "ignored B's efficiency",
+   "B": "slipped by 2",
+   "C": "doubled",
+   "D": "slipped by 2"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "One worker undoes work",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A can build a wall in 6 days and B in 8 days, but C can knock the same wall down in 24 days. If all three work at the same time, how long will the wall take to build?",
+  "correct": "4 days",
+  "wrong": [
+   [
+    "3 days",
+    "added C's rate"
+   ],
+   [
+    "6 days",
+    "slipped by 2"
+   ],
+   [
+    "8 days",
+    "doubled"
+   ],
+   [
+    "2 days",
+    "slipped by 2"
+   ]
+  ],
+  "method": "1/6 + 1/8 − 1/24 = 1/4 → 4 days.",
+  "p": {
+   "a": 6,
+   "b": 8,
+   "c": 24
+  },
+  "no": 58,
+  "key": "C",
+  "time": 80,
+  "options": {
+   "A": "6 days",
+   "B": "3 days",
+   "C": "4 days",
+   "D": "8 days",
+   "E": "2 days"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "added C's rate",
+   "D": "doubled",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "n cats, n mice (trap)",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "9 hens lay 9 eggs in 9 days. How many eggs will 18 hens lay in 18 days?",
+  "correct": "36",
+  "wrong": [
+   [
+    "18",
+    "doubled only once"
+   ],
+   [
+    "9",
+    "kept the same"
+   ],
+   [
+    "72",
+    "doubled three times"
+   ],
+   [
+    "27",
+    "added the doublings"
+   ]
+  ],
+  "method": "Twice the hens and twice the days → 4 × 9 = 36 eggs.",
+  "p": {
+   "n": 9,
+   "d": 9
+  },
+  "no": 59,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "72",
+   "B": "36",
+   "C": "18",
+   "D": "9",
+   "E": "27"
+  },
+  "why": {
+   "A": "doubled three times",
+   "C": "doubled only once",
+   "D": "kept the same",
+   "E": "added the doublings"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Helper's wage",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A and B can do a job in 20 and 30 days. With C's help they finish it in 10 days and are paid Rs 6,000 in all. What is C's share, if pay is by work done?",
+  "correct": "Rs 1,000",
+  "wrong": [
+   [
+    "Rs 2,000",
+    "split three ways"
+   ],
+   [
+    "Rs 3,000",
+    "gave A's share"
+   ],
+   [
+    "Rs 1,100",
+    "slipped by 100"
+   ],
+   [
+    "Rs 900",
+    "slipped by 100"
+   ]
+  ],
+  "method": "A does 10/20, B does 10/30; C does the rest 1/6 → Rs 1,000.",
+  "p": {
+   "a": 20,
+   "b": 30,
+   "W": 6000,
+   "total_days": 10
+  },
+  "no": 60,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "Rs 1,000",
+   "B": "Rs 3,000",
+   "C": "Rs 1,100",
+   "D": "Rs 2,000",
+   "E": "Rs 900"
+  },
+  "why": {
+   "B": "gave A's share",
+   "C": "slipped by 100",
+   "D": "split three ways",
+   "E": "slipped by 100"
+  }
+ }
+]

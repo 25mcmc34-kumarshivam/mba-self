@@ -1,0 +1,2930 @@
+[
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Profit on SP to profit on CP",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A shopkeeper's profit is 20% of the selling price. What is his profit as a percentage of the cost price?",
+  "correct": "25%",
+  "wrong": [
+   [
+    "20%",
+    "kept the same percentage"
+   ],
+   [
+    "80%",
+    "gave the cost as % of SP"
+   ],
+   [
+    "40%",
+    "doubled"
+   ],
+   [
+    "30%",
+    "slipped by 5"
+   ]
+  ],
+  "method": "SP 100 → profit 20, CP 80; profit % = 20/80 × 100 = 25%.",
+  "p": {
+   "g": 20
+  },
+  "no": 1,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "25%",
+   "B": "20%",
+   "C": "30%",
+   "D": "80%",
+   "E": "40%"
+  },
+  "why": {
+   "B": "kept the same percentage",
+   "C": "slipped by 5",
+   "D": "gave the cost as % of SP",
+   "E": "doubled"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Cost price from loss %",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A chair is sold for Rs 1,360 at a loss of 15%. What was its cost price?",
+  "correct": "Rs 1,600",
+  "wrong": [
+   [
+    "Rs 1,564",
+    "added 15% to the SP"
+   ],
+   [
+    "Rs 1,156",
+    "took 15% off the SP"
+   ],
+   [
+    "Rs 1,375",
+    "added the rate as rupees"
+   ],
+   [
+    "Rs 1,396",
+    "mixed the bases"
+   ]
+  ],
+  "method": "CP = 1360 × 100/85 = Rs 1,600.",
+  "p": {
+   "s": 1360,
+   "l": 15
+  },
+  "no": 2,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "Rs 1,156",
+   "B": "Rs 1,396",
+   "C": "Rs 1,375",
+   "D": "Rs 1,564",
+   "E": "Rs 1,600"
+  },
+  "why": {
+   "A": "took 15% off the SP",
+   "B": "mixed the bases",
+   "C": "added the rate as rupees",
+   "D": "added 15% to the SP"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Selling price from profit %",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A trader buys a lamp for Rs 1,600 and wants a profit of 15%. At what price should he sell it?",
+  "correct": "Rs 1,840",
+  "wrong": [
+   [
+    "Rs 1,615",
+    "added the rate as rupees"
+   ],
+   [
+    "Rs 240",
+    "gave only the profit"
+   ],
+   [
+    "Rs 1,360",
+    "took a loss instead"
+   ],
+   [
+    "Rs 1,850",
+    "slipped by 10"
+   ]
+  ],
+  "method": "1600 × 115/100 = Rs 1,840.",
+  "p": {
+   "c": 1600,
+   "p": 15
+  },
+  "no": 3,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "Rs 1,850",
+   "B": "Rs 240",
+   "C": "Rs 1,840",
+   "D": "Rs 1,615",
+   "E": "Rs 1,360"
+  },
+  "why": {
+   "A": "slipped by 10",
+   "B": "gave only the profit",
+   "D": "added the rate as rupees",
+   "E": "took a loss instead"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "CP of x = SP of y",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "The cost price of 15 pens equals the selling price of 18 pens. What is the loss percentage?",
+  "correct": "16.67%",
+  "wrong": [
+   [
+    "20%",
+    "divided by the wrong count"
+   ],
+   [
+    "3%",
+    "gave the difference in pens"
+   ],
+   [
+    "120%",
+    "gave the ratio as a percentage"
+   ],
+   [
+    "33.33%",
+    "doubled"
+   ]
+  ],
+  "method": "Gain/loss = 3 pens on 18 pens → 16.67%.",
+  "p": {
+   "x": 15,
+   "y": 18
+  },
+  "no": 4,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "20%",
+   "B": "3%",
+   "C": "120%",
+   "D": "16.67%",
+   "E": "33.33%"
+  },
+  "why": {
+   "A": "divided by the wrong count",
+   "B": "gave the difference in pens",
+   "C": "gave the ratio as a percentage",
+   "E": "doubled"
+  }
+ },
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Profit on SP to profit on CP",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A shopkeeper's profit is 25% of the selling price. What is his profit as a percentage of the cost price?",
+  "correct": "33.33%",
+  "wrong": [
+   [
+    "25%",
+    "kept the same percentage"
+   ],
+   [
+    "20%",
+    "used (100 + g) as the base"
+   ],
+   [
+    "75%",
+    "gave the cost as % of SP"
+   ],
+   [
+    "50%",
+    "doubled"
+   ]
+  ],
+  "method": "SP 100 → profit 25, CP 75; profit % = 25/75 × 100 = 33.33%.",
+  "p": {
+   "g": 25
+  },
+  "no": 5,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "33.33%",
+   "B": "25%",
+   "C": "50%",
+   "D": "20%",
+   "E": "75%"
+  },
+  "why": {
+   "B": "kept the same percentage",
+   "C": "doubled",
+   "D": "used (100 + g) as the base",
+   "E": "gave the cost as % of SP"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Profit or loss %",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "An article bought for Rs 1,250 is sold for Rs 1,100. What is the loss percentage?",
+  "correct": "12%",
+  "wrong": [
+   [
+    "15%",
+    "divided the gain by 10"
+   ],
+   [
+    "88%",
+    "gave SP as % of CP"
+   ],
+   [
+    "14%",
+    "slipped by 2"
+   ],
+   [
+    "24%",
+    "doubled"
+   ]
+  ],
+  "method": "Loss = 150; 150/1250 × 100 = 12%.",
+  "p": {
+   "c": 1250,
+   "s": 1100
+  },
+  "no": 6,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "24%",
+   "B": "15%",
+   "C": "88%",
+   "D": "12%",
+   "E": "14%"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "divided the gain by 10",
+   "C": "gave SP as % of CP",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "CP of x = SP of y",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "The cost price of 20 pens equals the selling price of 16 pens. What is the profit percentage?",
+  "correct": "25%",
+  "wrong": [
+   [
+    "20%",
+    "divided by the wrong count"
+   ],
+   [
+    "4%",
+    "gave the difference in pens"
+   ],
+   [
+    "80%",
+    "gave the ratio as a percentage"
+   ],
+   [
+    "50%",
+    "doubled"
+   ]
+  ],
+  "method": "Gain/loss = 4 pens on 16 pens → 25%.",
+  "p": {
+   "x": 20,
+   "y": 16
+  },
+  "no": 7,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "20%",
+   "B": "4%",
+   "C": "50%",
+   "D": "80%",
+   "E": "25%"
+  },
+  "why": {
+   "A": "divided by the wrong count",
+   "B": "gave the difference in pens",
+   "C": "doubled",
+   "D": "gave the ratio as a percentage"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Selling price from profit %",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A trader buys a lamp for Rs 450 and wants a profit of 24%. At what price should he sell it?",
+  "correct": "Rs 558",
+  "wrong": [
+   [
+    "Rs 474",
+    "added the rate as rupees"
+   ],
+   [
+    "Rs 108",
+    "gave only the profit"
+   ],
+   [
+    "Rs 342",
+    "took a loss instead"
+   ],
+   [
+    "Rs 568",
+    "slipped by 10"
+   ]
+  ],
+  "method": "450 × 124/100 = Rs 558.",
+  "p": {
+   "c": 450,
+   "p": 24
+  },
+  "no": 8,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "Rs 474",
+   "B": "Rs 108",
+   "C": "Rs 342",
+   "D": "Rs 558",
+   "E": "Rs 568"
+  },
+  "why": {
+   "A": "added the rate as rupees",
+   "B": "gave only the profit",
+   "C": "took a loss instead",
+   "E": "slipped by 10"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Profit or loss %",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "An article bought for Rs 640 is sold for Rs 752. What is the profit percentage?",
+  "correct": "17.5%",
+  "wrong": [
+   [
+    "14.89%",
+    "used the selling price as the base"
+   ],
+   [
+    "11%",
+    "divided the gain by 10"
+   ],
+   [
+    "117.5%",
+    "gave SP as % of CP"
+   ],
+   [
+    "19.5%",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Profit = 112; 112/640 × 100 = 17.5%.",
+  "p": {
+   "c": 640,
+   "s": 752
+  },
+  "no": 9,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "17.5%",
+   "B": "117.5%",
+   "C": "19.5%",
+   "D": "14.89%",
+   "E": "11%"
+  },
+  "why": {
+   "B": "gave SP as % of CP",
+   "C": "slipped by 2",
+   "D": "used the selling price as the base",
+   "E": "divided the gain by 10"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Cost price from loss %",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A chair is sold for Rs 855 at a loss of 5%. What was its cost price?",
+  "correct": "Rs 900",
+  "wrong": [
+   [
+    "Rs 860",
+    "added the rate as rupees"
+   ],
+   [
+    "Rs 920",
+    "slipped by 20"
+   ],
+   [
+    "Rs 895",
+    "added 5% of the SP, rounded"
+   ],
+   [
+    "Rs 840",
+    "slipped by 60"
+   ]
+  ],
+  "method": "CP = 855 × 100/95 = Rs 900.",
+  "p": {
+   "s": 855,
+   "l": 5
+  },
+  "no": 10,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "Rs 920",
+   "B": "Rs 840",
+   "C": "Rs 900",
+   "D": "Rs 860",
+   "E": "Rs 895"
+  },
+  "why": {
+   "A": "slipped by 20",
+   "B": "slipped by 60",
+   "D": "added the rate as rupees",
+   "E": "added 5% of the SP, rounded"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Gain equals cost of some units",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "By selling 40 metres of cloth a shopkeeper gains the cost price of 5 metres. What is his gain percentage?",
+  "correct": "12.5%",
+  "wrong": [
+   [
+    "14.29%",
+    "treated the gain as the SP of the metres"
+   ],
+   [
+    "5%",
+    "gave the metres"
+   ],
+   [
+    "11.11%",
+    "added the counts"
+   ],
+   [
+    "25%",
+    "doubled"
+   ]
+  ],
+  "method": "Gain = CP of 5 m on a cost of CP of 40 m → 5/40 × 100 = 12.5%.",
+  "p": {
+   "sold": 40,
+   "gained": 5
+  },
+  "no": 11,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "14.29%",
+   "B": "12.5%",
+   "C": "5%",
+   "D": "11.11%",
+   "E": "25%"
+  },
+  "why": {
+   "A": "treated the gain as the SP of the metres",
+   "C": "gave the metres",
+   "D": "added the counts",
+   "E": "doubled"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "From a loss to a gain",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A trader takes a 30% loss when a radio goes for Rs 3,500. What selling price would instead give him a 20% profit?",
+  "correct": "Rs 6,000",
+  "wrong": [
+   [
+    "Rs 5,250",
+    "added both rates to the SP"
+   ],
+   [
+    "Rs 5,000",
+    "gave the cost price"
+   ],
+   [
+    "Rs 4,200",
+    "applied the gain to the SP"
+   ],
+   [
+    "Rs 4,950",
+    "mixed the bases"
+   ]
+  ],
+  "method": "CP = 3500 × 100/70 = 5000; SP = 5000 × 120/100 = Rs 6,000.",
+  "p": {
+   "s": 3500,
+   "l": 30,
+   "g": 20
+  },
+  "no": 12,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "Rs 5,000",
+   "B": "Rs 4,200",
+   "C": "Rs 4,950",
+   "D": "Rs 5,250",
+   "E": "Rs 6,000"
+  },
+  "why": {
+   "A": "gave the cost price",
+   "B": "applied the gain to the SP",
+   "C": "mixed the bases",
+   "D": "added both rates to the SP"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Lots at different margins",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A grocer buys 50 kg of rice at Rs 40 per kg. He sells 20 kg at 25% profit and the rest at a 5% loss. What is his overall profit percentage?",
+  "correct": "7%",
+  "wrong": [
+   [
+    "10%",
+    "averaged the rates"
+   ],
+   [
+    "8%",
+    "weighted the rates but slipped by 1"
+   ],
+   [
+    "20%",
+    "added the rates"
+   ],
+   [
+    "13%",
+    "swapped the quantities"
+   ]
+  ],
+  "method": "Cost 2000; sales 2140; profit 140 = 7%.",
+  "p": {
+   "kg": 50,
+   "rate": 40,
+   "a": 20,
+   "pa": 25,
+   "pb": -5
+  },
+  "no": 13,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "20%",
+   "B": "7%",
+   "C": "10%",
+   "D": "8%",
+   "E": "13%"
+  },
+  "why": {
+   "A": "added the rates",
+   "C": "averaged the rates",
+   "D": "weighted the rates but slipped by 1",
+   "E": "swapped the quantities"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "A little more turns loss to gain",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A fan is sold at a loss of 8%. Had it been sold for Rs 280 more, there would have been a gain of 6%. What is the cost price?",
+  "correct": "Rs 2,000",
+  "wrong": [
+   [
+    "Rs 14,000",
+    "subtracted the rates"
+   ],
+   [
+    "Rs 3,500",
+    "used only the loss"
+   ],
+   [
+    "Rs 1,840",
+    "gave the first SP"
+   ],
+   [
+    "Rs 4,000",
+    "doubled"
+   ]
+  ],
+  "method": "The gap of 8 + 6 = 14% of CP = 280 → CP = Rs 2,000.",
+  "p": {
+   "l": 8,
+   "more": 280,
+   "g": 6
+  },
+  "no": 14,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 1,840",
+   "B": "Rs 14,000",
+   "C": "Rs 4,000",
+   "D": "Rs 2,000",
+   "E": "Rs 3,500"
+  },
+  "why": {
+   "A": "gave the first SP",
+   "B": "subtracted the rates",
+   "C": "doubled",
+   "E": "used only the loss"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Equal profit and loss",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "The profit made by selling a bag for Rs 1,060 equals the loss made by selling it for Rs 940. What is the cost price?",
+  "correct": "Rs 1,000",
+  "wrong": [
+   [
+    "Rs 120",
+    "gave the difference"
+   ],
+   [
+    "Rs 60",
+    "gave the profit"
+   ],
+   [
+    "Rs 2,000",
+    "gave the sum"
+   ],
+   [
+    "Rs 1,010",
+    "slipped by 10"
+   ]
+  ],
+  "method": "C − 940 = 1060 − C → C = (1060 + 940)/2 = Rs 1,000.",
+  "p": {
+   "a": 1060,
+   "b": 940
+  },
+  "no": 15,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "Rs 1,010",
+   "B": "Rs 2,000",
+   "C": "Rs 1,000",
+   "D": "Rs 60",
+   "E": "Rs 120"
+  },
+  "why": {
+   "A": "slipped by 10",
+   "B": "gave the sum",
+   "D": "gave the profit",
+   "E": "gave the difference"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "From CP : SP",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "The cost price and the selling price of an article are in the ratio 4 : 5. What is the profit percentage?",
+  "correct": "25%",
+  "wrong": [
+   [
+    "20%",
+    "used SP as the base"
+   ],
+   [
+    "125%",
+    "gave SP as % of CP"
+   ],
+   [
+    "10%",
+    "multiplied the gap by 10"
+   ],
+   [
+    "30%",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Take CP 4, SP 5: profit 1/4 = 25%.",
+  "p": {
+   "a": 4,
+   "b": 5
+  },
+  "no": 16,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "30%",
+   "B": "25%",
+   "C": "125%",
+   "D": "20%",
+   "E": "10%"
+  },
+  "why": {
+   "A": "slipped by 5",
+   "C": "gave SP as % of CP",
+   "D": "used SP as the base",
+   "E": "multiplied the gap by 10"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Same SP, gain and loss",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "Two cycles are sold for the same price, one at 10% profit and the other at 10% loss. What is the overall result?",
+  "correct": "1% loss",
+  "wrong": [
+   [
+    "No profit, no loss",
+    "assumed the rates cancel"
+   ],
+   [
+    "1% gain",
+    "got the direction wrong"
+   ],
+   [
+    "10% loss",
+    "kept one rate"
+   ],
+   [
+    "2% loss",
+    "doubled"
+   ]
+  ],
+  "method": "Same SP with ±10% always gives a loss of 10²/100 = 1%.",
+  "p": {
+   "p": 10
+  },
+  "no": 17,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "10% loss",
+   "B": "1% loss",
+   "C": "1% gain",
+   "D": "2% loss",
+   "E": "No profit, no loss"
+  },
+  "why": {
+   "A": "kept one rate",
+   "C": "got the direction wrong",
+   "D": "doubled",
+   "E": "assumed the rates cancel"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "False weight",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A dealer claims to sell at cost price but uses a weight of 900 g for 1 kg. What is his gain percentage?",
+  "correct": "11.11%",
+  "wrong": [
+   [
+    "10%",
+    "took the shortfall over 1000"
+   ],
+   [
+    "11%",
+    "used 1000 g as the base and slipped"
+   ],
+   [
+    "9%",
+    "inverted"
+   ],
+   [
+    "22.22%",
+    "doubled"
+   ]
+  ],
+  "method": "Gain = 100 g on 900 g = 11.11%.",
+  "p": {
+   "w": 900
+  },
+  "no": 18,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "22.22%",
+   "B": "10%",
+   "C": "9%",
+   "D": "11.11%",
+   "E": "11%"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "took the shortfall over 1000",
+   "C": "inverted",
+   "E": "used 1000 g as the base and slipped"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Two buying rates, one selling rate",
+  "fmt": "kg",
+  "scenario": "",
+  "stem": "A dealer buys equal quantities of two grades of sugar at Rs 30 and Rs 26 per kg, mixes them and sells the whole lot at Rs 31 per kg. His total gain is Rs 150. How many kg did he buy in all?",
+  "correct": "50 kg",
+  "wrong": [
+   [
+    "25 kg",
+    "gave one grade only"
+   ],
+   [
+    "100 kg",
+    "doubled the total"
+   ],
+   [
+    "150 kg",
+    "used only the first rate"
+   ],
+   [
+    "30 kg",
+    "used only the second rate"
+   ]
+  ],
+  "method": "Average cost = 28; gain per kg = 3; quantity = 150/3 = 50 kg.",
+  "p": {
+   "r1": 30,
+   "r2": 26,
+   "sr": 31,
+   "gain": 150
+  },
+  "no": 19,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "30 kg",
+   "B": "100 kg",
+   "C": "50 kg",
+   "D": "150 kg",
+   "E": "25 kg"
+  },
+  "why": {
+   "A": "used only the second rate",
+   "B": "doubled the total",
+   "D": "used only the first rate",
+   "E": "gave one grade only"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "New price for a new margin",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Selling a jacket for Rs 1,380 gives a 15% profit. At what price should it be sold for a 25% profit?",
+  "correct": "Rs 1,500",
+  "wrong": [
+   [
+    "Rs 1,518",
+    "added the extra rate to the SP"
+   ],
+   [
+    "Rs 1,725",
+    "applied 25% to the SP"
+   ],
+   [
+    "Rs 1,200",
+    "gave the cost"
+   ],
+   [
+    "Rs 1,520",
+    "slipped by 20"
+   ]
+  ],
+  "method": "CP = 1380 × 100/115 = 1200; SP = 1200 × 125/100 = Rs 1,500.",
+  "p": {
+   "s": 1380,
+   "g1": 15,
+   "g2": 25
+  },
+  "no": 20,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "Rs 1,500",
+   "B": "Rs 1,725",
+   "C": "Rs 1,200",
+   "D": "Rs 1,518",
+   "E": "Rs 1,520"
+  },
+  "why": {
+   "B": "applied 25% to the SP",
+   "C": "gave the cost",
+   "D": "added the extra rate to the SP",
+   "E": "slipped by 20"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Same SP, gain and loss",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "Two cycles are sold for the same price, one at 20% profit and the other at 20% loss. What is the overall result?",
+  "correct": "4% loss",
+  "wrong": [
+   [
+    "No profit, no loss",
+    "assumed the rates cancel"
+   ],
+   [
+    "4% gain",
+    "got the direction wrong"
+   ],
+   [
+    "20% loss",
+    "kept one rate"
+   ],
+   [
+    "8% loss",
+    "doubled"
+   ]
+  ],
+  "method": "Same SP with ±20% always gives a loss of 20²/100 = 4%.",
+  "p": {
+   "p": 20
+  },
+  "no": 21,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "4% gain",
+   "B": "4% loss",
+   "C": "8% loss",
+   "D": "No profit, no loss",
+   "E": "20% loss"
+  },
+  "why": {
+   "A": "got the direction wrong",
+   "C": "doubled",
+   "D": "assumed the rates cancel",
+   "E": "kept one rate"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Chain of resale",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A sells a watch to B at 10% profit; B sells it to C at a 20% loss. C pays Rs 1,320. What did the watch cost A?",
+  "correct": "Rs 1,500",
+  "wrong": [
+   [
+    "Rs 1,650",
+    "undid only B's margin"
+   ],
+   [
+    "Rs 1,200",
+    "undid only A's margin"
+   ],
+   [
+    "Rs 1,320",
+    "gave C's price"
+   ],
+   [
+    "Rs 1,600",
+    "slipped by 100"
+   ]
+  ],
+  "method": "1320 ÷ 1.1 ÷ 0.8 = Rs 1,500.",
+  "p": {
+   "p1": 10,
+   "p2": -20,
+   "paid": 1320
+  },
+  "no": 22,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 1,200",
+   "B": "Rs 1,650",
+   "C": "Rs 1,600",
+   "D": "Rs 1,500",
+   "E": "Rs 1,320"
+  },
+  "why": {
+   "A": "undid only A's margin",
+   "B": "undid only B's margin",
+   "C": "slipped by 100",
+   "E": "gave C's price"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Two buying rates, one selling rate",
+  "fmt": "kg",
+  "scenario": "",
+  "stem": "A dealer buys equal quantities of two grades of sugar at Rs 45 and Rs 39 per kg, mixes them and sells the whole lot at Rs 40 per kg. His total loss is Rs 100. How many kg did he buy in all?",
+  "correct": "50 kg",
+  "wrong": [
+   [
+    "25 kg",
+    "gave one grade only"
+   ],
+   [
+    "100 kg",
+    "doubled the total"
+   ],
+   [
+    "20 kg",
+    "used only the first rate"
+   ],
+   [
+    "60 kg",
+    "slipped by 10"
+   ]
+  ],
+  "method": "Average cost = 42; loss per kg = 2; quantity = 100/2 = 50 kg.",
+  "p": {
+   "r1": 45,
+   "r2": 39,
+   "sr": 40,
+   "gain": -100
+  },
+  "no": 23,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "25 kg",
+   "B": "50 kg",
+   "C": "60 kg",
+   "D": "100 kg",
+   "E": "20 kg"
+  },
+  "why": {
+   "A": "gave one grade only",
+   "C": "slipped by 10",
+   "D": "doubled the total",
+   "E": "used only the first rate"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "From CP : SP",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "The cost price and the selling price of an article are in the ratio 8 : 7. What is the loss percentage?",
+  "correct": "12.5%",
+  "wrong": [
+   [
+    "14.29%",
+    "used SP as the base"
+   ],
+   [
+    "87.5%",
+    "gave SP as % of CP"
+   ],
+   [
+    "10%",
+    "multiplied the gap by 10"
+   ],
+   [
+    "17.5%",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Take CP 8, SP 7: loss 1/8 = 12.5%.",
+  "p": {
+   "a": 8,
+   "b": 7
+  },
+  "no": 24,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "10%",
+   "B": "14.29%",
+   "C": "87.5%",
+   "D": "17.5%",
+   "E": "12.5%"
+  },
+  "why": {
+   "A": "multiplied the gap by 10",
+   "B": "used SP as the base",
+   "C": "gave SP as % of CP",
+   "D": "slipped by 5"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Loss equals SP of some units",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "By selling 36 toys a man loses the selling price of 4 toys. What is his loss percentage?",
+  "correct": "10%",
+  "wrong": [
+   [
+    "4%",
+    "gave the toys"
+   ],
+   [
+    "20%",
+    "doubled"
+   ],
+   [
+    "12%",
+    "slipped by 2"
+   ],
+   [
+    "11.11%",
+    "used the count sold as base"
+   ]
+  ],
+  "method": "CP of 36 = SP of 40; loss = 4/40 = 10%.",
+  "p": {
+   "sold": 36,
+   "lostsp": 4
+  },
+  "no": 25,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "11.11%",
+   "B": "12%",
+   "C": "10%",
+   "D": "20%",
+   "E": "4%"
+  },
+  "why": {
+   "A": "used the count sold as base",
+   "B": "slipped by 2",
+   "D": "doubled",
+   "E": "gave the toys"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Doubling the SP",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "If the selling price of an article is doubled, the profit becomes 4 times. What is the present profit percentage?",
+  "correct": "50%",
+  "wrong": [
+   [
+    "300%",
+    "used k − 1"
+   ],
+   [
+    "25%",
+    "divided by k"
+   ],
+   [
+    "400%",
+    "multiplied by k"
+   ],
+   [
+    "33.33%",
+    "used k − 1 as divisor"
+   ]
+  ],
+  "method": "2S − C = 4(S − C) → S = 1.5C → profit = 50%.",
+  "p": {
+   "k": 4
+  },
+  "no": 26,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "300%",
+   "B": "50%",
+   "C": "25%",
+   "D": "400%",
+   "E": "33.33%"
+  },
+  "why": {
+   "A": "used k − 1",
+   "C": "divided by k",
+   "D": "multiplied by k",
+   "E": "used k − 1 as divisor"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Gain equals cost of some units",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "By selling 30 metres of cloth a shopkeeper gains the cost price of 6 metres. What is his gain percentage?",
+  "correct": "20%",
+  "wrong": [
+   [
+    "25%",
+    "treated the gain as the SP of the metres"
+   ],
+   [
+    "6%",
+    "gave the metres"
+   ],
+   [
+    "40%",
+    "doubled"
+   ],
+   [
+    "23%",
+    "slipped by 3"
+   ]
+  ],
+  "method": "Gain = CP of 6 m on a cost of CP of 30 m → 6/30 × 100 = 20%.",
+  "p": {
+   "sold": 30,
+   "gained": 6
+  },
+  "no": 27,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "20%",
+   "B": "25%",
+   "C": "23%",
+   "D": "40%",
+   "E": "6%"
+  },
+  "why": {
+   "B": "treated the gain as the SP of the metres",
+   "C": "slipped by 3",
+   "D": "doubled",
+   "E": "gave the metres"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Price gap between gain and loss",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "The difference between selling a table at 15% gain and at 5% loss is Rs 1,000. What is its cost price?",
+  "correct": "Rs 5,000",
+  "wrong": [
+   [
+    "Rs 10,000",
+    "subtracted the rates"
+   ],
+   [
+    "Rs 5,750",
+    "gave the higher SP"
+   ],
+   [
+    "Rs 2,500",
+    "halved"
+   ],
+   [
+    "Rs 6,000",
+    "added the gap"
+   ]
+  ],
+  "method": "(15 + 5)% of CP = 1000 → CP = Rs 5,000.",
+  "p": {
+   "g": 15,
+   "l": 5,
+   "d": 1000
+  },
+  "no": 28,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "Rs 2,500",
+   "B": "Rs 5,750",
+   "C": "Rs 5,000",
+   "D": "Rs 10,000",
+   "E": "Rs 6,000"
+  },
+  "why": {
+   "A": "halved",
+   "B": "gave the higher SP",
+   "D": "subtracted the rates",
+   "E": "added the gap"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "False weight",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A dealer claims to sell at cost price but uses a weight of 800 g for 1 kg. What is his gain percentage?",
+  "correct": "25%",
+  "wrong": [
+   [
+    "20%",
+    "took the shortfall over 1000"
+   ],
+   [
+    "21%",
+    "used 1000 g as the base and slipped"
+   ],
+   [
+    "4%",
+    "inverted"
+   ],
+   [
+    "50%",
+    "doubled"
+   ]
+  ],
+  "method": "Gain = 200 g on 800 g = 25%.",
+  "p": {
+   "w": 800
+  },
+  "no": 29,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "4%",
+   "B": "50%",
+   "C": "25%",
+   "D": "20%",
+   "E": "21%"
+  },
+  "why": {
+   "A": "inverted",
+   "B": "doubled",
+   "D": "took the shortfall over 1000",
+   "E": "used 1000 g as the base and slipped"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "No profit, no loss overall",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Two items together cost Rs 3,000. One is sold at 20% profit and the other at 10% loss, and overall there is neither profit nor loss. What is the cost of the first item?",
+  "correct": "Rs 1,000",
+  "wrong": [
+   [
+    "Rs 2,000",
+    "gave the second item"
+   ],
+   [
+    "Rs 1,500",
+    "split equally"
+   ],
+   [
+    "Rs 1,100",
+    "slipped by 100"
+   ],
+   [
+    "Rs 900",
+    "slipped by 100"
+   ]
+  ],
+  "method": "20% of A = 10% of B with A + B = 3000 → A : B = 10 : 20 → A = Rs 1,000.",
+  "p": {
+   "T": 3000,
+   "p": 20,
+   "q": 10
+  },
+  "no": 30,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 1,500",
+   "B": "Rs 900",
+   "C": "Rs 2,000",
+   "D": "Rs 1,000",
+   "E": "Rs 1,100"
+  },
+  "why": {
+   "A": "split equally",
+   "B": "slipped by 100",
+   "C": "gave the second item",
+   "E": "slipped by 100"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "New price for a new margin",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Selling a jacket for Rs 720 gives a 20% profit. At what price should it be sold for a 30% profit?",
+  "correct": "Rs 780",
+  "wrong": [
+   [
+    "Rs 792",
+    "added the extra rate to the SP"
+   ],
+   [
+    "Rs 936",
+    "applied 30% to the SP"
+   ],
+   [
+    "Rs 600",
+    "gave the cost"
+   ],
+   [
+    "Rs 800",
+    "slipped by 20"
+   ]
+  ],
+  "method": "CP = 720 × 100/120 = 600; SP = 600 × 130/100 = Rs 780.",
+  "p": {
+   "s": 720,
+   "g1": 20,
+   "g2": 30
+  },
+  "no": 31,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "Rs 800",
+   "B": "Rs 936",
+   "C": "Rs 600",
+   "D": "Rs 792",
+   "E": "Rs 780"
+  },
+  "why": {
+   "A": "slipped by 20",
+   "B": "applied 30% to the SP",
+   "C": "gave the cost",
+   "D": "added the extra rate to the SP"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "Bought at n for Rs a, sold at m for Rs b",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "Pens are bought at 5 for Rs 12 and sold at 3 for Rs 9. What is the profit percentage?",
+  "correct": "25%",
+  "wrong": [
+   [
+    "20%",
+    "used SP as the base"
+   ],
+   [
+    "35%",
+    "slipped by 10"
+   ],
+   [
+    "66.67%",
+    "compared the counts"
+   ],
+   [
+    "12.5%",
+    "halved"
+   ]
+  ],
+  "method": "CP per pen 2.4, SP per pen 3; profit = 25%.",
+  "p": {
+   "b": 5,
+   "bp": 12,
+   "s": 3,
+   "sp": 9
+  },
+  "no": 32,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "35%",
+   "B": "66.67%",
+   "C": "25%",
+   "D": "12.5%",
+   "E": "20%"
+  },
+  "why": {
+   "A": "slipped by 10",
+   "B": "compared the counts",
+   "D": "halved",
+   "E": "used SP as the base"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Overheads in the cost",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A used scooter is bought for Rs 11,000 and Rs 1,000 is spent on repairs. It is sold for Rs 13,800. What is the profit percentage?",
+  "correct": "15%",
+  "wrong": [
+   [
+    "17%",
+    "slipped by 2"
+   ],
+   [
+    "25.45%",
+    "ignored the repairs"
+   ],
+   [
+    "16.36%",
+    "left repairs out of the base"
+   ],
+   [
+    "13.04%",
+    "used SP as the base"
+   ]
+  ],
+  "method": "Total cost 12000; profit 1800; 15%.",
+  "p": {
+   "c": 11000,
+   "rep": 1000,
+   "s": 13800
+  },
+  "no": 33,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "16.36%",
+   "B": "13.04%",
+   "C": "25.45%",
+   "D": "17%",
+   "E": "15%"
+  },
+  "why": {
+   "A": "left repairs out of the base",
+   "B": "used SP as the base",
+   "C": "ignored the repairs",
+   "D": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Loss equals SP of some units",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "By selling 45 toys a man loses the selling price of 5 toys. What is his loss percentage?",
+  "correct": "10%",
+  "wrong": [
+   [
+    "5%",
+    "gave the toys"
+   ],
+   [
+    "20%",
+    "doubled"
+   ],
+   [
+    "12%",
+    "slipped by 2"
+   ],
+   [
+    "11.11%",
+    "used the count sold as base"
+   ]
+  ],
+  "method": "CP of 45 = SP of 50; loss = 5/50 = 10%.",
+  "p": {
+   "sold": 45,
+   "lostsp": 5
+  },
+  "no": 34,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "10%",
+   "B": "11.11%",
+   "C": "20%",
+   "D": "5%",
+   "E": "12%"
+  },
+  "why": {
+   "B": "used the count sold as base",
+   "C": "doubled",
+   "D": "gave the toys",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "A little more turns loss to gain",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A fan is sold at a loss of 10%. Had it been sold for Rs 90 more, there would have been a gain of 5%. What is the cost price?",
+  "correct": "Rs 600",
+  "wrong": [
+   [
+    "Rs 1,800",
+    "subtracted the rates"
+   ],
+   [
+    "Rs 900",
+    "used only the loss"
+   ],
+   [
+    "Rs 540",
+    "gave the first SP"
+   ],
+   [
+    "Rs 1,200",
+    "doubled"
+   ]
+  ],
+  "method": "The gap of 10 + 5 = 15% of CP = 90 → CP = Rs 600.",
+  "p": {
+   "l": 10,
+   "more": 90,
+   "g": 5
+  },
+  "no": 35,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "Rs 540",
+   "B": "Rs 1,200",
+   "C": "Rs 600",
+   "D": "Rs 900",
+   "E": "Rs 1,800"
+  },
+  "why": {
+   "A": "gave the first SP",
+   "B": "doubled",
+   "D": "used only the loss",
+   "E": "subtracted the rates"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Some goods spoilt",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A vendor buys 200 eggs at Rs 4 each. 30 eggs break, and he sells the rest at Rs 6 each. What is his profit percentage?",
+  "correct": "27.5%",
+  "wrong": [
+   [
+    "50%",
+    "ignored the broken eggs"
+   ],
+   [
+    "21.57%",
+    "used sales as the base"
+   ],
+   [
+    "42.5%",
+    "charged cost only on eggs sold"
+   ],
+   [
+    "32.5%",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Cost 800; sales 1020; profit 220 = 27.5%.",
+  "p": {
+   "n": 200,
+   "rate": 4,
+   "broke": 30,
+   "sp": 6
+  },
+  "no": 36,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "27.5%",
+   "B": "50%",
+   "C": "42.5%",
+   "D": "21.57%",
+   "E": "32.5%"
+  },
+  "why": {
+   "B": "ignored the broken eggs",
+   "C": "charged cost only on eggs sold",
+   "D": "used sales as the base",
+   "E": "slipped by 5"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Overheads in the cost",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A used scooter is bought for Rs 4,500 and Rs 500 is spent on repairs. It is sold for Rs 5,800. What is the profit percentage?",
+  "correct": "16%",
+  "wrong": [
+   [
+    "18%",
+    "slipped by 2"
+   ],
+   [
+    "36%",
+    "added the repairs to the profit"
+   ],
+   [
+    "28.89%",
+    "ignored the repairs"
+   ],
+   [
+    "17.78%",
+    "left repairs out of the base"
+   ]
+  ],
+  "method": "Total cost 5000; profit 800; 16%.",
+  "p": {
+   "c": 4500,
+   "rep": 500,
+   "s": 5800
+  },
+  "no": 37,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "28.89%",
+   "B": "36%",
+   "C": "18%",
+   "D": "17.78%",
+   "E": "16%"
+  },
+  "why": {
+   "A": "ignored the repairs",
+   "B": "added the repairs to the profit",
+   "C": "slipped by 2",
+   "D": "left repairs out of the base"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Some goods spoilt",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A vendor buys 120 eggs at Rs 5 each. 20 eggs break, and he sells the rest at Rs 7 each. What is his profit percentage?",
+  "correct": "16.67%",
+  "wrong": [
+   [
+    "40%",
+    "ignored the broken eggs"
+   ],
+   [
+    "14.29%",
+    "used sales as the base"
+   ],
+   [
+    "33.33%",
+    "charged cost only on eggs sold"
+   ],
+   [
+    "21.67%",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Cost 600; sales 700; profit 100 = 16.67%.",
+  "p": {
+   "n": 120,
+   "rate": 5,
+   "broke": 20,
+   "sp": 7
+  },
+  "no": 38,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "33.33%",
+   "B": "40%",
+   "C": "16.67%",
+   "D": "21.67%",
+   "E": "14.29%"
+  },
+  "why": {
+   "A": "charged cost only on eggs sold",
+   "B": "ignored the broken eggs",
+   "D": "slipped by 5",
+   "E": "used sales as the base"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Doubling the SP",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "If the selling price of an article is doubled, the profit becomes 3 times. What is the present profit percentage?",
+  "correct": "100%",
+  "wrong": [
+   [
+    "200%",
+    "used k − 1"
+   ],
+   [
+    "50%",
+    "used k − 1 as divisor"
+   ],
+   [
+    "300%",
+    "multiplied by k"
+   ],
+   [
+    "33.33%",
+    "divided by k"
+   ]
+  ],
+  "method": "2S − C = 3(S − C) → S = 2C → profit = 100%.",
+  "p": {
+   "k": 3
+  },
+  "no": 39,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "100%",
+   "B": "300%",
+   "C": "50%",
+   "D": "200%",
+   "E": "33.33%"
+  },
+  "why": {
+   "B": "multiplied by k",
+   "C": "used k − 1 as divisor",
+   "D": "used k − 1",
+   "E": "divided by k"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "No profit, no loss overall",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Two items together cost Rs 4,500. One is sold at 25% profit and the other at 20% loss, and overall there is neither profit nor loss. What is the cost of the first item?",
+  "correct": "Rs 2,000",
+  "wrong": [
+   [
+    "Rs 2,500",
+    "gave the second item"
+   ],
+   [
+    "Rs 2,250",
+    "split equally"
+   ],
+   [
+    "Rs 2,100",
+    "slipped by 100"
+   ],
+   [
+    "Rs 3,600",
+    "divided by one rate only"
+   ]
+  ],
+  "method": "25% of A = 20% of B with A + B = 4500 → A : B = 20 : 25 → A = Rs 2,000.",
+  "p": {
+   "T": 4500,
+   "p": 25,
+   "q": 20
+  },
+  "no": 40,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 2,100",
+   "B": "Rs 2,500",
+   "C": "Rs 3,600",
+   "D": "Rs 2,000",
+   "E": "Rs 2,250"
+  },
+  "why": {
+   "A": "slipped by 100",
+   "B": "gave the second item",
+   "C": "divided by one rate only",
+   "E": "split equally"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Fractions sold at different rates",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A trader sells 2/5 of his stock at 30% profit and the rest at a 5% loss. What is his overall profit percentage?",
+  "correct": "9%",
+  "wrong": [
+   [
+    "25%",
+    "added the rates"
+   ],
+   [
+    "16%",
+    "swapped the fractions"
+   ],
+   [
+    "11%",
+    "slipped by 2"
+   ],
+   [
+    "18%",
+    "doubled"
+   ]
+  ],
+  "method": "2/5 × 30 + 3/5 × (-5) = 9%.",
+  "p": {
+   "f1": [
+    2,
+    5
+   ],
+   "p1": 30,
+   "p2": -5
+  },
+  "no": 41,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "16%",
+   "B": "11%",
+   "C": "18%",
+   "D": "9%",
+   "E": "25%"
+  },
+  "why": {
+   "A": "swapped the fractions",
+   "B": "slipped by 2",
+   "C": "doubled",
+   "E": "added the rates"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Chain of resale",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A sells a watch to B at 20% profit; B sells it to C at 25% profit. C pays Rs 1,500. What did the watch cost A?",
+  "correct": "Rs 1,000",
+  "wrong": [
+   [
+    "Rs 1,200",
+    "undid only B's margin"
+   ],
+   [
+    "Rs 1,250",
+    "undid only A's margin"
+   ],
+   [
+    "Rs 1,500",
+    "gave C's price"
+   ],
+   [
+    "Rs 1,100",
+    "slipped by 100"
+   ]
+  ],
+  "method": "1500 ÷ 1.2 ÷ 1.25 = Rs 1,000.",
+  "p": {
+   "p1": 20,
+   "p2": 25,
+   "paid": 1500
+  },
+  "no": 42,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "Rs 1,100",
+   "B": "Rs 1,000",
+   "C": "Rs 1,250",
+   "D": "Rs 1,200",
+   "E": "Rs 1,500"
+  },
+  "why": {
+   "A": "slipped by 100",
+   "C": "undid only A's margin",
+   "D": "undid only B's margin",
+   "E": "gave C's price"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Lots at different margins",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A grocer buys 80 kg of rice at Rs 30 per kg. He sells 30 kg at 20% profit and the rest at 4% profit. What is his overall profit percentage?",
+  "correct": "10%",
+  "wrong": [
+   [
+    "12%",
+    "averaged the rates"
+   ],
+   [
+    "11%",
+    "weighted the rates but slipped by 1"
+   ],
+   [
+    "24%",
+    "added the rates"
+   ],
+   [
+    "14%",
+    "swapped the quantities"
+   ]
+  ],
+  "method": "Cost 2400; sales 2640; profit 240 = 10%.",
+  "p": {
+   "kg": 80,
+   "rate": 30,
+   "a": 30,
+   "pa": 20,
+   "pb": 4
+  },
+  "no": 43,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "10%",
+   "B": "14%",
+   "C": "12%",
+   "D": "11%",
+   "E": "24%"
+  },
+  "why": {
+   "B": "swapped the quantities",
+   "C": "averaged the rates",
+   "D": "weighted the rates but slipped by 1",
+   "E": "added the rates"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "More items for the price of fewer",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A retailer gets 50 pens for the marked price of 45 pens and sells all of them at the marked price. What is his profit percentage?",
+  "correct": "11.11%",
+  "wrong": [
+   [
+    "10%",
+    "used the pens received as base"
+   ],
+   [
+    "5%",
+    "gave the free pens"
+   ],
+   [
+    "111.11%",
+    "gave the ratio as %"
+   ],
+   [
+    "16.11%",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Cost = MP of 45; sales = MP of 50; profit = 5/45 = 11.11%.",
+  "p": {
+   "got": 50,
+   "paid": 45
+  },
+  "no": 44,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "5%",
+   "B": "111.11%",
+   "C": "10%",
+   "D": "16.11%",
+   "E": "11.11%"
+  },
+  "why": {
+   "A": "gave the free pens",
+   "B": "gave the ratio as %",
+   "C": "used the pens received as base",
+   "D": "slipped by 5"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "Bought at n for Rs a, sold at m for Rs b",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "Pens are bought at 6 for Rs 10 and sold at 4 for Rs 8. What is the profit percentage?",
+  "correct": "20%",
+  "wrong": [
+   [
+    "50%",
+    "compared the counts"
+   ],
+   [
+    "10%",
+    "halved"
+   ],
+   [
+    "30%",
+    "slipped by 10"
+   ],
+   [
+    "16.67%",
+    "used SP as the base"
+   ]
+  ],
+  "method": "CP per pen 1.67, SP per pen 2; profit = 20%.",
+  "p": {
+   "b": 6,
+   "bp": 10,
+   "s": 4,
+   "sp": 8
+  },
+  "no": 45,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "20%",
+   "B": "30%",
+   "C": "16.67%",
+   "D": "50%",
+   "E": "10%"
+  },
+  "why": {
+   "B": "slipped by 10",
+   "C": "used SP as the base",
+   "D": "compared the counts",
+   "E": "halved"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "More items for the price of fewer",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A retailer gets 48 pens for the marked price of 40 pens and sells all of them at the marked price. What is his profit percentage?",
+  "correct": "20%",
+  "wrong": [
+   [
+    "8%",
+    "gave the free pens"
+   ],
+   [
+    "120%",
+    "gave the ratio as %"
+   ],
+   [
+    "25%",
+    "slipped by 5"
+   ],
+   [
+    "10%",
+    "halved"
+   ]
+  ],
+  "method": "Cost = MP of 40; sales = MP of 48; profit = 8/40 = 20%.",
+  "p": {
+   "got": 48,
+   "paid": 40
+  },
+  "no": 46,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "25%",
+   "B": "10%",
+   "C": "120%",
+   "D": "20%",
+   "E": "8%"
+  },
+  "why": {
+   "A": "slipped by 5",
+   "B": "halved",
+   "C": "gave the ratio as %",
+   "E": "gave the free pens"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "From a loss to a gain",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A trader takes a 10% loss when a radio goes for Rs 2,160. What selling price would instead give him a 15% profit?",
+  "correct": "Rs 2,760",
+  "wrong": [
+   [
+    "Rs 2,700",
+    "added both rates to the SP"
+   ],
+   [
+    "Rs 2,400",
+    "gave the cost price"
+   ],
+   [
+    "Rs 2,484",
+    "applied the gain to the SP"
+   ],
+   [
+    "Rs 2,544",
+    "mixed the bases"
+   ]
+  ],
+  "method": "CP = 2160 × 100/90 = 2400; SP = 2400 × 115/100 = Rs 2,760.",
+  "p": {
+   "s": 2160,
+   "l": 10,
+   "g": 15
+  },
+  "no": 47,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "Rs 2,700",
+   "B": "Rs 2,544",
+   "C": "Rs 2,760",
+   "D": "Rs 2,400",
+   "E": "Rs 2,484"
+  },
+  "why": {
+   "A": "added both rates to the SP",
+   "B": "mixed the bases",
+   "D": "gave the cost price",
+   "E": "applied the gain to the SP"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Fractions sold at different rates",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A trader sells 1/4 of his stock at 24% profit and the rest at a 4% loss. What is his overall profit percentage?",
+  "correct": "3%",
+  "wrong": [
+   [
+    "10%",
+    "averaged the rates"
+   ],
+   [
+    "20%",
+    "added the rates"
+   ],
+   [
+    "17%",
+    "swapped the fractions"
+   ],
+   [
+    "5%",
+    "slipped by 2"
+   ]
+  ],
+  "method": "1/4 × 24 + 3/4 × (-4) = 3%.",
+  "p": {
+   "f1": [
+    1,
+    4
+   ],
+   "p1": 24,
+   "p2": -4
+  },
+  "no": 48,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "5%",
+   "B": "3%",
+   "C": "20%",
+   "D": "10%",
+   "E": "17%"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "C": "added the rates",
+   "D": "averaged the rates",
+   "E": "swapped the fractions"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Equal profit and loss",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "The profit made by selling a bag for Rs 1,734 equals the loss made by selling it for Rs 1,466. What is the cost price?",
+  "correct": "Rs 1,600",
+  "wrong": [
+   [
+    "Rs 268",
+    "gave the difference"
+   ],
+   [
+    "Rs 134",
+    "gave the profit"
+   ],
+   [
+    "Rs 3,200",
+    "gave the sum"
+   ],
+   [
+    "Rs 1,610",
+    "slipped by 10"
+   ]
+  ],
+  "method": "C − 1466 = 1734 − C → C = (1734 + 1466)/2 = Rs 1,600.",
+  "p": {
+   "a": 1734,
+   "b": 1466
+  },
+  "no": 49,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "Rs 1,610",
+   "B": "Rs 134",
+   "C": "Rs 268",
+   "D": "Rs 3,200",
+   "E": "Rs 1,600"
+  },
+  "why": {
+   "A": "slipped by 10",
+   "B": "gave the profit",
+   "C": "gave the difference",
+   "D": "gave the sum"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Price gap between gain and loss",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "The difference between selling a table at 12% gain and at 8% loss is Rs 600. What is its cost price?",
+  "correct": "Rs 3,000",
+  "wrong": [
+   [
+    "Rs 15,000",
+    "subtracted the rates"
+   ],
+   [
+    "Rs 5,000",
+    "used the gain only"
+   ],
+   [
+    "Rs 3,360",
+    "gave the higher SP"
+   ],
+   [
+    "Rs 1,500",
+    "halved"
+   ]
+  ],
+  "method": "(12 + 8)% of CP = 600 → CP = Rs 3,000.",
+  "p": {
+   "g": 12,
+   "l": 8,
+   "d": 600
+  },
+  "no": 50,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 1,500",
+   "B": "Rs 3,360",
+   "C": "Rs 15,000",
+   "D": "Rs 3,000",
+   "E": "Rs 5,000"
+  },
+  "why": {
+   "A": "halved",
+   "B": "gave the higher SP",
+   "C": "subtracted the rates",
+   "E": "used the gain only"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "False weight with a margin",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A dealer sells at a loss of 10% on cost but uses a 800 g weight for 1 kg. What is his actual profit percentage?",
+  "correct": "12.5%",
+  "wrong": [
+   [
+    "15%",
+    "added the rates"
+   ],
+   [
+    "25%",
+    "ignored the stated margin"
+   ],
+   [
+    "10%",
+    "used 1000 g as base"
+   ],
+   [
+    "17.5%",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Gets 0.9 × cost of 1000 g for goods costing 800 g → 1.12 → profit 12.5%.",
+  "p": {
+   "l": 10,
+   "w": 800
+  },
+  "no": 51,
+  "key": "D",
+  "time": 80,
+  "options": {
+   "A": "10%",
+   "B": "25%",
+   "C": "17.5%",
+   "D": "12.5%",
+   "E": "15%"
+  },
+  "why": {
+   "A": "used 1000 g as base",
+   "B": "ignored the stated margin",
+   "C": "slipped by 5",
+   "E": "added the rates"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Two buying rates, one selling rate (%)",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "Oranges are bought at 4 for Rs 2 and an equal number at 2 for Rs 3. All are sold at 5 for Rs 6. What is the gain percentage?",
+  "correct": "20%",
+  "wrong": [
+   [
+    "44%",
+    "pooled the bundles"
+   ],
+   [
+    "140%",
+    "used only the first rate"
+   ],
+   [
+    "40%",
+    "doubled"
+   ],
+   [
+    "25%",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Average cost per orange = (0.5 + 1.5)/2 = 1; SP 1.2; 20%.",
+  "p": {
+   "b": [
+    4,
+    2,
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  "no": 52,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "40%",
+   "B": "20%",
+   "C": "25%",
+   "D": "44%",
+   "E": "140%"
+  },
+  "why": {
+   "A": "doubled",
+   "C": "slipped by 5",
+   "D": "pooled the bundles",
+   "E": "used only the first rate"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Same SP, find the loss amount",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Two phones are sold for Rs 2,400 each, one at 20% gain and the other at 20% loss. How much is lost overall?",
+  "correct": "Rs 200",
+  "wrong": [
+   [
+    "Rs 0",
+    "assumed no loss"
+   ],
+   [
+    "Rs 480",
+    "took 20% of one SP"
+   ],
+   [
+    "Rs 192",
+    "took the % loss of the SP total"
+   ],
+   [
+    "Rs 400",
+    "doubled"
+   ]
+  ],
+  "method": "Costs 2000 and 3000, total 5000; sales 4800; loss Rs 200.",
+  "p": {
+   "s": 2400,
+   "p": 20
+  },
+  "no": 53,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "Rs 192",
+   "B": "Rs 400",
+   "C": "Rs 480",
+   "D": "Rs 0",
+   "E": "Rs 200"
+  },
+  "why": {
+   "A": "took the % loss of the SP total",
+   "B": "doubled",
+   "C": "took 20% of one SP",
+   "D": "assumed no loss"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "False weight with a margin",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "A dealer sells at a profit of 20% on cost but uses a 900 g weight for 1 kg. What is his actual profit percentage?",
+  "correct": "33.33%",
+  "wrong": [
+   [
+    "31.11%",
+    "added the rates"
+   ],
+   [
+    "11.11%",
+    "ignored the stated margin"
+   ],
+   [
+    "30%",
+    "used 1000 g as base"
+   ],
+   [
+    "38.33%",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Gets 1.2 × cost of 1000 g for goods costing 900 g → 1.33 → profit 33.33%.",
+  "p": {
+   "l": -20,
+   "w": 900
+  },
+  "no": 54,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "33.33%",
+   "B": "30%",
+   "C": "31.11%",
+   "D": "11.11%",
+   "E": "38.33%"
+  },
+  "why": {
+   "B": "used 1000 g as base",
+   "C": "added the rates",
+   "D": "ignored the stated margin",
+   "E": "slipped by 5"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Buy cheaper, sell cheaper",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A man sells an article at 20% profit. Had he bought it at 20% less and sold it for Rs 75 less, he would have gained 25%. What is the cost price?",
+  "correct": "Rs 375",
+  "wrong": [
+   [
+    "Rs 300",
+    "added the rates"
+   ],
+   [
+    "Rs 450",
+    "gave the selling price"
+   ],
+   [
+    "Rs 750",
+    "doubled"
+   ],
+   [
+    "Rs 400",
+    "slipped by 25"
+   ]
+  ],
+  "method": "1.2C − 75 = 1.25 × 0.8C → C = Rs 375.",
+  "p": {
+   "g1": 20,
+   "less": 20,
+   "red": 75,
+   "g2": 25
+  },
+  "no": 55,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "Rs 750",
+   "B": "Rs 400",
+   "C": "Rs 300",
+   "D": "Rs 450",
+   "E": "Rs 375"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 25",
+   "C": "added the rates",
+   "D": "gave the selling price"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Same SP, different rates (trap)",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "Two chairs are sold at the same price, one at 100% profit and the other at 50% loss. What is the overall profit or loss percentage?",
+  "correct": "20% loss",
+  "wrong": [
+   [
+    "25% profit",
+    "averaged the rates"
+   ],
+   [
+    "50% profit",
+    "subtracted the rates"
+   ],
+   [
+    "20% profit",
+    "got the direction wrong"
+   ],
+   [
+    "No profit, no loss",
+    "assumed balance"
+   ]
+  ],
+  "method": "Take SP = 100 each: costs 100 × 100/200 and 100 × 100/50; compare their total with 200.",
+  "p": {
+   "p": 100,
+   "q": 50
+  },
+  "no": 56,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "No profit, no loss",
+   "B": "20% loss",
+   "C": "20% profit",
+   "D": "50% profit",
+   "E": "25% profit"
+  },
+  "why": {
+   "A": "assumed balance",
+   "C": "got the direction wrong",
+   "D": "subtracted the rates",
+   "E": "averaged the rates"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Buy cheaper, sell cheaper",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A man sells an article at 20% profit. Had he bought it at 10% less and sold it for Rs 18 less, he would have gained 25%. What is the cost price?",
+  "correct": "Rs 240",
+  "wrong": [
+   [
+    "Rs 120",
+    "added the rates"
+   ],
+   [
+    "Rs 180",
+    "used only the cheaper buying"
+   ],
+   [
+    "Rs 288",
+    "gave the selling price"
+   ],
+   [
+    "Rs 216",
+    "gave the new cost"
+   ]
+  ],
+  "method": "1.2C − 18 = 1.25 × 0.9C → C = Rs 240.",
+  "p": {
+   "g1": 20,
+   "less": 10,
+   "red": 18,
+   "g2": 25
+  },
+  "no": 57,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "Rs 120",
+   "B": "Rs 216",
+   "C": "Rs 288",
+   "D": "Rs 180",
+   "E": "Rs 240"
+  },
+  "why": {
+   "A": "added the rates",
+   "B": "gave the new cost",
+   "C": "gave the selling price",
+   "D": "used only the cheaper buying"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Same SP, find the loss amount",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Two phones are sold for Rs 1,980 each, one at 10% gain and the other at 10% loss. How much is lost overall?",
+  "correct": "Rs 40",
+  "wrong": [
+   [
+    "Rs 0",
+    "assumed no loss"
+   ],
+   [
+    "Rs 198",
+    "took 10% of one SP"
+   ],
+   [
+    "Rs 80",
+    "doubled"
+   ],
+   [
+    "Rs 400",
+    "gave the cost difference"
+   ]
+  ],
+  "method": "Costs 1800 and 2200, total 4000; sales 3960; loss Rs 40.",
+  "p": {
+   "s": 1980,
+   "p": 10
+  },
+  "no": 58,
+  "key": "C",
+  "time": 80,
+  "options": {
+   "A": "Rs 198",
+   "B": "Rs 0",
+   "C": "Rs 40",
+   "D": "Rs 80",
+   "E": "Rs 400"
+  },
+  "why": {
+   "A": "took 10% of one SP",
+   "B": "assumed no loss",
+   "D": "doubled",
+   "E": "gave the cost difference"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Same SP, different rates (trap)",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "Two chairs are sold at the same price, one at 50% profit and the other at 25% loss. What is the overall profit or loss percentage?",
+  "correct": "No profit, no loss",
+  "wrong": [
+   [
+    "25% profit",
+    "subtracted the rates"
+   ],
+   [
+    "12.5% profit",
+    "averaged the rates"
+   ],
+   [
+    "12.5% loss",
+    "halved the loss rate"
+   ],
+   [
+    "16.67% loss",
+    "compared the loss to the first cost"
+   ]
+  ],
+  "method": "Take SP = 100 each: costs 100 × 100/150 and 100 × 100/75; compare their total with 200.",
+  "p": {
+   "p": 50,
+   "q": 25
+  },
+  "no": 59,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "12.5% loss",
+   "B": "No profit, no loss",
+   "C": "25% profit",
+   "D": "12.5% profit",
+   "E": "16.67% loss"
+  },
+  "why": {
+   "A": "halved the loss rate",
+   "C": "subtracted the rates",
+   "D": "averaged the rates",
+   "E": "compared the loss to the first cost"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Two buying rates, one selling rate (%)",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "Oranges are bought at 3 for Rs 2 and an equal number at 6 for Rs 2. All are sold at 5 for Rs 2. What is the loss percentage?",
+  "correct": "20%",
+  "wrong": [
+   [
+    "10%",
+    "pooled the bundles"
+   ],
+   [
+    "40%",
+    "used only the first rate"
+   ],
+   [
+    "25%",
+    "slipped by 5"
+   ],
+   [
+    "30%",
+    "slipped by 10"
+   ]
+  ],
+  "method": "Average cost per orange = (0.67 + 0.33)/2 = 0.5; SP 0.4; −20%.",
+  "p": {
+   "b": [
+    3,
+    2,
+    6,
+    2,
+    5,
+    2
+   ]
+  },
+  "no": 60,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "20%",
+   "B": "40%",
+   "C": "25%",
+   "D": "10%",
+   "E": "30%"
+  },
+  "why": {
+   "B": "used only the first rate",
+   "C": "slipped by 5",
+   "D": "pooled the bundles",
+   "E": "slipped by 10"
+  }
+ }
+]

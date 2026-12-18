@@ -1,0 +1,33 @@
+{
+ "topic": "Number Series",
+ "slug": "Topic24_Number_Series",
+ "pdf": "Number_Series_60_Practice.pdf",
+ "pages": 14,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  17,
+  0.46,
+  20
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "PYQ Q1, Q20, Q37 (3 marks): 'find the wrong number' in a 7–8 term series; the options are terms of the series. Rules used: ÷ by decreasing numbers, ÷ 4 with a planted error, ×2 + 1 / ×3 + 1 alternation. Medium questions: 10 wrong-term and 10 missing-term series with new rules (×a ± b, growing differences, n² / n³ ± k, alternating operations, Fibonacci-type, prime gaps).",
+ "skel_by_rule": true
+}

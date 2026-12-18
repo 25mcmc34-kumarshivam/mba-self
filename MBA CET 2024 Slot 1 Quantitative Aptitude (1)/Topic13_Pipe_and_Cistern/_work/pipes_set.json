@@ -1,0 +1,2940 @@
+[
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Time from flow rate",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "A tank holds 1200 litres. A pipe pours in 40 litres a minute. How long does it take to fill the empty tank?",
+  "correct": "30 minutes",
+  "wrong": [
+   [
+    "480 minutes",
+    "multiplied"
+   ],
+   [
+    "15 minutes",
+    "halved"
+   ],
+   [
+    "40 minutes",
+    "slipped by 10"
+   ],
+   [
+    "20 minutes",
+    "slipped by 10"
+   ]
+  ],
+  "method": "1200/40 = 30 minutes.",
+  "p": {
+   "cap": 1200,
+   "rate": 40
+  },
+  "no": 1,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "30 minutes",
+   "B": "480 minutes",
+   "C": "20 minutes",
+   "D": "15 minutes",
+   "E": "40 minutes"
+  },
+  "why": {
+   "B": "multiplied",
+   "C": "slipped by 10",
+   "D": "halved",
+   "E": "slipped by 10"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Part filled",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A pipe can fill a cistern in 20 minutes. What part of the cistern does it fill in 5 minutes?",
+  "correct": "1/4",
+  "wrong": [
+   [
+    "3/4",
+    "gave the part left"
+   ],
+   [
+    "1/5",
+    "used 1/t"
+   ],
+   [
+    "1/3",
+    "compared filled with empty"
+   ],
+   [
+    "1/2",
+    "doubled"
+   ]
+  ],
+  "method": "5/20 = 1/4.",
+  "p": {
+   "a": 20,
+   "t": 5
+  },
+  "no": 2,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "1/5",
+   "B": "1/2",
+   "C": "1/3",
+   "D": "3/4",
+   "E": "1/4"
+  },
+  "why": {
+   "A": "used 1/t",
+   "B": "doubled",
+   "C": "compared filled with empty",
+   "D": "gave the part left"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Inlet with outlet",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A pipe fills a tank in 8 hours and a drain empties it in 12 hours. If both are open, how long does the empty tank take to fill?",
+  "correct": "24 hours",
+  "wrong": [
+   [
+    "4 hours",
+    "subtracted the times"
+   ],
+   [
+    "20 hours",
+    "added the times"
+   ],
+   [
+    "27 hours",
+    "slipped by 3"
+   ],
+   [
+    "21 hours",
+    "slipped by 3"
+   ]
+  ],
+  "method": "1/8 − 1/12 = 1/24 → 24 hours.",
+  "p": {
+   "f": 8,
+   "e": 12
+  },
+  "no": 3,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "21 hours",
+   "B": "20 hours",
+   "C": "24 hours",
+   "D": "4 hours",
+   "E": "27 hours"
+  },
+  "why": {
+   "A": "slipped by 3",
+   "B": "added the times",
+   "D": "subtracted the times",
+   "E": "slipped by 3"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Identical pipes",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "4 identical pipes together fill a tank in 20 hours. How long will one pipe take alone?",
+  "correct": "80 hours",
+  "wrong": [
+   [
+    "5 hours",
+    "divided instead"
+   ],
+   [
+    "24 hours",
+    "added"
+   ],
+   [
+    "20 hours",
+    "kept the same time"
+   ],
+   [
+    "84 hours",
+    "slipped by n"
+   ]
+  ],
+  "method": "One pipe is 4 times slower: 20 × 4 = 80 hours.",
+  "p": {
+   "n": 4,
+   "t": 20
+  },
+  "no": 4,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "5 hours",
+   "B": "24 hours",
+   "C": "20 hours",
+   "D": "80 hours",
+   "E": "84 hours"
+  },
+  "why": {
+   "A": "divided instead",
+   "B": "added",
+   "C": "kept the same time",
+   "E": "slipped by n"
+  }
+ },
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Time from flow rate",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "A tank holds 900 litres. A pipe pours in 15 litres a minute. How long does it take to fill the empty tank?",
+  "correct": "60 minutes",
+  "wrong": [
+   [
+    "135 minutes",
+    "multiplied"
+   ],
+   [
+    "30 minutes",
+    "halved"
+   ],
+   [
+    "70 minutes",
+    "slipped by 10"
+   ],
+   [
+    "50 minutes",
+    "slipped by 10"
+   ]
+  ],
+  "method": "900/15 = 60 minutes.",
+  "p": {
+   "cap": 900,
+   "rate": 15
+  },
+  "no": 5,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "60 minutes",
+   "B": "135 minutes",
+   "C": "50 minutes",
+   "D": "30 minutes",
+   "E": "70 minutes"
+  },
+  "why": {
+   "B": "multiplied",
+   "C": "slipped by 10",
+   "D": "halved",
+   "E": "slipped by 10"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Two inlets",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Pipe A fills a tank in 20 hours and pipe B in 30 hours. How long will both take together?",
+  "correct": "12 hours",
+  "wrong": [
+   [
+    "25 hours",
+    "averaged"
+   ],
+   [
+    "50 hours",
+    "added the times"
+   ],
+   [
+    "10 hours",
+    "took the difference"
+   ],
+   [
+    "14 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "1/20 + 1/30 = 1/12 → 12 hours.",
+  "p": {
+   "a": 20,
+   "b": 30
+  },
+  "no": 6,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "14 hours",
+   "B": "25 hours",
+   "C": "50 hours",
+   "D": "12 hours",
+   "E": "10 hours"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "averaged",
+   "C": "added the times",
+   "E": "took the difference"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Identical pipes",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "3 identical pipes together fill a tank in 12 hours. How long will one pipe take alone?",
+  "correct": "36 hours",
+  "wrong": [
+   [
+    "4 hours",
+    "divided instead"
+   ],
+   [
+    "15 hours",
+    "added"
+   ],
+   [
+    "12 hours",
+    "kept the same time"
+   ],
+   [
+    "39 hours",
+    "slipped by n"
+   ]
+  ],
+  "method": "One pipe is 3 times slower: 12 × 3 = 36 hours.",
+  "p": {
+   "n": 3,
+   "t": 12
+  },
+  "no": 7,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "4 hours",
+   "B": "15 hours",
+   "C": "39 hours",
+   "D": "12 hours",
+   "E": "36 hours"
+  },
+  "why": {
+   "A": "divided instead",
+   "B": "added",
+   "C": "slipped by n",
+   "D": "kept the same time"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Inlet with outlet",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A pipe fills a tank in 6 hours and a drain empties it in 10 hours. If both are open, how long does the empty tank take to fill?",
+  "correct": "15 hours",
+  "wrong": [
+   [
+    "4 hours",
+    "subtracted the times"
+   ],
+   [
+    "16 hours",
+    "added the times"
+   ],
+   [
+    "18 hours",
+    "slipped by 3"
+   ],
+   [
+    "12 hours",
+    "slipped by 3"
+   ]
+  ],
+  "method": "1/6 − 1/10 = 1/15 → 15 hours.",
+  "p": {
+   "f": 6,
+   "e": 10
+  },
+  "no": 8,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "4 hours",
+   "B": "16 hours",
+   "C": "18 hours",
+   "D": "15 hours",
+   "E": "12 hours"
+  },
+  "why": {
+   "A": "subtracted the times",
+   "B": "added the times",
+   "C": "slipped by 3",
+   "E": "slipped by 3"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Two inlets",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Pipe A fills a tank in 10 hours and pipe B in 15 hours. How long will both take together?",
+  "correct": "6 hours",
+  "wrong": [
+   [
+    "25 hours",
+    "added the times"
+   ],
+   [
+    "5 hours",
+    "took the difference"
+   ],
+   [
+    "8 hours",
+    "slipped by 2"
+   ],
+   [
+    "30 hours",
+    "subtracted the rates"
+   ]
+  ],
+  "method": "1/10 + 1/15 = 1/6 → 6 hours.",
+  "p": {
+   "a": 10,
+   "b": 15
+  },
+  "no": 9,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "6 hours",
+   "B": "8 hours",
+   "C": "30 hours",
+   "D": "25 hours",
+   "E": "5 hours"
+  },
+  "why": {
+   "B": "slipped by 2",
+   "C": "subtracted the rates",
+   "D": "added the times",
+   "E": "took the difference"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Part filled",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A pipe can fill a cistern in 12 minutes. What part of the cistern does it fill in 3 minutes?",
+  "correct": "1/4",
+  "wrong": [
+   [
+    "3/4",
+    "gave the part left"
+   ],
+   [
+    "1/3",
+    "used 1/t"
+   ],
+   [
+    "1/2",
+    "doubled"
+   ],
+   [
+    "1/5",
+    "added the minutes to the base"
+   ]
+  ],
+  "method": "3/12 = 1/4.",
+  "p": {
+   "a": 12,
+   "t": 3
+  },
+  "no": 10,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "1/3",
+   "B": "1/5",
+   "C": "1/4",
+   "D": "3/4",
+   "E": "1/2"
+  },
+  "why": {
+   "A": "used 1/t",
+   "B": "added the minutes to the base",
+   "D": "gave the part left",
+   "E": "doubled"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Pipe with a smaller bore",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "Pipe A fills a tank in 15 minutes. Pipe B lets water through 3/2 as fast as A. How long do A and B take together?",
+  "correct": "6 minutes",
+  "wrong": [
+   [
+    "10 minutes",
+    "gave B alone"
+   ],
+   [
+    "25 minutes",
+    "added the times"
+   ],
+   [
+    "8 minutes",
+    "slipped by 2"
+   ],
+   [
+    "4 minutes",
+    "slipped by 2"
+   ]
+  ],
+  "method": "B takes 15 × 2/3 = 10 min; together 6 minutes.",
+  "p": {
+   "a": 15,
+   "rr": [
+    2,
+    3
+   ]
+  },
+  "no": 11,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "10 minutes",
+   "B": "6 minutes",
+   "C": "25 minutes",
+   "D": "8 minutes",
+   "E": "4 minutes"
+  },
+  "why": {
+   "A": "gave B alone",
+   "C": "added the times",
+   "D": "slipped by 2",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Capacity from a leak",
+  "fmt": "litres",
+  "scenario": "",
+  "stem": "A leak can empty a full tank in 5 hours. If a tap that lets in 4 litres a minute is also kept open, the full tank takes 10 hours to empty. What is the capacity of the tank?",
+  "correct": "2400 litres",
+  "wrong": [
+   [
+    "1200 litres",
+    "used the leak time only"
+   ],
+   [
+    "800 litres",
+    "added the rates"
+   ],
+   [
+    "3000 litres",
+    "slipped by 600"
+   ],
+   [
+    "4800 litres",
+    "doubled"
+   ]
+  ],
+  "method": "Tap supplies 1/5 − 1/10 = 1/10 of the tank per hour = 240 L → capacity = 2400 L.",
+  "p": {
+   "f": 10,
+   "e": 5,
+   "rate": 4
+  },
+  "no": 12,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "800 litres",
+   "B": "3000 litres",
+   "C": "4800 litres",
+   "D": "1200 litres",
+   "E": "2400 litres"
+  },
+  "why": {
+   "A": "added the rates",
+   "B": "slipped by 600",
+   "C": "doubled",
+   "D": "used the leak time only"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "How many outlets",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "A reservoir has 10 identical-looking pipes; each inlet alone fills it in 15 hours and each outlet alone empties it in 30 hours. With all 10 open, the empty reservoir fills in 15 hours. How many outlets are there?",
+  "correct": "6",
+  "wrong": [
+   [
+    "4",
+    "gave the inlets"
+   ],
+   [
+    "7",
+    "slipped by 1"
+   ],
+   [
+    "5",
+    "slipped by 1"
+   ],
+   [
+    "8",
+    "slipped by 2"
+   ]
+  ],
+  "method": "k/15 − (10 − k)/30 = 1/15 → k = 4 inlets, so 6 outlets.",
+  "p": {
+   "N": 10,
+   "f": 15,
+   "e": 30,
+   "T": 15
+  },
+  "no": 13,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "5",
+   "B": "6",
+   "C": "4",
+   "D": "7",
+   "E": "8"
+  },
+  "why": {
+   "A": "slipped by 1",
+   "C": "gave the inlets",
+   "D": "slipped by 1",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Three inlets",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Three pipes can fill a tank alone in 12, 15 and 20 hours. How long will all three take together?",
+  "correct": "5 hours",
+  "wrong": [
+   [
+    "7 hours",
+    "slipped by 2"
+   ],
+   [
+    "10 hours",
+    "doubled"
+   ],
+   [
+    "4 hours",
+    "divided the fastest by 3"
+   ],
+   [
+    "9 hours",
+    "slipped by 4"
+   ]
+  ],
+  "method": "1/12 + 1/15 + 1/20 = 1/5 → 5 hours.",
+  "p": {
+   "a": 12,
+   "b": 15,
+   "c": 20
+  },
+  "no": 14,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "4 hours",
+   "B": "7 hours",
+   "C": "9 hours",
+   "D": "5 hours",
+   "E": "10 hours"
+  },
+  "why": {
+   "A": "divided the fastest by 3",
+   "B": "slipped by 2",
+   "C": "slipped by 4",
+   "E": "doubled"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Litres in, litres out",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "A 3600-litre tank is filled by a pipe pouring 60 litres a minute, while a tap draws 20 litres a minute. How long does the empty tank take to fill?",
+  "correct": "90 minutes",
+  "wrong": [
+   [
+    "60 minutes",
+    "ignored the tap"
+   ],
+   [
+    "45 minutes",
+    "added the flows"
+   ],
+   [
+    "100 minutes",
+    "slipped by 10"
+   ],
+   [
+    "80 minutes",
+    "slipped by 10"
+   ]
+  ],
+  "method": "Net 40 L/min; 3600/40 = 90 minutes.",
+  "p": {
+   "cap": 3600,
+   "inflow": 60,
+   "outflow": 20
+  },
+  "no": 15,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "80 minutes",
+   "B": "100 minutes",
+   "C": "90 minutes",
+   "D": "45 minutes",
+   "E": "60 minutes"
+  },
+  "why": {
+   "A": "slipped by 10",
+   "B": "slipped by 10",
+   "D": "added the flows",
+   "E": "ignored the tap"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Second pipe alone",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Two pipes together fill a tank in 6 hours. One of them alone takes 10 hours. How long would the other take alone?",
+  "correct": "15 hours",
+  "wrong": [
+   [
+    "4 hours",
+    "subtracted the times"
+   ],
+   [
+    "16 hours",
+    "added the times"
+   ],
+   [
+    "18 hours",
+    "slipped by 3"
+   ],
+   [
+    "12 hours",
+    "slipped by 3"
+   ]
+  ],
+  "method": "1/6 − 1/10 = 1/15 → 15 hours.",
+  "p": {
+   "a": 10,
+   "both": 6
+  },
+  "no": 16,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "12 hours",
+   "B": "15 hours",
+   "C": "16 hours",
+   "D": "4 hours",
+   "E": "18 hours"
+  },
+  "why": {
+   "A": "slipped by 3",
+   "C": "added the times",
+   "D": "subtracted the times",
+   "E": "slipped by 3"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Fill a fraction with a drain open",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "An inlet fills a tank in 20 hours and an outlet empties it in 30 hours. Both are opened on an empty tank. How long until the tank is 1/2 full?",
+  "correct": "30 hours",
+  "wrong": [
+   [
+    "60 hours",
+    "filled the whole tank"
+   ],
+   [
+    "10 hours",
+    "ignored the outlet"
+   ],
+   [
+    "6 hours",
+    "added the rates"
+   ],
+   [
+    "35 hours",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Net rate 1/60; 1/2 ÷ 1/60 = 30 hours.",
+  "p": {
+   "f": 20,
+   "e": 30,
+   "frac": [
+    1,
+    2
+   ]
+  },
+  "no": 17,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "6 hours",
+   "B": "30 hours",
+   "C": "10 hours",
+   "D": "35 hours",
+   "E": "60 hours"
+  },
+  "why": {
+   "A": "added the rates",
+   "C": "ignored the outlet",
+   "D": "slipped by 5",
+   "E": "filled the whole tank"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Two inlets and one outlet",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Pipes A and B fill a tank in 12 and 15 hours; pipe C empties it in 20 hours. If all three are opened together on an empty tank, when will it be full?",
+  "correct": "10 hours",
+  "wrong": [
+   [
+    "5 hours",
+    "added C's rate"
+   ],
+   [
+    "12 hours",
+    "slipped by 2"
+   ],
+   [
+    "9 hours",
+    "slipped by 1"
+   ],
+   [
+    "20 hours",
+    "doubled"
+   ]
+  ],
+  "method": "1/12 + 1/15 − 1/20 = 1/10 → 10 hours.",
+  "p": {
+   "a": 12,
+   "b": 15,
+   "c": 20
+  },
+  "no": 18,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "20 hours",
+   "B": "5 hours",
+   "C": "9 hours",
+   "D": "10 hours",
+   "E": "12 hours"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "added C's rate",
+   "C": "slipped by 1",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Leak delays filling",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A pipe normally fills a tank in 8 hours. Because of a leak at the bottom it takes 2 hours longer. How long would the leak take to empty a full tank?",
+  "correct": "40 hours",
+  "wrong": [
+   [
+    "10 hours",
+    "gave the filling time with the leak"
+   ],
+   [
+    "16 hours",
+    "multiplied"
+   ],
+   [
+    "44 hours",
+    "slipped by 4"
+   ],
+   [
+    "36 hours",
+    "slipped by 4"
+   ]
+  ],
+  "method": "Leak rate = 1/8 − 1/10 = 1/40 → 40 hours.",
+  "p": {
+   "f": 8,
+   "extra": 2
+  },
+  "no": 19,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "36 hours",
+   "B": "16 hours",
+   "C": "40 hours",
+   "D": "44 hours",
+   "E": "10 hours"
+  },
+  "why": {
+   "A": "slipped by 4",
+   "B": "multiplied",
+   "D": "slipped by 4",
+   "E": "gave the filling time with the leak"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Emptying with an inlet open",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A full tank has two outlets that can empty it in 24 and 40 hours, and an inlet that fills it in 12 hours. If all three are opened, how long will the full tank take to empty?",
+  "correct": "−60 hours",
+  "wrong": [
+   [
+    "15 hours",
+    "ignored the inlet"
+   ],
+   [
+    "−50 hours",
+    "slipped by 10"
+   ],
+   [
+    "−70 hours",
+    "slipped by 10"
+   ],
+   [
+    "−120 hours",
+    "doubled"
+   ]
+  ],
+  "method": "1/24 + 1/40 − 1/12 = -1/60 → −60 hours.",
+  "p": {
+   "e1": 24,
+   "e2": 40,
+   "f": 12
+  },
+  "no": 20,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "−60 hours",
+   "B": "−50 hours",
+   "C": "−70 hours",
+   "D": "15 hours",
+   "E": "−120 hours"
+  },
+  "why": {
+   "B": "slipped by 10",
+   "C": "slipped by 10",
+   "D": "ignored the inlet",
+   "E": "doubled"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Fill a fraction with a drain open",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "An inlet fills a tank in 12 hours and an outlet empties it in 18 hours. Both are opened on an empty tank. How long until the tank is 2/3 full?",
+  "correct": "24 hours",
+  "wrong": [
+   [
+    "36 hours",
+    "filled the whole tank"
+   ],
+   [
+    "8 hours",
+    "ignored the outlet"
+   ],
+   [
+    "29 hours",
+    "slipped by 5"
+   ],
+   [
+    "19 hours",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Net rate 1/36; 2/3 ÷ 1/36 = 24 hours.",
+  "p": {
+   "f": 12,
+   "e": 18,
+   "frac": [
+    2,
+    3
+   ]
+  },
+  "no": 21,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "8 hours",
+   "B": "24 hours",
+   "C": "19 hours",
+   "D": "36 hours",
+   "E": "29 hours"
+  },
+  "why": {
+   "A": "ignored the outlet",
+   "C": "slipped by 5",
+   "D": "filled the whole tank",
+   "E": "slipped by 5"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Alternate hours",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Pipes A and B fill a tank in 15 and 20 hours. They are opened alternately for one hour each, A first. How long does the tank take to fill?",
+  "correct": "17 hours",
+  "wrong": [
+   [
+    "18 hours",
+    "slipped by 1"
+   ],
+   [
+    "16 hours",
+    "slipped by 1"
+   ],
+   [
+    "19 hours",
+    "slipped by 2"
+   ],
+   [
+    "20 hours",
+    "slipped by 3"
+   ]
+  ],
+  "method": "Each 2-hour pair fills 7/60; run the pairs until the last part is done → 17 hours.",
+  "p": {
+   "a": 15,
+   "b": 20
+  },
+  "no": 22,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "16 hours",
+   "B": "18 hours",
+   "C": "20 hours",
+   "D": "17 hours",
+   "E": "19 hours"
+  },
+  "why": {
+   "A": "slipped by 1",
+   "B": "slipped by 1",
+   "C": "slipped by 3",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Leak delays filling",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A pipe normally fills a tank in 6 hours. Because of a leak at the bottom it takes 3 hours longer. How long would the leak take to empty a full tank?",
+  "correct": "18 hours",
+  "wrong": [
+   [
+    "9 hours",
+    "gave the filling time with the leak"
+   ],
+   [
+    "22 hours",
+    "slipped by 4"
+   ],
+   [
+    "14 hours",
+    "slipped by 4"
+   ],
+   [
+    "36 hours",
+    "doubled"
+   ]
+  ],
+  "method": "Leak rate = 1/6 − 1/9 = 1/18 → 18 hours.",
+  "p": {
+   "f": 6,
+   "extra": 3
+  },
+  "no": 23,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "9 hours",
+   "B": "18 hours",
+   "C": "36 hours",
+   "D": "22 hours",
+   "E": "14 hours"
+  },
+  "why": {
+   "A": "gave the filling time with the leak",
+   "C": "doubled",
+   "D": "slipped by 4",
+   "E": "slipped by 4"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Second pipe alone",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Two pipes together fill a tank in 10 hours. One of them alone takes 15 hours. How long would the other take alone?",
+  "correct": "30 hours",
+  "wrong": [
+   [
+    "5 hours",
+    "subtracted the times"
+   ],
+   [
+    "25 hours",
+    "added the times"
+   ],
+   [
+    "6 hours",
+    "added the rates"
+   ],
+   [
+    "33 hours",
+    "slipped by 3"
+   ]
+  ],
+  "method": "1/10 − 1/15 = 1/30 → 30 hours.",
+  "p": {
+   "a": 15,
+   "both": 10
+  },
+  "no": 24,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "6 hours",
+   "B": "5 hours",
+   "C": "25 hours",
+   "D": "33 hours",
+   "E": "30 hours"
+  },
+  "why": {
+   "A": "added the rates",
+   "B": "subtracted the times",
+   "C": "added the times",
+   "D": "slipped by 3"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Closed before the end",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "Pipes A and B fill a tank in 10 and 16 minutes. Both are opened together, and A is closed 3 minutes before the tank is full. How long does the tank take to fill?",
+  "correct": "8 minutes",
+  "wrong": [
+   [
+    "13 minutes",
+    "subtracted from B's time"
+   ],
+   [
+    "9 minutes",
+    "slipped by 1"
+   ],
+   [
+    "7 minutes",
+    "slipped by 1"
+   ],
+   [
+    "10 minutes",
+    "slipped by 2"
+   ]
+  ],
+  "method": "(T − 3)/10 + T/16 = 1 → T = 8 minutes.",
+  "p": {
+   "a": 10,
+   "b": 16,
+   "close_before": 3
+  },
+  "no": 25,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "10 minutes",
+   "B": "7 minutes",
+   "C": "8 minutes",
+   "D": "9 minutes",
+   "E": "13 minutes"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 1",
+   "D": "slipped by 1",
+   "E": "subtracted from B's time"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Second pipe opened later",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "Pipe A alone fills a tank in 24 minutes and pipe B in 40 minutes. A is opened first, and B is opened 6 minutes later. In how many minutes from the start is the tank full?",
+  "correct": "17.25 minutes",
+  "wrong": [
+   [
+    "15 minutes",
+    "opened both at the start"
+   ],
+   [
+    "21 minutes",
+    "added the delay to the joint time"
+   ],
+   [
+    "24 minutes",
+    "used A alone"
+   ],
+   [
+    "19.25 minutes",
+    "slipped by 2"
+   ]
+  ],
+  "method": "A fills 6/24 = 1/4; rest 3/4 at 1/15 per min = 11.25 min; total 17.25.",
+  "p": {
+   "a": 24,
+   "b": 40,
+   "t": 6
+  },
+  "no": 26,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "15 minutes",
+   "B": "17.25 minutes",
+   "C": "21 minutes",
+   "D": "24 minutes",
+   "E": "19.25 minutes"
+  },
+  "why": {
+   "A": "opened both at the start",
+   "C": "added the delay to the joint time",
+   "D": "used A alone",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Pipe with a smaller bore",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "Pipe A fills a tank in 20 minutes. Pipe B lets water through 5/3 as fast as A. How long do A and B take together?",
+  "correct": "7.5 minutes",
+  "wrong": [
+   [
+    "10 minutes",
+    "assumed equal pipes"
+   ],
+   [
+    "12 minutes",
+    "gave B alone"
+   ],
+   [
+    "32 minutes",
+    "added the times"
+   ],
+   [
+    "9.5 minutes",
+    "slipped by 2"
+   ]
+  ],
+  "method": "B takes 20 × 3/5 = 12 min; together 7.5 minutes.",
+  "p": {
+   "a": 20,
+   "rr": [
+    3,
+    5
+   ]
+  },
+  "no": 27,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "7.5 minutes",
+   "B": "10 minutes",
+   "C": "9.5 minutes",
+   "D": "32 minutes",
+   "E": "12 minutes"
+  },
+  "why": {
+   "B": "assumed equal pipes",
+   "C": "slipped by 2",
+   "D": "added the times",
+   "E": "gave B alone"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Several pipes, litres per minute",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "4 identical pipes each pour 15 litres a minute into a 2400-litre tank. How long does the empty tank take to fill?",
+  "correct": "40 minutes",
+  "wrong": [
+   [
+    "160 minutes",
+    "used one pipe"
+   ],
+   [
+    "640 minutes",
+    "multiplied by the pipes"
+   ],
+   [
+    "45 minutes",
+    "slipped by 5"
+   ],
+   [
+    "35 minutes",
+    "slipped by 5"
+   ]
+  ],
+  "method": "4 × 15 = 60 L/min; 2400/60 = 40 minutes.",
+  "p": {
+   "cap": 2400,
+   "n": 4,
+   "perpipe": 15
+  },
+  "no": 28,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "45 minutes",
+   "B": "640 minutes",
+   "C": "40 minutes",
+   "D": "160 minutes",
+   "E": "35 minutes"
+  },
+  "why": {
+   "A": "slipped by 5",
+   "B": "multiplied by the pipes",
+   "D": "used one pipe",
+   "E": "slipped by 5"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Two inlets and one outlet",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Pipes A and B fill a tank in 6 and 8 hours; pipe C empties it in 24 hours. If all three are opened together on an empty tank, when will it be full?",
+  "correct": "4 hours",
+  "wrong": [
+   [
+    "3 hours",
+    "added C's rate"
+   ],
+   [
+    "6 hours",
+    "slipped by 2"
+   ],
+   [
+    "8 hours",
+    "doubled"
+   ],
+   [
+    "7 hours",
+    "slipped by 3"
+   ]
+  ],
+  "method": "1/6 + 1/8 − 1/24 = 1/4 → 4 hours.",
+  "p": {
+   "a": 6,
+   "b": 8,
+   "c": 24
+  },
+  "no": 29,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "8 hours",
+   "B": "7 hours",
+   "C": "4 hours",
+   "D": "3 hours",
+   "E": "6 hours"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 3",
+   "D": "added C's rate",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Share of water",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "Pipes A and B fill a tank in 10 and 15 hours. If both run together until the tank is full, in what ratio do they supply water?",
+  "correct": "3 : 2",
+  "wrong": [
+   [
+    "2 : 3",
+    "used the times"
+   ],
+   [
+    "1 : 1",
+    "assumed equal shares"
+   ],
+   [
+    "4 : 9",
+    "squared"
+   ],
+   [
+    "1 : 2",
+    "used the gap"
+   ]
+  ],
+  "method": "Water ∝ rate: 1/10 : 1/15 = 3 : 2.",
+  "p": {
+   "a": 10,
+   "b": 15
+  },
+  "no": 30,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "1 : 1",
+   "B": "1 : 2",
+   "C": "2 : 3",
+   "D": "3 : 2",
+   "E": "4 : 9"
+  },
+  "why": {
+   "A": "assumed equal shares",
+   "B": "used the gap",
+   "C": "used the times",
+   "E": "squared"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Emptying with an inlet open",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A full tank has two outlets that can empty it in 20 and 30 hours, and an inlet that fills it in 10 hours. If all three are opened, how long will the full tank take to empty?",
+  "correct": "−60 hours",
+  "wrong": [
+   [
+    "12 hours",
+    "ignored the inlet"
+   ],
+   [
+    "−50 hours",
+    "slipped by 10"
+   ],
+   [
+    "−70 hours",
+    "slipped by 10"
+   ],
+   [
+    "−120 hours",
+    "doubled"
+   ]
+  ],
+  "method": "1/20 + 1/30 − 1/10 = -1/60 → −60 hours.",
+  "p": {
+   "e1": 20,
+   "e2": 30,
+   "f": 10
+  },
+  "no": 31,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "−120 hours",
+   "B": "−50 hours",
+   "C": "−70 hours",
+   "D": "12 hours",
+   "E": "−60 hours"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 10",
+   "C": "slipped by 10",
+   "D": "ignored the inlet"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "One pipe closed later",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Pipes A and B can fill a tank in 20 and 30 hours. Both are opened, and after 6 hours A is shut. How much longer does B take to fill the tank?",
+  "correct": "15 hours",
+  "wrong": [
+   [
+    "24 hours",
+    "subtracted the hours"
+   ],
+   [
+    "21 hours",
+    "counted only A's water"
+   ],
+   [
+    "6 hours",
+    "subtracted from the joint time"
+   ],
+   [
+    "17 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "In 6 h: 6 × 1/12 = 1/2; rest 1/2 × 30 = 15 h.",
+  "p": {
+   "a": 20,
+   "b": 30,
+   "t": 6
+  },
+  "no": 32,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "21 hours",
+   "B": "6 hours",
+   "C": "15 hours",
+   "D": "17 hours",
+   "E": "24 hours"
+  },
+  "why": {
+   "A": "counted only A's water",
+   "B": "subtracted from the joint time",
+   "D": "slipped by 2",
+   "E": "subtracted the hours"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Faster pipe",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "Pipe A fills a pool in 40 minutes. Pipe B is 4 times as fast as A. How long do both take together?",
+  "correct": "8 minutes",
+  "wrong": [
+   [
+    "10 minutes",
+    "gave B alone"
+   ],
+   [
+    "32 minutes",
+    "inverted the shares"
+   ],
+   [
+    "20 minutes",
+    "halved"
+   ],
+   [
+    "11 minutes",
+    "slipped by 3"
+   ]
+  ],
+  "method": "Rates 1 : 4, total 5 × A's rate → 40/5 = 8 minutes.",
+  "p": {
+   "a": 40,
+   "k": 4
+  },
+  "no": 33,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "20 minutes",
+   "B": "11 minutes",
+   "C": "32 minutes",
+   "D": "10 minutes",
+   "E": "8 minutes"
+  },
+  "why": {
+   "A": "halved",
+   "B": "slipped by 3",
+   "C": "inverted the shares",
+   "D": "gave B alone"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Closed before the end",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "Pipes A and B fill a tank in 20 and 30 minutes. Both are opened together, and A is closed 5 minutes before the tank is full. How long does the tank take to fill?",
+  "correct": "15 minutes",
+  "wrong": [
+   [
+    "12 minutes",
+    "ignored the closing"
+   ],
+   [
+    "17 minutes",
+    "added the minutes"
+   ],
+   [
+    "25 minutes",
+    "subtracted from B's time"
+   ],
+   [
+    "16 minutes",
+    "slipped by 1"
+   ]
+  ],
+  "method": "(T − 5)/20 + T/30 = 1 → T = 15 minutes.",
+  "p": {
+   "a": 20,
+   "b": 30,
+   "close_before": 5
+  },
+  "no": 34,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "15 minutes",
+   "B": "16 minutes",
+   "C": "17 minutes",
+   "D": "12 minutes",
+   "E": "25 minutes"
+  },
+  "why": {
+   "B": "slipped by 1",
+   "C": "added the minutes",
+   "D": "ignored the closing",
+   "E": "subtracted from B's time"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Three inlets",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Three pipes can fill a tank alone in 20, 30 and 60 hours. How long will all three take together?",
+  "correct": "10 hours",
+  "wrong": [
+   [
+    "12 hours",
+    "left out the third"
+   ],
+   [
+    "20 hours",
+    "doubled"
+   ],
+   [
+    "14 hours",
+    "slipped by 4"
+   ],
+   [
+    "16 hours",
+    "slipped by 6"
+   ]
+  ],
+  "method": "1/20 + 1/30 + 1/60 = 1/10 → 10 hours.",
+  "p": {
+   "a": 20,
+   "b": 30,
+   "c": 60
+  },
+  "no": 35,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "14 hours",
+   "B": "16 hours",
+   "C": "10 hours",
+   "D": "20 hours",
+   "E": "12 hours"
+  },
+  "why": {
+   "A": "slipped by 4",
+   "B": "slipped by 6",
+   "D": "doubled",
+   "E": "left out the third"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Outlet opened later",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "An inlet fills a tank in 10 hours; an outlet empties it in 15 hours. The inlet is opened on an empty tank, and the outlet is opened 5 hours later. When is the tank full (from the start)?",
+  "correct": "20 hours",
+  "wrong": [
+   [
+    "30 hours",
+    "opened both at the start"
+   ],
+   [
+    "10 hours",
+    "ignored the outlet"
+   ],
+   [
+    "15 hours",
+    "gave the time after the outlet opened"
+   ],
+   [
+    "22 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "After 5 h: 1/2 full; rest 1/2 at 1/30 per h = 15 h; total 20.",
+  "p": {
+   "f": 10,
+   "e": 15,
+   "after": 5
+  },
+  "no": 36,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "20 hours",
+   "B": "30 hours",
+   "C": "15 hours",
+   "D": "10 hours",
+   "E": "22 hours"
+  },
+  "why": {
+   "B": "opened both at the start",
+   "C": "gave the time after the outlet opened",
+   "D": "ignored the outlet",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Faster pipe",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "Pipe A fills a pool in 36 minutes. Pipe B is 3 times as fast as A. How long do both take together?",
+  "correct": "9 minutes",
+  "wrong": [
+   [
+    "12 minutes",
+    "gave B alone"
+   ],
+   [
+    "27 minutes",
+    "inverted the shares"
+   ],
+   [
+    "18 minutes",
+    "halved"
+   ],
+   [
+    "6 minutes",
+    "slipped by 3"
+   ]
+  ],
+  "method": "Rates 1 : 3, total 4 × A's rate → 36/4 = 9 minutes.",
+  "p": {
+   "a": 36,
+   "k": 3
+  },
+  "no": 37,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "18 minutes",
+   "B": "27 minutes",
+   "C": "12 minutes",
+   "D": "6 minutes",
+   "E": "9 minutes"
+  },
+  "why": {
+   "A": "halved",
+   "B": "inverted the shares",
+   "C": "gave B alone",
+   "D": "slipped by 3"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Outlet opened later",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "An inlet fills a tank in 6 hours; an outlet empties it in 9 hours. The inlet is opened on an empty tank, and the outlet is opened 3 hours later. When is the tank full (from the start)?",
+  "correct": "12 hours",
+  "wrong": [
+   [
+    "18 hours",
+    "opened both at the start"
+   ],
+   [
+    "6 hours",
+    "ignored the outlet"
+   ],
+   [
+    "9 hours",
+    "gave the time after the outlet opened"
+   ],
+   [
+    "14 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "After 3 h: 1/2 full; rest 1/2 at 1/18 per h = 9 h; total 12.",
+  "p": {
+   "f": 6,
+   "e": 9,
+   "after": 3
+  },
+  "no": 38,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "9 hours",
+   "B": "18 hours",
+   "C": "12 hours",
+   "D": "14 hours",
+   "E": "6 hours"
+  },
+  "why": {
+   "A": "gave the time after the outlet opened",
+   "B": "opened both at the start",
+   "D": "slipped by 2",
+   "E": "ignored the outlet"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Second pipe opened later",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "Pipe A alone fills a tank in 30 minutes and pipe B in 45 minutes. A is opened first, and B is opened 10 minutes later. In how many minutes from the start is the tank full?",
+  "correct": "22 minutes",
+  "wrong": [
+   [
+    "18 minutes",
+    "opened both at the start"
+   ],
+   [
+    "28 minutes",
+    "added the delay to the joint time"
+   ],
+   [
+    "30 minutes",
+    "used A alone"
+   ],
+   [
+    "24 minutes",
+    "slipped by 2"
+   ]
+  ],
+  "method": "A fills 10/30 = 1/3; rest 2/3 at 1/18 per min = 12 min; total 22.",
+  "p": {
+   "a": 30,
+   "b": 45,
+   "t": 10
+  },
+  "no": 39,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "22 minutes",
+   "B": "30 minutes",
+   "C": "28 minutes",
+   "D": "18 minutes",
+   "E": "24 minutes"
+  },
+  "why": {
+   "B": "used A alone",
+   "C": "added the delay to the joint time",
+   "D": "opened both at the start",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Share of water",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "Pipes A and B fill a tank in 6 and 9 hours. If both run together until the tank is full, in what ratio do they supply water?",
+  "correct": "3 : 2",
+  "wrong": [
+   [
+    "2 : 3",
+    "used the times"
+   ],
+   [
+    "1 : 1",
+    "assumed equal shares"
+   ],
+   [
+    "4 : 9",
+    "squared"
+   ],
+   [
+    "1 : 2",
+    "used the gap"
+   ]
+  ],
+  "method": "Water ∝ rate: 1/6 : 1/9 = 3 : 2.",
+  "p": {
+   "a": 6,
+   "b": 9
+  },
+  "no": 40,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "4 : 9",
+   "B": "2 : 3",
+   "C": "1 : 2",
+   "D": "3 : 2",
+   "E": "1 : 1"
+  },
+  "why": {
+   "A": "squared",
+   "B": "used the times",
+   "C": "used the gap",
+   "E": "assumed equal shares"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Partly full tank, both open",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A tank is 2/5 full. An inlet that fills the whole tank in 5 hours and an outlet that empties it in 8 hours are both opened. How long until the tank is full?",
+  "correct": "8 hours",
+  "wrong": [
+   [
+    "3 hours",
+    "ignored the outlet"
+   ],
+   [
+    "10 hours",
+    "slipped by 2"
+   ],
+   [
+    "6 hours",
+    "slipped by 2"
+   ],
+   [
+    "16 hours",
+    "doubled"
+   ]
+  ],
+  "method": "Needs 3/5 at 3/40 per h → 8 hours.",
+  "p": {
+   "f": 5,
+   "e": 8,
+   "start_frac": [
+    2,
+    5
+   ]
+  },
+  "no": 41,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "10 hours",
+   "B": "6 hours",
+   "C": "16 hours",
+   "D": "8 hours",
+   "E": "3 hours"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 2",
+   "C": "doubled",
+   "E": "ignored the outlet"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Alternate hours",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Pipes A and B fill a tank in 12 and 24 hours. They are opened alternately for one hour each, A first. How long does the tank take to fill?",
+  "correct": "16 hours",
+  "wrong": [
+   [
+    "8 hours",
+    "ran them together"
+   ],
+   [
+    "18 hours",
+    "averaged"
+   ],
+   [
+    "17 hours",
+    "slipped by 1"
+   ],
+   [
+    "15 hours",
+    "slipped by 1"
+   ]
+  ],
+  "method": "Each 2-hour pair fills 1/8; run the pairs until the last part is done → 16 hours.",
+  "p": {
+   "a": 12,
+   "b": 24
+  },
+  "no": 42,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "15 hours",
+   "B": "16 hours",
+   "C": "18 hours",
+   "D": "8 hours",
+   "E": "17 hours"
+  },
+  "why": {
+   "A": "slipped by 1",
+   "C": "averaged",
+   "D": "ran them together",
+   "E": "slipped by 1"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "How many outlets",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "A reservoir has 11 identical-looking pipes; each inlet alone fills it in 6 hours and each outlet alone empties it in 12 hours. With all 11 open, the empty reservoir fills in 3 hours. How many outlets are there?",
+  "correct": "6",
+  "wrong": [
+   [
+    "5",
+    "gave the inlets"
+   ],
+   [
+    "7",
+    "slipped by 1"
+   ],
+   [
+    "8",
+    "slipped by 2"
+   ],
+   [
+    "2",
+    "guessed a small number"
+   ]
+  ],
+  "method": "k/6 − (11 − k)/12 = 1/3 → k = 5 inlets, so 6 outlets.",
+  "p": {
+   "N": 11,
+   "f": 6,
+   "e": 12,
+   "T": 3
+  },
+  "no": 43,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "6",
+   "B": "2",
+   "C": "5",
+   "D": "7",
+   "E": "8"
+  },
+  "why": {
+   "B": "guessed a small number",
+   "C": "gave the inlets",
+   "D": "slipped by 1",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Leak empties half",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A tank normally fills in 20 hours but takes 24 hours because of a leak. With the inlet shut, how long will the leak take to empty a full tank to half?",
+  "correct": "60 hours",
+  "wrong": [
+   [
+    "120 hours",
+    "emptied it completely"
+   ],
+   [
+    "4 hours",
+    "subtracted the times"
+   ],
+   [
+    "12 hours",
+    "halved the filling time"
+   ],
+   [
+    "65 hours",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Leak rate = 1/20 − 1/24 = 1/120; half the tank takes 60 hours.",
+  "p": {
+   "f": 20,
+   "t": 24
+  },
+  "no": 44,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "4 hours",
+   "B": "12 hours",
+   "C": "120 hours",
+   "D": "65 hours",
+   "E": "60 hours"
+  },
+  "why": {
+   "A": "subtracted the times",
+   "B": "halved the filling time",
+   "C": "emptied it completely",
+   "D": "slipped by 5"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "One pipe closed later",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Pipes A and B can fill a tank in 12 and 18 hours. Both are opened, and after 4 hours A is shut. How much longer does B take to fill the tank?",
+  "correct": "8 hours",
+  "wrong": [
+   [
+    "14 hours",
+    "subtracted the hours"
+   ],
+   [
+    "12 hours",
+    "counted only A's water"
+   ],
+   [
+    "10 hours",
+    "slipped by 2"
+   ],
+   [
+    "6 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "In 4 h: 4 × 5/36 = 5/9; rest 4/9 × 18 = 8 h.",
+  "p": {
+   "a": 12,
+   "b": 18,
+   "t": 4
+  },
+  "no": 45,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "8 hours",
+   "B": "10 hours",
+   "C": "6 hours",
+   "D": "14 hours",
+   "E": "12 hours"
+  },
+  "why": {
+   "B": "slipped by 2",
+   "C": "slipped by 2",
+   "D": "subtracted the hours",
+   "E": "counted only A's water"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Leak empties half",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A tank normally fills in 12 hours but takes 15 hours because of a leak. With the inlet shut, how long will the leak take to empty a full tank to half?",
+  "correct": "30 hours",
+  "wrong": [
+   [
+    "60 hours",
+    "emptied it completely"
+   ],
+   [
+    "3 hours",
+    "subtracted the times"
+   ],
+   [
+    "35 hours",
+    "slipped by 5"
+   ],
+   [
+    "25 hours",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Leak rate = 1/12 − 1/15 = 1/60; half the tank takes 30 hours.",
+  "p": {
+   "f": 12,
+   "t": 15
+  },
+  "no": 46,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "35 hours",
+   "B": "25 hours",
+   "C": "3 hours",
+   "D": "30 hours",
+   "E": "60 hours"
+  },
+  "why": {
+   "A": "slipped by 5",
+   "B": "slipped by 5",
+   "C": "subtracted the times",
+   "E": "emptied it completely"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Capacity from a leak",
+  "fmt": "litres",
+  "scenario": "",
+  "stem": "A leak can empty a full tank in 8 hours. If a tap that lets in 5 litres a minute is also kept open, the full tank takes 12 hours to empty. What is the capacity of the tank?",
+  "correct": "7200 litres",
+  "wrong": [
+   [
+    "3600 litres",
+    "used the slower emptying time"
+   ],
+   [
+    "2400 litres",
+    "used the leak time only"
+   ],
+   [
+    "1440 litres",
+    "added the rates"
+   ],
+   [
+    "7800 litres",
+    "slipped by 600"
+   ]
+  ],
+  "method": "Tap supplies 1/8 − 1/12 = 1/24 of the tank per hour = 300 L → capacity = 7200 L.",
+  "p": {
+   "f": 12,
+   "e": 8,
+   "rate": 5
+  },
+  "no": 47,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "3600 litres",
+   "B": "7800 litres",
+   "C": "7200 litres",
+   "D": "2400 litres",
+   "E": "1440 litres"
+  },
+  "why": {
+   "A": "used the slower emptying time",
+   "B": "slipped by 600",
+   "D": "used the leak time only",
+   "E": "added the rates"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Partly full tank, both open",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A tank is 1/2 full. An inlet that fills the whole tank in 4 hours and an outlet that empties it in 6 hours are both opened. How long until the tank is full?",
+  "correct": "6 hours",
+  "wrong": [
+   [
+    "12 hours",
+    "filled from empty"
+   ],
+   [
+    "2 hours",
+    "ignored the outlet"
+   ],
+   [
+    "8 hours",
+    "slipped by 2"
+   ],
+   [
+    "4 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Needs 1/2 at 1/12 per h → 6 hours.",
+  "p": {
+   "f": 4,
+   "e": 6,
+   "start_frac": [
+    1,
+    2
+   ]
+  },
+  "no": 48,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "4 hours",
+   "B": "6 hours",
+   "C": "2 hours",
+   "D": "12 hours",
+   "E": "8 hours"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "C": "ignored the outlet",
+   "D": "filled from empty",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Litres in, litres out",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "A 2400-litre tank is filled by a pipe pouring 50 litres a minute, while a tap draws 30 litres a minute. How long does the empty tank take to fill?",
+  "correct": "120 minutes",
+  "wrong": [
+   [
+    "48 minutes",
+    "ignored the tap"
+   ],
+   [
+    "30 minutes",
+    "added the flows"
+   ],
+   [
+    "130 minutes",
+    "slipped by 10"
+   ],
+   [
+    "110 minutes",
+    "slipped by 10"
+   ]
+  ],
+  "method": "Net 20 L/min; 2400/20 = 120 minutes.",
+  "p": {
+   "cap": 2400,
+   "inflow": 50,
+   "outflow": 30
+  },
+  "no": 49,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "110 minutes",
+   "B": "30 minutes",
+   "C": "48 minutes",
+   "D": "130 minutes",
+   "E": "120 minutes"
+  },
+  "why": {
+   "A": "slipped by 10",
+   "B": "added the flows",
+   "C": "ignored the tap",
+   "D": "slipped by 10"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Several pipes, litres per minute",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "3 identical pipes each pour 20 litres a minute into a 1800-litre tank. How long does the empty tank take to fill?",
+  "correct": "30 minutes",
+  "wrong": [
+   [
+    "90 minutes",
+    "used one pipe"
+   ],
+   [
+    "270 minutes",
+    "multiplied by the pipes"
+   ],
+   [
+    "35 minutes",
+    "slipped by 5"
+   ],
+   [
+    "25 minutes",
+    "slipped by 5"
+   ]
+  ],
+  "method": "3 × 20 = 60 L/min; 1800/60 = 30 minutes.",
+  "p": {
+   "cap": 1800,
+   "n": 3,
+   "perpipe": 20
+  },
+  "no": 50,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "25 minutes",
+   "B": "35 minutes",
+   "C": "90 minutes",
+   "D": "30 minutes",
+   "E": "270 minutes"
+  },
+  "why": {
+   "A": "slipped by 5",
+   "B": "slipped by 5",
+   "C": "used one pipe",
+   "E": "multiplied by the pipes"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Drain closed after a while",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Pipes A and B fill a tank in 10 and 15 hours; drain C empties it in 12 hours. All three are opened on an empty tank, and C is closed after 2 hours. When is the tank full (from the start)?",
+  "correct": "7 hours",
+  "wrong": [
+   [
+    "6 hours",
+    "ignored the drain"
+   ],
+   [
+    "12 hours",
+    "kept the drain open"
+   ],
+   [
+    "8 hours",
+    "added the drain's hours"
+   ],
+   [
+    "5 hours",
+    "gave the time after closing"
+   ]
+  ],
+  "method": "First 2 h: 1/6 filled; rest 5/6 at 1/6 per h = 5 h; total 7.",
+  "p": {
+   "a": 10,
+   "b": 15,
+   "c": 12,
+   "t": 2
+  },
+  "no": 51,
+  "key": "D",
+  "time": 80,
+  "options": {
+   "A": "8 hours",
+   "B": "12 hours",
+   "C": "5 hours",
+   "D": "7 hours",
+   "E": "6 hours"
+  },
+  "why": {
+   "A": "added the drain's hours",
+   "B": "kept the drain open",
+   "C": "gave the time after closing",
+   "E": "ignored the drain"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Staggered opening",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "An empty tank has inlets A (6 h alone) and B (6 h alone) and outlet C (12 h alone). A is opened at 9 a.m., B at 10 a.m. and C at 11 a.m. How many hours after 9 a.m. is the tank full?",
+  "correct": "4 hours",
+  "wrong": [
+   [
+    "3 hours",
+    "ignored C and the delays"
+   ],
+   [
+    "2 hours",
+    "counted from 11 a.m."
+   ],
+   [
+    "5 hours",
+    "slipped by 1"
+   ],
+   [
+    "6 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "By 11 a.m.: 1/2 full; then net 1/4 per h → 2 h more; total 4 h.",
+  "p": {
+   "a": 6,
+   "b": 6,
+   "c": 12
+  },
+  "no": 52,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "5 hours",
+   "B": "4 hours",
+   "C": "6 hours",
+   "D": "3 hours",
+   "E": "2 hours"
+  },
+  "why": {
+   "A": "slipped by 1",
+   "C": "slipped by 2",
+   "D": "ignored C and the delays",
+   "E": "counted from 11 a.m."
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Capacity from a leak rate",
+  "fmt": "litres",
+  "scenario": "",
+  "stem": "An inlet fills a tank in 9 hours. A leak, which drains 6 litres a minute, makes the filling take 3 hours longer. What is the capacity of the tank?",
+  "correct": "12960 litres",
+  "wrong": [
+   [
+    "4320 litres",
+    "used the slower fill time"
+   ],
+   [
+    "3240 litres",
+    "used the normal fill time"
+   ],
+   [
+    "216 litres",
+    "forgot minutes to hours"
+   ],
+   [
+    "13560 litres",
+    "slipped by 600"
+   ]
+  ],
+  "method": "Leak empties a full tank in 36 h = 2160 min; capacity = 6 × 2160 = 12960 L.",
+  "p": {
+   "f": 9,
+   "delay": 3,
+   "rate": 6
+  },
+  "no": 53,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "216 litres",
+   "B": "13560 litres",
+   "C": "3240 litres",
+   "D": "4320 litres",
+   "E": "12960 litres"
+  },
+  "why": {
+   "A": "forgot minutes to hours",
+   "B": "slipped by 600",
+   "C": "used the normal fill time",
+   "D": "used the slower fill time"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Drain closed after a while",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Pipes A and B fill a tank in 6 and 8 hours; drain C empties it in 12 hours. All three are opened on an empty tank, and C is closed after 2 hours. When is the tank full (from the start)?",
+  "correct": "4 hours",
+  "wrong": [
+   [
+    "5 hours",
+    "slipped by 1"
+   ],
+   [
+    "3 hours",
+    "slipped by 1"
+   ],
+   [
+    "2 hours",
+    "gave the time after closing"
+   ],
+   [
+    "6 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "First 2 h: 5/12 filled; rest 7/12 at 7/24 per h = 2 h; total 4.",
+  "p": {
+   "a": 6,
+   "b": 8,
+   "c": 12,
+   "t": 2
+  },
+  "no": 54,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "4 hours",
+   "B": "2 hours",
+   "C": "5 hours",
+   "D": "3 hours",
+   "E": "6 hours"
+  },
+  "why": {
+   "B": "gave the time after closing",
+   "C": "slipped by 1",
+   "D": "slipped by 1",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Count inlets from a fill time",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "A tank has 12 pipes. Each inlet fills it in 9 hours and each outlet empties it in 18 hours. With all pipes open, the empty tank fills in 2 hours. How many pipes are inlets?",
+  "correct": "7",
+  "wrong": [
+   [
+    "5",
+    "gave the outlets"
+   ],
+   [
+    "8",
+    "slipped by 1"
+   ],
+   [
+    "6",
+    "slipped by 1"
+   ],
+   [
+    "9",
+    "slipped by 2"
+   ]
+  ],
+  "method": "k/9 − (12 − k)/18 = 1/2 → k = 7.",
+  "p": {
+   "N": 12,
+   "f": 9,
+   "e": 18,
+   "T": 2
+  },
+  "no": 55,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "6",
+   "B": "9",
+   "C": "5",
+   "D": "8",
+   "E": "7"
+  },
+  "why": {
+   "A": "slipped by 1",
+   "B": "slipped by 2",
+   "C": "gave the outlets",
+   "D": "slipped by 1"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Equal inlet and outlet (trap)",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "An inlet fills a tank in 4 hours and an outlet empties it in 4 hours. If both are opened on a half-full tank, what happens?",
+  "correct": "The level stays the same",
+  "wrong": [
+   [
+    "Full in 2 hours",
+    "ignored the outlet"
+   ],
+   [
+    "Empty in 2 hours",
+    "ignored the inlet"
+   ],
+   [
+    "Full in 4 hours",
+    "used the inlet time"
+   ],
+   [
+    "Full in 8 hours",
+    "added the times"
+   ]
+  ],
+  "method": "1/4 − 1/4 = 0: the net flow is zero, so the level stays the same.",
+  "p": {
+   "f": 4,
+   "e": 4
+  },
+  "no": 56,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "Full in 8 hours",
+   "B": "The level stays the same",
+   "C": "Full in 4 hours",
+   "D": "Empty in 2 hours",
+   "E": "Full in 2 hours"
+  },
+  "why": {
+   "A": "added the times",
+   "C": "used the inlet time",
+   "D": "ignored the inlet",
+   "E": "ignored the outlet"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Count inlets from a fill time",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "A tank has 10 pipes. Each inlet fills it in 10 hours and each outlet empties it in 20 hours. With all pipes open, the empty tank fills in 10 hours. How many pipes are inlets?",
+  "correct": "4",
+  "wrong": [
+   [
+    "6",
+    "gave the outlets"
+   ],
+   [
+    "5",
+    "slipped by 1"
+   ],
+   [
+    "3",
+    "slipped by 1"
+   ],
+   [
+    "1",
+    "divided the times"
+   ]
+  ],
+  "method": "k/10 − (10 − k)/20 = 1/10 → k = 4.",
+  "p": {
+   "N": 10,
+   "f": 10,
+   "e": 20,
+   "T": 10
+  },
+  "no": 57,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "6",
+   "B": "1",
+   "C": "3",
+   "D": "5",
+   "E": "4"
+  },
+  "why": {
+   "A": "gave the outlets",
+   "B": "divided the times",
+   "C": "slipped by 1",
+   "D": "slipped by 1"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Capacity from a leak rate",
+  "fmt": "litres",
+  "scenario": "",
+  "stem": "An inlet fills a tank in 6 hours. A leak, which drains 10 litres a minute, makes the filling take 1 hour longer. What is the capacity of the tank?",
+  "correct": "25200 litres",
+  "wrong": [
+   [
+    "4200 litres",
+    "used the slower fill time"
+   ],
+   [
+    "3600 litres",
+    "used the normal fill time"
+   ],
+   [
+    "420 litres",
+    "forgot minutes to hours"
+   ],
+   [
+    "25800 litres",
+    "slipped by 600"
+   ]
+  ],
+  "method": "Leak empties a full tank in 42 h = 2520 min; capacity = 10 × 2520 = 25200 L.",
+  "p": {
+   "f": 6,
+   "delay": 1,
+   "rate": 10
+  },
+  "no": 58,
+  "key": "C",
+  "time": 80,
+  "options": {
+   "A": "3600 litres",
+   "B": "4200 litres",
+   "C": "25200 litres",
+   "D": "420 litres",
+   "E": "25800 litres"
+  },
+  "why": {
+   "A": "used the normal fill time",
+   "B": "used the slower fill time",
+   "D": "forgot minutes to hours",
+   "E": "slipped by 600"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Equal inlet and outlet (trap)",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "An inlet fills a tank in 6 hours and an outlet empties it in 6 hours. If both are opened on a half-full tank, what happens?",
+  "correct": "The level stays the same",
+  "wrong": [
+   [
+    "Full in 3 hours",
+    "ignored the outlet"
+   ],
+   [
+    "Empty in 3 hours",
+    "ignored the inlet"
+   ],
+   [
+    "Full in 6 hours",
+    "used the inlet time"
+   ],
+   [
+    "Full in 12 hours",
+    "added the times"
+   ]
+  ],
+  "method": "1/6 − 1/6 = 0: the net flow is zero, so the level stays the same.",
+  "p": {
+   "f": 6,
+   "e": 6
+  },
+  "no": 59,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "Full in 6 hours",
+   "B": "The level stays the same",
+   "C": "Full in 3 hours",
+   "D": "Empty in 3 hours",
+   "E": "Full in 12 hours"
+  },
+  "why": {
+   "A": "used the inlet time",
+   "C": "ignored the outlet",
+   "D": "ignored the inlet",
+   "E": "added the times"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Staggered opening",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "An empty tank has inlets A (4 h alone) and B (6 h alone) and outlet C (12 h alone). A is opened at 9 a.m., B at 10 a.m. and C at 11 a.m. How many hours after 9 a.m. is the tank full?",
+  "correct": "3 hours",
+  "wrong": [
+   [
+    "1 hour",
+    "counted from 11 a.m."
+   ],
+   [
+    "4 hours",
+    "slipped by 1"
+   ],
+   [
+    "5 hours",
+    "slipped by 2"
+   ],
+   [
+    "6 hours",
+    "slipped by 3"
+   ]
+  ],
+  "method": "By 11 a.m.: 2/3 full; then net 1/3 per h → 1 h more; total 3 h.",
+  "p": {
+   "a": 4,
+   "b": 6,
+   "c": 12
+  },
+  "no": 60,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "3 hours",
+   "B": "4 hours",
+   "C": "5 hours",
+   "D": "1 hour",
+   "E": "6 hours"
+  },
+  "why": {
+   "B": "slipped by 1",
+   "C": "slipped by 2",
+   "D": "counted from 11 a.m.",
+   "E": "slipped by 3"
+  }
+ }
+]

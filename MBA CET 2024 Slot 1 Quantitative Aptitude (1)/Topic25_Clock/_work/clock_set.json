@@ -1,0 +1,2890 @@
+[
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Minute hand turning",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "In 35 minutes, the long (minute) hand of a wall watch sweeps out what angle?",
+  "correct": "210°",
+  "wrong": [
+   [
+    "175°",
+    "took 5° per minute"
+   ],
+   [
+    "150°",
+    "gave the angle still to go"
+   ],
+   [
+    "35°",
+    "took 1° per minute"
+   ],
+   [
+    "240°",
+    "added an hour mark"
+   ]
+  ],
+  "method": "Minute hand: 6° per minute; 35 × 6 = 210°.",
+  "p": {
+   "m": 35
+  },
+  "no": 1,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "210°",
+   "B": "175°",
+   "C": "240°",
+   "D": "150°",
+   "E": "35°"
+  },
+  "why": {
+   "B": "took 5° per minute",
+   "C": "added an hour mark",
+   "D": "gave the angle still to go",
+   "E": "took 1° per minute"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Hour hand turning",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "Through how many degrees does the hour hand of a clock turn in 3 hours 10 minutes?",
+  "correct": "95°",
+  "wrong": [
+   [
+    "60°",
+    "used the minute hand's speed"
+   ],
+   [
+    "90°",
+    "ignored the extra minutes"
+   ],
+   [
+    "190°",
+    "took 1° per minute"
+   ],
+   [
+    "125°",
+    "added an hour too many"
+   ]
+  ],
+  "method": "Hour hand: 0.5° per minute; 190 min × 0.5 = 95°.",
+  "p": {
+   "mins": 190
+  },
+  "no": 2,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "90°",
+   "B": "125°",
+   "C": "190°",
+   "D": "60°",
+   "E": "95°"
+  },
+  "why": {
+   "A": "ignored the extra minutes",
+   "B": "added an hour too many",
+   "C": "took 1° per minute",
+   "D": "used the minute hand's speed"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Coinciding hands",
+  "fmt": "count",
+  "scenario": "",
+  "stem": "Over a day, on how many occasions do the short and long hands of a wall watch lie exactly on top of each other?",
+  "correct": "22",
+  "wrong": [
+   [
+    "24",
+    "counted once every hour"
+   ],
+   [
+    "44",
+    "counted overlaps and opposites"
+   ],
+   [
+    "21",
+    "left out the start"
+   ],
+   [
+    "11",
+    "used the wrong period"
+   ]
+  ],
+  "method": "The minute hand gains 360° on the hour hand every 720/11 min, so the hands meet 11 times in 12 hours (the meeting near 11:59 is the one at 12:00), so 22 in a day.",
+  "p": {
+   "span": "a day"
+  },
+  "no": 3,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "11",
+   "B": "44",
+   "C": "22",
+   "D": "24",
+   "E": "21"
+  },
+  "why": {
+   "A": "used the wrong period",
+   "B": "counted overlaps and opposites",
+   "D": "counted once every hour",
+   "E": "left out the start"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Mirror image",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "A clock shows 10:15. What time does its image in a vertical mirror appear to show?",
+  "correct": "1:45",
+  "wrong": [
+   [
+    "2:15",
+    "reflected only the hour"
+   ],
+   [
+    "10:45",
+    "reflected only the minutes"
+   ],
+   [
+    "2:45",
+    "subtracted each part from 12 and 60 separately"
+   ],
+   [
+    "3:50",
+    "swapped the hands"
+   ]
+  ],
+  "method": "Mirror time = 11:60 − 10:15 = 1:45.",
+  "p": {
+   "h": 10,
+   "m": 15
+  },
+  "no": 4,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "2:15",
+   "B": "10:45",
+   "C": "2:45",
+   "D": "1:45",
+   "E": "3:50"
+  },
+  "why": {
+   "A": "reflected only the hour",
+   "B": "reflected only the minutes",
+   "C": "subtracted each part from 12 and 60 separately",
+   "E": "swapped the hands"
+  }
+ },
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Minute hand turning",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "In 48 minutes, the long (minute) hand of a wall watch sweeps out what angle?",
+  "correct": "288°",
+  "wrong": [
+   [
+    "24°",
+    "used the hour hand's speed"
+   ],
+   [
+    "240°",
+    "took 5° per minute"
+   ],
+   [
+    "264°",
+    "gave the gain over the hour hand"
+   ],
+   [
+    "72°",
+    "gave the angle still to go"
+   ]
+  ],
+  "method": "Minute hand: 6° per minute; 48 × 6 = 288°.",
+  "p": {
+   "m": 48
+  },
+  "no": 5,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "288°",
+   "B": "24°",
+   "C": "72°",
+   "D": "240°",
+   "E": "264°"
+  },
+  "why": {
+   "B": "used the hour hand's speed",
+   "C": "gave the angle still to go",
+   "D": "took 5° per minute",
+   "E": "gave the gain over the hour hand"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Angle at a time",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "What is the angle between the hour hand and the minute hand of a clock at 9:30?",
+  "correct": "105°",
+  "wrong": [
+   [
+    "90°",
+    "kept the hour hand fixed at 9"
+   ],
+   [
+    "255°",
+    "gave the reflex angle"
+   ],
+   [
+    "120°",
+    "moved the hour hand by a quarter step"
+   ],
+   [
+    "15°",
+    "gave only the hour hand's extra movement"
+   ]
+  ],
+  "method": "θ = |30 × 9 − 5.5 × 30| = |270 − 165| = 105°.",
+  "p": {
+   "h": 9,
+   "m": 30
+  },
+  "no": 6,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "15°",
+   "B": "90°",
+   "C": "255°",
+   "D": "105°",
+   "E": "120°"
+  },
+  "why": {
+   "A": "gave only the hour hand's extra movement",
+   "B": "kept the hour hand fixed at 9",
+   "C": "gave the reflex angle",
+   "E": "moved the hour hand by a quarter step"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Mirror image",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "A clock shows 3:20. What time does its image in a vertical mirror appear to show?",
+  "correct": "8:40",
+  "wrong": [
+   [
+    "9:20",
+    "reflected only the hour"
+   ],
+   [
+    "3:40",
+    "reflected only the minutes"
+   ],
+   [
+    "9:40",
+    "subtracted each part from 12 and 60 separately"
+   ],
+   [
+    "4:15",
+    "swapped the hands"
+   ]
+  ],
+  "method": "Mirror time = 11:60 − 3:20 = 8:40.",
+  "p": {
+   "h": 3,
+   "m": 20
+  },
+  "no": 7,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "9:20",
+   "B": "3:40",
+   "C": "4:15",
+   "D": "9:40",
+   "E": "8:40"
+  },
+  "why": {
+   "A": "reflected only the hour",
+   "B": "reflected only the minutes",
+   "C": "swapped the hands",
+   "D": "subtracted each part from 12 and 60 separately"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Coinciding hands",
+  "fmt": "count",
+  "scenario": "",
+  "stem": "Over 12 hours, on how many occasions do the short and long hands of a wall watch lie exactly on top of each other?",
+  "correct": "11",
+  "wrong": [
+   [
+    "12",
+    "counted once every hour"
+   ],
+   [
+    "22",
+    "counted overlaps and opposites"
+   ],
+   [
+    "10",
+    "left out the start"
+   ],
+   [
+    "24",
+    "used the wrong period"
+   ]
+  ],
+  "method": "The minute hand gains 360° on the hour hand every 720/11 min, so the hands meet 11 times in 12 hours (the meeting near 11:59 is the one at 12:00), so 11 in 12 hours.",
+  "p": {
+   "span": "12 hours"
+  },
+  "no": 8,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "12",
+   "B": "22",
+   "C": "10",
+   "D": "11",
+   "E": "24"
+  },
+  "why": {
+   "A": "counted once every hour",
+   "B": "counted overlaps and opposites",
+   "C": "left out the start",
+   "E": "used the wrong period"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Angle at a time",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "What is the angle between the hour hand and the minute hand of a clock at 3:40?",
+  "correct": "130°",
+  "wrong": [
+   [
+    "150°",
+    "kept the hour hand fixed at 3"
+   ],
+   [
+    "230°",
+    "gave the reflex angle"
+   ],
+   [
+    "145°",
+    "moved the hour hand by a quarter step"
+   ],
+   [
+    "110°",
+    "used 5° per minute for the minute hand"
+   ]
+  ],
+  "method": "θ = |30 × 3 − 5.5 × 40| = |90 − 220| = 130°.",
+  "p": {
+   "h": 3,
+   "m": 40
+  },
+  "no": 9,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "130°",
+   "B": "145°",
+   "C": "110°",
+   "D": "150°",
+   "E": "230°"
+  },
+  "why": {
+   "B": "moved the hour hand by a quarter step",
+   "C": "used 5° per minute for the minute hand",
+   "D": "kept the hour hand fixed at 3",
+   "E": "gave the reflex angle"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Hour hand turning",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "Through how many degrees does the hour hand of a clock turn in 2 hours 20 minutes?",
+  "correct": "70°",
+  "wrong": [
+   [
+    "120°",
+    "used the minute hand's speed"
+   ],
+   [
+    "60°",
+    "ignored the extra minutes"
+   ],
+   [
+    "140°",
+    "took 1° per minute"
+   ],
+   [
+    "100°",
+    "added an hour too many"
+   ]
+  ],
+  "method": "Hour hand: 0.5° per minute; 140 min × 0.5 = 70°.",
+  "p": {
+   "mins": 140
+  },
+  "no": 10,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "60°",
+   "B": "100°",
+   "C": "70°",
+   "D": "120°",
+   "E": "140°"
+  },
+  "why": {
+   "A": "ignored the extra minutes",
+   "B": "added an hour too many",
+   "D": "used the minute hand's speed",
+   "E": "took 1° per minute"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Tip of the minute hand",
+  "fmt": "cm",
+  "scenario": "",
+  "stem": "The minute hand of a clock is 7 cm long. How far does its tip travel in 15 minutes? (π = 22/7)",
+  "correct": "11 cm",
+  "wrong": [
+   [
+    "44 cm",
+    "gave a full circle"
+   ],
+   [
+    "22 cm",
+    "doubled the arc"
+   ],
+   [
+    "14 cm",
+    "gave the diameter"
+   ],
+   [
+    "33 cm",
+    "gave three quarters of a circle"
+   ]
+  ],
+  "method": "Full circle = 2πr = 44 cm per 60 min; in 15 min: 11 cm.",
+  "p": {
+   "L": 7,
+   "m": 15
+  },
+  "no": 11,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "44 cm",
+   "B": "11 cm",
+   "C": "22 cm",
+   "D": "14 cm",
+   "E": "33 cm"
+  },
+  "why": {
+   "A": "gave a full circle",
+   "C": "doubled the arc",
+   "D": "gave the diameter",
+   "E": "gave three quarters of a circle"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Faulty overlap interval",
+  "fmt": "min",
+  "scenario": "",
+  "stem": "The hands of a clock meet every 60 minutes of correct time. How much does the clock gain in a day?",
+  "correct": "130 10/11 min",
+  "wrong": [
+   [
+    "120 min",
+    "divided by the true overlap interval"
+   ],
+   [
+    "5 5/11 min",
+    "gave the gain per overlap"
+   ],
+   [
+    "261 9/11 min",
+    "doubled the gain"
+   ],
+   [
+    "65 5/11 min",
+    "halved the gain"
+   ]
+  ],
+  "method": "True interval = 720/11 = 65 5/11 min. The clock's 65 5/11 min take 60 true min → gain per day = 1440 × (65 5/11 − 60)/60 = 130 10/11 min.",
+  "p": {
+   "every": 60
+  },
+  "no": 12,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "5 5/11 min",
+   "B": "261 9/11 min",
+   "C": "65 5/11 min",
+   "D": "120 min",
+   "E": "130 10/11 min"
+  },
+  "why": {
+   "A": "gave the gain per overlap",
+   "B": "doubled the gain",
+   "C": "halved the gain",
+   "D": "divided by the true overlap interval"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Right angles in a span",
+  "fmt": "count",
+  "scenario": "",
+  "stem": "Counting both ends if they qualify, on how many occasions between 12 noon and 6 p.m. does a wall watch show its two hands perpendicular to each other?",
+  "correct": "11",
+  "wrong": [
+   [
+    "12",
+    "counted 12 per 6 hours"
+   ],
+   [
+    "10",
+    "dropped an end point"
+   ],
+   [
+    "22",
+    "counted for 12 hours"
+   ],
+   [
+    "6",
+    "counted once an hour"
+   ]
+  ],
+  "method": "Right angles occur 22 times in 12 hours (twice an hour except two hours). Counting them between 12 noon and 6 p.m. gives 11.",
+  "p": {
+   "start": 720,
+   "end": 1080
+  },
+  "no": 13,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "22",
+   "B": "11",
+   "C": "12",
+   "D": "10",
+   "E": "6"
+  },
+  "why": {
+   "A": "counted for 12 hours",
+   "C": "counted 12 per 6 hours",
+   "D": "dropped an end point",
+   "E": "counted once an hour"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Reflex angle",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "What is the reflex angle between the hands of a clock at 10:25?",
+  "correct": "197.5°",
+  "wrong": [
+   [
+    "162.5°",
+    "gave the smaller angle"
+   ],
+   [
+    "210°",
+    "kept the hour hand fixed"
+   ],
+   [
+    "342.5°",
+    "added 180°"
+   ],
+   [
+    "167.5°",
+    "lost one hour mark"
+   ]
+  ],
+  "method": "Smaller angle = |30 × 10 − 5.5 × 25| = 162.5°; reflex = 360 − 162.5 = 197.5°.",
+  "p": {
+   "h": 10,
+   "m": 25
+  },
+  "no": 14,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "342.5°",
+   "B": "162.5°",
+   "C": "167.5°",
+   "D": "197.5°",
+   "E": "210°"
+  },
+  "why": {
+   "A": "added 180°",
+   "B": "gave the smaller angle",
+   "C": "lost one hour mark",
+   "E": "kept the hour hand fixed"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "True time from a faulty clock",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "A clock gains 4 minutes every hour. It is set right at 6:00 a.m.. What is the correct time when it shows 2:00 p.m.?",
+  "correct": "1:30 p.m.",
+  "wrong": [
+   [
+    "1:28 p.m.",
+    "removed 4 min per shown hour"
+   ],
+   [
+    "2:00 p.m.",
+    "ignored the error"
+   ],
+   [
+    "2:32 p.m.",
+    "corrected in the wrong direction"
+   ],
+   [
+    "1:56 p.m.",
+    "corrected one hour only"
+   ]
+  ],
+  "method": "Each true hour the clock shows 64 min; shown span 480 min → true span 450 min; correct time 1:30 p.m..",
+  "p": {
+   "g": 4,
+   "set_": 360,
+   "shown": 840
+  },
+  "no": 15,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "1:56 p.m.",
+   "B": "2:32 p.m.",
+   "C": "1:30 p.m.",
+   "D": "2:00 p.m.",
+   "E": "1:28 p.m."
+  },
+  "why": {
+   "A": "corrected one hour only",
+   "B": "corrected in the wrong direction",
+   "D": "ignored the error",
+   "E": "removed 4 min per shown hour"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Given angle, first time",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "At what time between 7 and 8 o'clock are the hands of a clock 60° apart for the first time?",
+  "correct": "27 3/11 min past 7",
+  "wrong": [
+   [
+    "49 1/11 min past 7",
+    "gave the second time"
+   ],
+   [
+    "10 10/11 min past 7",
+    "ignored the hour hand's start"
+   ],
+   [
+    "38 2/11 min past 7",
+    "gave the time they coincide"
+   ],
+   [
+    "28 3/11 min past 7",
+    "added one minute"
+   ]
+  ],
+  "method": "|210 − 5.5m| = 60 → m = 27 3/11 min or 49 1/11 min; the first is 27 3/11 min.",
+  "p": {
+   "h": 7,
+   "a": 60
+  },
+  "no": 16,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "28 3/11 min past 7",
+   "B": "27 3/11 min past 7",
+   "C": "10 10/11 min past 7",
+   "D": "49 1/11 min past 7",
+   "E": "38 2/11 min past 7"
+  },
+  "why": {
+   "A": "added one minute",
+   "C": "ignored the hour hand's start",
+   "D": "gave the second time",
+   "E": "gave the time they coincide"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "First right angle",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "After 2 o'clock, at what moment do the two hands of a watch first form a 90° angle?",
+  "correct": "27 3/11 min past 2",
+  "wrong": [
+   [
+    "16 4/11 min past 2",
+    "ignored the hour hand's start"
+   ],
+   [
+    "10 10/11 min past 2",
+    "gave the time they coincide"
+   ],
+   [
+    "25 min past 2",
+    "moved 15 minute-spaces without the hour hand"
+   ],
+   [
+    "29 3/11 min past 2",
+    "added two minutes"
+   ]
+  ],
+  "method": "From 60° behind, the minute hand is at 90° when the gap is closed to 90 (or opened past it): m = 27 3/11 min.",
+  "p": {
+   "h": 2
+  },
+  "no": 17,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "25 min past 2",
+   "B": "27 3/11 min past 2",
+   "C": "10 10/11 min past 2",
+   "D": "29 3/11 min past 2",
+   "E": "16 4/11 min past 2"
+  },
+  "why": {
+   "A": "moved 15 minute-spaces without the hour hand",
+   "C": "gave the time they coincide",
+   "D": "added two minutes",
+   "E": "ignored the hour hand's start"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Hands opposite",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "At what time between 2 and 3 o'clock are the hands of a clock pointing in opposite directions?",
+  "correct": "43 7/11 min past 2",
+  "wrong": [
+   [
+    "27 3/11 min past 2",
+    "used 90° instead of 180°"
+   ],
+   [
+    "38 2/11 min past 2",
+    "subtracted an extra 60/11"
+   ],
+   [
+    "10 10/11 min past 2",
+    "gave the time they coincide"
+   ],
+   [
+    "40 min past 2",
+    "moved 30 minute-spaces without the hour hand"
+   ]
+  ],
+  "method": "Hands are 180° apart when |60 − 5.5m| = 180 → m = 43 7/11 min.",
+  "p": {
+   "h": 2
+  },
+  "no": 18,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "40 min past 2",
+   "B": "27 3/11 min past 2",
+   "C": "10 10/11 min past 2",
+   "D": "43 7/11 min past 2",
+   "E": "38 2/11 min past 2"
+  },
+  "why": {
+   "A": "moved 30 minute-spaces without the hour hand",
+   "B": "used 90° instead of 180°",
+   "C": "gave the time they coincide",
+   "E": "subtracted an extra 60/11"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Hands together",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "At what time between 4 and 5 o'clock are the two hands of a clock together?",
+  "correct": "21 9/11 min past 4",
+  "wrong": [
+   [
+    "20 min past 4",
+    "used 12/11 the wrong way"
+   ],
+   [
+    "27 3/11 min past 4",
+    "added an extra 60/11"
+   ],
+   [
+    "20 9/11 min past 4",
+    "subtracted one minute"
+   ],
+   [
+    "24 min past 4",
+    "used 5° per minute as the relative speed"
+   ]
+  ],
+  "method": "The minute hand must gain 120°: 120/5.5 = 21 9/11 min.",
+  "p": {
+   "h": 4
+  },
+  "no": 19,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "24 min past 4",
+   "B": "27 3/11 min past 4",
+   "C": "21 9/11 min past 4",
+   "D": "20 9/11 min past 4",
+   "E": "20 min past 4"
+  },
+  "why": {
+   "A": "used 5° per minute as the relative speed",
+   "B": "added an extra 60/11",
+   "D": "subtracted one minute",
+   "E": "used 12/11 the wrong way"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Daily gain or loss",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "A clock is set right at 8 p.m. on Sunday. It gains 12 minutes a day. What time will it show at 2 a.m. on Wednesday?",
+  "correct": "2:27 a.m.",
+  "wrong": [
+   [
+    "1:33 a.m.",
+    "corrected in the wrong direction"
+   ],
+   [
+    "2:24 a.m.",
+    "counted whole days only"
+   ],
+   [
+    "2:36 a.m.",
+    "counted an extra day"
+   ],
+   [
+    "2:00 a.m.",
+    "ignored the error"
+   ]
+  ],
+  "method": "Time elapsed = 2.25 days; error = 2.25 × 12 = 27 min; clock shows 2:27 a.m..",
+  "p": {
+   "d": 12,
+   "g": 1,
+   "target": 120,
+   "el": 2.25
+  },
+  "no": 20,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "2:27 a.m.",
+   "B": "2:24 a.m.",
+   "C": "2:36 a.m.",
+   "D": "1:33 a.m.",
+   "E": "2:00 a.m."
+  },
+  "why": {
+   "B": "counted whole days only",
+   "C": "counted an extra day",
+   "D": "corrected in the wrong direction",
+   "E": "ignored the error"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "First right angle",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "After 5 o'clock, at what moment do the two hands of a watch first form a 90° angle?",
+  "correct": "10 10/11 min past 5",
+  "wrong": [
+   [
+    "43 7/11 min past 5",
+    "used the second right angle"
+   ],
+   [
+    "16 4/11 min past 5",
+    "ignored the hour hand's start"
+   ],
+   [
+    "27 3/11 min past 5",
+    "gave the time they coincide"
+   ],
+   [
+    "40 min past 5",
+    "moved 15 minute-spaces without the hour hand"
+   ]
+  ],
+  "method": "From 150° behind, the minute hand is at 90° when the gap is closed to 90 (or opened past it): m = 10 10/11 min.",
+  "p": {
+   "h": 5
+  },
+  "no": 21,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "16 4/11 min past 5",
+   "B": "10 10/11 min past 5",
+   "C": "40 min past 5",
+   "D": "43 7/11 min past 5",
+   "E": "27 3/11 min past 5"
+  },
+  "why": {
+   "A": "ignored the hour hand's start",
+   "C": "moved 15 minute-spaces without the hour hand",
+   "D": "used the second right angle",
+   "E": "gave the time they coincide"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Relative turning",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "By how many degrees does the minute hand gain on the hour hand in 36 minutes?",
+  "correct": "198°",
+  "wrong": [
+   [
+    "216°",
+    "gave the minute hand's turn"
+   ],
+   [
+    "18°",
+    "gave the hour hand's turn"
+   ],
+   [
+    "234°",
+    "added the speeds"
+   ],
+   [
+    "180°",
+    "took 5° per minute"
+   ]
+  ],
+  "method": "Relative speed = 6 − 0.5 = 5.5° per minute; 5.5 × 36 = 198°.",
+  "p": {
+   "m": 36
+  },
+  "no": 22,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "18°",
+   "B": "216°",
+   "C": "180°",
+   "D": "198°",
+   "E": "234°"
+  },
+  "why": {
+   "A": "gave the hour hand's turn",
+   "B": "gave the minute hand's turn",
+   "C": "took 5° per minute",
+   "E": "added the speeds"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Hands together",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "At what time between 8 and 9 o'clock are the two hands of a clock together?",
+  "correct": "43 7/11 min past 8",
+  "wrong": [
+   [
+    "40 min past 8",
+    "used 12/11 the wrong way"
+   ],
+   [
+    "49 1/11 min past 8",
+    "added an extra 60/11"
+   ],
+   [
+    "42 7/11 min past 8",
+    "subtracted one minute"
+   ],
+   [
+    "48 min past 8",
+    "used 5° per minute as the relative speed"
+   ]
+  ],
+  "method": "The minute hand must gain 240°: 240/5.5 = 43 7/11 min.",
+  "p": {
+   "h": 8
+  },
+  "no": 23,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "40 min past 8",
+   "B": "43 7/11 min past 8",
+   "C": "48 min past 8",
+   "D": "49 1/11 min past 8",
+   "E": "42 7/11 min past 8"
+  },
+  "why": {
+   "A": "used 12/11 the wrong way",
+   "C": "used 5° per minute as the relative speed",
+   "D": "added an extra 60/11",
+   "E": "subtracted one minute"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Given angle, first time",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "At what time between 3 and 4 o'clock are the hands of a clock 30° apart for the first time?",
+  "correct": "10 10/11 min past 3",
+  "wrong": [
+   [
+    "21 9/11 min past 3",
+    "gave the second time"
+   ],
+   [
+    "5 5/11 min past 3",
+    "ignored the hour hand's start"
+   ],
+   [
+    "16 4/11 min past 3",
+    "gave the time they coincide"
+   ],
+   [
+    "11 10/11 min past 3",
+    "added one minute"
+   ]
+  ],
+  "method": "|90 − 5.5m| = 30 → m = 10 10/11 min or 21 9/11 min; the first is 10 10/11 min.",
+  "p": {
+   "h": 3,
+   "a": 30
+  },
+  "no": 24,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "16 4/11 min past 3",
+   "B": "21 9/11 min past 3",
+   "C": "5 5/11 min past 3",
+   "D": "11 10/11 min past 3",
+   "E": "10 10/11 min past 3"
+  },
+  "why": {
+   "A": "gave the time they coincide",
+   "B": "gave the second time",
+   "C": "ignored the hour hand's start",
+   "D": "added one minute"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "When was it correct?",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "A watch that gains uniformly is 2 minutes slow at 12 noon on Monday and 4 4/5 minutes fast 170 hours later. When did it show the correct time?",
+  "correct": "2 p.m. on Wednesday",
+  "wrong": [
+   [
+    "1 a.m. on Friday",
+    "took the midpoint"
+   ],
+   [
+    "12 p.m. on Saturday",
+    "used the fast part"
+   ],
+   [
+    "2 p.m. on Thursday",
+    "one day late"
+   ],
+   [
+    "2 a.m. on Wednesday",
+    "half a day early"
+   ]
+  ],
+  "method": "It gains 6.8 min in 170 h; it gains the first 2 min in 50 h → 2 p.m. on Wednesday.",
+  "p": {
+   "slow": 2,
+   "fast": 4.8,
+   "hrs": 170,
+   "base": 12
+  },
+  "no": 25,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "2 a.m. on Wednesday",
+   "B": "2 p.m. on Thursday",
+   "C": "2 p.m. on Wednesday",
+   "D": "12 p.m. on Saturday",
+   "E": "1 a.m. on Friday"
+  },
+  "why": {
+   "A": "half a day early",
+   "B": "one day late",
+   "D": "used the fast part",
+   "E": "took the midpoint"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Angle with a half-degree",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "What is the angle between the hands of a clock at 11:35?",
+  "correct": "137.5°",
+  "wrong": [
+   [
+    "120°",
+    "kept the hour hand on 11"
+   ],
+   [
+    "222.5°",
+    "gave the reflex angle"
+   ],
+   [
+    "142.5°",
+    "added 5°"
+   ],
+   [
+    "155°",
+    "added the hour hand's movement twice"
+   ]
+  ],
+  "method": "|30 × 11 − 5.5 × 35| = 137.5°.",
+  "p": {
+   "h": 11,
+   "m": 35
+  },
+  "no": 26,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "120°",
+   "B": "137.5°",
+   "C": "222.5°",
+   "D": "142.5°",
+   "E": "155°"
+  },
+  "why": {
+   "A": "kept the hour hand on 11",
+   "C": "gave the reflex angle",
+   "D": "added 5°",
+   "E": "added the hour hand's movement twice"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Tip of the minute hand",
+  "fmt": "cm",
+  "scenario": "",
+  "stem": "The minute hand of a clock is 14 cm long. How far does its tip travel in 45 minutes? (π = 22/7)",
+  "correct": "66 cm",
+  "wrong": [
+   [
+    "33 cm",
+    "used the radius in place of the diameter"
+   ],
+   [
+    "462 cm",
+    "used the area formula"
+   ],
+   [
+    "88 cm",
+    "gave a full circle"
+   ],
+   [
+    "132 cm",
+    "doubled the arc"
+   ]
+  ],
+  "method": "Full circle = 2πr = 88 cm per 60 min; in 45 min: 66 cm.",
+  "p": {
+   "L": 14,
+   "m": 45
+  },
+  "no": 27,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "66 cm",
+   "B": "33 cm",
+   "C": "132 cm",
+   "D": "88 cm",
+   "E": "462 cm"
+  },
+  "why": {
+   "B": "used the radius in place of the diameter",
+   "C": "doubled the arc",
+   "D": "gave a full circle",
+   "E": "used the area formula"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Mirror, then angle",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "The image of a clock in a vertical mirror shows 4:25. What is the angle between the hands at the actual time?",
+  "correct": "17.5°",
+  "wrong": [
+   [
+    "342.5°",
+    "gave the reflex angle"
+   ],
+   [
+    "0°",
+    "kept the hour hand fixed"
+   ],
+   [
+    "47.5°",
+    "misread the hour by one"
+   ],
+   [
+    "162.5°",
+    "took the supplement"
+   ]
+  ],
+  "method": "Actual time = 11:60 − 4:25 = 7:35; angle = |30 × 7 − 5.5 × 35| = 17.5°.",
+  "p": {
+   "mh": 4,
+   "mm": 25
+  },
+  "no": 28,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "47.5°",
+   "B": "0°",
+   "C": "17.5°",
+   "D": "342.5°",
+   "E": "162.5°"
+  },
+  "why": {
+   "A": "misread the hour by one",
+   "B": "kept the hour hand fixed",
+   "D": "gave the reflex angle",
+   "E": "took the supplement"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Hands opposite",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "At what time between 9 and 10 o'clock are the hands of a clock pointing in opposite directions?",
+  "correct": "16 4/11 min past 9",
+  "wrong": [
+   [
+    "5 5/11 min past 9",
+    "used 90° instead of 180°"
+   ],
+   [
+    "10 10/11 min past 9",
+    "subtracted an extra 60/11"
+   ],
+   [
+    "49 1/11 min past 9",
+    "gave the time they coincide"
+   ],
+   [
+    "15 min past 9",
+    "moved 30 minute-spaces without the hour hand"
+   ]
+  ],
+  "method": "Hands are 180° apart when |270 − 5.5m| = 180 → m = 16 4/11 min.",
+  "p": {
+   "h": 9
+  },
+  "no": 29,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "49 1/11 min past 9",
+   "B": "15 min past 9",
+   "C": "16 4/11 min past 9",
+   "D": "5 5/11 min past 9",
+   "E": "10 10/11 min past 9"
+  },
+  "why": {
+   "A": "gave the time they coincide",
+   "B": "moved 30 minute-spaces without the hour hand",
+   "D": "used 90° instead of 180°",
+   "E": "subtracted an extra 60/11"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "k-th meeting after 12",
+  "fmt": "min",
+  "scenario": "",
+  "stem": "Starting from 12:00, after how many minutes will the two hands of a clock meet for the third time (not counting 12:00)?",
+  "correct": "196 4/11 min",
+  "wrong": [
+   [
+    "195 min",
+    "used 65 min as the interval"
+   ],
+   [
+    "180 min",
+    "used 60 min as the interval"
+   ],
+   [
+    "130 10/11 min",
+    "counted 12:00 as a meeting"
+   ],
+   [
+    "261 9/11 min",
+    "counted one meeting too many"
+   ]
+  ],
+  "method": "Meetings are 720/11 min apart; 3 × 720/11 = 196 4/11 min.",
+  "p": {
+   "k": 3
+  },
+  "no": 30,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "180 min",
+   "B": "261 9/11 min",
+   "C": "195 min",
+   "D": "196 4/11 min",
+   "E": "130 10/11 min"
+  },
+  "why": {
+   "A": "used 60 min as the interval",
+   "B": "counted one meeting too many",
+   "C": "used 65 min as the interval",
+   "E": "counted 12:00 as a meeting"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Daily gain or loss",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "A clock is set right at 12 noon on Monday. It loses 16 minutes a day. What time will it show at 6 a.m. on Thursday?",
+  "correct": "5:16 a.m.",
+  "wrong": [
+   [
+    "6:44 a.m.",
+    "corrected in the wrong direction"
+   ],
+   [
+    "5:28 a.m.",
+    "counted whole days only"
+   ],
+   [
+    "5:12 a.m.",
+    "counted an extra day"
+   ],
+   [
+    "6:00 a.m.",
+    "ignored the error"
+   ]
+  ],
+  "method": "Time elapsed = 2.75 days; error = 2.75 × 16 = 44 min; clock shows 5:16 a.m..",
+  "p": {
+   "d": 16,
+   "g": -1,
+   "target": 360,
+   "el": 2.75
+  },
+  "no": 31,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "6:00 a.m.",
+   "B": "5:28 a.m.",
+   "C": "5:12 a.m.",
+   "D": "6:44 a.m.",
+   "E": "5:16 a.m."
+  },
+  "why": {
+   "A": "ignored the error",
+   "B": "counted whole days only",
+   "C": "counted an extra day",
+   "D": "corrected in the wrong direction"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "Watch losing per interval",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "A watch loses 3 minutes in every 45 minutes. It is set right at 8:00 a.m.. What time does it show when the correct time is 5:00 p.m.?",
+  "correct": "4:24 p.m.",
+  "wrong": [
+   [
+    "5:36 p.m.",
+    "added the loss"
+   ],
+   [
+    "4:33 p.m.",
+    "lost 3 min per hour"
+   ],
+   [
+    "4:57 p.m.",
+    "lost only once"
+   ],
+   [
+    "3:48 p.m.",
+    "doubled the loss"
+   ]
+  ],
+  "method": "540 min contain 12 blocks of 45 min; loss = 36 min; watch shows 4:24 p.m..",
+  "p": {
+   "lose": 3,
+   "per": 45,
+   "set_": 480,
+   "hrs": 9
+  },
+  "no": 32,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "4:33 p.m.",
+   "B": "4:57 p.m.",
+   "C": "4:24 p.m.",
+   "D": "3:48 p.m.",
+   "E": "5:36 p.m."
+  },
+  "why": {
+   "A": "lost 3 min per hour",
+   "B": "lost only once",
+   "D": "doubled the loss",
+   "E": "added the loss"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Straight line in a span",
+  "fmt": "count",
+  "scenario": "",
+  "stem": "How many times do the hands of a clock lie in a straight line (together or opposite) between 8 a.m. and 2 p.m.?",
+  "correct": "11",
+  "wrong": [
+   [
+    "12",
+    "counted 12"
+   ],
+   [
+    "10",
+    "dropped one"
+   ],
+   [
+    "5",
+    "counted only the overlaps"
+   ],
+   [
+    "22",
+    "counted for 12 hours"
+   ]
+  ],
+  "method": "Hands are in a line 22 times in 12 hours; scanning 8 a.m. and 2 p.m. gives 11.",
+  "p": {
+   "start": 480,
+   "end": 840
+  },
+  "no": 33,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "5",
+   "B": "22",
+   "C": "10",
+   "D": "12",
+   "E": "11"
+  },
+  "why": {
+   "A": "counted only the overlaps",
+   "B": "counted for 12 hours",
+   "C": "dropped one",
+   "D": "counted 12"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "When was it correct?",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "A watch that gains uniformly is 3 minutes slow at 8 a.m. on Monday and 5 minutes fast 96 hours later. When did it show the correct time?",
+  "correct": "8 p.m. on Tuesday",
+  "wrong": [
+   [
+    "8 a.m. on Wednesday",
+    "took the midpoint"
+   ],
+   [
+    "8 p.m. on Wednesday",
+    "used the fast part"
+   ],
+   [
+    "8 a.m. on Tuesday",
+    "half a day early"
+   ],
+   [
+    "5 p.m. on Wednesday",
+    "used slow : fast"
+   ]
+  ],
+  "method": "It gains 8 min in 96 h; it gains the first 3 min in 36 h → 8 p.m. on Tuesday.",
+  "p": {
+   "slow": 3,
+   "fast": 5.0,
+   "hrs": 96,
+   "base": 8
+  },
+  "no": 34,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "8 p.m. on Tuesday",
+   "B": "5 p.m. on Wednesday",
+   "C": "8 p.m. on Wednesday",
+   "D": "8 a.m. on Wednesday",
+   "E": "8 a.m. on Tuesday"
+  },
+  "why": {
+   "B": "used slow : fast",
+   "C": "used the fast part",
+   "D": "took the midpoint",
+   "E": "half a day early"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Reflex angle",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "What is the reflex angle between the hands of a clock at 5:10?",
+  "correct": "265°",
+  "wrong": [
+   [
+    "95°",
+    "gave the smaller angle"
+   ],
+   [
+    "270°",
+    "kept the hour hand fixed"
+   ],
+   [
+    "275°",
+    "added 180°"
+   ],
+   [
+    "235°",
+    "lost one hour mark"
+   ]
+  ],
+  "method": "Smaller angle = |30 × 5 − 5.5 × 10| = 95°; reflex = 360 − 95 = 265°.",
+  "p": {
+   "h": 5,
+   "m": 10
+  },
+  "no": 35,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "275°",
+   "B": "235°",
+   "C": "265°",
+   "D": "270°",
+   "E": "95°"
+  },
+  "why": {
+   "A": "added 180°",
+   "B": "lost one hour mark",
+   "D": "kept the hour hand fixed",
+   "E": "gave the smaller angle"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Strikes in a day",
+  "fmt": "count",
+  "scenario": "",
+  "stem": "A clock strikes once at 1 o'clock, twice at 2 o'clock and so on, and also strikes once at every half hour. How many times does it strike in a day?",
+  "correct": "180",
+  "wrong": [
+   [
+    "78",
+    "counted 12 hours only"
+   ],
+   [
+    "300",
+    "counted up to 24 strikes"
+   ],
+   [
+    "156",
+    "handled the half-hours wrongly"
+   ],
+   [
+    "192",
+    "added 12"
+   ]
+  ],
+  "method": "Hour strikes: 2 × (1 + … + 12) = 156 plus 24 half-hour strikes = 180.",
+  "p": {
+   "half": true
+  },
+  "no": 36,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "180",
+   "B": "78",
+   "C": "156",
+   "D": "300",
+   "E": "192"
+  },
+  "why": {
+   "B": "counted 12 hours only",
+   "C": "handled the half-hours wrongly",
+   "D": "counted up to 24 strikes",
+   "E": "added 12"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Straight line in a span",
+  "fmt": "count",
+  "scenario": "",
+  "stem": "How many times do the hands of a clock lie in a straight line (together or opposite) between 1 p.m. and 7 p.m.?",
+  "correct": "11",
+  "wrong": [
+   [
+    "12",
+    "counted 12"
+   ],
+   [
+    "10",
+    "dropped one"
+   ],
+   [
+    "5",
+    "counted only the overlaps"
+   ],
+   [
+    "22",
+    "counted for 12 hours"
+   ]
+  ],
+  "method": "Hands are in a line 22 times in 12 hours; scanning 1 p.m. and 7 p.m. gives 11.",
+  "p": {
+   "start": 780,
+   "end": 1140
+  },
+  "no": 37,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "5",
+   "B": "10",
+   "C": "12",
+   "D": "22",
+   "E": "11"
+  },
+  "why": {
+   "A": "counted only the overlaps",
+   "B": "dropped one",
+   "C": "counted 12",
+   "D": "counted for 12 hours"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Strikes in a day",
+  "fmt": "count",
+  "scenario": "",
+  "stem": "A clock strikes once at 1 o'clock, twice at 2 o'clock and so on. How many times does it strike in a day?",
+  "correct": "156",
+  "wrong": [
+   [
+    "78",
+    "counted 12 hours only"
+   ],
+   [
+    "300",
+    "counted up to 24 strikes"
+   ],
+   [
+    "180",
+    "handled the half-hours wrongly"
+   ],
+   [
+    "168",
+    "added 12"
+   ]
+  ],
+  "method": "Hour strikes: 2 × (1 + … + 12) = 156.",
+  "p": {
+   "half": false
+  },
+  "no": 38,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "180",
+   "B": "78",
+   "C": "156",
+   "D": "168",
+   "E": "300"
+  },
+  "why": {
+   "A": "handled the half-hours wrongly",
+   "B": "counted 12 hours only",
+   "D": "added 12",
+   "E": "counted up to 24 strikes"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Angle with a half-degree",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "What is the angle between the hands of a clock at 7:25?",
+  "correct": "72.5°",
+  "wrong": [
+   [
+    "60°",
+    "kept the hour hand on 7"
+   ],
+   [
+    "287.5°",
+    "gave the reflex angle"
+   ],
+   [
+    "77.5°",
+    "added 5°"
+   ],
+   [
+    "85°",
+    "added the hour hand's movement twice"
+   ]
+  ],
+  "method": "|30 × 7 − 5.5 × 25| = 72.5°.",
+  "p": {
+   "h": 7,
+   "m": 25
+  },
+  "no": 39,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "72.5°",
+   "B": "77.5°",
+   "C": "287.5°",
+   "D": "60°",
+   "E": "85°"
+  },
+  "why": {
+   "B": "added 5°",
+   "C": "gave the reflex angle",
+   "D": "kept the hour hand on 7",
+   "E": "added the hour hand's movement twice"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "k-th meeting after 12",
+  "fmt": "min",
+  "scenario": "",
+  "stem": "Starting from 12:00, after how many minutes will the two hands of a clock meet for the fifth time (not counting 12:00)?",
+  "correct": "327 3/11 min",
+  "wrong": [
+   [
+    "325 min",
+    "used 65 min as the interval"
+   ],
+   [
+    "300 min",
+    "used 60 min as the interval"
+   ],
+   [
+    "261 9/11 min",
+    "counted 12:00 as a meeting"
+   ],
+   [
+    "392 8/11 min",
+    "counted one meeting too many"
+   ]
+  ],
+  "method": "Meetings are 720/11 min apart; 5 × 720/11 = 327 3/11 min.",
+  "p": {
+   "k": 5
+  },
+  "no": 40,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "261 9/11 min",
+   "B": "325 min",
+   "C": "392 8/11 min",
+   "D": "327 3/11 min",
+   "E": "300 min"
+  },
+  "why": {
+   "A": "counted 12:00 as a meeting",
+   "B": "used 65 min as the interval",
+   "C": "counted one meeting too many",
+   "E": "used 60 min as the interval"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Striking time",
+  "fmt": "seconds",
+  "scenario": "",
+  "stem": "A clock takes 7 seconds to strike 8 at 8 o'clock. How long does it take to strike 12?",
+  "correct": "11 seconds",
+  "wrong": [
+   [
+    "12 seconds",
+    "counted strikes, not gaps, for 12"
+   ],
+   [
+    "4 seconds",
+    "counted only the extra strikes"
+   ],
+   [
+    "14 seconds",
+    "doubled the time"
+   ],
+   [
+    "8 seconds",
+    "added only one extra gap"
+   ]
+  ],
+  "method": "8 strikes have 7 gaps: each 1 s; 12 strikes have 11 gaps → 11 s.",
+  "p": {
+   "t": 7,
+   "n": 8,
+   "N": 12
+  },
+  "no": 41,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "4 seconds",
+   "B": "14 seconds",
+   "C": "8 seconds",
+   "D": "11 seconds",
+   "E": "12 seconds"
+  },
+  "why": {
+   "A": "counted only the extra strikes",
+   "B": "doubled the time",
+   "C": "added only one extra gap",
+   "E": "counted strikes, not gaps, for 12"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Relative turning",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "By how many degrees does the minute hand gain on the hour hand in 20 minutes?",
+  "correct": "110°",
+  "wrong": [
+   [
+    "120°",
+    "gave the minute hand's turn"
+   ],
+   [
+    "10°",
+    "gave the hour hand's turn"
+   ],
+   [
+    "130°",
+    "added the speeds"
+   ],
+   [
+    "100°",
+    "took 5° per minute"
+   ]
+  ],
+  "method": "Relative speed = 6 − 0.5 = 5.5° per minute; 5.5 × 20 = 110°.",
+  "p": {
+   "m": 20
+  },
+  "no": 42,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "100°",
+   "B": "110°",
+   "C": "10°",
+   "D": "120°",
+   "E": "130°"
+  },
+  "why": {
+   "A": "took 5° per minute",
+   "C": "gave the hour hand's turn",
+   "D": "gave the minute hand's turn",
+   "E": "added the speeds"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Right angles in a span",
+  "fmt": "count",
+  "scenario": "",
+  "stem": "Counting both ends if they qualify, on how many occasions between 3 p.m. and 9 p.m. does a wall watch show its two hands perpendicular to each other?",
+  "correct": "12",
+  "wrong": [
+   [
+    "13",
+    "counted 12 per 6 hours"
+   ],
+   [
+    "11",
+    "dropped an end point"
+   ],
+   [
+    "22",
+    "counted for 12 hours"
+   ],
+   [
+    "6",
+    "counted once an hour"
+   ]
+  ],
+  "method": "Right angles occur 22 times in 12 hours (twice an hour except two hours). Counting them between 3 p.m. and 9 p.m. gives 12.",
+  "p": {
+   "start": 900,
+   "end": 1260
+  },
+  "no": 43,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "12",
+   "B": "6",
+   "C": "13",
+   "D": "11",
+   "E": "22"
+  },
+  "why": {
+   "B": "counted once an hour",
+   "C": "counted 12 per 6 hours",
+   "D": "dropped an end point",
+   "E": "counted for 12 hours"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Hour hand over a span",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "Through how many degrees does the hour hand turn from 7:10 a.m. to 11:40 a.m.?",
+  "correct": "135°",
+  "wrong": [
+   [
+    "120°",
+    "counted whole hours only"
+   ],
+   [
+    "165°",
+    "counted an extra hour"
+   ],
+   [
+    "180°",
+    "used the minute hand"
+   ],
+   [
+    "270°",
+    "took 1° per minute"
+   ]
+  ],
+  "method": "Span = 270 min; 0.5° per minute → 135°.",
+  "p": {
+   "a": [
+    7,
+    10
+   ],
+   "b": [
+    11,
+    40
+   ]
+  },
+  "no": 44,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "165°",
+   "B": "180°",
+   "C": "120°",
+   "D": "270°",
+   "E": "135°"
+  },
+  "why": {
+   "A": "counted an extra hour",
+   "B": "used the minute hand",
+   "C": "counted whole hours only",
+   "D": "took 1° per minute"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "Watch losing per interval",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "A watch loses 2 minutes in every 40 minutes. It is set right at 6:00 a.m.. What time does it show when the correct time is 4:00 p.m.?",
+  "correct": "3:30 p.m.",
+  "wrong": [
+   [
+    "4:30 p.m.",
+    "added the loss"
+   ],
+   [
+    "3:40 p.m.",
+    "lost 2 min per hour"
+   ],
+   [
+    "3:58 p.m.",
+    "lost only once"
+   ],
+   [
+    "3:00 p.m.",
+    "doubled the loss"
+   ]
+  ],
+  "method": "600 min contain 15 blocks of 40 min; loss = 30 min; watch shows 3:30 p.m..",
+  "p": {
+   "lose": 2,
+   "per": 40,
+   "set_": 360,
+   "hrs": 10
+  },
+  "no": 45,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "3:30 p.m.",
+   "B": "3:58 p.m.",
+   "C": "3:00 p.m.",
+   "D": "4:30 p.m.",
+   "E": "3:40 p.m."
+  },
+  "why": {
+   "B": "lost only once",
+   "C": "doubled the loss",
+   "D": "added the loss",
+   "E": "lost 2 min per hour"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Hour hand over a span",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "Through how many degrees does the hour hand turn from 10:20 a.m. to 3:45 p.m.?",
+  "correct": "162.5°",
+  "wrong": [
+   [
+    "150°",
+    "counted whole hours only"
+   ],
+   [
+    "192.5°",
+    "counted an extra hour"
+   ],
+   [
+    "147.5°",
+    "dropped 30 minutes"
+   ],
+   [
+    "325°",
+    "took 1° per minute"
+   ]
+  ],
+  "method": "Span = 325 min; 0.5° per minute → 162.5°.",
+  "p": {
+   "a": [
+    10,
+    20
+   ],
+   "b": [
+    15,
+    45
+   ]
+  },
+  "no": 46,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "147.5°",
+   "B": "325°",
+   "C": "192.5°",
+   "D": "162.5°",
+   "E": "150°"
+  },
+  "why": {
+   "A": "dropped 30 minutes",
+   "B": "took 1° per minute",
+   "C": "counted an extra hour",
+   "E": "counted whole hours only"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Faulty overlap interval",
+  "fmt": "min",
+  "scenario": "",
+  "stem": "The hands of a clock meet every 64 minutes of correct time. How much does the clock gain in a day?",
+  "correct": "32 8/11 min",
+  "wrong": [
+   [
+    "32 min",
+    "divided by the true overlap interval"
+   ],
+   [
+    "34 10/11 min",
+    "multiplied by 24 only"
+   ],
+   [
+    "1 5/11 min",
+    "gave the gain per overlap"
+   ],
+   [
+    "22 1/2 min",
+    "used 65 min as the true interval"
+   ]
+  ],
+  "method": "True interval = 720/11 = 65 5/11 min. The clock's 65 5/11 min take 64 true min → gain per day = 1440 × (65 5/11 − 64)/64 = 32 8/11 min.",
+  "p": {
+   "every": 64
+  },
+  "no": 47,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "32 min",
+   "B": "22 1/2 min",
+   "C": "32 8/11 min",
+   "D": "34 10/11 min",
+   "E": "1 5/11 min"
+  },
+  "why": {
+   "A": "divided by the true overlap interval",
+   "B": "used 65 min as the true interval",
+   "D": "multiplied by 24 only",
+   "E": "gave the gain per overlap"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Striking time",
+  "fmt": "seconds",
+  "scenario": "",
+  "stem": "A clock takes 6 seconds to strike 4 at 4 o'clock. How long does it take to strike 10?",
+  "correct": "18 seconds",
+  "wrong": [
+   [
+    "15 seconds",
+    "divided by strikes, not gaps"
+   ],
+   [
+    "20 seconds",
+    "counted strikes, not gaps, for 10"
+   ],
+   [
+    "16 seconds",
+    "scaled and rounded up"
+   ],
+   [
+    "6 seconds",
+    "counted only the extra strikes"
+   ]
+  ],
+  "method": "4 strikes have 3 gaps: each 2 s; 10 strikes have 9 gaps → 18 s.",
+  "p": {
+   "t": 6,
+   "n": 4,
+   "N": 10
+  },
+  "no": 48,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "6 seconds",
+   "B": "18 seconds",
+   "C": "20 seconds",
+   "D": "15 seconds",
+   "E": "16 seconds"
+  },
+  "why": {
+   "A": "counted only the extra strikes",
+   "C": "counted strikes, not gaps, for 10",
+   "D": "divided by strikes, not gaps",
+   "E": "scaled and rounded up"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "True time from a faulty clock",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "A clock loses 6 minutes every hour. It is set right at 9:00 a.m.. What is the correct time when it shows 3:18 p.m.?",
+  "correct": "4:00 p.m.",
+  "wrong": [
+   [
+    "3:55 p.m.",
+    "removed 6 min per shown hour"
+   ],
+   [
+    "3:18 p.m.",
+    "ignored the error"
+   ],
+   [
+    "2:40 p.m.",
+    "corrected in the wrong direction"
+   ],
+   [
+    "3:24 p.m.",
+    "corrected one hour only"
+   ]
+  ],
+  "method": "Each true hour the clock shows 54 min; shown span 378 min → true span 420 min; correct time 4:00 p.m..",
+  "p": {
+   "g": -6,
+   "set_": 540,
+   "shown": 918
+  },
+  "no": 49,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "3:24 p.m.",
+   "B": "3:18 p.m.",
+   "C": "3:55 p.m.",
+   "D": "2:40 p.m.",
+   "E": "4:00 p.m."
+  },
+  "why": {
+   "A": "corrected one hour only",
+   "B": "ignored the error",
+   "C": "removed 6 min per shown hour",
+   "D": "corrected in the wrong direction"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Mirror, then angle",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "The image of a clock in a vertical mirror shows 9:40. What is the angle between the hands at the actual time?",
+  "correct": "50°",
+  "wrong": [
+   [
+    "310°",
+    "gave the reflex angle"
+   ],
+   [
+    "60°",
+    "kept the hour hand fixed"
+   ],
+   [
+    "80°",
+    "misread the hour by one"
+   ],
+   [
+    "10°",
+    "gave the hour hand's extra turn"
+   ]
+  ],
+  "method": "Actual time = 11:60 − 9:40 = 2:20; angle = |30 × 2 − 5.5 × 20| = 50°.",
+  "p": {
+   "mh": 9,
+   "mm": 40
+  },
+  "no": 50,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "10°",
+   "B": "80°",
+   "C": "310°",
+   "D": "50°",
+   "E": "60°"
+  },
+  "why": {
+   "A": "gave the hour hand's extra turn",
+   "B": "misread the hour by one",
+   "C": "gave the reflex angle",
+   "E": "kept the hour hand fixed"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Gap between two equal angles",
+  "fmt": "min",
+  "scenario": "",
+  "stem": "Between 4 and 5 o'clock the hands of a clock are 30° apart twice. How many minutes pass between these two moments?",
+  "correct": "10 10/11 min",
+  "wrong": [
+   [
+    "10 min",
+    "used the minute hand's speed alone"
+   ],
+   [
+    "5 min",
+    "used one angle at 6° per minute"
+   ],
+   [
+    "16 4/11 min",
+    "gave the first moment"
+   ],
+   [
+    "27 3/11 min",
+    "gave the second moment"
+   ]
+  ],
+  "method": "The two moments are when the minute hand is 30° behind and 30° ahead: gap of 60° at 5.5° per minute = 10 10/11 min.",
+  "p": {
+   "h": 4,
+   "a": 30
+  },
+  "no": 51,
+  "key": "D",
+  "time": 80,
+  "options": {
+   "A": "16 4/11 min",
+   "B": "5 min",
+   "C": "27 3/11 min",
+   "D": "10 10/11 min",
+   "E": "10 min"
+  },
+  "why": {
+   "A": "gave the first moment",
+   "B": "used one angle at 6° per minute",
+   "C": "gave the second moment",
+   "E": "used the minute hand's speed alone"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Angle with seconds",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "What is the angle between the hour hand and the minute hand at 4:20:30?",
+  "correct": "7.25°",
+  "wrong": [
+   [
+    "10°",
+    "ignored the seconds"
+   ],
+   [
+    "7°",
+    "moved only the minute hand for the seconds"
+   ],
+   [
+    "10.25°",
+    "moved only the hour hand for the seconds"
+   ],
+   [
+    "352.75°",
+    "gave the reflex angle"
+   ]
+  ],
+  "method": "Hour hand 130.25°, minute hand 123°; difference 7.25°.",
+  "p": {
+   "h": 4,
+   "m": 20,
+   "s": 30
+  },
+  "no": 52,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "10.25°",
+   "B": "7.25°",
+   "C": "352.75°",
+   "D": "10°",
+   "E": "7°"
+  },
+  "why": {
+   "A": "moved only the hour hand for the seconds",
+   "C": "gave the reflex angle",
+   "D": "ignored the seconds",
+   "E": "moved only the minute hand for the seconds"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Next correct showing",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A clock loses 2 minutes every hour. It is set right at 12 noon. After how many days will it next show the correct time?",
+  "correct": "15 days",
+  "wrong": [
+   [
+    "30 days",
+    "waited for a full 24-hour error"
+   ],
+   [
+    "360 days",
+    "gave hours, not days"
+   ],
+   [
+    "16 days",
+    "added a day"
+   ],
+   [
+    "24 days",
+    "multiplied 12 by the hourly error"
+   ]
+  ],
+  "method": "A 12-hour dial looks correct again after a 720-min error: 360 hours = 15 days.",
+  "p": {
+   "g": -2
+  },
+  "no": 53,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "16 days",
+   "B": "24 days",
+   "C": "360 days",
+   "D": "30 days",
+   "E": "15 days"
+  },
+  "why": {
+   "A": "added a day",
+   "B": "multiplied 12 by the hourly error",
+   "C": "gave hours, not days",
+   "D": "waited for a full 24-hour error"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Gap between two equal angles",
+  "fmt": "min",
+  "scenario": "",
+  "stem": "Between 7 and 8 o'clock the hands of a clock are 60° apart twice. How many minutes pass between these two moments?",
+  "correct": "21 9/11 min",
+  "wrong": [
+   [
+    "20 min",
+    "used the minute hand's speed alone"
+   ],
+   [
+    "10 min",
+    "used one angle at 6° per minute"
+   ],
+   [
+    "27 3/11 min",
+    "gave the first moment"
+   ],
+   [
+    "49 1/11 min",
+    "gave the second moment"
+   ]
+  ],
+  "method": "The two moments are when the minute hand is 60° behind and 60° ahead: gap of 120° at 5.5° per minute = 21 9/11 min.",
+  "p": {
+   "h": 7,
+   "a": 60
+  },
+  "no": 54,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "21 9/11 min",
+   "B": "27 3/11 min",
+   "C": "20 min",
+   "D": "10 min",
+   "E": "49 1/11 min"
+  },
+  "why": {
+   "B": "gave the first moment",
+   "C": "used the minute hand's speed alone",
+   "D": "used one angle at 6° per minute",
+   "E": "gave the second moment"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "True time over several days",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "A clock is set right at 5:00 a.m.. It loses 16 minutes in 24 hours. What is the true time when the clock shows 10:00 p.m., 3 days and 17 hours later?",
+  "correct": "11:00 p.m.",
+  "wrong": [
+   [
+    "10:00 p.m.",
+    "ignored the error"
+   ],
+   [
+    "9:00 p.m.",
+    "corrected in the wrong direction"
+   ],
+   [
+    "12:00 a.m.",
+    "added an hour"
+   ],
+   [
+    "10:48 p.m.",
+    "corrected whole days only"
+   ]
+  ],
+  "method": "In 1424 clock-min the true time is 1440 min. Clock span 5340 min → true span 5400 min; true time 11:00 p.m..",
+  "p": {
+   "set_": 300,
+   "rate": -16,
+   "shown_el": 5340
+  },
+  "no": 55,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "12:00 a.m.",
+   "B": "10:48 p.m.",
+   "C": "10:00 p.m.",
+   "D": "9:00 p.m.",
+   "E": "11:00 p.m."
+  },
+  "why": {
+   "A": "added an hour",
+   "B": "corrected whole days only",
+   "C": "ignored the error",
+   "D": "corrected in the wrong direction"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "As far ahead as it was behind",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "At 4 o'clock the minute hand is some distance behind the hour hand. When will it first be the same distance ahead of the hour hand?",
+  "correct": "43 7/11 min past 4",
+  "wrong": [
+   [
+    "21 9/11 min past 4",
+    "stopped when the hands meet"
+   ],
+   [
+    "40 min past 4",
+    "ignored the hour hand's movement"
+   ],
+   [
+    "49 1/11 min past 4",
+    "added an extra 60/11"
+   ],
+   [
+    "42 7/11 min past 4",
+    "subtracted one minute"
+   ]
+  ],
+  "method": "It must gain 2 × 120 = 240° at 5.5° per minute: 240/5.5 = 43 7/11 min.",
+  "p": {
+   "h": 4
+  },
+  "no": 56,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "42 7/11 min past 4",
+   "B": "43 7/11 min past 4",
+   "C": "49 1/11 min past 4",
+   "D": "40 min past 4",
+   "E": "21 9/11 min past 4"
+  },
+  "why": {
+   "A": "subtracted one minute",
+   "C": "added an extra 60/11",
+   "D": "ignored the hour hand's movement",
+   "E": "stopped when the hands meet"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "True time over several days",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "A clock is set right at 8:00 a.m.. It gains 12 minutes in 24 hours. What is the true time when the clock shows 9:00 a.m., 5 days and 1 hours later?",
+  "correct": "8:00 a.m.",
+  "wrong": [
+   [
+    "9:00 a.m.",
+    "ignored the error"
+   ],
+   [
+    "10:00 a.m.",
+    "corrected in the wrong direction"
+   ],
+   [
+    "7:00 a.m.",
+    "subtracted an hour"
+   ],
+   [
+    "8:12 a.m.",
+    "added one day's error"
+   ]
+  ],
+  "method": "In 1452 clock-min the true time is 1440 min. Clock span 7260 min → true span 7200 min; true time 8:00 a.m..",
+  "p": {
+   "set_": 480,
+   "rate": 12,
+   "shown_el": 7260
+  },
+  "no": 57,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "9:00 a.m.",
+   "B": "8:12 a.m.",
+   "C": "7:00 a.m.",
+   "D": "10:00 a.m.",
+   "E": "8:00 a.m."
+  },
+  "why": {
+   "A": "ignored the error",
+   "B": "added one day's error",
+   "C": "subtracted an hour",
+   "D": "corrected in the wrong direction"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Next correct showing",
+  "fmt": "days",
+  "scenario": "",
+  "stem": "A clock gains 1 minute every hour. It is set right at 12 noon. After how many days will it next show the correct time?",
+  "correct": "30 days",
+  "wrong": [
+   [
+    "60 days",
+    "waited for a full 24-hour error"
+   ],
+   [
+    "15 days",
+    "halved the error needed"
+   ],
+   [
+    "720 days",
+    "gave hours, not days"
+   ],
+   [
+    "31 days",
+    "added a day"
+   ]
+  ],
+  "method": "A 12-hour dial looks correct again after a 720-min error: 720 hours = 30 days.",
+  "p": {
+   "g": 1
+  },
+  "no": 58,
+  "key": "C",
+  "time": 80,
+  "options": {
+   "A": "15 days",
+   "B": "60 days",
+   "C": "30 days",
+   "D": "720 days",
+   "E": "31 days"
+  },
+  "why": {
+   "A": "halved the error needed",
+   "B": "waited for a full 24-hour error",
+   "D": "gave hours, not days",
+   "E": "added a day"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "As far ahead as it was behind",
+  "fmt": "time",
+  "scenario": "",
+  "stem": "At 2 o'clock the minute hand is some distance behind the hour hand. When will it first be the same distance ahead of the hour hand?",
+  "correct": "21 9/11 min past 2",
+  "wrong": [
+   [
+    "10 10/11 min past 2",
+    "stopped when the hands meet"
+   ],
+   [
+    "20 min past 2",
+    "ignored the hour hand's movement"
+   ],
+   [
+    "27 3/11 min past 2",
+    "added an extra 60/11"
+   ],
+   [
+    "20 9/11 min past 2",
+    "subtracted one minute"
+   ]
+  ],
+  "method": "It must gain 2 × 60 = 120° at 5.5° per minute: 120/5.5 = 21 9/11 min.",
+  "p": {
+   "h": 2
+  },
+  "no": 59,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "27 3/11 min past 2",
+   "B": "21 9/11 min past 2",
+   "C": "10 10/11 min past 2",
+   "D": "20 min past 2",
+   "E": "20 9/11 min past 2"
+  },
+  "why": {
+   "A": "added an extra 60/11",
+   "C": "stopped when the hands meet",
+   "D": "ignored the hour hand's movement",
+   "E": "subtracted one minute"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Angle with seconds",
+  "fmt": "degrees",
+  "scenario": "",
+  "stem": "What is the angle between the hour hand and the minute hand at 2:30:24?",
+  "correct": "107.2°",
+  "wrong": [
+   [
+    "105°",
+    "ignored the seconds"
+   ],
+   [
+    "107.4°",
+    "moved only the minute hand for the seconds"
+   ],
+   [
+    "104.8°",
+    "moved only the hour hand for the seconds"
+   ],
+   [
+    "252.8°",
+    "gave the reflex angle"
+   ]
+  ],
+  "method": "Hour hand 75.2°, minute hand 182.4°; difference 107.2°.",
+  "p": {
+   "h": 2,
+   "m": 30,
+   "s": 24
+  },
+  "no": 60,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "107.2°",
+   "B": "107.4°",
+   "C": "104.8°",
+   "D": "105°",
+   "E": "252.8°"
+  },
+  "why": {
+   "B": "moved only the minute hand for the seconds",
+   "C": "moved only the hour hand for the seconds",
+   "D": "ignored the seconds",
+   "E": "gave the reflex angle"
+  }
+ }
+]

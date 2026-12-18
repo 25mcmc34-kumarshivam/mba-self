@@ -1,0 +1,32 @@
+{
+ "topic": "Ages",
+ "slug": "Topic03_Ages",
+ "pdf": "Ages_60_Practice.pdf",
+ "pages": 16,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  29,
+  0.589,
+  32
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "PYQ Q6 and Q32 (2 marks): a chained relation (operations on one age give another) and a constant-difference 'n years ago k times' problem; options in years. Medium questions use these two ideas in new structures, plus ratio-shift, sum/product and average-of-family questions that CET asks in other slots."
+}

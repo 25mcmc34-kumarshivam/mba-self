@@ -1,0 +1,2978 @@
+[
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Combined average",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 3 numbers is 24 and the average of another 2 numbers is 34. What is the average of all 5 numbers?",
+  "correct": "28",
+  "wrong": [
+   [
+    "29",
+    "averaged the two averages"
+   ],
+   [
+    "140",
+    "gave the total"
+   ],
+   [
+    "30",
+    "swapped the group sizes"
+   ],
+   [
+    "58",
+    "added the averages"
+   ]
+  ],
+  "method": "Total = 3 × 24 + 2 × 34 = 140; average = 28.",
+  "p": {
+   "n1": 3,
+   "a1": 24,
+   "n2": 2,
+   "a2": 34
+  },
+  "no": 1,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "28",
+   "B": "29",
+   "C": "58",
+   "D": "140",
+   "E": "30"
+  },
+  "why": {
+   "B": "averaged the two averages",
+   "C": "added the averages",
+   "D": "gave the total",
+   "E": "swapped the group sizes"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Missing value",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 6 numbers is 58. 5 of them are 56, 61, 48, 52, 70. What is the remaining number?",
+  "correct": "61",
+  "wrong": [
+   [
+    "58",
+    "took the average as the missing number"
+   ],
+   [
+    "3",
+    "used 5 in the total"
+   ],
+   [
+    "55",
+    "subtracted the wrong way"
+   ],
+   [
+    "90",
+    "added half the average"
+   ]
+  ],
+  "method": "Total = 6 × 58 = 348; known sum = 287; missing = 61.",
+  "p": {
+   "L": [
+    56,
+    61,
+    48,
+    52,
+    70
+   ],
+   "a": 58
+  },
+  "no": 2,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "3",
+   "B": "90",
+   "C": "55",
+   "D": "58",
+   "E": "61"
+  },
+  "why": {
+   "A": "used 5 in the total",
+   "B": "added half the average",
+   "C": "subtracted the wrong way",
+   "D": "took the average as the missing number"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Total from average",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average score of 12 players is 45. What is their total score?",
+  "correct": "540",
+  "wrong": [
+   [
+    "57",
+    "added instead of multiplying"
+   ],
+   [
+    "54",
+    "used one player fewer"
+   ],
+   [
+    "585",
+    "used one player more"
+   ],
+   [
+    "37",
+    "divided instead of multiplying"
+   ]
+  ],
+  "method": "Total = 12 × 45 = 540.",
+  "p": {
+   "n": 12,
+   "a": 45
+  },
+  "no": 3,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "37",
+   "B": "54",
+   "C": "540",
+   "D": "57",
+   "E": "585"
+  },
+  "why": {
+   "A": "divided instead of multiplying",
+   "B": "used one player fewer",
+   "D": "added instead of multiplying",
+   "E": "used one player more"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Consecutive odd/even numbers",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What is the average of the 9 consecutive even numbers starting from 24?",
+  "correct": "32",
+  "wrong": [
+   [
+    "33",
+    "added the count to the first number"
+   ],
+   [
+    "40",
+    "gave the last number"
+   ],
+   [
+    "34",
+    "went one step too far"
+   ],
+   [
+    "42",
+    "added twice the count"
+   ]
+  ],
+  "method": "Numbers 24 … 40; average = (first + last)/2 = (24 + 40)/2 = 32.",
+  "p": {
+   "a": 24,
+   "n": 9
+  },
+  "no": 4,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "33",
+   "B": "40",
+   "C": "34",
+   "D": "32",
+   "E": "42"
+  },
+  "why": {
+   "A": "added the count to the first number",
+   "B": "gave the last number",
+   "C": "went one step too far",
+   "E": "added twice the count"
+  }
+ },
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Combined average",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 4 numbers is 15 and the average of another 6 numbers is 25. What is the average of all 10 numbers?",
+  "correct": "21",
+  "wrong": [
+   [
+    "20",
+    "averaged the two averages"
+   ],
+   [
+    "210",
+    "gave the total"
+   ],
+   [
+    "19",
+    "swapped the group sizes"
+   ],
+   [
+    "40",
+    "added the averages"
+   ]
+  ],
+  "method": "Total = 4 × 15 + 6 × 25 = 210; average = 21.",
+  "p": {
+   "n1": 4,
+   "a1": 15,
+   "n2": 6,
+   "a2": 25
+  },
+  "no": 5,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "21",
+   "B": "20",
+   "C": "40",
+   "D": "210",
+   "E": "19"
+  },
+  "why": {
+   "B": "averaged the two averages",
+   "C": "added the averages",
+   "D": "gave the total",
+   "E": "swapped the group sizes"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Mean of a list",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What is the average of 125, 140, 118, 133, 129 and 141?",
+  "correct": "131",
+  "wrong": [
+   [
+    "786",
+    "gave the total"
+   ],
+   [
+    "133",
+    "took the middle value of the list"
+   ],
+   [
+    "125",
+    "took the first value"
+   ],
+   [
+    "141",
+    "took the largest value"
+   ]
+  ],
+  "method": "Total = 786; average = 786/6 = 131.",
+  "p": {
+   "L": [
+    125,
+    140,
+    118,
+    133,
+    129,
+    141
+   ]
+  },
+  "no": 6,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "141",
+   "B": "786",
+   "C": "133",
+   "D": "131",
+   "E": "125"
+  },
+  "why": {
+   "A": "took the largest value",
+   "B": "gave the total",
+   "C": "took the middle value of the list",
+   "E": "took the first value"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Consecutive odd/even numbers",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What is the average of the 7 consecutive odd numbers starting from 13?",
+  "correct": "19",
+  "wrong": [
+   [
+    "20",
+    "added the count to the first number"
+   ],
+   [
+    "25",
+    "gave the last number"
+   ],
+   [
+    "21",
+    "went one step too far"
+   ],
+   [
+    "27",
+    "added twice the count"
+   ]
+  ],
+  "method": "Numbers 13 … 25; average = (first + last)/2 = (13 + 25)/2 = 19.",
+  "p": {
+   "a": 13,
+   "n": 7
+  },
+  "no": 7,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "20",
+   "B": "25",
+   "C": "27",
+   "D": "21",
+   "E": "19"
+  },
+  "why": {
+   "A": "added the count to the first number",
+   "B": "gave the last number",
+   "C": "added twice the count",
+   "D": "went one step too far"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Total from average",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average score of 9 players is 32. What is their total score?",
+  "correct": "288",
+  "wrong": [
+   [
+    "41",
+    "added instead of multiplying"
+   ],
+   [
+    "256",
+    "used one player fewer"
+   ],
+   [
+    "320",
+    "used one player more"
+   ],
+   [
+    "35",
+    "divided instead of multiplying"
+   ]
+  ],
+  "method": "Total = 9 × 32 = 288.",
+  "p": {
+   "n": 9,
+   "a": 32
+  },
+  "no": 8,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "41",
+   "B": "256",
+   "C": "320",
+   "D": "288",
+   "E": "35"
+  },
+  "why": {
+   "A": "added instead of multiplying",
+   "B": "used one player fewer",
+   "C": "used one player more",
+   "E": "divided instead of multiplying"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Mean of a list",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What is the average of 42, 57, 38, 61 and 47?",
+  "correct": "49",
+  "wrong": [
+   [
+    "245",
+    "gave the total"
+   ],
+   [
+    "38",
+    "took the middle value of the list"
+   ],
+   [
+    "42",
+    "took the first value"
+   ],
+   [
+    "61",
+    "took the largest value"
+   ]
+  ],
+  "method": "Total = 245; average = 245/5 = 49.",
+  "p": {
+   "L": [
+    42,
+    57,
+    38,
+    61,
+    47
+   ]
+  },
+  "no": 9,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "49",
+   "B": "42",
+   "C": "61",
+   "D": "245",
+   "E": "38"
+  },
+  "why": {
+   "B": "took the first value",
+   "C": "took the largest value",
+   "D": "gave the total",
+   "E": "took the middle value of the list"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Missing value",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 5 numbers is 18. 4 of them are 14, 19, 23, 17. What is the remaining number?",
+  "correct": "17",
+  "wrong": [
+   [
+    "18",
+    "took the average as the missing number"
+   ],
+   [
+    "11",
+    "used 4 in the total"
+   ],
+   [
+    "19",
+    "subtracted the wrong way"
+   ],
+   [
+    "26",
+    "added half the average"
+   ]
+  ],
+  "method": "Total = 5 × 18 = 90; known sum = 73; missing = 17.",
+  "p": {
+   "L": [
+    14,
+    19,
+    23,
+    17
+   ],
+   "a": 18
+  },
+  "no": 10,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "11",
+   "B": "26",
+   "C": "17",
+   "D": "18",
+   "E": "19"
+  },
+  "why": {
+   "A": "used 4 in the total",
+   "B": "added half the average",
+   "D": "took the average as the missing number",
+   "E": "subtracted the wrong way"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Extremes removed",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 10 numbers is 40. When the largest and the smallest are removed, the average of the rest is 38. What is the sum of the largest and the smallest?",
+  "correct": "96",
+  "wrong": [
+   [
+    "58",
+    "removed only one number"
+   ],
+   [
+    "4",
+    "doubled the change"
+   ],
+   [
+    "78",
+    "added the averages"
+   ],
+   [
+    "48",
+    "gave their average"
+   ]
+  ],
+  "method": "10 × 40 − 8 × 38 = 400 − 304 = 96.",
+  "p": {
+   "n": 10,
+   "a": 40,
+   "r": 38
+  },
+  "no": 11,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "58",
+   "B": "96",
+   "C": "4",
+   "D": "78",
+   "E": "48"
+  },
+  "why": {
+   "A": "removed only one number",
+   "C": "doubled the change",
+   "D": "added the averages",
+   "E": "gave their average"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Middle value of overlapping groups",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of seven numbers is 60. The average of the first four is 55 and the average of the last four is 68. What is the fourth number?",
+  "correct": "72",
+  "wrong": [
+   [
+    "12",
+    "used 8 numbers in the total"
+   ],
+   [
+    "60",
+    "took the overall average"
+   ],
+   [
+    "200",
+    "gave the sum of the last three"
+   ],
+   [
+    "77",
+    "subtracted the wrong group"
+   ]
+  ],
+  "method": "First four + last four = 220 + 272 = 492; this counts the fourth twice, so fourth = 492 − 420 = 72.",
+  "p": {
+   "a": 60,
+   "b": 55,
+   "c": 68
+  },
+  "no": 12,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "60",
+   "B": "200",
+   "C": "77",
+   "D": "12",
+   "E": "72"
+  },
+  "why": {
+   "A": "took the overall average",
+   "B": "gave the sum of the last three",
+   "C": "subtracted the wrong group",
+   "D": "used 8 numbers in the total"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Required average for the rest",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "A batter averages 32 runs over the first 10 innings of a season. What average must she keep over the next 15 innings so that her season average is 44?",
+  "correct": "52",
+  "wrong": [
+   [
+    "44",
+    "kept the target average"
+   ],
+   [
+    "56",
+    "balanced the averages without weights"
+   ],
+   [
+    "57",
+    "added 5 for safety"
+   ],
+   [
+    "64",
+    "added the gap again"
+   ]
+  ],
+  "method": "Needed total = 44 × 25 = 1100; scored 320; next 15 innings need 52 on average.",
+  "p": {
+   "m": 10,
+   "a": 32,
+   "k": 15,
+   "A": 44
+  },
+  "no": 13,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "57",
+   "B": "52",
+   "C": "44",
+   "D": "56",
+   "E": "64"
+  },
+  "why": {
+   "A": "added 5 for safety",
+   "C": "kept the target average",
+   "D": "balanced the averages without weights",
+   "E": "added the gap again"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Two replaced",
+  "fmt": "years",
+  "scenario": "",
+  "stem": "In a group of 8 friends, two aged 45 and 51 years leave and two new friends join. The average age of the group falls by 3 years. What is the average age of the two new friends?",
+  "correct": "36 years",
+  "wrong": [
+   [
+    "45 years",
+    "lowered the leavers' average by 3"
+   ],
+   [
+    "72 years",
+    "gave their total age"
+   ],
+   [
+    "60 years",
+    "added the fall"
+   ],
+   [
+    "48 years",
+    "kept the leavers' average"
+   ]
+  ],
+  "method": "Total falls by 8 × 3 = 24; newcomers total 96 − 24 = 72; average 36 years.",
+  "p": {
+   "n": 8,
+   "x": 45,
+   "y": 51,
+   "d": 3
+  },
+  "no": 14,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "60 years",
+   "B": "45 years",
+   "C": "48 years",
+   "D": "36 years",
+   "E": "72 years"
+  },
+  "why": {
+   "A": "added the fall",
+   "B": "lowered the leavers' average by 3",
+   "C": "kept the leavers' average",
+   "E": "gave their total age"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Average of two sections",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "Section P has 30 students with an average mark of 64; section Q has 20 students averaging 74. What is the average mark of all the students?",
+  "correct": "68",
+  "wrong": [
+   [
+    "69",
+    "averaged the averages"
+   ],
+   [
+    "70",
+    "swapped the sizes"
+   ],
+   [
+    "73",
+    "took one less than the higher average"
+   ],
+   [
+    "74",
+    "took section Q's average"
+   ]
+  ],
+  "method": "Total = 1920 + 1480 = 3400; average = 68.",
+  "p": {
+   "n1": 30,
+   "a1": 64,
+   "n2": 20,
+   "a2": 74
+  },
+  "no": 15,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "74",
+   "B": "73",
+   "C": "68",
+   "D": "70",
+   "E": "69"
+  },
+  "why": {
+   "A": "took section Q's average",
+   "B": "took one less than the higher average",
+   "D": "swapped the sizes",
+   "E": "averaged the averages"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Average of multiples",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What is the average of all multiples of 7 from 1 to 100?",
+  "correct": "52.5",
+  "wrong": [
+   [
+    "50.5",
+    "averaged the end points"
+   ],
+   [
+    "56",
+    "used one multiple beyond the last"
+   ],
+   [
+    "14",
+    "gave the number of multiples"
+   ],
+   [
+    "735",
+    "gave the total"
+   ]
+  ],
+  "method": "Multiples 7 … 98 (14 of them); average = (7 + 98)/2 = 52.5.",
+  "p": {
+   "m": 7,
+   "lo": 1,
+   "hi": 100
+  },
+  "no": 16,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "735",
+   "B": "52.5",
+   "C": "56",
+   "D": "50.5",
+   "E": "14"
+  },
+  "why": {
+   "A": "gave the total",
+   "C": "used one multiple beyond the last",
+   "D": "averaged the end points",
+   "E": "gave the number of multiples"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Largest of consecutive odd numbers",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 7 consecutive odd numbers is 33. What is the largest of them?",
+  "correct": "39",
+  "wrong": [
+   [
+    "27",
+    "gave the smallest"
+   ],
+   [
+    "40",
+    "added the count"
+   ],
+   [
+    "36",
+    "stepped by 1 instead of 2"
+   ],
+   [
+    "41",
+    "went one step too far"
+   ]
+  ],
+  "method": "The middle number is the average 33; there are 3 odd numbers above it, so largest = 33 + 2 × 3 = 39.",
+  "p": {
+   "n": 7,
+   "a": 33
+  },
+  "no": 17,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "36",
+   "B": "39",
+   "C": "40",
+   "D": "41",
+   "E": "27"
+  },
+  "why": {
+   "A": "stepped by 1 instead of 2",
+   "C": "added the count",
+   "D": "went one step too far",
+   "E": "gave the smallest"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Innings raises the average",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "In the 17th innings of a series a batter scores 87 runs and so raises his average by 3. What is his average after the 17th innings?",
+  "correct": "39",
+  "wrong": [
+   [
+    "36",
+    "gave the average before the innings"
+   ],
+   [
+    "84",
+    "subtracted the rise once"
+   ],
+   [
+    "42",
+    "added the rise again"
+   ],
+   [
+    "33",
+    "multiplied the rise by 18"
+   ]
+  ],
+  "method": "Let old average x: 16x + 87 = 17(x + 3) → x = 87 − 17 × 3 = 36; new average = 39.",
+  "p": {
+   "k": 17,
+   "r": 87,
+   "d": 3
+  },
+  "no": 18,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "33",
+   "B": "36",
+   "C": "42",
+   "D": "39",
+   "E": "84"
+  },
+  "why": {
+   "A": "multiplied the rise by 18",
+   "B": "gave the average before the innings",
+   "C": "added the rise again",
+   "E": "subtracted the rise once"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Replacement",
+  "fmt": "kg",
+  "scenario": "",
+  "stem": "When one member weighing 55 kg in a group of 8 is replaced by a new member, the average weight rises by 2.5 kg. What does the new member weigh?",
+  "correct": "75 kg",
+  "wrong": [
+   [
+    "35 kg",
+    "subtracted the total rise"
+   ],
+   [
+    "20 kg",
+    "gave the total rise only"
+   ],
+   [
+    "63 kg",
+    "added one kg per member"
+   ],
+   [
+    "95 kg",
+    "doubled the total rise"
+   ]
+  ],
+  "method": "Total rises by 8 × 2.5 = 20 kg; new = 55 + 20 = 75 kg.",
+  "p": {
+   "n": 8,
+   "out": 55,
+   "rise": 2.5
+  },
+  "no": 19,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "95 kg",
+   "B": "20 kg",
+   "C": "75 kg",
+   "D": "63 kg",
+   "E": "35 kg"
+  },
+  "why": {
+   "A": "doubled the total rise",
+   "B": "gave the total rise only",
+   "D": "added one kg per member",
+   "E": "subtracted the total rise"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Linked numbers with an average",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "Of three numbers, the first is 3 times the second and 4 times the third. Their average is 38. What is the largest number?",
+  "correct": "72",
+  "wrong": [
+   [
+    "24",
+    "gave the second number"
+   ],
+   [
+    "18",
+    "gave the third number"
+   ],
+   [
+    "114",
+    "gave the total"
+   ],
+   [
+    "62",
+    "added the average to the second"
+   ]
+  ],
+  "method": "Let first = 12t, second = 4t, third = 3t: 19t = 114 → t = 6; first = 72.",
+  "p": {
+   "k1": 3,
+   "k2": 4,
+   "A": 38
+  },
+  "no": 20,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "72",
+   "B": "18",
+   "C": "114",
+   "D": "24",
+   "E": "62"
+  },
+  "why": {
+   "B": "gave the third number",
+   "C": "gave the total",
+   "D": "gave the second number",
+   "E": "added the average to the second"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Largest of consecutive odd numbers",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 9 consecutive odd numbers is 51. What is the largest of them?",
+  "correct": "59",
+  "wrong": [
+   [
+    "43",
+    "gave the smallest"
+   ],
+   [
+    "60",
+    "added the count"
+   ],
+   [
+    "55",
+    "stepped by 1 instead of 2"
+   ],
+   [
+    "61",
+    "went one step too far"
+   ]
+  ],
+  "method": "The middle number is the average 51; there are 4 odd numbers above it, so largest = 51 + 2 × 4 = 59.",
+  "p": {
+   "n": 9,
+   "a": 51
+  },
+  "no": 21,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "60",
+   "B": "59",
+   "C": "61",
+   "D": "43",
+   "E": "55"
+  },
+  "why": {
+   "A": "added the count",
+   "C": "went one step too far",
+   "D": "gave the smallest",
+   "E": "stepped by 1 instead of 2"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Common result of two halves",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 11 results is 36. The average of the first six is 32 and that of the last six is 41. What is the sixth result?",
+  "correct": "42",
+  "wrong": [
+   [
+    "6",
+    "used 12 results in the total"
+   ],
+   [
+    "36",
+    "took the overall average"
+   ],
+   [
+    "204",
+    "gave the last five"
+   ],
+   [
+    "40",
+    "miscounted the overlap"
+   ]
+  ],
+  "method": "6 × 32 + 6 × 41 = 438; minus 11 × 36 = 396 gives the sixth result = 42.",
+  "p": {
+   "a": 36,
+   "b": 32,
+   "c": 41
+  },
+  "no": 22,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "36",
+   "B": "6",
+   "C": "40",
+   "D": "42",
+   "E": "204"
+  },
+  "why": {
+   "A": "took the overall average",
+   "B": "used 12 results in the total",
+   "C": "miscounted the overlap",
+   "E": "gave the last five"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Replacement",
+  "fmt": "kg",
+  "scenario": "",
+  "stem": "When one member weighing 48 kg in a group of 12 is replaced by a new member, the average weight rises by 1.5 kg. What does the new member weigh?",
+  "correct": "66 kg",
+  "wrong": [
+   [
+    "30 kg",
+    "subtracted the total rise"
+   ],
+   [
+    "18 kg",
+    "gave the total rise only"
+   ],
+   [
+    "60 kg",
+    "added one kg per member"
+   ],
+   [
+    "84 kg",
+    "doubled the total rise"
+   ]
+  ],
+  "method": "Total rises by 12 × 1.5 = 18 kg; new = 48 + 18 = 66 kg.",
+  "p": {
+   "n": 12,
+   "out": 48,
+   "rise": 1.5
+  },
+  "no": 23,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "30 kg",
+   "B": "66 kg",
+   "C": "84 kg",
+   "D": "18 kg",
+   "E": "60 kg"
+  },
+  "why": {
+   "A": "subtracted the total rise",
+   "C": "doubled the total rise",
+   "D": "gave the total rise only",
+   "E": "added one kg per member"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Average of multiples",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What is the average of all multiples of 6 from 50 to 150?",
+  "correct": "102",
+  "wrong": [
+   [
+    "100",
+    "averaged the end points"
+   ],
+   [
+    "105",
+    "used one multiple beyond the last"
+   ],
+   [
+    "17",
+    "gave the number of multiples"
+   ],
+   [
+    "1734",
+    "gave the total"
+   ]
+  ],
+  "method": "Multiples 54 … 150 (17 of them); average = (54 + 150)/2 = 102.",
+  "p": {
+   "m": 6,
+   "lo": 50,
+   "hi": 150
+  },
+  "no": 24,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "17",
+   "B": "100",
+   "C": "105",
+   "D": "1734",
+   "E": "102"
+  },
+  "why": {
+   "A": "gave the number of multiples",
+   "B": "averaged the end points",
+   "C": "used one multiple beyond the last",
+   "D": "gave the total"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Runs needed to raise the average",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "A batter has an average of 36 after 4 innings. How many runs must he score in the next innings to raise his average by 5?",
+  "correct": "61",
+  "wrong": [
+   [
+    "41",
+    "gave the new average"
+   ],
+   [
+    "56",
+    "multiplied the rise by 4"
+   ],
+   [
+    "205",
+    "gave the new total"
+   ],
+   [
+    "66",
+    "multiplied the rise by 6"
+   ]
+  ],
+  "method": "New total = 5 × 41 = 205; old total = 144; needed = 61.",
+  "p": {
+   "k": 4,
+   "a": 36,
+   "d": 5
+  },
+  "no": 25,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "66",
+   "B": "205",
+   "C": "61",
+   "D": "56",
+   "E": "41"
+  },
+  "why": {
+   "A": "multiplied the rise by 6",
+   "B": "gave the new total",
+   "D": "multiplied the rise by 4",
+   "E": "gave the new average"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Wrong entry corrected",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 40 observations was found to be 72. Later it was noticed that one value, 64, had been entered as 46. What is the correct average?",
+  "correct": "72.45",
+  "wrong": [
+   [
+    "71.55",
+    "corrected in the wrong direction"
+   ],
+   [
+    "90",
+    "changed the average by the full error"
+   ],
+   [
+    "74.31",
+    "divided by one less"
+   ],
+   [
+    "72",
+    "kept the old average"
+   ]
+  ],
+  "method": "Correct total = 40 × 72 − 46 + 64 = 2898; average = 72.45.",
+  "p": {
+   "n": 40,
+   "a": 72,
+   "wrong": 46,
+   "right": 64
+  },
+  "no": 26,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "71.55",
+   "B": "72.45",
+   "C": "90",
+   "D": "74.31",
+   "E": "72"
+  },
+  "why": {
+   "A": "corrected in the wrong direction",
+   "C": "changed the average by the full error",
+   "D": "divided by one less",
+   "E": "kept the old average"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Extremes removed",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 12 numbers is 55. When the largest and the smallest are removed, the average of the rest is 54. What is the sum of the largest and the smallest?",
+  "correct": "120",
+  "wrong": [
+   [
+    "66",
+    "removed only one number"
+   ],
+   [
+    "2",
+    "doubled the change"
+   ],
+   [
+    "109",
+    "added the averages"
+   ],
+   [
+    "60",
+    "gave their average"
+   ]
+  ],
+  "method": "12 × 55 − 10 × 54 = 660 − 540 = 120.",
+  "p": {
+   "n": 12,
+   "a": 55,
+   "r": 54
+  },
+  "no": 27,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "120",
+   "B": "66",
+   "C": "60",
+   "D": "109",
+   "E": "2"
+  },
+  "why": {
+   "B": "removed only one number",
+   "C": "gave their average",
+   "D": "added the averages",
+   "E": "doubled the change"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Next block of consecutive numbers",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 7 consecutive odd numbers is 47. What is the average of the next 7 consecutive odd numbers?",
+  "correct": "61",
+  "wrong": [
+   [
+    "54",
+    "added the count"
+   ],
+   [
+    "49",
+    "moved one step only"
+   ],
+   [
+    "53",
+    "stepped by 1"
+   ],
+   [
+    "94",
+    "doubled the average"
+   ]
+  ],
+  "method": "Each of the next 7 numbers is 14 more than its partner in the first block, so the average rises by 14 to 61.",
+  "p": {
+   "a": 47,
+   "n": 7
+  },
+  "no": 28,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "53",
+   "B": "49",
+   "C": "61",
+   "D": "54",
+   "E": "94"
+  },
+  "why": {
+   "A": "stepped by 1",
+   "B": "moved one step only",
+   "D": "added the count",
+   "E": "doubled the average"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Innings raises the average",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "In the 21th innings of a series a batter scores 96 runs and so raises his average by 4. What is his average after the 21th innings?",
+  "correct": "16",
+  "wrong": [
+   [
+    "12",
+    "gave the average before the innings"
+   ],
+   [
+    "92",
+    "subtracted the rise once"
+   ],
+   [
+    "20",
+    "added the rise again"
+   ],
+   [
+    "8",
+    "multiplied the rise by 22"
+   ]
+  ],
+  "method": "Let old average x: 20x + 96 = 21(x + 4) → x = 96 − 21 × 4 = 12; new average = 16.",
+  "p": {
+   "k": 21,
+   "r": 96,
+   "d": 4
+  },
+  "no": 29,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "20",
+   "B": "8",
+   "C": "16",
+   "D": "12",
+   "E": "92"
+  },
+  "why": {
+   "A": "added the rise again",
+   "B": "multiplied the rise by 22",
+   "D": "gave the average before the innings",
+   "E": "subtracted the rise once"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Ratio from averages",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "The average mark of the boys in a class is 62 and that of the girls is 70. The class average is 65. What is the ratio of boys to girls?",
+  "correct": "5 : 3",
+  "wrong": [
+   [
+    "3 : 5",
+    "reversed the alligation"
+   ],
+   [
+    "31 : 35",
+    "used the averages as the ratio"
+   ],
+   [
+    "14 : 13",
+    "compared the girls' average with the class"
+   ],
+   [
+    "1 : 1",
+    "assumed equal numbers"
+   ]
+  ],
+  "method": "Alligation: boys : girls = (70 − 65) : (65 − 62) = 5 : 3.",
+  "p": {
+   "b": 62,
+   "g": 70,
+   "c": 65
+  },
+  "no": 30,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "31 : 35",
+   "B": "1 : 1",
+   "C": "3 : 5",
+   "D": "5 : 3",
+   "E": "14 : 13"
+  },
+  "why": {
+   "A": "used the averages as the ratio",
+   "B": "assumed equal numbers",
+   "C": "reversed the alligation",
+   "E": "compared the girls' average with the class"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Linked numbers with an average",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "Of three numbers, the first is 2 times the second and 3 times the third. Their average is 33. What is the largest number?",
+  "correct": "54",
+  "wrong": [
+   [
+    "27",
+    "gave the second number"
+   ],
+   [
+    "18",
+    "gave the third number"
+   ],
+   [
+    "99",
+    "gave the total"
+   ],
+   [
+    "66",
+    "multiplied the average by 2"
+   ]
+  ],
+  "method": "Let first = 6t, second = 3t, third = 2t: 11t = 99 → t = 9; first = 54.",
+  "p": {
+   "k1": 2,
+   "k2": 3,
+   "A": 33
+  },
+  "no": 31,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "66",
+   "B": "18",
+   "C": "99",
+   "D": "27",
+   "E": "54"
+  },
+  "why": {
+   "A": "multiplied the average by 2",
+   "B": "gave the third number",
+   "C": "gave the total",
+   "D": "gave the second number"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "New member raises the average",
+  "fmt": "kg",
+  "scenario": "",
+  "stem": "A rowing crew of 20 has a mean body weight of 52 kg. Adding the coach to the crew lifts this mean by 500 g. Find the coach's body weight.",
+  "correct": "62.5 kg",
+  "wrong": [
+   [
+    "52.5 kg",
+    "took the new average as the weight"
+   ],
+   [
+    "62 kg",
+    "multiplied the rise by 20 only"
+   ],
+   [
+    "552 kg",
+    "read 500 g as 500 kg"
+   ],
+   [
+    "57 kg",
+    "read 500 g as 5 kg"
+   ]
+  ],
+  "method": "Coach = new average + 20 × rise = 52.5 + 20 × 0.5 = 62.5 kg.",
+  "p": {
+   "n": 20,
+   "a": 52,
+   "d": 0.5
+  },
+  "no": 32,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "62 kg",
+   "B": "552 kg",
+   "C": "62.5 kg",
+   "D": "57 kg",
+   "E": "52.5 kg"
+  },
+  "why": {
+   "A": "multiplied the rise by 20 only",
+   "B": "read 500 g as 500 kg",
+   "D": "read 500 g as 5 kg",
+   "E": "took the new average as the weight"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Excluding a group",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average mark of 50 students is 58. If the 10 students whose average is 78 are left out, what is the average of the rest?",
+  "correct": "53",
+  "wrong": [
+   [
+    "38",
+    "reflected the gap without weights"
+   ],
+   [
+    "58",
+    "kept the same average"
+   ],
+   [
+    "68",
+    "averaged the two averages"
+   ],
+   [
+    "78",
+    "took the excluded group's average"
+   ]
+  ],
+  "method": "Rest total = 2900 − 780 = 2120; average = 2120/40 = 53.",
+  "p": {
+   "n": 50,
+   "a": 58,
+   "k": 10,
+   "b": 78
+  },
+  "no": 33,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "68",
+   "B": "78",
+   "C": "58",
+   "D": "38",
+   "E": "53"
+  },
+  "why": {
+   "A": "averaged the two averages",
+   "B": "took the excluded group's average",
+   "C": "kept the same average",
+   "D": "reflected the gap without weights"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Runs needed to raise the average",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "A batter has an average of 42 after 6 innings. How many runs must he score in the next innings to raise his average by 4?",
+  "correct": "70",
+  "wrong": [
+   [
+    "46",
+    "gave the new average"
+   ],
+   [
+    "66",
+    "multiplied the rise by 6"
+   ],
+   [
+    "322",
+    "gave the new total"
+   ],
+   [
+    "74",
+    "multiplied the rise by 8"
+   ]
+  ],
+  "method": "New total = 7 × 46 = 322; old total = 252; needed = 70.",
+  "p": {
+   "k": 6,
+   "a": 42,
+   "d": 4
+  },
+  "no": 34,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "70",
+   "B": "74",
+   "C": "66",
+   "D": "46",
+   "E": "322"
+  },
+  "why": {
+   "B": "multiplied the rise by 8",
+   "C": "multiplied the rise by 6",
+   "D": "gave the new average",
+   "E": "gave the new total"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Two replaced",
+  "fmt": "years",
+  "scenario": "",
+  "stem": "In a group of 10 friends, two aged 32 and 36 years leave and two new friends join. The average age of the group falls by 2 years. What is the average age of the two new friends?",
+  "correct": "24 years",
+  "wrong": [
+   [
+    "32 years",
+    "lowered the leavers' average by 2"
+   ],
+   [
+    "48 years",
+    "gave their total age"
+   ],
+   [
+    "44 years",
+    "added the fall"
+   ],
+   [
+    "34 years",
+    "kept the leavers' average"
+   ]
+  ],
+  "method": "Total falls by 10 × 2 = 20; newcomers total 68 − 20 = 48; average 24 years.",
+  "p": {
+   "n": 10,
+   "x": 32,
+   "y": 36,
+   "d": 2
+  },
+  "no": 35,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "44 years",
+   "B": "34 years",
+   "C": "24 years",
+   "D": "48 years",
+   "E": "32 years"
+  },
+  "why": {
+   "A": "added the fall",
+   "B": "kept the leavers' average",
+   "D": "gave their total age",
+   "E": "lowered the leavers' average by 2"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Income from spending and saving",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A person's average monthly expenditure is Rs 24,000 for the first 4 months of a year and Rs 27,000 for the remaining months. If the year's saving is Rs 48,000, what is the average monthly income?",
+  "correct": "Rs 30,000",
+  "wrong": [
+   [
+    "Rs 29,500",
+    "averaged the two spending rates"
+   ],
+   [
+    "Rs 26,000",
+    "left out the saving"
+   ],
+   [
+    "Rs 45,000",
+    "divided by the later months"
+   ],
+   [
+    "Rs 31,000",
+    "used the later rate for all months"
+   ]
+  ],
+  "method": "Year's spending = 4 × 24000 + 8 × 27000 = 312000; income = that + 48000 = 360000; per month Rs 30,000.",
+  "p": {
+   "m1": 4,
+   "e1": 24000,
+   "e2": 27000,
+   "S": 48000
+  },
+  "no": 36,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "Rs 30,000",
+   "B": "Rs 29,500",
+   "C": "Rs 45,000",
+   "D": "Rs 26,000",
+   "E": "Rs 31,000"
+  },
+  "why": {
+   "B": "averaged the two spending rates",
+   "C": "divided by the later months",
+   "D": "left out the saving",
+   "E": "used the later rate for all months"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Excluding a group",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average mark of 40 students is 62. If the 8 students whose average is 42 are left out, what is the average of the rest?",
+  "correct": "67",
+  "wrong": [
+   [
+    "82",
+    "reflected the gap without weights"
+   ],
+   [
+    "62",
+    "kept the same average"
+   ],
+   [
+    "52",
+    "averaged the two averages"
+   ],
+   [
+    "70",
+    "added the number left out"
+   ]
+  ],
+  "method": "Rest total = 2480 − 336 = 2144; average = 2144/32 = 67.",
+  "p": {
+   "n": 40,
+   "a": 62,
+   "k": 8,
+   "b": 42
+  },
+  "no": 37,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "52",
+   "B": "62",
+   "C": "82",
+   "D": "70",
+   "E": "67"
+  },
+  "why": {
+   "A": "averaged the two averages",
+   "B": "kept the same average",
+   "C": "reflected the gap without weights",
+   "D": "added the number left out"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Income from spending and saving",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A person's average monthly expenditure is Rs 18,000 for the first 5 months of a year and Rs 21,000 for the remaining months. If the year's saving is Rs 33,000, what is the average monthly income?",
+  "correct": "Rs 22,500",
+  "wrong": [
+   [
+    "Rs 22,250",
+    "averaged the two spending rates"
+   ],
+   [
+    "Rs 19,750",
+    "left out the saving"
+   ],
+   [
+    "Rs 23,750",
+    "used the later rate for all months"
+   ],
+   [
+    "Rs 25,250",
+    "added the saving twice"
+   ]
+  ],
+  "method": "Year's spending = 5 × 18000 + 7 × 21000 = 237000; income = that + 33000 = 270000; per month Rs 22,500.",
+  "p": {
+   "m1": 5,
+   "e1": 18000,
+   "e2": 21000,
+   "S": 33000
+  },
+  "no": 38,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "Rs 23,750",
+   "B": "Rs 22,250",
+   "C": "Rs 22,500",
+   "D": "Rs 25,250",
+   "E": "Rs 19,750"
+  },
+  "why": {
+   "A": "used the later rate for all months",
+   "B": "averaged the two spending rates",
+   "D": "added the saving twice",
+   "E": "left out the saving"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Wrong entry corrected",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 25 observations was found to be 40. Later it was noticed that one value, 38, had been entered as 83. What is the correct average?",
+  "correct": "38.2",
+  "wrong": [
+   [
+    "41.8",
+    "corrected in the wrong direction"
+   ],
+   [
+    "−5",
+    "changed the average by the full error"
+   ],
+   [
+    "39.79",
+    "divided by one less"
+   ],
+   [
+    "40",
+    "kept the old average"
+   ]
+  ],
+  "method": "Correct total = 25 × 40 − 83 + 38 = 955; average = 38.2.",
+  "p": {
+   "n": 25,
+   "a": 40,
+   "wrong": 83,
+   "right": 38
+  },
+  "no": 39,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "38.2",
+   "B": "39.79",
+   "C": "−5",
+   "D": "41.8",
+   "E": "40"
+  },
+  "why": {
+   "B": "divided by one less",
+   "C": "changed the average by the full error",
+   "D": "corrected in the wrong direction",
+   "E": "kept the old average"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Ratio from averages",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "The average mark of the boys in a class is 48 and that of the girls is 60. The class average is 52. What is the ratio of boys to girls?",
+  "correct": "2 : 1",
+  "wrong": [
+   [
+    "1 : 2",
+    "reversed the alligation"
+   ],
+   [
+    "4 : 5",
+    "used the averages as the ratio"
+   ],
+   [
+    "15 : 13",
+    "compared the girls' average with the class"
+   ],
+   [
+    "1 : 1",
+    "assumed equal numbers"
+   ]
+  ],
+  "method": "Alligation: boys : girls = (60 − 52) : (52 − 48) = 2 : 1.",
+  "p": {
+   "b": 48,
+   "g": 60,
+   "c": 52
+  },
+  "no": 40,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "15 : 13",
+   "B": "1 : 2",
+   "C": "1 : 1",
+   "D": "2 : 1",
+   "E": "4 : 5"
+  },
+  "why": {
+   "A": "compared the girls' average with the class",
+   "B": "reversed the alligation",
+   "C": "assumed equal numbers",
+   "E": "used the averages as the ratio"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "One of three from two averages",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of p, q and r is 47. The average of p and q is 41. What is r?",
+  "correct": "59",
+  "wrong": [
+   [
+    "6",
+    "subtracted the averages"
+   ],
+   [
+    "100",
+    "used Y as a total"
+   ],
+   [
+    "53",
+    "used two numbers for the first average"
+   ],
+   [
+    "61",
+    "miscounted by 2"
+   ]
+  ],
+  "method": "r = 3 × 47 − 2 × 41 = 59.",
+  "p": {
+   "X": 47,
+   "Y": 41
+  },
+  "no": 41,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "100",
+   "B": "53",
+   "C": "61",
+   "D": "59",
+   "E": "6"
+  },
+  "why": {
+   "A": "used Y as a total",
+   "B": "used two numbers for the first average",
+   "C": "miscounted by 2",
+   "E": "subtracted the averages"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Common result of two halves",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 11 results is 50. The average of the first six is 49 and that of the last six is 52. What is the sixth result?",
+  "correct": "56",
+  "wrong": [
+   [
+    "6",
+    "used 12 results in the total"
+   ],
+   [
+    "50",
+    "took the overall average"
+   ],
+   [
+    "256",
+    "gave the last five"
+   ],
+   [
+    "54",
+    "miscounted the overlap"
+   ]
+  ],
+  "method": "6 × 49 + 6 × 52 = 606; minus 11 × 50 = 550 gives the sixth result = 56.",
+  "p": {
+   "a": 50,
+   "b": 49,
+   "c": 52
+  },
+  "no": 42,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "54",
+   "B": "56",
+   "C": "50",
+   "D": "6",
+   "E": "256"
+  },
+  "why": {
+   "A": "miscounted the overlap",
+   "C": "took the overall average",
+   "D": "used 12 results in the total",
+   "E": "gave the last five"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Required average for the rest",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "A batter averages 45 runs over the first 8 innings of a season. What average must she keep over the next 12 innings so that her season average is 55?",
+  "correct": "61.67",
+  "wrong": [
+   [
+    "55",
+    "kept the target average"
+   ],
+   [
+    "65",
+    "balanced the averages without weights"
+   ],
+   [
+    "37",
+    "divided by all the innings"
+   ],
+   [
+    "66.67",
+    "added 5 for safety"
+   ]
+  ],
+  "method": "Needed total = 55 × 20 = 1100; scored 360; next 12 innings need 61.67 on average.",
+  "p": {
+   "m": 8,
+   "a": 45,
+   "k": 12,
+   "A": 55
+  },
+  "no": 43,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "61.67",
+   "B": "66.67",
+   "C": "55",
+   "D": "65",
+   "E": "37"
+  },
+  "why": {
+   "B": "added 5 for safety",
+   "C": "kept the target average",
+   "D": "balanced the averages without weights",
+   "E": "divided by all the innings"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Average of squares",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What is the average of the squares of the first 11 natural numbers?",
+  "correct": "46",
+  "wrong": [
+   [
+    "36",
+    "squared the average"
+   ],
+   [
+    "506",
+    "gave the total"
+   ],
+   [
+    "66",
+    "gave the sum of the numbers"
+   ],
+   [
+    "121",
+    "squared the count"
+   ]
+  ],
+  "method": "Sum of squares = n(n + 1)(2n + 1)/6 = 506; average = (n + 1)(2n + 1)/6 = 46.",
+  "p": {
+   "n": 11
+  },
+  "no": 44,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "506",
+   "B": "66",
+   "C": "36",
+   "D": "121",
+   "E": "46"
+  },
+  "why": {
+   "A": "gave the total",
+   "B": "gave the sum of the numbers",
+   "C": "squared the average",
+   "D": "squared the count"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "New member lowers the average",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "The average monthly salary of 30 employees is Rs 15,000. When a trainee joins, the average falls by Rs 200. What is the trainee's salary?",
+  "correct": "Rs 8,800",
+  "wrong": [
+   [
+    "Rs 14,800",
+    "took the new average as the salary"
+   ],
+   [
+    "Rs 21,000",
+    "multiplied the fall by 30 and added"
+   ],
+   [
+    "Rs 9,000",
+    "multiplied the fall by 30"
+   ],
+   [
+    "Rs 11,900",
+    "used Rs 100 per person"
+   ]
+  ],
+  "method": "New total = 31 × 14800 = 458800; old total = 450000; trainee = Rs 8,800.",
+  "p": {
+   "n": 30,
+   "a": 15000,
+   "d": -200
+  },
+  "no": 45,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "Rs 8,800",
+   "B": "Rs 9,000",
+   "C": "Rs 11,900",
+   "D": "Rs 14,800",
+   "E": "Rs 21,000"
+  },
+  "why": {
+   "B": "multiplied the fall by 30",
+   "C": "used Rs 100 per person",
+   "D": "took the new average as the salary",
+   "E": "multiplied the fall by 30 and added"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Average of squares",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What is the average of the squares of the first 5 natural numbers?",
+  "correct": "11",
+  "wrong": [
+   [
+    "9",
+    "squared the average"
+   ],
+   [
+    "55",
+    "gave the total"
+   ],
+   [
+    "15",
+    "gave the sum of the numbers"
+   ],
+   [
+    "25",
+    "squared the count"
+   ]
+  ],
+  "method": "Sum of squares = n(n + 1)(2n + 1)/6 = 55; average = (n + 1)(2n + 1)/6 = 11.",
+  "p": {
+   "n": 5
+  },
+  "no": 46,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "15",
+   "B": "25",
+   "C": "55",
+   "D": "11",
+   "E": "9"
+  },
+  "why": {
+   "A": "gave the sum of the numbers",
+   "B": "squared the count",
+   "C": "gave the total",
+   "E": "squared the average"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Middle value of overlapping groups",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of seven numbers is 42. The average of the first four is 39 and the average of the last four is 47. What is the fourth number?",
+  "correct": "50",
+  "wrong": [
+   [
+    "8",
+    "used 8 numbers in the total"
+   ],
+   [
+    "43",
+    "averaged the two group averages"
+   ],
+   [
+    "42",
+    "took the overall average"
+   ],
+   [
+    "138",
+    "gave the sum of the last three"
+   ]
+  ],
+  "method": "First four + last four = 156 + 188 = 344; this counts the fourth twice, so fourth = 344 − 294 = 50.",
+  "p": {
+   "a": 42,
+   "b": 39,
+   "c": 47
+  },
+  "no": 47,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "8",
+   "B": "138",
+   "C": "50",
+   "D": "43",
+   "E": "42"
+  },
+  "why": {
+   "A": "used 8 numbers in the total",
+   "B": "gave the sum of the last three",
+   "D": "averaged the two group averages",
+   "E": "took the overall average"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "One of three from two averages",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of p, q and r is 28. The average of p and q is 25. What is r?",
+  "correct": "34",
+  "wrong": [
+   [
+    "3",
+    "subtracted the averages"
+   ],
+   [
+    "59",
+    "used Y as a total"
+   ],
+   [
+    "31",
+    "used two numbers for the first average"
+   ],
+   [
+    "36",
+    "miscounted by 2"
+   ]
+  ],
+  "method": "r = 3 × 28 − 2 × 25 = 34.",
+  "p": {
+   "X": 28,
+   "Y": 25
+  },
+  "no": 48,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "36",
+   "B": "34",
+   "C": "59",
+   "D": "3",
+   "E": "31"
+  },
+  "why": {
+   "A": "miscounted by 2",
+   "C": "used Y as a total",
+   "D": "subtracted the averages",
+   "E": "used two numbers for the first average"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Average of two sections",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "Section P has 45 students with an average mark of 52; section Q has 35 students averaging 60. What is the average mark of all the students?",
+  "correct": "55.5",
+  "wrong": [
+   [
+    "56",
+    "averaged the averages"
+   ],
+   [
+    "56.5",
+    "swapped the sizes"
+   ],
+   [
+    "98.67",
+    "divided by the larger section"
+   ],
+   [
+    "59",
+    "took one less than the higher average"
+   ]
+  ],
+  "method": "Total = 2340 + 2100 = 4440; average = 55.5.",
+  "p": {
+   "n1": 45,
+   "a1": 52,
+   "n2": 35,
+   "a2": 60
+  },
+  "no": 49,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "59",
+   "B": "56.5",
+   "C": "56",
+   "D": "98.67",
+   "E": "55.5"
+  },
+  "why": {
+   "A": "took one less than the higher average",
+   "B": "swapped the sizes",
+   "C": "averaged the averages",
+   "D": "divided by the larger section"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Next block of consecutive numbers",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 5 consecutive even numbers is 30. What is the average of the next 5 consecutive even numbers?",
+  "correct": "40",
+  "wrong": [
+   [
+    "35",
+    "added the count"
+   ],
+   [
+    "32",
+    "moved one step only"
+   ],
+   [
+    "34",
+    "stepped by 1"
+   ],
+   [
+    "60",
+    "doubled the average"
+   ]
+  ],
+  "method": "Each of the next 5 numbers is 10 more than its partner in the first block, so the average rises by 10 to 40.",
+  "p": {
+   "a": 30,
+   "n": 5
+  },
+  "no": 50,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "60",
+   "B": "34",
+   "C": "35",
+   "D": "40",
+   "E": "32"
+  },
+  "why": {
+   "A": "doubled the average",
+   "B": "stepped by 1",
+   "C": "added the count",
+   "E": "moved one step only"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Two wrong entries",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 30 values was calculated as 45. Later two errors were found: 26 had been read as 62 and 81 as 18. What is the correct average?",
+  "correct": "45.9",
+  "wrong": [
+   [
+    "44.1",
+    "corrected in the wrong direction"
+   ],
+   [
+    "43.8",
+    "corrected only the first error"
+   ],
+   [
+    "47.1",
+    "corrected only the second error"
+   ],
+   [
+    "45",
+    "kept the average"
+   ]
+  ],
+  "method": "Net correction = (26 − 62) + (81 − 18) = 27; correct average = 45.9.",
+  "p": {
+   "n": 30,
+   "a": 45,
+   "e": [
+    [
+     62,
+     26
+    ],
+    [
+     18,
+     81
+    ]
+   ]
+  },
+  "no": 51,
+  "key": "D",
+  "time": 80,
+  "options": {
+   "A": "47.1",
+   "B": "43.8",
+   "C": "45",
+   "D": "45.9",
+   "E": "44.1"
+  },
+  "why": {
+   "A": "corrected only the second error",
+   "B": "corrected only the first error",
+   "C": "kept the average",
+   "E": "corrected in the wrong direction"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Join, then replace",
+  "fmt": "kg",
+  "scenario": "",
+  "stem": "The average weight of A, B and C is 50 kg. When D joins them the average becomes 48 kg. E, who weighs 3 kg more than D, then replaces A, and the average of B, C, D and E becomes 47 kg. What is A's weight?",
+  "correct": "49 kg",
+  "wrong": [
+   [
+    "42 kg",
+    "gave D's weight"
+   ],
+   [
+    "45 kg",
+    "gave E's weight"
+   ],
+   [
+    "53 kg",
+    "added the gap to the first average"
+   ],
+   [
+    "4 kg",
+    "gave the fall in the total"
+   ]
+  ],
+  "method": "D = 4 × 48 − 3 × 50 = 42; E = 45; A − E = 4 × (48 − 47) = 4 → A = 49 kg.",
+  "p": {
+   "a3": 50,
+   "a4": 48,
+   "gap": 3,
+   "a4b": 47
+  },
+  "no": 52,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "53 kg",
+   "B": "49 kg",
+   "C": "4 kg",
+   "D": "42 kg",
+   "E": "45 kg"
+  },
+  "why": {
+   "A": "added the gap to the first average",
+   "C": "gave the fall in the total",
+   "D": "gave D's weight",
+   "E": "gave E's weight"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Unknown group size",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average age of the members of a club is 32 years. When 12 new members with an average age of 26 years join, the average falls to 30 years. How many members did the club have before?",
+  "correct": "24",
+  "wrong": [
+   [
+    "36",
+    "gave the new total membership"
+   ],
+   [
+    "12",
+    "halved the count"
+   ],
+   [
+    "48",
+    "doubled the count"
+   ],
+   [
+    "8",
+    "divided by the gap to the newcomers' average"
+   ]
+  ],
+  "method": "N × (32 − 30) = 12 × (30 − 26) → N = 24.",
+  "p": {
+   "m": 32,
+   "k": 26,
+   "kn": 12,
+   "m2": 30
+  },
+  "no": 53,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "48",
+   "B": "8",
+   "C": "12",
+   "D": "36",
+   "E": "24"
+  },
+  "why": {
+   "A": "doubled the count",
+   "B": "divided by the gap to the newcomers' average",
+   "C": "halved the count",
+   "D": "gave the new total membership"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Two wrong entries",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 25 values was calculated as 60. Later two errors were found: 74 had been read as 47 and 59 as 95. What is the correct average?",
+  "correct": "59.64",
+  "wrong": [
+   [
+    "60.36",
+    "corrected in the wrong direction"
+   ],
+   [
+    "61.08",
+    "corrected only the first error"
+   ],
+   [
+    "58.56",
+    "corrected only the second error"
+   ],
+   [
+    "60",
+    "kept the average"
+   ]
+  ],
+  "method": "Net correction = (74 − 47) + (59 − 95) = -9; correct average = 59.64.",
+  "p": {
+   "n": 25,
+   "a": 60,
+   "e": [
+    [
+     47,
+     74
+    ],
+    [
+     95,
+     59
+    ]
+   ]
+  },
+  "no": 54,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "59.64",
+   "B": "58.56",
+   "C": "60.36",
+   "D": "61.08",
+   "E": "60"
+  },
+  "why": {
+   "B": "corrected only the second error",
+   "C": "corrected in the wrong direction",
+   "D": "corrected only the first error",
+   "E": "kept the average"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Overlapping days",
+  "fmt": "°C",
+  "scenario": "",
+  "stem": "The average temperature of Monday, Tuesday and Wednesday was 34°C, and that of Tuesday, Wednesday and Thursday was 36°C. Thursday's temperature was 40°C. What was Monday's temperature?",
+  "correct": "34 °C",
+  "wrong": [
+   [
+    "38 °C",
+    "used the gap of the averages, not of the totals"
+   ],
+   [
+    "46 °C",
+    "added the difference"
+   ],
+   [
+    "30 °C",
+    "used averages as values"
+   ],
+   [
+    "62 °C",
+    "subtracted Thursday from the first total"
+   ]
+  ],
+  "method": "Thu − Mon = 3 × (36 − 34) = 6; Mon = 40 − 6 = 34°C.",
+  "p": {
+   "a": 34,
+   "b": 36,
+   "th": 40
+  },
+  "no": 55,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "30 °C",
+   "B": "62 °C",
+   "C": "38 °C",
+   "D": "46 °C",
+   "E": "34 °C"
+  },
+  "why": {
+   "A": "used averages as values",
+   "B": "subtracted Thursday from the first total",
+   "C": "used the gap of the averages, not of the totals",
+   "D": "added the difference"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Average zero (hidden trap)",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 20 numbers is zero. At most how many of them can be greater than zero?",
+  "correct": "19",
+  "wrong": [
+   [
+    "20",
+    "forgot that one number must balance the rest"
+   ],
+   [
+    "10",
+    "assumed half must be negative"
+   ],
+   [
+    "0",
+    "assumed all must be zero"
+   ],
+   [
+    "11",
+    "assumed a bare majority"
+   ]
+  ],
+  "method": "19 numbers can be positive if the remaining one is negative enough to bring the total to 0; all 20 cannot be positive.",
+  "p": {
+   "n": 20
+  },
+  "no": 56,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "11",
+   "B": "19",
+   "C": "0",
+   "D": "10",
+   "E": "20"
+  },
+  "why": {
+   "A": "assumed a bare majority",
+   "C": "assumed all must be zero",
+   "D": "assumed half must be negative",
+   "E": "forgot that one number must balance the rest"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Overlapping days",
+  "fmt": "°C",
+  "scenario": "",
+  "stem": "The average temperature of Monday, Tuesday and Wednesday was 28°C, and that of Tuesday, Wednesday and Thursday was 31°C. Thursday's temperature was 33°C. What was Monday's temperature?",
+  "correct": "24 °C",
+  "wrong": [
+   [
+    "30 °C",
+    "used the gap of the averages, not of the totals"
+   ],
+   [
+    "42 °C",
+    "added the difference"
+   ],
+   [
+    "26 °C",
+    "used averages as values"
+   ],
+   [
+    "51 °C",
+    "subtracted Thursday from the first total"
+   ]
+  ],
+  "method": "Thu − Mon = 3 × (31 − 28) = 9; Mon = 33 − 9 = 24°C.",
+  "p": {
+   "a": 28,
+   "b": 31,
+   "th": 33
+  },
+  "no": 57,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "30 °C",
+   "B": "51 °C",
+   "C": "26 °C",
+   "D": "42 °C",
+   "E": "24 °C"
+  },
+  "why": {
+   "A": "used the gap of the averages, not of the totals",
+   "B": "subtracted Thursday from the first total",
+   "C": "used averages as values",
+   "D": "added the difference"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Unknown group size",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average age of the members of a club is 40 years. When 10 new members with an average age of 35 years join, the average falls to 38 years. How many members did the club have before?",
+  "correct": "15",
+  "wrong": [
+   [
+    "25",
+    "gave the new total membership"
+   ],
+   [
+    "20",
+    "multiplied instead of dividing"
+   ],
+   [
+    "7",
+    "halved the count"
+   ],
+   [
+    "5",
+    "subtracted the newcomers"
+   ]
+  ],
+  "method": "N × (40 − 38) = 10 × (38 − 35) → N = 15.",
+  "p": {
+   "m": 40,
+   "k": 35,
+   "kn": 10,
+   "m2": 38
+  },
+  "no": 58,
+  "key": "C",
+  "time": 80,
+  "options": {
+   "A": "20",
+   "B": "25",
+   "C": "15",
+   "D": "7",
+   "E": "5"
+  },
+  "why": {
+   "A": "multiplied instead of dividing",
+   "B": "gave the new total membership",
+   "D": "halved the count",
+   "E": "subtracted the newcomers"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Average zero (hidden trap)",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "The average of 15 numbers is zero. At most how many of them can be greater than zero?",
+  "correct": "14",
+  "wrong": [
+   [
+    "15",
+    "forgot that one number must balance the rest"
+   ],
+   [
+    "7",
+    "assumed half must be negative"
+   ],
+   [
+    "0",
+    "assumed all must be zero"
+   ],
+   [
+    "8",
+    "assumed a bare majority"
+   ]
+  ],
+  "method": "14 numbers can be positive if the remaining one is negative enough to bring the total to 0; all 15 cannot be positive.",
+  "p": {
+   "n": 15
+  },
+  "no": 59,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "0",
+   "B": "14",
+   "C": "15",
+   "D": "7",
+   "E": "8"
+  },
+  "why": {
+   "A": "assumed all must be zero",
+   "C": "forgot that one number must balance the rest",
+   "D": "assumed half must be negative",
+   "E": "assumed a bare majority"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Join, then replace",
+  "fmt": "kg",
+  "scenario": "",
+  "stem": "The average weight of A, B and C is 60 kg. When D joins them the average becomes 58 kg. E, who weighs 4 kg more than D, then replaces A, and the average of B, C, D and E becomes 57 kg. What is A's weight?",
+  "correct": "60 kg",
+  "wrong": [
+   [
+    "52 kg",
+    "gave D's weight"
+   ],
+   [
+    "56 kg",
+    "gave E's weight"
+   ],
+   [
+    "64 kg",
+    "added the gap to the first average"
+   ],
+   [
+    "4 kg",
+    "gave the fall in the total"
+   ]
+  ],
+  "method": "D = 4 × 58 − 3 × 60 = 52; E = 56; A − E = 4 × (58 − 57) = 4 → A = 60 kg.",
+  "p": {
+   "a3": 60,
+   "a4": 58,
+   "gap": 4,
+   "a4b": 57
+  },
+  "no": 60,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "60 kg",
+   "B": "56 kg",
+   "C": "64 kg",
+   "D": "52 kg",
+   "E": "4 kg"
+  },
+  "why": {
+   "B": "gave E's weight",
+   "C": "added the gap to the first average",
+   "D": "gave D's weight",
+   "E": "gave the fall in the total"
+  }
+ }
+]

@@ -1,0 +1,113 @@
+# 00_Checklist
+
+Work order: one PDF at a time; sectional papers 2024 → 2026 (within a slot QA, LR, AR, then VARC/VA), then the combined 2023 full paper.
+Status values: todo · in progress · done · waiting for approval. Each topic set = 60 questions (10 easy / 40 medium / 10 difficult).
+Syllabus used: `MAH_MBA_CET_Syllabus.pdf` (this folder). Maths has 24 topics; 'Misc.' is split into Number Series, Clock, Calendar, Probability, Permutation & Combination (28 QA sets per QA paper).
+
+## PDFs
+
+| # | PDF | Status | Output folder |
+|---|---|---|---|
+| 1 | MBA CET 2024 Slot 1 Quantitative Aptitude (1).pdf | in progress (Steps 1-3 done, trial topic built; waiting for approval) | MBA CET 2024 Slot 1 Quantitative Aptitude (1)/ |
+| 2 | MBA CET 2024 Slot 1 Logical Reasoning (1).pdf | todo |  |
+| 3 | MBA CET 2024 Slot 1 Abstract Reasoning.pdf | todo |  |
+| 4 | MBA CET 2024 Slot 1 Verbal Ability.pdf | todo |  |
+| 5 | MBA CET 2024 Slot 2 Quantitative Aptitude (1).pdf | todo |  |
+| 6 | MBA CET 2024 Slot 2 Logical Reasoning (1).pdf | todo |  |
+| 7 | MBA CET 2024 Slot 2 Abstract Reasoning.pdf | todo |  |
+| 8 | MBA CET 2024 Slot 2 VARC.pdf | todo |  |
+| 9 | MBA CET 2024 Slot 3 Quantitative Aptitude (1).pdf | todo |  |
+| 10 | MBA CET 2024 Slot 3 Logical Reasoning (1).pdf | todo |  |
+| 11 | MBA CET 2024 Slot 3 Abstract Reasoning.pdf | todo |  |
+| 12 | MBA CET 2024 Slot 3 Verbal Ability.pdf | todo |  |
+| 13 | MBA CET 2024 Slot 4 Quantitative Aptitude (1).pdf | todo |  |
+| 14 | MBA CET 2024 Slot 4 Logical Reasoning (1).pdf | todo |  |
+| 15 | MBA CET 2024 Slot 4 Abstract Reasoning.pdf | todo |  |
+| 16 | MBA CET 2024 Slot 4 Verbal Ability.pdf | todo |  |
+| 17 | MBA CET 2024 Slot 6 Quantitative Aptitude (1).pdf | todo |  |
+| 18 | MBA CET 2024 Slot 6 Logical Reasoning (1).pdf | todo |  |
+| 19 | MBA CET 2024 Slot 6 Abstract Reasoning.pdf | todo |  |
+| 20 | MBA CET 2024 Slot 6 VARC.pdf | todo |  |
+| 21 | MBA CET 2025 Slot 1 Quantitative Aptitude (1).pdf | todo |  |
+| 22 | MBA CET 2025 Slot 1 Logical Reasoning (1).pdf | todo |  |
+| 23 | MBA CET 2025 Slot 1 Abstract Reasoning.pdf | todo |  |
+| 24 | MBA CET 2025 Slot 1 VARC.pdf | todo |  |
+| 25 | MBA CET 2025 Slot 2 Quantitative Aptitude (1).pdf | todo |  |
+| 26 | MBA CET 2025 Slot 2 Logical Reasoning (1).pdf | todo |  |
+| 27 | MBA CET 2025 Slot 2 Abstract Reasoning.pdf | todo |  |
+| 28 | MBA CET 2025 Slot 2 VARC.pdf | todo |  |
+| 29 | MBA CET 2025 Slot 3 Quantitative Aptitude (1).pdf | todo |  |
+| 30 | MBA CET 2025 Slot 3 Logical Reasoning (1).pdf | todo |  |
+| 31 | MBA CET 2025 Slot 3 Abstract Reasoning.pdf | todo |  |
+| 32 | MBA CET 2025 Slot 3 VARC.pdf | todo |  |
+| 33 | MBA CET 2025 Slot 5 Quantitative Aptitude (1).pdf | todo |  |
+| 34 | MBA CET 2025 Slot 5 Logical Reasoning (1).pdf | todo |  |
+| 35 | MBA CET 2025 Slot 5 Abstract Reasoning.pdf | todo |  |
+| 36 | MBA CET 2025 Slot 5 VARC.pdf | todo |  |
+| 37 | MBA CET 2025 Slot 6 Quantitative Aptitude (1).pdf | todo |  |
+| 38 | MBA CET 2025 Slot 6 Logical Reasoning (1).pdf | todo |  |
+| 39 | MBA CET 2025 Slot 6 Abstract Reasoning.pdf | todo |  |
+| 40 | MBA CET 2025 Slot 6 VARC.pdf | todo |  |
+| 41 | MBA CET 2026 Slot 1 Quantitative Aptitude (1).pdf | todo |  |
+| 42 | MBA CET 2026 Slot 1 Logical Reasoning (1).pdf | todo |  |
+| 43 | MBA CET 2026 Slot 1 Abstract Reasoning.pdf | todo |  |
+| 44 | MBA CET 2026 Slot 1 VARC.pdf | todo |  |
+| 45 | MBA CET 2026 Slot 2 Quantitative Aptitude (1).pdf | todo |  |
+| 46 | MBA CET 2026 Slot 2 Logical Reasoning (1).pdf | todo |  |
+| 47 | MBA CET 2026 Slot 2 Abstract Reasoning.pdf | todo |  |
+| 48 | MBA CET 2026 Slot 2 Verbal Ability.pdf | todo |  |
+| 49 | MBA CET 2026 Slot 3 Quantitative Aptitude (1).pdf | todo |  |
+| 50 | MBA CET 2026 Slot 3 Logical Reasoning (1).pdf | todo |  |
+| 51 | MBA CET 2026 Slot 3 Abstract Reasoning.pdf | todo |  |
+| 52 | MBA CET 2026 Slot 3 VARC.pdf | todo |  |
+| 53 | MBA CET 2026 Slot 4 Quantitative Aptitude (1).pdf | todo |  |
+| 54 | MBA CET 2026 Slot 4 Logical Reasoning (1).pdf | todo |  |
+| 55 | MBA CET 2026 Slot 4 Abstract Reasoning.pdf | todo |  |
+| 56 | MBA CET 2026 Slot 4 VARC.pdf | todo |  |
+| 57 | MBA CET 2026 Slot 6 Quantitative Aptitude (1).pdf | todo |  |
+| 58 | MBA CET 2026 Slot 6 Logical Reasoning (1).pdf | todo |  |
+| 59 | MBA CET 2026 Slot 6 Abstract Reasoning (1).pdf | todo |  |
+| 60 | MBA CET 2026 Slot 6 VARC.pdf | todo |  |
+| 61 | mah-mba-cet-2023-question-paper-8068 (1).pdf | todo |  |
+
+## MBA CET 2024 Slot 1 Quantitative Aptitude (1).pdf
+
+| Step | Status | File |
+|---|---|---|
+| 1-2 Read, transcribe, verify (50/50 keys match) | done | 01_PYQ_Transcription.pdf |
+| 3 Analyse | done | 00_Analysis.pdf |
+
+| Topic | PYQ count | Status | Questions | File |
+|---|---|---|---|---|
+| Topic01_Simplification | 3 | done, QA passed | 60 (10/40/10) | Topic01_Simplification/Simplification_60_Practice.pdf |
+| Topic02_Ratio_and_Proportion | 2 | done, QA passed | 60 (10/40/10) | Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf |
+| Topic03_Ages | 2 | done, QA passed | 60 (10/40/10) | Topic03_Ages/Ages_60_Practice.pdf |
+| Topic04_Partnership | 2 | done, QA passed | 60 (10/40/10) | Topic04_Partnership/Partnership_60_Practice.pdf |
+| Topic05_Percentage | 2 | done, QA passed | 60 (10/40/10) | Topic05_Percentage/Percentage_60_Practice.pdf |
+| Topic06_Profit_and_Loss | 3 | done, QA passed | 60 (10/40/10) | Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf |
+| Topic07_Discount | 0 | done, QA passed | 60 (10/40/10) | Topic07_Discount/Discount_60_Practice.pdf |
+| Topic08_Simple_Interest | 1 | done, QA passed | 60 (10/40/10) | Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf |
+| Topic09_Compound_Interest | 1 | done, QA passed | 60 (10/40/10) | Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf |
+| Topic10_Average | 2 | done, QA passed | 60 (10/40/10) | Topic10_Average/Average_60_Practice.pdf |
+| Topic11_Mixture_and_Alligation | 1 | done, QA passed | 60 (10/40/10) | Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf |
+| Topic12_Time_and_Work | 1 | done, QA passed | 60 (10/40/10) | Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf |
+| Topic13_Pipe_and_Cistern | 1 | done, QA passed | 60 (10/40/10) | Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf |
+| Topic14_Time_Speed_Distance | 1 | done, QA passed | 60 (10/40/10) | Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf |
+| Topic15_Problem_on_Trains | 1 | done, QA passed | 60 (10/40/10) | Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf |
+| Topic16_Boat_and_Stream | 1 | done, QA passed | 60 (10/40/10) | Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf |
+| Topic17_DI | 10 | done, QA passed | 60 (10/40/10) | Topic17_DI/DI_60_Practice.pdf |
+| Topic18_DS | 0 | todo (no pattern in this paper) | 0 |  |
+| Topic19_Number_System | 6 | done (trial approved), QA passed | 60 (10/40/10) | Topic19_Number_System/Number_System_60_Practice.pdf |
+| Topic20_Algebra | 2 | todo | 0 |  |
+| Topic21_Geometry | 0 | todo (no pattern in this paper) | 0 |  |
+| Topic22_Mensuration | 0 | todo (no pattern in this paper) | 0 |  |
+| Topic23_Trigonometry | 0 | todo (no pattern in this paper) | 0 |  |
+| Topic24_Number_Series | 3 | done, QA passed | 60 (10/40/10) | Topic24_Number_Series/Number_Series_60_Practice.pdf |
+| Topic25_Clock | 2 | done, QA passed | 60 (10/40/10) | Topic25_Clock/Clock_60_Practice.pdf |
+| Topic26_Calendar | 0 | todo (no pattern in this paper) | 0 |  |
+| Topic27_Probability | 2 | todo | 0 |  |
+| Topic28_Permutation_and_Combination | 1 | todo | 0 |  |
+
+## Resume point
+
+PDF #1 (paused 2026-12-18, user asked to stop): 20 of 28 topics done and QA passed: Topic01–17, 19, 24, 25. Remaining: Topic20_Algebra (next; PYQ Q22, Q39), Topic27_Probability, Topic28_Permutation_and_Combination, Topic26_Calendar (no pattern), then Topic18_DS, Topic21_Geometry, Topic22_Mensuration, Topic23_Trigonometry (all no pattern). Workflow: write _tools/gen_<x>.py (use `add = with_slips(add)`, clean numbers), run `bash _tools/go.sh gen_<x> TopicNN_Slug` (marks only on fresh PASS), check `python _tools/scan_dec.py TopicNN`. After all topics: rebuild every topic once (qengine.unit now prints '1 hour' not '1 hours'), append QA_Report.md sections (note: Simplification re-solve uses exact fractions; Number Series skeleton is by rule; DI limitation), then move to PDF #2.

@@ -1,0 +1,33 @@
+{
+ "topic": "Pipe & Cistern",
+ "slug": "Topic13_Pipe_and_Cistern",
+ "pdf": "Pipe_and_Cistern_60_Practice.pdf",
+ "pages": 16,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  6,
+  0.496,
+  35
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "PYQ Q12 (2 marks): a set of identical filling pipes and emptying pipes; given the time to fill with all open, find how many are of each kind. Medium questions use net rates with inlets and leaks, pipes opened or closed part-way, capacity from flow rates and pipes compared by efficiency.",
+ "skel_by_rule": false
+}

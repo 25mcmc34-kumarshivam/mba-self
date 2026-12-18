@@ -1,0 +1,32 @@
+{
+ "topic": "Clock",
+ "slug": "Topic25_Clock",
+ "pdf": "Clock_60_Practice.pdf",
+ "pages": 17,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  2,
+  0.589,
+  2
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "PYQ Q2 and Q30 (2 marks): counting hand positions (right angles in a day) and a watch that gains a fixed amount per interval; options are counts and clock times ('11 : 36 a.m.'). Medium questions add angles at a given time, coincide/opposite/right-angle times between two hours, faulty clocks (gain/loss per day), mirror images and striking clocks."
+}

@@ -1,0 +1,32 @@
+{
+ "topic": "Simplification",
+ "slug": "Topic01_Simplification",
+ "pdf": "Simplification_60_Practice.pdf",
+ "pages": 15,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  8,
+  0.579,
+  33
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "PYQ Q17, Q25, Q33 (3 marks): find-the-missing-term with 4-digit numbers, a decimal word problem (cloth cut into pieces) and a product with a power (112 × 5⁴). Medium questions use BODMAS, roots, powers, fractions, recurring decimals and algebraic identities in new structures; options are close whole numbers."
+}

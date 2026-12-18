@@ -1,0 +1,8 @@
+{
+ "pattern": "PYQ Q35 (2 marks): upstream and downstream speeds found from distance ÷ time (one leg in minutes), then still-water speed and a time in still water. Medium questions use u = b − s and d = b + s in both directions, round trips, stream speed from times and average speed.",
+ "times": {
+  "easy": 30,
+  "medium": 50,
+  "difficult": 80
+ }
+}

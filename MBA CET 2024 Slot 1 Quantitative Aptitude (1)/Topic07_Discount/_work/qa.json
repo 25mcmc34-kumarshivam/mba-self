@@ -1,0 +1,33 @@
+{
+ "topic": "Discount",
+ "slug": "Topic07_Discount",
+ "pdf": "Discount_60_Practice.pdf",
+ "pages": 16,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  43,
+  0.469,
+  9
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "No pattern in this paper: 2024 Slot 1 QA has no discount question. This set follows the syllabus and the usual CET level: marked price, single and successive discounts, mark-up with discount, 'buy x get y free' and the discount that still leaves a profit.",
+ "skel_by_rule": false
+}

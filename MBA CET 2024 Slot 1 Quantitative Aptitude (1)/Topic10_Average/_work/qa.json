@@ -1,0 +1,32 @@
+{
+ "topic": "Average",
+ "slug": "Topic10_Average",
+ "pdf": "Average_60_Practice.pdf",
+ "pages": 16,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  16,
+  0.569,
+  42
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "PYQ Q10 and Q28 (2 marks): required average for the remaining period, and a new member raising the average (answer with units: items, kg). Medium questions use total = average × count in new structures: replacement, wrong entry corrected, overlapping groups, weighted groups, innings and consecutive numbers."
+}

@@ -1,0 +1,33 @@
+{
+ "topic": "Percentage",
+ "slug": "Topic05_Percentage",
+ "pdf": "Percentage_60_Practice.pdf",
+ "pages": 16,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  27,
+  0.539,
+  47
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "PYQ Q7 and Q8 (2 marks): 'a number exceeds p% of itself by k' and an expression whose value is matched to options written as 'x percent of y'. Medium questions use base changes, successive changes, elections, pass marks, consumption and error questions; options are numbers, percentages and 'x percent of y'.",
+ "skel_by_rule": false
+}

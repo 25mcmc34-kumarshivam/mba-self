@@ -1,0 +1,4176 @@
+[
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Cubes",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 8, 27, 64, 125, ?",
+  "correct": "216",
+  "wrong": [
+   [
+    "186",
+    "repeated the last difference"
+   ],
+   [
+    "240",
+    "added the step change twice"
+   ],
+   [
+    "192",
+    "missed the step change"
+   ],
+   [
+    "189",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: n³ for n = 2, 3, …. Next term = 216.",
+  "p": {
+   "spec": {
+    "kind": "fn",
+    "f": "n**3",
+    "start": 2
+   },
+   "n": 5,
+   "mode": "next"
+  },
+  "no": 1,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "216",
+   "B": "186",
+   "C": "189",
+   "D": "240",
+   "E": "192"
+  },
+  "why": {
+   "B": "repeated the last difference",
+   "C": "added the last two terms",
+   "D": "added the step change twice",
+   "E": "missed the step change"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Squares with an offset",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 8, 15, 24, 35, 48, ?",
+  "correct": "63",
+  "wrong": [
+   [
+    "61",
+    "repeated the last difference"
+   ],
+   [
+    "65",
+    "added the step change twice"
+   ],
+   [
+    "83",
+    "added the last two terms"
+   ],
+   [
+    "96",
+    "doubled the last term"
+   ]
+  ],
+  "method": "Rule: n² − 1 for n = 3, 4, …. Next term = 63.",
+  "p": {
+   "spec": {
+    "kind": "fn",
+    "f": "n**2-1",
+    "start": 3
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 2,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "65",
+   "B": "96",
+   "C": "83",
+   "D": "61",
+   "E": "63"
+  },
+  "why": {
+   "A": "added the step change twice",
+   "B": "doubled the last term",
+   "C": "added the last two terms",
+   "D": "repeated the last difference"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Constant ratio",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 2187, 729, 243, 81, ?",
+  "correct": "27",
+  "wrong": [
+   [
+    "−81",
+    "repeated the last difference"
+   ],
+   [
+    "351",
+    "added the step change twice"
+   ],
+   [
+    "−297",
+    "missed the step change"
+   ],
+   [
+    "324",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: divide by 3. Next term = 27.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 2187,
+    "ops": [
+     [
+      "/",
+      3
+     ],
+     [
+      "/",
+      3
+     ],
+     [
+      "/",
+      3
+     ],
+     [
+      "/",
+      3
+     ]
+    ]
+   },
+   "n": 5,
+   "mode": "next"
+  },
+  "no": 3,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "324",
+   "B": "351",
+   "C": "27",
+   "D": "−81",
+   "E": "−297"
+  },
+  "why": {
+   "A": "added the last two terms",
+   "B": "added the step change twice",
+   "D": "repeated the last difference",
+   "E": "missed the step change"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Alternate add and subtract",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 40, 35, 45, 40, 50, 45, ?",
+  "correct": "55",
+  "wrong": [
+   [
+    "40",
+    "repeated the last difference"
+   ],
+   [
+    "70",
+    "missed the step change"
+   ],
+   [
+    "95",
+    "added the last two terms"
+   ],
+   [
+    "90",
+    "doubled the last term"
+   ]
+  ],
+  "method": "Rule: −5, +10 alternately. Next term = 55.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 40,
+    "ops": [
+     [
+      "-",
+      5
+     ],
+     [
+      "+",
+      10
+     ],
+     [
+      "-",
+      5
+     ],
+     [
+      "+",
+      10
+     ],
+     [
+      "-",
+      5
+     ],
+     [
+      "+",
+      10
+     ]
+    ]
+   },
+   "n": 7,
+   "mode": "next"
+  },
+  "no": 4,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "40",
+   "B": "70",
+   "C": "95",
+   "D": "55",
+   "E": "90"
+  },
+  "why": {
+   "A": "repeated the last difference",
+   "B": "missed the step change",
+   "C": "added the last two terms",
+   "E": "doubled the last term"
+  }
+ },
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Cubes",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 2, 9, 28, 65, 126, ?",
+  "correct": "217",
+  "wrong": [
+   [
+    "187",
+    "repeated the last difference"
+   ],
+   [
+    "241",
+    "added the step change twice"
+   ],
+   [
+    "193",
+    "missed the step change"
+   ],
+   [
+    "191",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: n³ + 1. Next term = 217.",
+  "p": {
+   "spec": {
+    "kind": "fn",
+    "f": "n**3+1",
+    "start": 1
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 5,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "217",
+   "B": "187",
+   "C": "191",
+   "D": "241",
+   "E": "193"
+  },
+  "why": {
+   "B": "repeated the last difference",
+   "C": "added the last two terms",
+   "D": "added the step change twice",
+   "E": "missed the step change"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Constant difference",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 104, 91, 78, 65, 52, ?",
+  "correct": "39",
+  "wrong": [
+   [
+    "38",
+    "missed the step change"
+   ],
+   [
+    "117",
+    "added the last two terms"
+   ],
+   [
+    "104",
+    "doubled the last term"
+   ],
+   [
+    "41",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Rule: subtract 13 each time. Next term = 39.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 104,
+    "ops": [
+     [
+      "-",
+      13
+     ],
+     [
+      "-",
+      13
+     ],
+     [
+      "-",
+      13
+     ],
+     [
+      "-",
+      13
+     ],
+     [
+      "-",
+      13
+     ]
+    ]
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 6,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "41",
+   "B": "38",
+   "C": "117",
+   "D": "39",
+   "E": "104"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "missed the step change",
+   "C": "added the last two terms",
+   "E": "doubled the last term"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Alternate add and subtract",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 15, 22, 18, 25, 21, 28, ?",
+  "correct": "24",
+  "wrong": [
+   [
+    "35",
+    "repeated the last difference"
+   ],
+   [
+    "13",
+    "missed the step change"
+   ],
+   [
+    "49",
+    "added the last two terms"
+   ],
+   [
+    "56",
+    "doubled the last term"
+   ]
+  ],
+  "method": "Rule: +7, −4 alternately. Next term = 24.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 15,
+    "ops": [
+     [
+      "+",
+      7
+     ],
+     [
+      "-",
+      4
+     ],
+     [
+      "+",
+      7
+     ],
+     [
+      "-",
+      4
+     ],
+     [
+      "+",
+      7
+     ],
+     [
+      "-",
+      4
+     ]
+    ]
+   },
+   "n": 7,
+   "mode": "next"
+  },
+  "no": 7,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "35",
+   "B": "13",
+   "C": "56",
+   "D": "49",
+   "E": "24"
+  },
+  "why": {
+   "A": "repeated the last difference",
+   "B": "missed the step change",
+   "C": "doubled the last term",
+   "D": "added the last two terms"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Constant ratio",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 3, 12, 48, 192, ?",
+  "correct": "768",
+  "wrong": [
+   [
+    "336",
+    "repeated the last difference"
+   ],
+   [
+    "876",
+    "added the step change twice"
+   ],
+   [
+    "660",
+    "missed the step change"
+   ],
+   [
+    "240",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: multiply by 4. Next term = 768.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 3,
+    "ops": [
+     [
+      "*",
+      4
+     ],
+     [
+      "*",
+      4
+     ],
+     [
+      "*",
+      4
+     ],
+     [
+      "*",
+      4
+     ]
+    ]
+   },
+   "n": 5,
+   "mode": "next"
+  },
+  "no": 8,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "336",
+   "B": "876",
+   "C": "660",
+   "D": "768",
+   "E": "240"
+  },
+  "why": {
+   "A": "repeated the last difference",
+   "B": "added the step change twice",
+   "C": "missed the step change",
+   "E": "added the last two terms"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Constant difference",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 7, 19, 31, 43, 55, ?",
+  "correct": "67",
+  "wrong": [
+   [
+    "66",
+    "missed the step change"
+   ],
+   [
+    "98",
+    "added the last two terms"
+   ],
+   [
+    "110",
+    "doubled the last term"
+   ],
+   [
+    "69",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Rule: add 12 each time. Next term = 67.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 7,
+    "ops": [
+     [
+      "+",
+      12
+     ],
+     [
+      "+",
+      12
+     ],
+     [
+      "+",
+      12
+     ],
+     [
+      "+",
+      12
+     ],
+     [
+      "+",
+      12
+     ]
+    ]
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 9,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "67",
+   "B": "110",
+   "C": "69",
+   "D": "66",
+   "E": "98"
+  },
+  "why": {
+   "B": "doubled the last term",
+   "C": "slipped by 2",
+   "D": "missed the step change",
+   "E": "added the last two terms"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Squares with an offset",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 2, 5, 10, 17, 26, ?",
+  "correct": "37",
+  "wrong": [
+   [
+    "35",
+    "repeated the last difference"
+   ],
+   [
+    "39",
+    "added the step change twice"
+   ],
+   [
+    "43",
+    "added the last two terms"
+   ],
+   [
+    "52",
+    "doubled the last term"
+   ]
+  ],
+  "method": "Rule: n² + 1. Next term = 37.",
+  "p": {
+   "spec": {
+    "kind": "fn",
+    "f": "n**2+1",
+    "start": 1
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 10,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "39",
+   "B": "52",
+   "C": "37",
+   "D": "35",
+   "E": "43"
+  },
+  "why": {
+   "A": "added the step change twice",
+   "B": "doubled the last term",
+   "D": "repeated the last difference",
+   "E": "added the last two terms"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "n³ + n²",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 2, 12, 36, 80, 150, ?",
+  "correct": "252",
+  "wrong": [
+   [
+    "220",
+    "repeated the last difference"
+   ],
+   [
+    "278",
+    "added the step change twice"
+   ],
+   [
+    "226",
+    "missed the step change"
+   ],
+   [
+    "230",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: n³ + n². Next term = 252.",
+  "p": {
+   "spec": {
+    "kind": "fn",
+    "f": "n**3+n**2",
+    "start": 1
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 11,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "220",
+   "B": "252",
+   "C": "278",
+   "D": "226",
+   "E": "230"
+  },
+  "why": {
+   "A": "repeated the last difference",
+   "C": "added the step change twice",
+   "D": "missed the step change",
+   "E": "added the last two terms"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "×3 and −2 alternately",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 2, 6, 4, 14, 10, 30, 28",
+  "correct": "14",
+  "wrong": [
+   [
+    "4",
+    "4 fits the rule (×3, −2 alternately)"
+   ],
+   [
+    "10",
+    "10 fits the rule (×3, −2 alternately)"
+   ],
+   [
+    "6",
+    "6 fits the rule (×3, −2 alternately)"
+   ],
+   [
+    "30",
+    "30 fits the rule (×3, −2 alternately)"
+   ]
+  ],
+  "method": "Rule: ×3, −2 alternately. The term 14 should be 12.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 2,
+    "ops": [
+     [
+      "*",
+      3
+     ],
+     [
+      "-",
+      2
+     ],
+     [
+      "*",
+      3
+     ],
+     [
+      "-",
+      2
+     ],
+     [
+      "*",
+      3
+     ],
+     [
+      "-",
+      2
+     ]
+    ]
+   },
+   "n": 7,
+   "shown": [
+    "2",
+    "6",
+    "4",
+    "14",
+    "10",
+    "30",
+    "28"
+   ],
+   "mode": "wrong"
+  },
+  "no": 12,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "10",
+   "B": "6",
+   "C": "30",
+   "D": "4",
+   "E": "14"
+  },
+  "why": {
+   "A": "10 fits the rule (×3, −2 alternately)",
+   "B": "6 fits the rule (×3, −2 alternately)",
+   "C": "30 fits the rule (×3, −2 alternately)",
+   "D": "4 fits the rule (×3, −2 alternately)"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "×2 + 1",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 5, 11, 23, 47, 97, 191, 383",
+  "correct": "97",
+  "wrong": [
+   [
+    "47",
+    "47 fits the rule (each term = previous × 2 + 1)"
+   ],
+   [
+    "191",
+    "191 fits the rule (each term = previous × 2 + 1)"
+   ],
+   [
+    "23",
+    "23 fits the rule (each term = previous × 2 + 1)"
+   ],
+   [
+    "383",
+    "383 fits the rule (each term = previous × 2 + 1)"
+   ]
+  ],
+  "method": "Rule: each term = previous × 2 + 1. The term 97 should be 95.",
+  "p": {
+   "spec": {
+    "kind": "lin",
+    "a": 5,
+    "m": 2,
+    "c": 1
+   },
+   "n": 7,
+   "shown": [
+    "5",
+    "11",
+    "23",
+    "47",
+    "97",
+    "191",
+    "383"
+   ],
+   "mode": "wrong"
+  },
+  "no": 13,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "23",
+   "B": "97",
+   "C": "47",
+   "D": "191",
+   "E": "383"
+  },
+  "why": {
+   "A": "23 fits the rule (each term = previous × 2 + 1)",
+   "C": "47 fits the rule (each term = previous × 2 + 1)",
+   "D": "191 fits the rule (each term = previous × 2 + 1)",
+   "E": "383 fits the rule (each term = previous × 2 + 1)"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Differences are cubes",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 1, 2, 10, 37, 101, ?",
+  "correct": "226",
+  "wrong": [
+   [
+    "165",
+    "repeated the last difference"
+   ],
+   [
+    "263",
+    "added the step change twice"
+   ],
+   [
+    "189",
+    "missed the step change"
+   ],
+   [
+    "138",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: differences 1³, 2³, 3³, …. Next term = 226.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 1,
+    "ops": [
+     [
+      "+",
+      1
+     ],
+     [
+      "+",
+      8
+     ],
+     [
+      "+",
+      27
+     ],
+     [
+      "+",
+      64
+     ],
+     [
+      "+",
+      125
+     ]
+    ]
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 14,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "189",
+   "B": "165",
+   "C": "138",
+   "D": "226",
+   "E": "263"
+  },
+  "why": {
+   "A": "missed the step change",
+   "B": "repeated the last difference",
+   "C": "added the last two terms",
+   "E": "added the step change twice"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Sum of previous two",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 3, 4, 7, 11, 19, 29, 47",
+  "correct": "19",
+  "wrong": [
+   [
+    "11",
+    "11 fits the rule (each term = sum of the previous two)"
+   ],
+   [
+    "29",
+    "29 fits the rule (each term = sum of the previous two)"
+   ],
+   [
+    "7",
+    "7 fits the rule (each term = sum of the previous two)"
+   ],
+   [
+    "47",
+    "47 fits the rule (each term = sum of the previous two)"
+   ]
+  ],
+  "method": "Rule: each term = sum of the previous two. The term 19 should be 18.",
+  "p": {
+   "spec": {
+    "kind": "fib",
+    "a": 3,
+    "b": 4
+   },
+   "n": 7,
+   "shown": [
+    "3",
+    "4",
+    "7",
+    "11",
+    "19",
+    "29",
+    "47"
+   ],
+   "mode": "wrong"
+  },
+  "no": 15,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "47",
+   "B": "7",
+   "C": "19",
+   "D": "29",
+   "E": "11"
+  },
+  "why": {
+   "A": "47 fits the rule (each term = sum of the previous two)",
+   "B": "7 fits the rule (each term = sum of the previous two)",
+   "D": "29 fits the rule (each term = sum of the previous two)",
+   "E": "11 fits the rule (each term = sum of the previous two)"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "×2 + 2",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "Which number should replace ? in the series 3, 8, 18, 38, ?, 158?",
+  "correct": "78",
+  "wrong": [
+   [
+    "58",
+    "repeated the previous difference"
+   ],
+   [
+    "98",
+    "averaged the neighbours"
+   ],
+   [
+    "79",
+    "slipped by 1"
+   ],
+   [
+    "77",
+    "slipped by 1"
+   ]
+  ],
+  "method": "Rule: each term = previous × 2 + 2. ? = 78.",
+  "p": {
+   "spec": {
+    "kind": "lin",
+    "a": 3,
+    "m": 2,
+    "c": 2
+   },
+   "n": 6,
+   "k": 4,
+   "mode": "mid"
+  },
+  "no": 16,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "77",
+   "B": "78",
+   "C": "98",
+   "D": "58",
+   "E": "79"
+  },
+  "why": {
+   "A": "slipped by 1",
+   "C": "averaged the neighbours",
+   "D": "repeated the previous difference",
+   "E": "slipped by 1"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Divide by 2, 3, 4, …",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 5040, 2520, 840, 200, 42, 7",
+  "correct": "200",
+  "wrong": [
+   [
+    "840",
+    "840 fits the rule (÷2, ÷3, ÷4, ÷5, ÷6)"
+   ],
+   [
+    "42",
+    "42 fits the rule (÷2, ÷3, ÷4, ÷5, ÷6)"
+   ],
+   [
+    "2520",
+    "2520 fits the rule (÷2, ÷3, ÷4, ÷5, ÷6)"
+   ],
+   [
+    "7",
+    "7 fits the rule (÷2, ÷3, ÷4, ÷5, ÷6)"
+   ]
+  ],
+  "method": "Rule: ÷2, ÷3, ÷4, ÷5, ÷6. The term 200 should be 210.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 5040,
+    "ops": [
+     [
+      "/",
+      2
+     ],
+     [
+      "/",
+      3
+     ],
+     [
+      "/",
+      4
+     ],
+     [
+      "/",
+      5
+     ],
+     [
+      "/",
+      6
+     ]
+    ]
+   },
+   "n": 6,
+   "shown": [
+    "5040",
+    "2520",
+    "840",
+    "200",
+    "42",
+    "7"
+   ],
+   "mode": "wrong"
+  },
+  "no": 17,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "2520",
+   "B": "200",
+   "C": "42",
+   "D": "7",
+   "E": "840"
+  },
+  "why": {
+   "A": "2520 fits the rule (÷2, ÷3, ÷4, ÷5, ÷6)",
+   "C": "42 fits the rule (÷2, ÷3, ÷4, ÷5, ÷6)",
+   "D": "7 fits the rule (÷2, ÷3, ÷4, ÷5, ÷6)",
+   "E": "840 fits the rule (÷2, ÷3, ÷4, ÷5, ÷6)"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Multiply by 1, 2, 3, …",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 3, 3, 6, 18, 76, 360, 2160",
+  "correct": "76",
+  "wrong": [
+   [
+    "18",
+    "18 fits the rule (×1, ×2, ×3, …)"
+   ],
+   [
+    "360",
+    "360 fits the rule (×1, ×2, ×3, …)"
+   ],
+   [
+    "6",
+    "6 fits the rule (×1, ×2, ×3, …)"
+   ],
+   [
+    "2160",
+    "2160 fits the rule (×1, ×2, ×3, …)"
+   ]
+  ],
+  "method": "Rule: ×1, ×2, ×3, …. The term 76 should be 72.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 3,
+    "ops": [
+     [
+      "*",
+      1
+     ],
+     [
+      "*",
+      2
+     ],
+     [
+      "*",
+      3
+     ],
+     [
+      "*",
+      4
+     ],
+     [
+      "*",
+      5
+     ],
+     [
+      "*",
+      6
+     ]
+    ]
+   },
+   "n": 7,
+   "shown": [
+    "3",
+    "3",
+    "6",
+    "18",
+    "76",
+    "360",
+    "2160"
+   ],
+   "mode": "wrong"
+  },
+  "no": 18,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "2160",
+   "B": "18",
+   "C": "6",
+   "D": "76",
+   "E": "360"
+  },
+  "why": {
+   "A": "2160 fits the rule (×1, ×2, ×3, …)",
+   "B": "18 fits the rule (×1, ×2, ×3, …)",
+   "C": "6 fits the rule (×1, ×2, ×3, …)",
+   "E": "360 fits the rule (×1, ×2, ×3, …)"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "n² + k",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 4, 7, 12, 19, 29, 39, 52",
+  "correct": "29",
+  "wrong": [
+   [
+    "19",
+    "19 fits the rule (n² + 3)"
+   ],
+   [
+    "39",
+    "39 fits the rule (n² + 3)"
+   ],
+   [
+    "12",
+    "12 fits the rule (n² + 3)"
+   ],
+   [
+    "52",
+    "52 fits the rule (n² + 3)"
+   ]
+  ],
+  "method": "Rule: n² + 3. The term 29 should be 28.",
+  "p": {
+   "spec": {
+    "kind": "fn",
+    "f": "n**2+3",
+    "start": 1
+   },
+   "n": 7,
+   "shown": [
+    "4",
+    "7",
+    "12",
+    "19",
+    "29",
+    "39",
+    "52"
+   ],
+   "mode": "wrong"
+  },
+  "no": 19,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "52",
+   "B": "39",
+   "C": "29",
+   "D": "12",
+   "E": "19"
+  },
+  "why": {
+   "A": "52 fits the rule (n² + 3)",
+   "B": "39 fits the rule (n² + 3)",
+   "D": "12 fits the rule (n² + 3)",
+   "E": "19 fits the rule (n² + 3)"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "×n ± n",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 5, 4, 6, 15, 56, ?",
+  "correct": "275",
+  "wrong": [
+   [
+    "97",
+    "repeated the last difference"
+   ],
+   [
+    "307",
+    "added the step change twice"
+   ],
+   [
+    "243",
+    "missed the step change"
+   ],
+   [
+    "71",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: ×1 − 1, ×2 − 2, ×3 − 3, …. Next term = 275.",
+  "p": {
+   "spec": {
+    "kind": "mn",
+    "a": 5,
+    "s": -1
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 20,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "275",
+   "B": "307",
+   "C": "243",
+   "D": "97",
+   "E": "71"
+  },
+  "why": {
+   "B": "added the step change twice",
+   "C": "missed the step change",
+   "D": "repeated the last difference",
+   "E": "added the last two terms"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Divide by 2 and 3 alternately",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 7776, 3888, 1300, 648, 216, 108",
+  "correct": "1300",
+  "wrong": [
+   [
+    "3888",
+    "3888 fits the rule (÷2, ÷3 alternately)"
+   ],
+   [
+    "648",
+    "648 fits the rule (÷2, ÷3 alternately)"
+   ],
+   [
+    "7776",
+    "7776 fits the rule (÷2, ÷3 alternately)"
+   ],
+   [
+    "216",
+    "216 fits the rule (÷2, ÷3 alternately)"
+   ]
+  ],
+  "method": "Rule: ÷2, ÷3 alternately. The term 1300 should be 1296.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 7776,
+    "ops": [
+     [
+      "/",
+      2
+     ],
+     [
+      "/",
+      3
+     ],
+     [
+      "/",
+      2
+     ],
+     [
+      "/",
+      3
+     ],
+     [
+      "/",
+      2
+     ]
+    ]
+   },
+   "n": 6,
+   "shown": [
+    "7776",
+    "3888",
+    "1300",
+    "648",
+    "216",
+    "108"
+   ],
+   "mode": "wrong"
+  },
+  "no": 21,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "648",
+   "B": "1300",
+   "C": "216",
+   "D": "3888",
+   "E": "7776"
+  },
+  "why": {
+   "A": "648 fits the rule (÷2, ÷3 alternately)",
+   "C": "216 fits the rule (÷2, ÷3 alternately)",
+   "D": "3888 fits the rule (÷2, ÷3 alternately)",
+   "E": "7776 fits the rule (÷2, ÷3 alternately)"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Differences triple",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 2, 3, 6, 15, 40, 123",
+  "correct": "40",
+  "wrong": [
+   [
+    "15",
+    "15 fits the rule (differences 1, 3, 9, 27, …)"
+   ],
+   [
+    "123",
+    "123 fits the rule (differences 1, 3, 9, 27, …)"
+   ],
+   [
+    "6",
+    "6 fits the rule (differences 1, 3, 9, 27, …)"
+   ],
+   [
+    "3",
+    "3 fits the rule (differences 1, 3, 9, 27, …)"
+   ]
+  ],
+  "method": "Rule: differences 1, 3, 9, 27, …. The term 40 should be 42.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 2,
+    "ops": [
+     [
+      "+",
+      1
+     ],
+     [
+      "+",
+      3
+     ],
+     [
+      "+",
+      9
+     ],
+     [
+      "+",
+      27
+     ],
+     [
+      "+",
+      81
+     ]
+    ]
+   },
+   "n": 6,
+   "shown": [
+    "2",
+    "3",
+    "6",
+    "15",
+    "40",
+    "123"
+   ],
+   "mode": "wrong"
+  },
+  "no": 22,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "123",
+   "B": "15",
+   "C": "3",
+   "D": "40",
+   "E": "6"
+  },
+  "why": {
+   "A": "123 fits the rule (differences 1, 3, 9, 27, …)",
+   "B": "15 fits the rule (differences 1, 3, 9, 27, …)",
+   "C": "3 fits the rule (differences 1, 3, 9, 27, …)",
+   "E": "6 fits the rule (differences 1, 3, 9, 27, …)"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "n² − n",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 2, 6, 12, 20, 30, 44, 56",
+  "correct": "44",
+  "wrong": [
+   [
+    "30",
+    "30 fits the rule (n² − n for n = 2, 3, …)"
+   ],
+   [
+    "56",
+    "56 fits the rule (n² − n for n = 2, 3, …)"
+   ],
+   [
+    "20",
+    "20 fits the rule (n² − n for n = 2, 3, …)"
+   ],
+   [
+    "12",
+    "12 fits the rule (n² − n for n = 2, 3, …)"
+   ]
+  ],
+  "method": "Rule: n² − n for n = 2, 3, …. The term 44 should be 42.",
+  "p": {
+   "spec": {
+    "kind": "fn",
+    "f": "n**2-n",
+    "start": 2
+   },
+   "n": 7,
+   "shown": [
+    "2",
+    "6",
+    "12",
+    "20",
+    "30",
+    "44",
+    "56"
+   ],
+   "mode": "wrong"
+  },
+  "no": 23,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "30",
+   "B": "44",
+   "C": "12",
+   "D": "56",
+   "E": "20"
+  },
+  "why": {
+   "A": "30 fits the rule (n² − n for n = 2, 3, …)",
+   "C": "12 fits the rule (n² − n for n = 2, 3, …)",
+   "D": "56 fits the rule (n² − n for n = 2, 3, …)",
+   "E": "20 fits the rule (n² − n for n = 2, 3, …)"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "×2 + 1",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "Which number should replace ? in the series 4, 9, 19, 39, ?, 159?",
+  "correct": "79",
+  "wrong": [
+   [
+    "59",
+    "repeated the previous difference"
+   ],
+   [
+    "99",
+    "averaged the neighbours"
+   ],
+   [
+    "80",
+    "slipped by 1"
+   ],
+   [
+    "78",
+    "slipped by 1"
+   ]
+  ],
+  "method": "Rule: each term = previous × 2 + 1. ? = 79.",
+  "p": {
+   "spec": {
+    "kind": "lin",
+    "a": 4,
+    "m": 2,
+    "c": 1
+   },
+   "n": 6,
+   "k": 4,
+   "mode": "mid"
+  },
+  "no": 24,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "80",
+   "B": "59",
+   "C": "99",
+   "D": "78",
+   "E": "79"
+  },
+  "why": {
+   "A": "slipped by 1",
+   "B": "repeated the previous difference",
+   "C": "averaged the neighbours",
+   "D": "slipped by 1"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "×2, ×3 alternately",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 2, 4, 12, 24, 72, ?",
+  "correct": "144",
+  "wrong": [
+   [
+    "120",
+    "repeated the last difference"
+   ],
+   [
+    "216",
+    "repeated the last ratio"
+   ],
+   [
+    "180",
+    "added the step change twice"
+   ],
+   [
+    "108",
+    "missed the step change"
+   ]
+  ],
+  "method": "Rule: ×2, ×3 alternately. Next term = 144.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 2,
+    "ops": [
+     [
+      "*",
+      2
+     ],
+     [
+      "*",
+      3
+     ],
+     [
+      "*",
+      2
+     ],
+     [
+      "*",
+      3
+     ],
+     [
+      "*",
+      2
+     ]
+    ]
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 25,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "108",
+   "B": "180",
+   "C": "144",
+   "D": "216",
+   "E": "120"
+  },
+  "why": {
+   "A": "missed the step change",
+   "B": "added the step change twice",
+   "D": "repeated the last ratio",
+   "E": "repeated the last difference"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "n³ + n",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 2, 10, 30, 66, 130, 222",
+  "correct": "66",
+  "wrong": [
+   [
+    "30",
+    "30 fits the rule (n³ + n)"
+   ],
+   [
+    "130",
+    "130 fits the rule (n³ + n)"
+   ],
+   [
+    "10",
+    "10 fits the rule (n³ + n)"
+   ],
+   [
+    "222",
+    "222 fits the rule (n³ + n)"
+   ]
+  ],
+  "method": "Rule: n³ + n. The term 66 should be 68.",
+  "p": {
+   "spec": {
+    "kind": "fn",
+    "f": "n**3+n",
+    "start": 1
+   },
+   "n": 6,
+   "shown": [
+    "2",
+    "10",
+    "30",
+    "66",
+    "130",
+    "222"
+   ],
+   "mode": "wrong"
+  },
+  "no": 26,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "30",
+   "B": "66",
+   "C": "130",
+   "D": "10",
+   "E": "222"
+  },
+  "why": {
+   "A": "30 fits the rule (n³ + n)",
+   "C": "130 fits the rule (n³ + n)",
+   "D": "10 fits the rule (n³ + n)",
+   "E": "222 fits the rule (n³ + n)"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "n³ − n²",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 0, 4, 18, 48, 100, ?",
+  "correct": "180",
+  "wrong": [
+   [
+    "152",
+    "repeated the last difference"
+   ],
+   [
+    "202",
+    "added the step change twice"
+   ],
+   [
+    "158",
+    "missed the step change"
+   ],
+   [
+    "148",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: n³ − n². Next term = 180.",
+  "p": {
+   "spec": {
+    "kind": "fn",
+    "f": "n**3-n**2",
+    "start": 1
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 27,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "180",
+   "B": "152",
+   "C": "148",
+   "D": "158",
+   "E": "202"
+  },
+  "why": {
+   "B": "repeated the last difference",
+   "C": "added the last two terms",
+   "D": "missed the step change",
+   "E": "added the step change twice"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Shrinking differences",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 200, 185, 172, 161, 152, ?",
+  "correct": "145",
+  "wrong": [
+   [
+    "143",
+    "repeated the last difference"
+   ],
+   [
+    "147",
+    "added the step change twice"
+   ],
+   [
+    "313",
+    "added the last two terms"
+   ],
+   [
+    "304",
+    "doubled the last term"
+   ]
+  ],
+  "method": "Rule: subtract 15, 13, 11, 9, 7. Next term = 145.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 200,
+    "ops": [
+     [
+      "-",
+      15
+     ],
+     [
+      "-",
+      13
+     ],
+     [
+      "-",
+      11
+     ],
+     [
+      "-",
+      9
+     ],
+     [
+      "-",
+      7
+     ]
+    ]
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 28,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "313",
+   "B": "147",
+   "C": "145",
+   "D": "143",
+   "E": "304"
+  },
+  "why": {
+   "A": "added the last two terms",
+   "B": "added the step change twice",
+   "D": "repeated the last difference",
+   "E": "doubled the last term"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Multiply by 2, 3, 4, …",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 2, 4, 12, 46, 240, 1440",
+  "correct": "46",
+  "wrong": [
+   [
+    "12",
+    "12 fits the rule (×2, ×3, ×4, …)"
+   ],
+   [
+    "240",
+    "240 fits the rule (×2, ×3, ×4, …)"
+   ],
+   [
+    "4",
+    "4 fits the rule (×2, ×3, ×4, …)"
+   ],
+   [
+    "1440",
+    "1440 fits the rule (×2, ×3, ×4, …)"
+   ]
+  ],
+  "method": "Rule: ×2, ×3, ×4, …. The term 46 should be 48.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 2,
+    "ops": [
+     [
+      "*",
+      2
+     ],
+     [
+      "*",
+      3
+     ],
+     [
+      "*",
+      4
+     ],
+     [
+      "*",
+      5
+     ],
+     [
+      "*",
+      6
+     ]
+    ]
+   },
+   "n": 6,
+   "shown": [
+    "2",
+    "4",
+    "12",
+    "46",
+    "240",
+    "1440"
+   ],
+   "mode": "wrong"
+  },
+  "no": 29,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "4",
+   "B": "1440",
+   "C": "46",
+   "D": "12",
+   "E": "240"
+  },
+  "why": {
+   "A": "4 fits the rule (×2, ×3, ×4, …)",
+   "B": "1440 fits the rule (×2, ×3, ×4, …)",
+   "D": "12 fits the rule (×2, ×3, ×4, …)",
+   "E": "240 fits the rule (×2, ×3, ×4, …)"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Decimal steps",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 1.5, 3.5, 7.5, 15.5, ?",
+  "correct": "31.5",
+  "wrong": [
+   [
+    "23.5",
+    "repeated the last difference"
+   ],
+   [
+    "35.5",
+    "added the step change twice"
+   ],
+   [
+    "27.5",
+    "missed the step change"
+   ],
+   [
+    "23",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: differences 2, 4, 8, 16. Next term = 31.5.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": "1.5",
+    "ops": [
+     [
+      "+",
+      2
+     ],
+     [
+      "+",
+      4
+     ],
+     [
+      "+",
+      8
+     ],
+     [
+      "+",
+      16
+     ]
+    ]
+   },
+   "n": 5,
+   "mode": "next"
+  },
+  "no": 30,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "35.5",
+   "B": "23",
+   "C": "23.5",
+   "D": "31.5",
+   "E": "27.5"
+  },
+  "why": {
+   "A": "added the step change twice",
+   "B": "added the last two terms",
+   "C": "repeated the last difference",
+   "E": "missed the step change"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "×n ± n",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 1, 2, 6, 21, 88, ?",
+  "correct": "445",
+  "wrong": [
+   [
+    "155",
+    "repeated the last difference"
+   ],
+   [
+    "497",
+    "added the step change twice"
+   ],
+   [
+    "393",
+    "missed the step change"
+   ],
+   [
+    "109",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: ×1 + 1, ×2 + 2, ×3 + 3, …. Next term = 445.",
+  "p": {
+   "spec": {
+    "kind": "mn",
+    "a": 1,
+    "s": 1
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 31,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "109",
+   "B": "497",
+   "C": "393",
+   "D": "155",
+   "E": "445"
+  },
+  "why": {
+   "A": "added the last two terms",
+   "B": "added the step change twice",
+   "C": "missed the step change",
+   "D": "repeated the last difference"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "Differences grow by 2",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 11, 13, 17, 25, 31, 41, 53",
+  "correct": "25",
+  "wrong": [
+   [
+    "17",
+    "17 fits the rule (differences 2, 4, 6, 8, …)"
+   ],
+   [
+    "31",
+    "31 fits the rule (differences 2, 4, 6, 8, …)"
+   ],
+   [
+    "13",
+    "13 fits the rule (differences 2, 4, 6, 8, …)"
+   ],
+   [
+    "41",
+    "41 fits the rule (differences 2, 4, 6, 8, …)"
+   ]
+  ],
+  "method": "Rule: differences 2, 4, 6, 8, …. The term 25 should be 23.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 11,
+    "ops": [
+     [
+      "+",
+      2
+     ],
+     [
+      "+",
+      4
+     ],
+     [
+      "+",
+      6
+     ],
+     [
+      "+",
+      8
+     ],
+     [
+      "+",
+      10
+     ],
+     [
+      "+",
+      12
+     ]
+    ]
+   },
+   "n": 7,
+   "shown": [
+    "11",
+    "13",
+    "17",
+    "25",
+    "31",
+    "41",
+    "53"
+   ],
+   "mode": "wrong"
+  },
+  "no": 32,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "31",
+   "B": "13",
+   "C": "25",
+   "D": "41",
+   "E": "17"
+  },
+  "why": {
+   "A": "31 fits the rule (differences 2, 4, 6, 8, …)",
+   "B": "13 fits the rule (differences 2, 4, 6, 8, …)",
+   "D": "41 fits the rule (differences 2, 4, 6, 8, …)",
+   "E": "17 fits the rule (differences 2, 4, 6, 8, …)"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Consecutive primes",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 11, 13, 17, 19, 25, 29, 31",
+  "correct": "25",
+  "wrong": [
+   [
+    "19",
+    "19 fits the rule (consecutive prime numbers)"
+   ],
+   [
+    "29",
+    "29 fits the rule (consecutive prime numbers)"
+   ],
+   [
+    "17",
+    "17 fits the rule (consecutive prime numbers)"
+   ],
+   [
+    "31",
+    "31 fits the rule (consecutive prime numbers)"
+   ]
+  ],
+  "method": "Rule: consecutive prime numbers. The term 25 should be 23.",
+  "p": {
+   "spec": {
+    "kind": "list",
+    "L": [
+     11,
+     13,
+     17,
+     19,
+     23,
+     29,
+     31
+    ]
+   },
+   "n": 7,
+   "shown": [
+    "11",
+    "13",
+    "17",
+    "19",
+    "25",
+    "29",
+    "31"
+   ],
+   "mode": "wrong"
+  },
+  "no": 33,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "17",
+   "B": "31",
+   "C": "29",
+   "D": "19",
+   "E": "25"
+  },
+  "why": {
+   "A": "17 fits the rule (consecutive prime numbers)",
+   "B": "31 fits the rule (consecutive prime numbers)",
+   "C": "29 fits the rule (consecutive prime numbers)",
+   "D": "19 fits the rule (consecutive prime numbers)"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "+3, ×2 alternately",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 1, 4, 8, 11, 22, ?",
+  "correct": "25",
+  "wrong": [
+   [
+    "33",
+    "repeated the last difference"
+   ],
+   [
+    "44",
+    "repeated the last ratio"
+   ],
+   [
+    "17",
+    "missed the step change"
+   ],
+   [
+    "27",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Rule: +3, ×2 alternately. Next term = 25.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 1,
+    "ops": [
+     [
+      "+",
+      3
+     ],
+     [
+      "*",
+      2
+     ],
+     [
+      "+",
+      3
+     ],
+     [
+      "*",
+      2
+     ],
+     [
+      "+",
+      3
+     ]
+    ]
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 34,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "25",
+   "B": "27",
+   "C": "44",
+   "D": "33",
+   "E": "17"
+  },
+  "why": {
+   "B": "slipped by 2",
+   "C": "repeated the last ratio",
+   "D": "repeated the last difference",
+   "E": "missed the step change"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Differences are squares",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 2, 3, 7, 16, 32, ?",
+  "correct": "57",
+  "wrong": [
+   [
+    "48",
+    "repeated the last difference"
+   ],
+   [
+    "64",
+    "repeated the last ratio"
+   ],
+   [
+    "50",
+    "missed the step change"
+   ],
+   [
+    "59",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Rule: differences 1², 2², 3², …. Next term = 57.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 2,
+    "ops": [
+     [
+      "+",
+      1
+     ],
+     [
+      "+",
+      4
+     ],
+     [
+      "+",
+      9
+     ],
+     [
+      "+",
+      16
+     ],
+     [
+      "+",
+      25
+     ]
+    ]
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 35,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "50",
+   "B": "59",
+   "C": "57",
+   "D": "64",
+   "E": "48"
+  },
+  "why": {
+   "A": "missed the step change",
+   "B": "slipped by 2",
+   "D": "repeated the last ratio",
+   "E": "repeated the last difference"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Square then −1",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 2, 3, 8, 63, ?",
+  "correct": "3968",
+  "wrong": [
+   [
+    "118",
+    "repeated the last difference"
+   ],
+   [
+    "4018",
+    "added the step change twice"
+   ],
+   [
+    "3918",
+    "missed the step change"
+   ],
+   [
+    "71",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: each term = (previous)² − 1. Next term = 3968.",
+  "p": {
+   "spec": {
+    "kind": "sq",
+    "a": 2,
+    "c": -1
+   },
+   "n": 5,
+   "mode": "next"
+  },
+  "no": 36,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "3968",
+   "B": "118",
+   "C": "3918",
+   "D": "4018",
+   "E": "71"
+  },
+  "why": {
+   "B": "repeated the last difference",
+   "C": "missed the step change",
+   "D": "added the step change twice",
+   "E": "added the last two terms"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Squares of primes",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 4, 9, 25, 49, 125, 169, 289",
+  "correct": "125",
+  "wrong": [
+   [
+    "49",
+    "49 fits the rule (squares of the primes 2, 3, 5, 7, 11, 13, 17)"
+   ],
+   [
+    "169",
+    "169 fits the rule (squares of the primes 2, 3, 5, 7, 11, 13, 17)"
+   ],
+   [
+    "25",
+    "25 fits the rule (squares of the primes 2, 3, 5, 7, 11, 13, 17)"
+   ],
+   [
+    "289",
+    "289 fits the rule (squares of the primes 2, 3, 5, 7, 11, 13, 17)"
+   ]
+  ],
+  "method": "Rule: squares of the primes 2, 3, 5, 7, 11, 13, 17. The term 125 should be 121.",
+  "p": {
+   "spec": {
+    "kind": "list",
+    "L": [
+     4,
+     9,
+     25,
+     49,
+     121,
+     169,
+     289
+    ]
+   },
+   "n": 7,
+   "shown": [
+    "4",
+    "9",
+    "25",
+    "49",
+    "125",
+    "169",
+    "289"
+   ],
+   "mode": "wrong"
+  },
+  "no": 37,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "25",
+   "B": "169",
+   "C": "49",
+   "D": "289",
+   "E": "125"
+  },
+  "why": {
+   "A": "25 fits the rule (squares of the primes 2, 3, 5, 7, 11, 13, 17)",
+   "B": "169 fits the rule (squares of the primes 2, 3, 5, 7, 11, 13, 17)",
+   "C": "49 fits the rule (squares of the primes 2, 3, 5, 7, 11, 13, 17)",
+   "D": "289 fits the rule (squares of the primes 2, 3, 5, 7, 11, 13, 17)"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Square then +1",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 2, 5, 26, ?",
+  "correct": "677",
+  "wrong": [
+   [
+    "47",
+    "repeated the last difference"
+   ],
+   [
+    "695",
+    "added the step change twice"
+   ],
+   [
+    "659",
+    "missed the step change"
+   ],
+   [
+    "31",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: each term = (previous)² + 1. Next term = 677.",
+  "p": {
+   "spec": {
+    "kind": "sq",
+    "a": 2,
+    "c": 1
+   },
+   "n": 4,
+   "mode": "next"
+  },
+  "no": 38,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "659",
+   "B": "47",
+   "C": "677",
+   "D": "31",
+   "E": "695"
+  },
+  "why": {
+   "A": "missed the step change",
+   "B": "repeated the last difference",
+   "D": "added the last two terms",
+   "E": "added the step change twice"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "n³ − 1",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 7, 26, 63, 126, 215, 342",
+  "correct": "126",
+  "wrong": [
+   [
+    "63",
+    "63 fits the rule (n³ − 1 for n = 2, 3, …)"
+   ],
+   [
+    "215",
+    "215 fits the rule (n³ − 1 for n = 2, 3, …)"
+   ],
+   [
+    "26",
+    "26 fits the rule (n³ − 1 for n = 2, 3, …)"
+   ],
+   [
+    "342",
+    "342 fits the rule (n³ − 1 for n = 2, 3, …)"
+   ]
+  ],
+  "method": "Rule: n³ − 1 for n = 2, 3, …. The term 126 should be 124.",
+  "p": {
+   "spec": {
+    "kind": "fn",
+    "f": "n**3-1",
+    "start": 2
+   },
+   "n": 6,
+   "shown": [
+    "7",
+    "26",
+    "63",
+    "126",
+    "215",
+    "342"
+   ],
+   "mode": "wrong"
+  },
+  "no": 39,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "126",
+   "B": "26",
+   "C": "215",
+   "D": "63",
+   "E": "342"
+  },
+  "why": {
+   "B": "26 fits the rule (n³ − 1 for n = 2, 3, …)",
+   "C": "215 fits the rule (n³ − 1 for n = 2, 3, …)",
+   "D": "63 fits the rule (n³ − 1 for n = 2, 3, …)",
+   "E": "342 fits the rule (n³ − 1 for n = 2, 3, …)"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Decimal ratio",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 2.4, 3.6, 5.4, 8.1, ?",
+  "correct": "12.15",
+  "wrong": [
+   [
+    "10.8",
+    "repeated the last difference"
+   ],
+   [
+    "13.05",
+    "added the step change twice"
+   ],
+   [
+    "11.25",
+    "missed the step change"
+   ],
+   [
+    "13.5",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: multiply by 1.5. Next term = 12.15.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": "2.4",
+    "ops": [
+     [
+      "*",
+      "1.5"
+     ],
+     [
+      "*",
+      "1.5"
+     ],
+     [
+      "*",
+      "1.5"
+     ],
+     [
+      "*",
+      "1.5"
+     ]
+    ]
+   },
+   "n": 5,
+   "mode": "next"
+  },
+  "no": 40,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "11.25",
+   "B": "10.8",
+   "C": "13.5",
+   "D": "12.15",
+   "E": "13.05"
+  },
+  "why": {
+   "A": "missed the step change",
+   "B": "repeated the last difference",
+   "C": "added the last two terms",
+   "E": "added the step change twice"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Ratio 2.5",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 8, 20, 50, 125, ?",
+  "correct": "312.5",
+  "wrong": [
+   [
+    "200",
+    "repeated the last difference"
+   ],
+   [
+    "357.5",
+    "added the step change twice"
+   ],
+   [
+    "267.5",
+    "missed the step change"
+   ],
+   [
+    "175",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: multiply by 2.5. Next term = 312.5.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 8,
+    "ops": [
+     [
+      "*",
+      "2.5"
+     ],
+     [
+      "*",
+      "2.5"
+     ],
+     [
+      "*",
+      "2.5"
+     ],
+     [
+      "*",
+      "2.5"
+     ]
+    ]
+   },
+   "n": 5,
+   "mode": "next"
+  },
+  "no": 41,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "357.5",
+   "B": "267.5",
+   "C": "175",
+   "D": "312.5",
+   "E": "200"
+  },
+  "why": {
+   "A": "added the step change twice",
+   "B": "missed the step change",
+   "C": "added the last two terms",
+   "E": "repeated the last difference"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Differences double",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 5, 6, 8, 12, 22, 36, 68",
+  "correct": "22",
+  "wrong": [
+   [
+    "12",
+    "12 fits the rule (differences 1, 2, 4, 8, …)"
+   ],
+   [
+    "36",
+    "36 fits the rule (differences 1, 2, 4, 8, …)"
+   ],
+   [
+    "8",
+    "8 fits the rule (differences 1, 2, 4, 8, …)"
+   ],
+   [
+    "68",
+    "68 fits the rule (differences 1, 2, 4, 8, …)"
+   ]
+  ],
+  "method": "Rule: differences 1, 2, 4, 8, …. The term 22 should be 20.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 5,
+    "ops": [
+     [
+      "+",
+      1
+     ],
+     [
+      "+",
+      2
+     ],
+     [
+      "+",
+      4
+     ],
+     [
+      "+",
+      8
+     ],
+     [
+      "+",
+      16
+     ],
+     [
+      "+",
+      32
+     ]
+    ]
+   },
+   "n": 7,
+   "shown": [
+    "5",
+    "6",
+    "8",
+    "12",
+    "22",
+    "36",
+    "68"
+   ],
+   "mode": "wrong"
+  },
+  "no": 42,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "68",
+   "B": "22",
+   "C": "36",
+   "D": "12",
+   "E": "8"
+  },
+  "why": {
+   "A": "68 fits the rule (differences 1, 2, 4, 8, …)",
+   "C": "36 fits the rule (differences 1, 2, 4, 8, …)",
+   "D": "12 fits the rule (differences 1, 2, 4, 8, …)",
+   "E": "8 fits the rule (differences 1, 2, 4, 8, …)"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "×3 − 1",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 2, 5, 14, 43, 122, 365",
+  "correct": "43",
+  "wrong": [
+   [
+    "14",
+    "14 fits the rule (each term = previous × 3 − 1)"
+   ],
+   [
+    "122",
+    "122 fits the rule (each term = previous × 3 − 1)"
+   ],
+   [
+    "5",
+    "5 fits the rule (each term = previous × 3 − 1)"
+   ],
+   [
+    "365",
+    "365 fits the rule (each term = previous × 3 − 1)"
+   ]
+  ],
+  "method": "Rule: each term = previous × 3 − 1. The term 43 should be 41.",
+  "p": {
+   "spec": {
+    "kind": "lin",
+    "a": 2,
+    "m": 3,
+    "c": -1
+   },
+   "n": 6,
+   "shown": [
+    "2",
+    "5",
+    "14",
+    "43",
+    "122",
+    "365"
+   ],
+   "mode": "wrong"
+  },
+  "no": 43,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "43",
+   "B": "365",
+   "C": "14",
+   "D": "122",
+   "E": "5"
+  },
+  "why": {
+   "B": "365 fits the rule (each term = previous × 3 − 1)",
+   "C": "14 fits the rule (each term = previous × 3 − 1)",
+   "D": "122 fits the rule (each term = previous × 3 − 1)",
+   "E": "5 fits the rule (each term = previous × 3 − 1)"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Prime differences",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 10, 12, 15, 20, 27, ?",
+  "correct": "38",
+  "wrong": [
+   [
+    "34",
+    "repeated the last difference"
+   ],
+   [
+    "40",
+    "added the step change twice"
+   ],
+   [
+    "36",
+    "missed the step change"
+   ],
+   [
+    "47",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: differences are primes 2, 3, 5, 7, 11. Next term = 38.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 10,
+    "ops": [
+     [
+      "+",
+      2
+     ],
+     [
+      "+",
+      3
+     ],
+     [
+      "+",
+      5
+     ],
+     [
+      "+",
+      7
+     ],
+     [
+      "+",
+      11
+     ]
+    ]
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 44,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "40",
+   "B": "36",
+   "C": "34",
+   "D": "47",
+   "E": "38"
+  },
+  "why": {
+   "A": "added the step change twice",
+   "B": "missed the step change",
+   "C": "repeated the last difference",
+   "D": "added the last two terms"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "Differences grow by 2",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 6, 9, 14, 21, 31, 41, 54",
+  "correct": "31",
+  "wrong": [
+   [
+    "21",
+    "21 fits the rule (differences 3, 5, 7, 9, …)"
+   ],
+   [
+    "41",
+    "41 fits the rule (differences 3, 5, 7, 9, …)"
+   ],
+   [
+    "14",
+    "14 fits the rule (differences 3, 5, 7, 9, …)"
+   ],
+   [
+    "54",
+    "54 fits the rule (differences 3, 5, 7, 9, …)"
+   ]
+  ],
+  "method": "Rule: differences 3, 5, 7, 9, …. The term 31 should be 30.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 6,
+    "ops": [
+     [
+      "+",
+      3
+     ],
+     [
+      "+",
+      5
+     ],
+     [
+      "+",
+      7
+     ],
+     [
+      "+",
+      9
+     ],
+     [
+      "+",
+      11
+     ],
+     [
+      "+",
+      13
+     ]
+    ]
+   },
+   "n": 7,
+   "shown": [
+    "6",
+    "9",
+    "14",
+    "21",
+    "31",
+    "41",
+    "54"
+   ],
+   "mode": "wrong"
+  },
+  "no": 45,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "31",
+   "B": "14",
+   "C": "54",
+   "D": "21",
+   "E": "41"
+  },
+  "why": {
+   "B": "14 fits the rule (differences 3, 5, 7, 9, …)",
+   "C": "54 fits the rule (differences 3, 5, 7, 9, …)",
+   "D": "21 fits the rule (differences 3, 5, 7, 9, …)",
+   "E": "41 fits the rule (differences 3, 5, 7, 9, …)"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Prime differences",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 3, 5, 8, 13, 20, 31, ?",
+  "correct": "44",
+  "wrong": [
+   [
+    "42",
+    "repeated the last difference"
+   ],
+   [
+    "48",
+    "added the step change twice"
+   ],
+   [
+    "40",
+    "missed the step change"
+   ],
+   [
+    "51",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: differences are primes 2, 3, 5, 7, 11, 13. Next term = 44.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 3,
+    "ops": [
+     [
+      "+",
+      2
+     ],
+     [
+      "+",
+      3
+     ],
+     [
+      "+",
+      5
+     ],
+     [
+      "+",
+      7
+     ],
+     [
+      "+",
+      11
+     ],
+     [
+      "+",
+      13
+     ]
+    ]
+   },
+   "n": 7,
+   "mode": "next"
+  },
+  "no": 46,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "40",
+   "B": "51",
+   "C": "48",
+   "D": "44",
+   "E": "42"
+  },
+  "why": {
+   "A": "missed the step change",
+   "B": "added the last two terms",
+   "C": "added the step change twice",
+   "E": "repeated the last difference"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "×2 and +3 alternately",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 4, 8, 11, 22, 26, 50, 53",
+  "correct": "26",
+  "wrong": [
+   [
+    "22",
+    "22 fits the rule (×2, +3 alternately)"
+   ],
+   [
+    "50",
+    "50 fits the rule (×2, +3 alternately)"
+   ],
+   [
+    "11",
+    "11 fits the rule (×2, +3 alternately)"
+   ],
+   [
+    "53",
+    "53 fits the rule (×2, +3 alternately)"
+   ]
+  ],
+  "method": "Rule: ×2, +3 alternately. The term 26 should be 25.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 4,
+    "ops": [
+     [
+      "*",
+      2
+     ],
+     [
+      "+",
+      3
+     ],
+     [
+      "*",
+      2
+     ],
+     [
+      "+",
+      3
+     ],
+     [
+      "*",
+      2
+     ],
+     [
+      "+",
+      3
+     ]
+    ]
+   },
+   "n": 7,
+   "shown": [
+    "4",
+    "8",
+    "11",
+    "22",
+    "26",
+    "50",
+    "53"
+   ],
+   "mode": "wrong"
+  },
+  "no": 47,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "22",
+   "B": "53",
+   "C": "26",
+   "D": "50",
+   "E": "11"
+  },
+  "why": {
+   "A": "22 fits the rule (×2, +3 alternately)",
+   "B": "53 fits the rule (×2, +3 alternately)",
+   "D": "50 fits the rule (×2, +3 alternately)",
+   "E": "11 fits the rule (×2, +3 alternately)"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Ratio 1.5",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "Which number should replace ? in the series 16, 24, 36, 54, ?, 121.5?",
+  "correct": "81",
+  "wrong": [
+   [
+    "72",
+    "repeated the previous difference"
+   ],
+   [
+    "82",
+    "slipped by 1"
+   ],
+   [
+    "80",
+    "slipped by 1"
+   ],
+   [
+    "99",
+    "went one step too far"
+   ]
+  ],
+  "method": "Rule: multiply by 1.5. ? = 81.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 16,
+    "ops": [
+     [
+      "*",
+      "1.5"
+     ],
+     [
+      "*",
+      "1.5"
+     ],
+     [
+      "*",
+      "1.5"
+     ],
+     [
+      "*",
+      "1.5"
+     ],
+     [
+      "*",
+      "1.5"
+     ]
+    ]
+   },
+   "n": 6,
+   "k": 4,
+   "mode": "mid"
+  },
+  "no": 48,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "99",
+   "B": "81",
+   "C": "82",
+   "D": "72",
+   "E": "80"
+  },
+  "why": {
+   "A": "went one step too far",
+   "C": "slipped by 1",
+   "D": "repeated the previous difference",
+   "E": "slipped by 1"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Sum of previous two",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 2, 5, 7, 12, 19, 32, 50",
+  "correct": "32",
+  "wrong": [
+   [
+    "19",
+    "19 fits the rule (each term = sum of the previous two)"
+   ],
+   [
+    "50",
+    "50 fits the rule (each term = sum of the previous two)"
+   ],
+   [
+    "12",
+    "12 fits the rule (each term = sum of the previous two)"
+   ],
+   [
+    "7",
+    "7 fits the rule (each term = sum of the previous two)"
+   ]
+  ],
+  "method": "Rule: each term = sum of the previous two. The term 32 should be 31.",
+  "p": {
+   "spec": {
+    "kind": "fib",
+    "a": 2,
+    "b": 5
+   },
+   "n": 7,
+   "shown": [
+    "2",
+    "5",
+    "7",
+    "12",
+    "19",
+    "32",
+    "50"
+   ],
+   "mode": "wrong"
+  },
+  "no": 49,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "7",
+   "B": "50",
+   "C": "19",
+   "D": "12",
+   "E": "32"
+  },
+  "why": {
+   "A": "7 fits the rule (each term = sum of the previous two)",
+   "B": "50 fits the rule (each term = sum of the previous two)",
+   "C": "19 fits the rule (each term = sum of the previous two)",
+   "D": "12 fits the rule (each term = sum of the previous two)"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Shrinking differences",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 100, 90, 82, 76, 72, ?",
+  "correct": "70",
+  "wrong": [
+   [
+    "68",
+    "repeated the last difference"
+   ],
+   [
+    "72",
+    "added the step change twice"
+   ],
+   [
+    "148",
+    "added the last two terms"
+   ],
+   [
+    "144",
+    "doubled the last term"
+   ]
+  ],
+  "method": "Rule: subtract 10, 8, 6, 4, 2. Next term = 70.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 100,
+    "ops": [
+     [
+      "-",
+      10
+     ],
+     [
+      "-",
+      8
+     ],
+     [
+      "-",
+      6
+     ],
+     [
+      "-",
+      4
+     ],
+     [
+      "-",
+      2
+     ]
+    ]
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 50,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "144",
+   "B": "148",
+   "C": "68",
+   "D": "70",
+   "E": "72"
+  },
+  "why": {
+   "A": "doubled the last term",
+   "B": "added the last two terms",
+   "C": "repeated the last difference",
+   "E": "added the step change twice"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Second differences double",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 1, 3, 6, 11, 20, 37, ?",
+  "correct": "70",
+  "wrong": [
+   [
+    "54",
+    "repeated the last difference"
+   ],
+   [
+    "78",
+    "added the step change twice"
+   ],
+   [
+    "62",
+    "missed the step change"
+   ],
+   [
+    "57",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: differences 2, 3, 5, 9, 17, 33 (their differences 1, 2, 4, 8, 16). Next term = 70.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 1,
+    "ops": [
+     [
+      "+",
+      2
+     ],
+     [
+      "+",
+      3
+     ],
+     [
+      "+",
+      5
+     ],
+     [
+      "+",
+      9
+     ],
+     [
+      "+",
+      17
+     ],
+     [
+      "+",
+      33
+     ]
+    ]
+   },
+   "n": 7,
+   "mode": "next"
+  },
+  "no": 51,
+  "key": "D",
+  "time": 80,
+  "options": {
+   "A": "62",
+   "B": "78",
+   "C": "57",
+   "D": "70",
+   "E": "54"
+  },
+  "why": {
+   "A": "missed the step change",
+   "B": "added the step change twice",
+   "C": "added the last two terms",
+   "E": "repeated the last difference"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Fraction series",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "What comes next in the series 1/2, 2/3, 3/5, 5/8, 8/13, ?",
+  "correct": "13/21",
+  "wrong": [
+   [
+    "2/3",
+    "slipped the numerator"
+   ],
+   [
+    "13/22",
+    "slipped the denominator"
+   ],
+   [
+    "21/13",
+    "inverted the fraction"
+   ],
+   [
+    "4/7",
+    "numerator one short"
+   ]
+  ],
+  "method": "Rule: numerators and denominators follow Fibonacci numbers: next = (previous numerator + denominator)… Next = 13/21.",
+  "p": {
+   "spec": {
+    "kind": "fr_fib"
+   },
+   "n": 6,
+   "mode": "frac"
+  },
+  "no": 52,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "21/13",
+   "B": "13/21",
+   "C": "4/7",
+   "D": "2/3",
+   "E": "13/22"
+  },
+  "why": {
+   "A": "inverted the fraction",
+   "C": "numerator one short",
+   "D": "slipped the numerator",
+   "E": "slipped the denominator"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "×3 − growing number",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 2, 5, 13, 36, 104, ?",
+  "correct": "307",
+  "wrong": [
+   [
+    "172",
+    "repeated the last difference"
+   ],
+   [
+    "352",
+    "added the step change twice"
+   ],
+   [
+    "262",
+    "missed the step change"
+   ],
+   [
+    "140",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: ×3 − 1, ×3 − 2, ×3 − 3, …. Next term = 307.",
+  "p": {
+   "spec": {
+    "kind": "mk",
+    "a": 2,
+    "m": 3,
+    "s": -1
+   },
+   "n": 6,
+   "mode": "next"
+  },
+  "no": 53,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "262",
+   "B": "140",
+   "C": "352",
+   "D": "172",
+   "E": "307"
+  },
+  "why": {
+   "A": "missed the step change",
+   "B": "added the last two terms",
+   "C": "added the step change twice",
+   "D": "repeated the last difference"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Second differences triple",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 5, 8, 12, 19, 35, 78, ?",
+  "correct": "202",
+  "wrong": [
+   [
+    "121",
+    "repeated the last difference"
+   ],
+   [
+    "229",
+    "added the step change twice"
+   ],
+   [
+    "175",
+    "missed the step change"
+   ],
+   [
+    "113",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: differences 3, 4, 7, 16, 43, 124 (their differences 1, 3, 9, 27, 81). Next term = 202.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 5,
+    "ops": [
+     [
+      "+",
+      3
+     ],
+     [
+      "+",
+      4
+     ],
+     [
+      "+",
+      7
+     ],
+     [
+      "+",
+      16
+     ],
+     [
+      "+",
+      43
+     ],
+     [
+      "+",
+      124
+     ]
+    ]
+   },
+   "n": 7,
+   "mode": "next"
+  },
+  "no": 54,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "202",
+   "B": "175",
+   "C": "121",
+   "D": "229",
+   "E": "113"
+  },
+  "why": {
+   "B": "missed the step change",
+   "C": "repeated the last difference",
+   "D": "added the step change twice",
+   "E": "added the last two terms"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Two interleaved series",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 2, 30, 4, 27, 8, 24, 18, 21, 32",
+  "correct": "18",
+  "wrong": [
+   [
+    "24",
+    "24 fits the rule (odd places ×2 (2, 4, 8, …), even places −3 (30, 27, 24, …))"
+   ],
+   [
+    "21",
+    "21 fits the rule (odd places ×2 (2, 4, 8, …), even places −3 (30, 27, 24, …))"
+   ],
+   [
+    "8",
+    "8 fits the rule (odd places ×2 (2, 4, 8, …), even places −3 (30, 27, 24, …))"
+   ],
+   [
+    "32",
+    "32 fits the rule (odd places ×2 (2, 4, 8, …), even places −3 (30, 27, 24, …))"
+   ]
+  ],
+  "method": "Rule: odd places ×2 (2, 4, 8, …), even places −3 (30, 27, 24, …). The term 18 should be 16.",
+  "p": {
+   "spec": {
+    "kind": "inter",
+    "s1": {
+     "kind": "ops",
+     "a": 2,
+     "ops": [
+      [
+       "*",
+       2
+      ],
+      [
+       "*",
+       2
+      ],
+      [
+       "*",
+       2
+      ],
+      [
+       "*",
+       2
+      ]
+     ]
+    },
+    "s2": {
+     "kind": "ops",
+     "a": 30,
+     "ops": [
+      [
+       "-",
+       3
+      ],
+      [
+       "-",
+       3
+      ],
+      [
+       "-",
+       3
+      ]
+     ]
+    }
+   },
+   "n": 9,
+   "shown": [
+    "2",
+    "30",
+    "4",
+    "27",
+    "8",
+    "24",
+    "18",
+    "21",
+    "32"
+   ],
+   "mode": "wrong"
+  },
+  "no": 55,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "8",
+   "B": "32",
+   "C": "24",
+   "D": "21",
+   "E": "18"
+  },
+  "why": {
+   "A": "8 fits the rule (odd places ×2 (2, 4, 8, …), even places −3 (30, 27, 24, …))",
+   "B": "32 fits the rule (odd places ×2 (2, 4, 8, …), even places −3 (30, 27, 24, …))",
+   "C": "24 fits the rule (odd places ×2 (2, 4, 8, …), even places −3 (30, 27, 24, …))",
+   "D": "21 fits the rule (odd places ×2 (2, 4, 8, …), even places −3 (30, 27, 24, …))"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Prime gaps (trap: odd gaps)",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 5, 10, 17, 28, 41, 60",
+  "correct": "60",
+  "wrong": [
+   [
+    "41",
+    "41 fits the rule (differences are primes 5, 7, 11, 13, 17 (not odd numbers 5, 7, 9, 11, …))"
+   ],
+   [
+    "28",
+    "28 fits the rule (differences are primes 5, 7, 11, 13, 17 (not odd numbers 5, 7, 9, 11, …))"
+   ],
+   [
+    "17",
+    "17 fits the rule (differences are primes 5, 7, 11, 13, 17 (not odd numbers 5, 7, 9, 11, …))"
+   ],
+   [
+    "10",
+    "10 fits the rule (differences are primes 5, 7, 11, 13, 17 (not odd numbers 5, 7, 9, 11, …))"
+   ]
+  ],
+  "method": "Rule: differences are primes 5, 7, 11, 13, 17 (not odd numbers 5, 7, 9, 11, …). The term 60 should be 58.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 5,
+    "ops": [
+     [
+      "+",
+      5
+     ],
+     [
+      "+",
+      7
+     ],
+     [
+      "+",
+      11
+     ],
+     [
+      "+",
+      13
+     ],
+     [
+      "+",
+      17
+     ]
+    ]
+   },
+   "n": 6,
+   "shown": [
+    "5",
+    "10",
+    "17",
+    "28",
+    "41",
+    "60"
+   ],
+   "mode": "wrong"
+  },
+  "no": 56,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "10",
+   "B": "60",
+   "C": "17",
+   "D": "28",
+   "E": "41"
+  },
+  "why": {
+   "A": "10 fits the rule (differences are primes 5, 7, 11, 13, 17 (not odd numbers 5, 7, 9, 11, …))",
+   "C": "17 fits the rule (differences are primes 5, 7, 11, 13, 17 (not odd numbers 5, 7, 9, 11, …))",
+   "D": "28 fits the rule (differences are primes 5, 7, 11, 13, 17 (not odd numbers 5, 7, 9, 11, …))",
+   "E": "41 fits the rule (differences are primes 5, 7, 11, 13, 17 (not odd numbers 5, 7, 9, 11, …))"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Two interleaved series",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 1, 100, 4, 90, 9, 80, 16, 72, 25",
+  "correct": "72",
+  "wrong": [
+   [
+    "16",
+    "16 fits the rule (odd places are squares (1, 4, 9, …), even places −10 (100, 90, 80, …))"
+   ],
+   [
+    "25",
+    "25 fits the rule (odd places are squares (1, 4, 9, …), even places −10 (100, 90, 80, …))"
+   ],
+   [
+    "80",
+    "80 fits the rule (odd places are squares (1, 4, 9, …), even places −10 (100, 90, 80, …))"
+   ],
+   [
+    "9",
+    "9 fits the rule (odd places are squares (1, 4, 9, …), even places −10 (100, 90, 80, …))"
+   ]
+  ],
+  "method": "Rule: odd places are squares (1, 4, 9, …), even places −10 (100, 90, 80, …). The term 72 should be 70.",
+  "p": {
+   "spec": {
+    "kind": "inter",
+    "s1": {
+     "kind": "fn",
+     "f": "n**2",
+     "start": 1
+    },
+    "s2": {
+     "kind": "ops",
+     "a": 100,
+     "ops": [
+      [
+       "-",
+       10
+      ],
+      [
+       "-",
+       10
+      ],
+      [
+       "-",
+       10
+      ]
+     ]
+    }
+   },
+   "n": 9,
+   "shown": [
+    "1",
+    "100",
+    "4",
+    "90",
+    "9",
+    "80",
+    "16",
+    "72",
+    "25"
+   ],
+   "mode": "wrong"
+  },
+  "no": 57,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "16",
+   "B": "9",
+   "C": "80",
+   "D": "25",
+   "E": "72"
+  },
+  "why": {
+   "A": "16 fits the rule (odd places are squares (1, 4, 9, …), even places −10 (100, 90, 80, …))",
+   "B": "9 fits the rule (odd places are squares (1, 4, 9, …), even places −10 (100, 90, 80, …))",
+   "C": "80 fits the rule (odd places are squares (1, 4, 9, …), even places −10 (100, 90, 80, …))",
+   "D": "25 fits the rule (odd places are squares (1, 4, 9, …), even places −10 (100, 90, 80, …))"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "×2 + growing number",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What comes next in the series 1, 3, 8, 19, 42, 89, ?",
+  "correct": "184",
+  "wrong": [
+   [
+    "136",
+    "repeated the last difference"
+   ],
+   [
+    "208",
+    "added the step change twice"
+   ],
+   [
+    "160",
+    "missed the step change"
+   ],
+   [
+    "131",
+    "added the last two terms"
+   ]
+  ],
+  "method": "Rule: ×2 + 1, ×2 + 2, ×2 + 3, …. Next term = 184.",
+  "p": {
+   "spec": {
+    "kind": "mk",
+    "a": 1,
+    "m": 2,
+    "s": 1
+   },
+   "n": 7,
+   "mode": "next"
+  },
+  "no": 58,
+  "key": "C",
+  "time": 80,
+  "options": {
+   "A": "208",
+   "B": "136",
+   "C": "184",
+   "D": "160",
+   "E": "131"
+  },
+  "why": {
+   "A": "added the step change twice",
+   "B": "repeated the last difference",
+   "D": "missed the step change",
+   "E": "added the last two terms"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Prime gaps (trap: +1 gaps)",
+  "fmt": "term",
+  "scenario": "",
+  "stem": "Find the wrong number in the series: 2, 4, 7, 12, 19, 30, 45",
+  "correct": "45",
+  "wrong": [
+   [
+    "30",
+    "30 fits the rule (differences are primes 2, 3, 5, 7, 11, 13 (not 2, 3, 4, 5, …))"
+   ],
+   [
+    "19",
+    "19 fits the rule (differences are primes 2, 3, 5, 7, 11, 13 (not 2, 3, 4, 5, …))"
+   ],
+   [
+    "12",
+    "12 fits the rule (differences are primes 2, 3, 5, 7, 11, 13 (not 2, 3, 4, 5, …))"
+   ],
+   [
+    "7",
+    "7 fits the rule (differences are primes 2, 3, 5, 7, 11, 13 (not 2, 3, 4, 5, …))"
+   ]
+  ],
+  "method": "Rule: differences are primes 2, 3, 5, 7, 11, 13 (not 2, 3, 4, 5, …). The term 45 should be 43.",
+  "p": {
+   "spec": {
+    "kind": "ops",
+    "a": 2,
+    "ops": [
+     [
+      "+",
+      2
+     ],
+     [
+      "+",
+      3
+     ],
+     [
+      "+",
+      5
+     ],
+     [
+      "+",
+      7
+     ],
+     [
+      "+",
+      11
+     ],
+     [
+      "+",
+      13
+     ]
+    ]
+   },
+   "n": 7,
+   "shown": [
+    "2",
+    "4",
+    "7",
+    "12",
+    "19",
+    "30",
+    "45"
+   ],
+   "mode": "wrong"
+  },
+  "no": 59,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "12",
+   "B": "45",
+   "C": "30",
+   "D": "19",
+   "E": "7"
+  },
+  "why": {
+   "A": "12 fits the rule (differences are primes 2, 3, 5, 7, 11, 13 (not 2, 3, 4, 5, …))",
+   "C": "30 fits the rule (differences are primes 2, 3, 5, 7, 11, 13 (not 2, 3, 4, 5, …))",
+   "D": "19 fits the rule (differences are primes 2, 3, 5, 7, 11, 13 (not 2, 3, 4, 5, …))",
+   "E": "7 fits the rule (differences are primes 2, 3, 5, 7, 11, 13 (not 2, 3, 4, 5, …))"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Fraction series",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "What comes next in the series 2/3, 5/7, 8/11, 11/15, ?",
+  "correct": "14/19",
+  "wrong": [
+   [
+    "19/26",
+    "slipped the numerator"
+   ],
+   [
+    "7/10",
+    "slipped the denominator"
+   ],
+   [
+    "19/14",
+    "inverted the fraction"
+   ],
+   [
+    "13/19",
+    "numerator one short"
+   ]
+  ],
+  "method": "Rule: numerators +3, denominators +4 Next = 14/19.",
+  "p": {
+   "spec": {
+    "kind": "fr_ap",
+    "a": 2,
+    "b": 3,
+    "da": 3,
+    "db": 4
+   },
+   "n": 5,
+   "mode": "frac"
+  },
+  "no": 60,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "14/19",
+   "B": "7/10",
+   "C": "19/14",
+   "D": "19/26",
+   "E": "13/19"
+  },
+  "why": {
+   "B": "slipped the denominator",
+   "C": "inverted the fraction",
+   "D": "slipped the numerator",
+   "E": "numerator one short"
+  }
+ }
+]

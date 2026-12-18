@@ -1,0 +1,2966 @@
+[
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Average speed, equal distances",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A cyclist goes to a town at 40 km/h and returns along the same road at 60 km/h. What is the average speed for the round trip?",
+  "correct": "48 km/h",
+  "wrong": [
+   [
+    "50 km/h",
+    "averaged the speeds"
+   ],
+   [
+    "24 km/h",
+    "forgot the 2"
+   ],
+   [
+    "20 km/h",
+    "took the difference"
+   ],
+   [
+    "46 km/h",
+    "slipped by 2"
+   ]
+  ],
+  "method": "2ab/(a + b) = 2 × 40 × 60/100 = 48 km/h.",
+  "p": {
+   "a": 40,
+   "b": 60
+  },
+  "no": 1,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "48 km/h",
+   "B": "50 km/h",
+   "C": "46 km/h",
+   "D": "24 km/h",
+   "E": "20 km/h"
+  },
+  "why": {
+   "B": "averaged the speeds",
+   "C": "slipped by 2",
+   "D": "forgot the 2",
+   "E": "took the difference"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Distance",
+  "fmt": "km",
+  "scenario": "",
+  "stem": "A bus travels at 60 km/h for 2 hr 30 min. How far does it go?",
+  "correct": "150 km",
+  "wrong": [
+   [
+    "120 km",
+    "dropped the minutes"
+   ],
+   [
+    "24 km",
+    "divided"
+   ],
+   [
+    "160 km",
+    "slipped by 10"
+   ],
+   [
+    "138 km",
+    "read the minutes as a decimal"
+   ]
+  ],
+  "method": "60 × 2.5 = 150 km.",
+  "p": {
+   "s": 60,
+   "t": [
+    5,
+    2
+   ]
+  },
+  "no": 2,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "24 km",
+   "B": "138 km",
+   "C": "160 km",
+   "D": "120 km",
+   "E": "150 km"
+  },
+  "why": {
+   "A": "divided",
+   "B": "read the minutes as a decimal",
+   "C": "slipped by 10",
+   "D": "dropped the minutes"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Speed from distance and time",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A car covers 325 km in 5 hours. What is its speed?",
+  "correct": "65 km/h",
+  "wrong": [
+   [
+    "1625 km/h",
+    "multiplied"
+   ],
+   [
+    "70 km/h",
+    "slipped by 5"
+   ],
+   [
+    "60 km/h",
+    "slipped by 5"
+   ],
+   [
+    "67 km/h",
+    "slipped by 2"
+   ]
+  ],
+  "method": "325/5 = 65 km/h.",
+  "p": {
+   "d": 325,
+   "t": 5
+  },
+  "no": 3,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "67 km/h",
+   "B": "70 km/h",
+   "C": "65 km/h",
+   "D": "1625 km/h",
+   "E": "60 km/h"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 5",
+   "D": "multiplied",
+   "E": "slipped by 5"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "m/s to km/h",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "Express 25 m/s in km/h.",
+  "correct": "90 km/h",
+  "wrong": [
+   [
+    "75 km/h",
+    "multiplied by 3"
+   ],
+   [
+    "96 km/h",
+    "slipped by 6"
+   ],
+   [
+    "1500 km/h",
+    "multiplied by 60"
+   ],
+   [
+    "84 km/h",
+    "slipped by 6"
+   ]
+  ],
+  "method": "25 × 18/5 = 90 km/h.",
+  "p": {
+   "v": 25,
+   "k": "ms2kmh"
+  },
+  "no": 4,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "75 km/h",
+   "B": "96 km/h",
+   "C": "1500 km/h",
+   "D": "90 km/h",
+   "E": "84 km/h"
+  },
+  "why": {
+   "A": "multiplied by 3",
+   "B": "slipped by 6",
+   "C": "multiplied by 60",
+   "E": "slipped by 6"
+  }
+ },
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Average speed, equal distances",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A cyclist goes to a town at 30 km/h and returns along the same road at 50 km/h. What is the average speed for the round trip?",
+  "correct": "37.5 km/h",
+  "wrong": [
+   [
+    "40 km/h",
+    "averaged the speeds"
+   ],
+   [
+    "18.75 km/h",
+    "forgot the 2"
+   ],
+   [
+    "39.5 km/h",
+    "slipped by 2"
+   ],
+   [
+    "20 km/h",
+    "took the difference"
+   ]
+  ],
+  "method": "2ab/(a + b) = 2 × 30 × 50/80 = 37.5 km/h.",
+  "p": {
+   "a": 30,
+   "b": 50
+  },
+  "no": 5,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "37.5 km/h",
+   "B": "40 km/h",
+   "C": "20 km/h",
+   "D": "18.75 km/h",
+   "E": "39.5 km/h"
+  },
+  "why": {
+   "B": "averaged the speeds",
+   "C": "took the difference",
+   "D": "forgot the 2",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "km/h to m/s",
+  "fmt": "m/s",
+  "scenario": "",
+  "stem": "Express 54 km/h in metres per second.",
+  "correct": "15 m/s",
+  "wrong": [
+   [
+    "20 m/s",
+    "slipped by 5"
+   ],
+   [
+    "27 m/s",
+    "halved"
+   ],
+   [
+    "10 m/s",
+    "slipped by 5"
+   ],
+   [
+    "17 m/s",
+    "slipped by 2"
+   ]
+  ],
+  "method": "54 × 5/18 = 15 m/s.",
+  "p": {
+   "v": 54,
+   "k": "kmh2ms"
+  },
+  "no": 6,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "17 m/s",
+   "B": "20 m/s",
+   "C": "27 m/s",
+   "D": "15 m/s",
+   "E": "10 m/s"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 5",
+   "C": "halved",
+   "E": "slipped by 5"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "m/s to km/h",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "Express 15 m/s in km/h.",
+  "correct": "54 km/h",
+  "wrong": [
+   [
+    "45 km/h",
+    "multiplied by 3"
+   ],
+   [
+    "60 km/h",
+    "slipped by 6"
+   ],
+   [
+    "900 km/h",
+    "multiplied by 60"
+   ],
+   [
+    "48 km/h",
+    "slipped by 6"
+   ]
+  ],
+  "method": "15 × 18/5 = 54 km/h.",
+  "p": {
+   "v": 15,
+   "k": "ms2kmh"
+  },
+  "no": 7,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "45 km/h",
+   "B": "60 km/h",
+   "C": "48 km/h",
+   "D": "900 km/h",
+   "E": "54 km/h"
+  },
+  "why": {
+   "A": "multiplied by 3",
+   "B": "slipped by 6",
+   "C": "slipped by 6",
+   "D": "multiplied by 60"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Speed from distance and time",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A car covers 210 km in 3 hours. What is its speed?",
+  "correct": "70 km/h",
+  "wrong": [
+   [
+    "630 km/h",
+    "multiplied"
+   ],
+   [
+    "75 km/h",
+    "slipped by 5"
+   ],
+   [
+    "65 km/h",
+    "slipped by 5"
+   ],
+   [
+    "72 km/h",
+    "slipped by 2"
+   ]
+  ],
+  "method": "210/3 = 70 km/h.",
+  "p": {
+   "d": 210,
+   "t": 3
+  },
+  "no": 8,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "630 km/h",
+   "B": "75 km/h",
+   "C": "65 km/h",
+   "D": "70 km/h",
+   "E": "72 km/h"
+  },
+  "why": {
+   "A": "multiplied",
+   "B": "slipped by 5",
+   "C": "slipped by 5",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "km/h to m/s",
+  "fmt": "m/s",
+  "scenario": "",
+  "stem": "Express 72 km/h in metres per second.",
+  "correct": "20 m/s",
+  "wrong": [
+   [
+    "25 m/s",
+    "slipped by 5"
+   ],
+   [
+    "36 m/s",
+    "halved"
+   ],
+   [
+    "15 m/s",
+    "slipped by 5"
+   ],
+   [
+    "22 m/s",
+    "slipped by 2"
+   ]
+  ],
+  "method": "72 × 5/18 = 20 m/s.",
+  "p": {
+   "v": 72,
+   "k": "kmh2ms"
+  },
+  "no": 9,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "20 m/s",
+   "B": "15 m/s",
+   "C": "22 m/s",
+   "D": "25 m/s",
+   "E": "36 m/s"
+  },
+  "why": {
+   "B": "slipped by 5",
+   "C": "slipped by 2",
+   "D": "slipped by 5",
+   "E": "halved"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Distance",
+  "fmt": "km",
+  "scenario": "",
+  "stem": "A bus travels at 45 km/h for 1 hr 20 min. How far does it go?",
+  "correct": "60 km",
+  "wrong": [
+   [
+    "45 km",
+    "dropped the minutes"
+   ],
+   [
+    "70 km",
+    "slipped by 10"
+   ],
+   [
+    "54 km",
+    "read the minutes as a decimal"
+   ],
+   [
+    "50 km",
+    "slipped by 10"
+   ]
+  ],
+  "method": "45 × 1.33 = 60 km.",
+  "p": {
+   "s": 45,
+   "t": [
+    4,
+    3
+   ]
+  },
+  "no": 10,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "70 km",
+   "B": "50 km",
+   "C": "60 km",
+   "D": "45 km",
+   "E": "54 km"
+  },
+  "why": {
+   "A": "slipped by 10",
+   "B": "slipped by 10",
+   "D": "dropped the minutes",
+   "E": "read the minutes as a decimal"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Walking away",
+  "fmt": "km",
+  "scenario": "",
+  "stem": "Two friends walk away from each other in opposite directions at 4 km/h and 6 km/h. How far apart are they after 3 hours?",
+  "correct": "30 km",
+  "wrong": [
+   [
+    "6 km",
+    "subtracted the speeds"
+   ],
+   [
+    "18 km",
+    "used one speed"
+   ],
+   [
+    "32 km",
+    "slipped by 2"
+   ],
+   [
+    "15 km",
+    "averaged the speeds"
+   ]
+  ],
+  "method": "Separation speed 10 km/h × 3 h = 30 km.",
+  "p": {
+   "a": 4,
+   "b": 6,
+   "t": 3
+  },
+  "no": 11,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "6 km",
+   "B": "30 km",
+   "C": "18 km",
+   "D": "32 km",
+   "E": "15 km"
+  },
+  "why": {
+   "A": "subtracted the speeds",
+   "C": "used one speed",
+   "D": "slipped by 2",
+   "E": "averaged the speeds"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Speed increase to save time",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A car covers 300 km in 5 hours. By how much must it increase its speed to cover the same distance in 4 hours?",
+  "correct": "15 km/h",
+  "wrong": [
+   [
+    "75 km/h",
+    "gave the new speed"
+   ],
+   [
+    "300 km/h",
+    "divided by the time saved"
+   ],
+   [
+    "19 km/h",
+    "slipped by 4"
+   ],
+   [
+    "60 km/h",
+    "gave the old speed"
+   ]
+  ],
+  "method": "300/4 − 300/5 = 15 km/h.",
+  "p": {
+   "d": 300,
+   "t1": 5,
+   "t2": 4
+  },
+  "no": 12,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "300 km/h",
+   "B": "19 km/h",
+   "C": "60 km/h",
+   "D": "75 km/h",
+   "E": "15 km/h"
+  },
+  "why": {
+   "A": "divided by the time saved",
+   "B": "slipped by 4",
+   "C": "gave the old speed",
+   "D": "gave the new speed"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Speed ratio from scaled distance and time",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "A runner covers a distance in some time. A walker covers 3/2 of that distance in 3 of that time. What is the ratio of the walker's speed to the runner's?",
+  "correct": "1 : 2",
+  "wrong": [
+   [
+    "2 : 1",
+    "inverted"
+   ],
+   [
+    "9 : 2",
+    "multiplied"
+   ],
+   [
+    "1 : 1",
+    "used numerators only"
+   ],
+   [
+    "3 : 1",
+    "mixed the terms"
+   ]
+  ],
+  "method": "Speed = distance/time → (3/2) ÷ (3) = 1/2 → 1 : 2.",
+  "p": {
+   "dk": [
+    3,
+    2
+   ],
+   "tk": [
+    3,
+    1
+   ]
+  },
+  "no": 13,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "1 : 1",
+   "B": "1 : 2",
+   "C": "2 : 1",
+   "D": "9 : 2",
+   "E": "3 : 1"
+  },
+  "why": {
+   "A": "used numerators only",
+   "C": "inverted",
+   "D": "multiplied",
+   "E": "mixed the terms"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Time ratio from speed ratio",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "The speeds of two scooters are in the ratio 5 : 6. What is the ratio of the times they take to cover the same distance?",
+  "correct": "6 : 5",
+  "wrong": [
+   [
+    "5 : 6",
+    "kept the speed ratio"
+   ],
+   [
+    "25 : 36",
+    "squared"
+   ],
+   [
+    "1 : 1",
+    "assumed equal times"
+   ],
+   [
+    "11 : 6",
+    "added"
+   ]
+  ],
+  "method": "Time ∝ 1/speed → 6 : 5.",
+  "p": {
+   "s1": 5,
+   "s2": 6
+  },
+  "no": 14,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "1 : 1",
+   "B": "5 : 6",
+   "C": "11 : 6",
+   "D": "6 : 5",
+   "E": "25 : 36"
+  },
+  "why": {
+   "A": "assumed equal times",
+   "B": "kept the speed ratio",
+   "C": "added",
+   "E": "squared"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Speed with stoppages",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "Without stops a bus averages 60 km/h; with stops it averages 50 km/h. For how many minutes per hour does the bus stop?",
+  "correct": "10 minutes",
+  "wrong": [
+   [
+    "12 minutes",
+    "divided by the slower speed"
+   ],
+   [
+    "20 minutes",
+    "doubled"
+   ],
+   [
+    "8 minutes",
+    "slipped by 2"
+   ],
+   [
+    "15 minutes",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Lost distance per hour = 10 km, which takes 10/60 × 60 = 10 min.",
+  "p": {
+   "s": 60,
+   "v": [
+    50,
+    1
+   ]
+  },
+  "no": 15,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "15 minutes",
+   "B": "8 minutes",
+   "C": "10 minutes",
+   "D": "20 minutes",
+   "E": "12 minutes"
+  },
+  "why": {
+   "A": "slipped by 5",
+   "B": "slipped by 2",
+   "D": "doubled",
+   "E": "divided by the slower speed"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Race lead",
+  "fmt": "m",
+  "scenario": "",
+  "stem": "In a 1000 m race, the speeds of A and B are in the ratio 5 : 4. By how many metres does A beat B?",
+  "correct": "200 m",
+  "wrong": [
+   [
+    "800 m",
+    "gave B's distance"
+   ],
+   [
+    "220 m",
+    "slipped by 20"
+   ],
+   [
+    "250 m",
+    "used B's term as base"
+   ],
+   [
+    "180 m",
+    "slipped by 20"
+   ]
+  ],
+  "method": "When A runs 1000 m, B runs 1000 × 4/5 = 800 m; lead = 200 m.",
+  "p": {
+   "d": 1000,
+   "ratio": [
+    5,
+    4
+   ]
+  },
+  "no": 16,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "180 m",
+   "B": "200 m",
+   "C": "220 m",
+   "D": "800 m",
+   "E": "250 m"
+  },
+  "why": {
+   "A": "slipped by 20",
+   "C": "slipped by 20",
+   "D": "gave B's distance",
+   "E": "used B's term as base"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Average speed, unequal legs",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A traveller covers 120 km at 40 km/h and the next 180 km at 60 km/h. What is the average speed for the whole journey?",
+  "correct": "50 km/h",
+  "wrong": [
+   [
+    "48 km/h",
+    "used the equal-distance formula"
+   ],
+   [
+    "53 km/h",
+    "slipped by 3"
+   ],
+   [
+    "47 km/h",
+    "slipped by 3"
+   ],
+   [
+    "52 km/h",
+    "weighted by distance"
+   ]
+  ],
+  "method": "Time = 120/40 + 180/60 = 6 h; 300/6 = 50 km/h.",
+  "p": {
+   "d1": 120,
+   "s1": 40,
+   "d2": 180,
+   "s2": 60
+  },
+  "no": 17,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "47 km/h",
+   "B": "50 km/h",
+   "C": "53 km/h",
+   "D": "52 km/h",
+   "E": "48 km/h"
+  },
+  "why": {
+   "A": "slipped by 3",
+   "C": "slipped by 3",
+   "D": "weighted by distance",
+   "E": "used the equal-distance formula"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Overtaking",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A goods carrier leaves a depot at 40 km/h. 2 hours later a van leaves the same depot on the same road at 50 km/h. How long after the van starts does it catch the carrier?",
+  "correct": "8 hours",
+  "wrong": [
+   [
+    "10 hours",
+    "counted from the carrier's start"
+   ],
+   [
+    "2 hours",
+    "gave the head start"
+   ],
+   [
+    "16 hours",
+    "doubled"
+   ],
+   [
+    "6 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Lead = 40 × 2 = 80 km; gap closes at 10 km/h → 8 hours.",
+  "p": {
+   "a": 40,
+   "b": 50,
+   "head": 2
+  },
+  "no": 18,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "6 hours",
+   "B": "10 hours",
+   "C": "16 hours",
+   "D": "8 hours",
+   "E": "2 hours"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "counted from the carrier's start",
+   "C": "doubled",
+   "E": "gave the head start"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Meeting time",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Two cars start at the same time from towns 300 km apart and drive towards each other at 45 km/h and 55 km/h. After how long do they meet?",
+  "correct": "3 hours",
+  "wrong": [
+   [
+    "30 hours",
+    "subtracted the speeds"
+   ],
+   [
+    "4 hours",
+    "slipped by 1"
+   ],
+   [
+    "6 hours",
+    "doubled"
+   ],
+   [
+    "5 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Closing speed 100 km/h; 300/100 = 3 hours.",
+  "p": {
+   "a": 45,
+   "b": 55,
+   "d": 300
+  },
+  "no": 19,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "5 hours",
+   "B": "4 hours",
+   "C": "3 hours",
+   "D": "6 hours",
+   "E": "30 hours"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 1",
+   "D": "doubled",
+   "E": "subtracted the speeds"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Faster by a fraction",
+  "fmt": "km",
+  "scenario": "",
+  "stem": "If a man drives at 6/5 of his usual speed of 60 km/h, he saves 20 minutes on a trip. How long is the trip?",
+  "correct": "120 km",
+  "wrong": [
+   [
+    "20 km",
+    "multiplied the speed by the time saved"
+   ],
+   [
+    "240 km",
+    "doubled"
+   ],
+   [
+    "130 km",
+    "slipped by 10"
+   ],
+   [
+    "100 km",
+    "used the shorter time"
+   ]
+  ],
+  "method": "Time falls to 5/6 of usual; saved 1/6 × T = 20 → T = 120 min; distance = 60 × 120/60 = 120 km.",
+  "p": {
+   "s": 60,
+   "frac_inc": [
+    1,
+    5
+   ],
+   "saved": 20
+  },
+  "no": 20,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "120 km",
+   "B": "240 km",
+   "C": "130 km",
+   "D": "20 km",
+   "E": "100 km"
+  },
+  "why": {
+   "B": "doubled",
+   "C": "slipped by 10",
+   "D": "multiplied the speed by the time saved",
+   "E": "used the shorter time"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Average speed, unequal legs",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A traveller covers 100 km at 25 km/h and the next 200 km at 50 km/h. What is the average speed for the whole journey?",
+  "correct": "37.5 km/h",
+  "wrong": [
+   [
+    "33.33 km/h",
+    "used the equal-distance formula"
+   ],
+   [
+    "40.5 km/h",
+    "slipped by 3"
+   ],
+   [
+    "34.5 km/h",
+    "slipped by 3"
+   ],
+   [
+    "41.67 km/h",
+    "weighted by distance"
+   ]
+  ],
+  "method": "Time = 100/25 + 200/50 = 8 h; 300/8 = 37.5 km/h.",
+  "p": {
+   "d1": 100,
+   "s1": 25,
+   "d2": 200,
+   "s2": 50
+  },
+  "no": 21,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "40.5 km/h",
+   "B": "37.5 km/h",
+   "C": "41.67 km/h",
+   "D": "33.33 km/h",
+   "E": "34.5 km/h"
+  },
+  "why": {
+   "A": "slipped by 3",
+   "C": "weighted by distance",
+   "D": "used the equal-distance formula",
+   "E": "slipped by 3"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Same direction gap",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Two hikers start together from the same point and walk in the same direction at 4 km/h and 6 km/h. After how long will they be 8 km apart?",
+  "correct": "4 hours",
+  "wrong": [
+   [
+    "5 hours",
+    "slipped by 1"
+   ],
+   [
+    "8 hours",
+    "doubled"
+   ],
+   [
+    "2 hours",
+    "used the slower speed"
+   ],
+   [
+    "6 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Gap grows at 2 km/h; 8/2 = 4 hours.",
+  "p": {
+   "a": 4,
+   "b": 6,
+   "gap": 8
+  },
+  "no": 22,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "8 hours",
+   "B": "5 hours",
+   "C": "6 hours",
+   "D": "4 hours",
+   "E": "2 hours"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 1",
+   "C": "slipped by 2",
+   "E": "used the slower speed"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Meeting time",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Two cars start at the same time from towns 240 km apart and drive towards each other at 36 km/h and 44 km/h. After how long do they meet?",
+  "correct": "3 hours",
+  "wrong": [
+   [
+    "30 hours",
+    "subtracted the speeds"
+   ],
+   [
+    "4 hours",
+    "slipped by 1"
+   ],
+   [
+    "6 hours",
+    "doubled"
+   ],
+   [
+    "5 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Closing speed 80 km/h; 240/80 = 3 hours.",
+  "p": {
+   "a": 36,
+   "b": 44,
+   "d": 240
+  },
+  "no": 23,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "30 hours",
+   "B": "3 hours",
+   "C": "5 hours",
+   "D": "4 hours",
+   "E": "6 hours"
+  },
+  "why": {
+   "A": "subtracted the speeds",
+   "C": "slipped by 2",
+   "D": "slipped by 1",
+   "E": "doubled"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Race lead",
+  "fmt": "m",
+  "scenario": "",
+  "stem": "In a 600 m race, the speeds of A and B are in the ratio 6 : 5. By how many metres does A beat B?",
+  "correct": "100 m",
+  "wrong": [
+   [
+    "500 m",
+    "gave B's distance"
+   ],
+   [
+    "120 m",
+    "slipped by 20"
+   ],
+   [
+    "80 m",
+    "slipped by 20"
+   ],
+   [
+    "140 m",
+    "slipped by 40"
+   ]
+  ],
+  "method": "When A runs 600 m, B runs 600 × 5/6 = 500 m; lead = 100 m.",
+  "p": {
+   "d": 600,
+   "ratio": [
+    6,
+    5
+   ]
+  },
+  "no": 24,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "80 m",
+   "B": "500 m",
+   "C": "120 m",
+   "D": "140 m",
+   "E": "100 m"
+  },
+  "why": {
+   "A": "slipped by 20",
+   "B": "gave B's distance",
+   "C": "slipped by 20",
+   "D": "slipped by 40"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Same speed, new distance",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A lorry covers 240 km in 5 hours. At the same speed, how long will it take for 180 km?",
+  "correct": "3.75 hours",
+  "wrong": [
+   [
+    "4.75 hours",
+    "slipped by 1"
+   ],
+   [
+    "6.67 hours",
+    "inverted the proportion"
+   ],
+   [
+    "0.75 hours",
+    "divided the distances"
+   ],
+   [
+    "7.5 hours",
+    "doubled"
+   ]
+  ],
+  "method": "Speed = 240/5 = 48 km/h; 180/48 = 3.75 hours.",
+  "p": {
+   "v1": 48,
+   "t1": 5,
+   "d2": 180
+  },
+  "no": 25,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "7.5 hours",
+   "B": "0.75 hours",
+   "C": "3.75 hours",
+   "D": "6.67 hours",
+   "E": "4.75 hours"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "divided the distances",
+   "D": "inverted the proportion",
+   "E": "slipped by 1"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Slower speed, late arrival",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "Walking at 4/5 of her usual speed, a student reaches school 15 minutes late. What is her usual time?",
+  "correct": "60 minutes",
+  "wrong": [
+   [
+    "75 minutes",
+    "gave the slower time"
+   ],
+   [
+    "70 minutes",
+    "slipped by 10"
+   ],
+   [
+    "50 minutes",
+    "slipped by 10"
+   ],
+   [
+    "62 minutes",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Time grows by a factor 5/4; extra = 1/4 × T = 15 → T = 60 min.",
+  "p": {
+   "k": [
+    4,
+    5
+   ],
+   "saved": 15
+  },
+  "no": 26,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "75 minutes",
+   "B": "60 minutes",
+   "C": "70 minutes",
+   "D": "50 minutes",
+   "E": "62 minutes"
+  },
+  "why": {
+   "A": "gave the slower time",
+   "C": "slipped by 10",
+   "D": "slipped by 10",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Walking away",
+  "fmt": "km",
+  "scenario": "",
+  "stem": "Two friends walk away from each other in opposite directions at 3 km/h and 5 km/h. How far apart are they after 2 hours?",
+  "correct": "16 km",
+  "wrong": [
+   [
+    "4 km",
+    "subtracted the speeds"
+   ],
+   [
+    "10 km",
+    "used one speed"
+   ],
+   [
+    "18 km",
+    "slipped by 2"
+   ],
+   [
+    "8 km",
+    "averaged the speeds"
+   ]
+  ],
+  "method": "Separation speed 8 km/h × 2 h = 16 km.",
+  "p": {
+   "a": 3,
+   "b": 5,
+   "t": 2
+  },
+  "no": 27,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "16 km",
+   "B": "4 km",
+   "C": "8 km",
+   "D": "18 km",
+   "E": "10 km"
+  },
+  "why": {
+   "B": "subtracted the speeds",
+   "C": "averaged the speeds",
+   "D": "slipped by 2",
+   "E": "used one speed"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Rests on a walk",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "A man walks 45 km at 9 km/h and rests 15 minutes at the end of every hour of walking, but not when he arrives. How long does the whole walk take?",
+  "correct": "6 hr",
+  "wrong": [
+   [
+    "5 hr",
+    "ignored the rests"
+   ],
+   [
+    "6 hr 15 min",
+    "added a rest at the end"
+   ],
+   [
+    "5 hr 45 min",
+    "missed one rest"
+   ],
+   [
+    "6 hr 30 min",
+    "slipped by 30 minutes"
+   ]
+  ],
+  "method": "Walking 300 min with 4 rest(s) of 15 min → 6 hr.",
+  "p": {
+   "d": 45,
+   "s": 9,
+   "rest": 15
+  },
+  "no": 28,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "5 hr 45 min",
+   "B": "6 hr 15 min",
+   "C": "6 hr",
+   "D": "5 hr",
+   "E": "6 hr 30 min"
+  },
+  "why": {
+   "A": "missed one rest",
+   "B": "added a rest at the end",
+   "D": "ignored the rests",
+   "E": "slipped by 30 minutes"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Overtaking",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A goods carrier leaves a depot at 30 km/h. 3 hours later a van leaves the same depot on the same road at 45 km/h. How long after the van starts does it catch the carrier?",
+  "correct": "6 hours",
+  "wrong": [
+   [
+    "9 hours",
+    "counted from the carrier's start"
+   ],
+   [
+    "3 hours",
+    "gave the head start"
+   ],
+   [
+    "12 hours",
+    "doubled"
+   ],
+   [
+    "4 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Lead = 30 × 3 = 90 km; gap closes at 15 km/h → 6 hours.",
+  "p": {
+   "a": 30,
+   "b": 45,
+   "head": 3
+  },
+  "no": 29,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "12 hours",
+   "B": "4 hours",
+   "C": "6 hours",
+   "D": "9 hours",
+   "E": "3 hours"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 2",
+   "D": "counted from the carrier's start",
+   "E": "gave the head start"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Speed needed for the rest",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A driver must cover 300 km in 6 hours. He does the first 120 km at 40 km/h. At what speed must he cover the rest to arrive on time?",
+  "correct": "60 km/h",
+  "wrong": [
+   [
+    "50 km/h",
+    "used the overall average"
+   ],
+   [
+    "30 km/h",
+    "used the full time"
+   ],
+   [
+    "65 km/h",
+    "slipped by 5"
+   ],
+   [
+    "55 km/h",
+    "slipped by 5"
+   ]
+  ],
+  "method": "Time used 3 h; left 3 h for 180 km → 60 km/h.",
+  "p": {
+   "d": 300,
+   "t": 6,
+   "part": 120,
+   "s_first": 40
+  },
+  "no": 30,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "30 km/h",
+   "B": "55 km/h",
+   "C": "50 km/h",
+   "D": "60 km/h",
+   "E": "65 km/h"
+  },
+  "why": {
+   "A": "used the full time",
+   "B": "slipped by 5",
+   "C": "used the overall average",
+   "E": "slipped by 5"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Faster by a fraction",
+  "fmt": "km",
+  "scenario": "",
+  "stem": "If a man drives at 5/4 of his usual speed of 40 km/h, he saves 30 minutes on a trip. How long is the trip?",
+  "correct": "100 km",
+  "wrong": [
+   [
+    "20 km",
+    "multiplied the speed by the time saved"
+   ],
+   [
+    "200 km",
+    "doubled"
+   ],
+   [
+    "110 km",
+    "slipped by 10"
+   ],
+   [
+    "80 km",
+    "used the shorter time"
+   ]
+  ],
+  "method": "Time falls to 4/5 of usual; saved 1/5 × T = 30 → T = 150 min; distance = 40 × 150/60 = 100 km.",
+  "p": {
+   "s": 40,
+   "frac_inc": [
+    1,
+    4
+   ],
+   "saved": 30
+  },
+  "no": 31,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "80 km",
+   "B": "200 km",
+   "C": "110 km",
+   "D": "20 km",
+   "E": "100 km"
+  },
+  "why": {
+   "A": "used the shorter time",
+   "B": "doubled",
+   "C": "slipped by 10",
+   "D": "multiplied the speed by the time saved"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "Late and early",
+  "fmt": "km",
+  "scenario": "",
+  "stem": "Driving at 30 km/h a man reaches his office 20 minutes late; at 40 km/h he reaches 20 minutes early. How far is his office?",
+  "correct": "80 km",
+  "wrong": [
+   [
+    "40 km",
+    "used only one delay"
+   ],
+   [
+    "90 km",
+    "slipped by 10"
+   ],
+   [
+    "70 km",
+    "slipped by 10"
+   ],
+   [
+    "160 km",
+    "doubled"
+   ]
+  ],
+  "method": "Time gap = 40 min = 2/3 h; d/30 − d/40 = 2/3 → d = 80 km.",
+  "p": {
+   "s1": 30,
+   "s2": 40,
+   "late": 20
+  },
+  "no": 32,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "90 km",
+   "B": "70 km",
+   "C": "80 km",
+   "D": "160 km",
+   "E": "40 km"
+  },
+  "why": {
+   "A": "slipped by 10",
+   "B": "slipped by 10",
+   "D": "doubled",
+   "E": "used only one delay"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Round trip, double speed back",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A man rides 48 km to a village and returns at twice his outward speed. The whole trip takes 6 hours. What was his outward speed?",
+  "correct": "12 km/h",
+  "wrong": [
+   [
+    "16 km/h",
+    "used the average speed"
+   ],
+   [
+    "8 km/h",
+    "used one leg over the total time"
+   ],
+   [
+    "24 km/h",
+    "gave the return speed"
+   ],
+   [
+    "14 km/h",
+    "slipped by 2"
+   ]
+  ],
+  "method": "48/x + 48/(2x) = 6 → 72/x = 6 → x = 12 km/h.",
+  "p": {
+   "d": 48,
+   "t_total": 6
+  },
+  "no": 33,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "24 km/h",
+   "B": "14 km/h",
+   "C": "8 km/h",
+   "D": "16 km/h",
+   "E": "12 km/h"
+  },
+  "why": {
+   "A": "gave the return speed",
+   "B": "slipped by 2",
+   "C": "used one leg over the total time",
+   "D": "used the average speed"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Same speed, new distance",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "A lorry covers 180 km in 3 hours. At the same speed, how long will it take for 150 km?",
+  "correct": "2.5 hours",
+  "wrong": [
+   [
+    "3.5 hours",
+    "slipped by 1"
+   ],
+   [
+    "3.6 hours",
+    "inverted the proportion"
+   ],
+   [
+    "0.83 hours",
+    "divided the distances"
+   ],
+   [
+    "5 hours",
+    "doubled"
+   ]
+  ],
+  "method": "Speed = 180/3 = 60 km/h; 150/60 = 2.5 hours.",
+  "p": {
+   "v1": 60,
+   "t1": 3,
+   "d2": 150
+  },
+  "no": 34,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "2.5 hours",
+   "B": "5 hours",
+   "C": "3.6 hours",
+   "D": "3.5 hours",
+   "E": "0.83 hours"
+  },
+  "why": {
+   "B": "doubled",
+   "C": "inverted the proportion",
+   "D": "slipped by 1",
+   "E": "divided the distances"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Time ratio from speed ratio",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "The speeds of two scooters are in the ratio 3 : 4. What is the ratio of the times they take to cover the same distance?",
+  "correct": "4 : 3",
+  "wrong": [
+   [
+    "3 : 4",
+    "kept the speed ratio"
+   ],
+   [
+    "9 : 16",
+    "squared"
+   ],
+   [
+    "1 : 1",
+    "assumed equal times"
+   ],
+   [
+    "7 : 4",
+    "added"
+   ]
+  ],
+  "method": "Time ∝ 1/speed → 4 : 3.",
+  "p": {
+   "s1": 3,
+   "s2": 4
+  },
+  "no": 35,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "1 : 1",
+   "B": "7 : 4",
+   "C": "4 : 3",
+   "D": "9 : 16",
+   "E": "3 : 4"
+  },
+  "why": {
+   "A": "assumed equal times",
+   "B": "added",
+   "D": "squared",
+   "E": "kept the speed ratio"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Meeting with a late start",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "P and Q are 90 km apart. A cyclist leaves P for Q at 30 km/h; 2 hours later another leaves Q for P at 45 km/h. How many minutes after the second cyclist starts do they meet?",
+  "correct": "24 minutes",
+  "wrong": [
+   [
+    "72 minutes",
+    "ignored the late start"
+   ],
+   [
+    "144 minutes",
+    "counted from the first start"
+   ],
+   [
+    "48 minutes",
+    "doubled"
+   ],
+   [
+    "34 minutes",
+    "slipped by 10"
+   ]
+  ],
+  "method": "First covers 60 km alone; gap 30 km closes at 75 km/h → 0.4 h = 24 min.",
+  "p": {
+   "d": 90,
+   "a": 30,
+   "b": 45,
+   "wait": 2
+  },
+  "no": 36,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "24 minutes",
+   "B": "72 minutes",
+   "C": "48 minutes",
+   "D": "144 minutes",
+   "E": "34 minutes"
+  },
+  "why": {
+   "B": "ignored the late start",
+   "C": "doubled",
+   "D": "counted from the first start",
+   "E": "slipped by 10"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Round trip, double speed back",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A man rides 36 km to a village and returns at twice his outward speed. The whole trip takes 6 hours. What was his outward speed?",
+  "correct": "9 km/h",
+  "wrong": [
+   [
+    "12 km/h",
+    "used the average speed"
+   ],
+   [
+    "6 km/h",
+    "used one leg over the total time"
+   ],
+   [
+    "18 km/h",
+    "gave the return speed"
+   ],
+   [
+    "11 km/h",
+    "slipped by 2"
+   ]
+  ],
+  "method": "36/x + 36/(2x) = 6 → 54/x = 6 → x = 9 km/h.",
+  "p": {
+   "d": 36,
+   "t_total": 6
+  },
+  "no": 37,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "18 km/h",
+   "B": "6 km/h",
+   "C": "12 km/h",
+   "D": "11 km/h",
+   "E": "9 km/h"
+  },
+  "why": {
+   "A": "gave the return speed",
+   "B": "used one leg over the total time",
+   "C": "used the average speed",
+   "D": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Meeting with a late start",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "P and Q are 60 km apart. A cyclist leaves P for Q at 20 km/h; 1 hour later another leaves Q for P at 30 km/h. How many minutes after the second cyclist starts do they meet?",
+  "correct": "48 minutes",
+  "wrong": [
+   [
+    "72 minutes",
+    "ignored the late start"
+   ],
+   [
+    "108 minutes",
+    "counted from the first start"
+   ],
+   [
+    "96 minutes",
+    "doubled"
+   ],
+   [
+    "58 minutes",
+    "slipped by 10"
+   ]
+  ],
+  "method": "First covers 20 km alone; gap 40 km closes at 50 km/h → 0.8 h = 48 min.",
+  "p": {
+   "d": 60,
+   "a": 20,
+   "b": 30,
+   "wait": 1
+  },
+  "no": 38,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "96 minutes",
+   "B": "72 minutes",
+   "C": "48 minutes",
+   "D": "58 minutes",
+   "E": "108 minutes"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "ignored the late start",
+   "D": "slipped by 10",
+   "E": "counted from the first start"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Slower speed, late arrival",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "Walking at 3/4 of her usual speed, a student reaches school 20 minutes late. What is her usual time?",
+  "correct": "60 minutes",
+  "wrong": [
+   [
+    "80 minutes",
+    "gave the slower time"
+   ],
+   [
+    "70 minutes",
+    "slipped by 10"
+   ],
+   [
+    "50 minutes",
+    "slipped by 10"
+   ],
+   [
+    "62 minutes",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Time grows by a factor 4/3; extra = 1/3 × T = 20 → T = 60 min.",
+  "p": {
+   "k": [
+    3,
+    4
+   ],
+   "saved": 20
+  },
+  "no": 39,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "60 minutes",
+   "B": "50 minutes",
+   "C": "70 minutes",
+   "D": "80 minutes",
+   "E": "62 minutes"
+  },
+  "why": {
+   "B": "slipped by 10",
+   "C": "slipped by 10",
+   "D": "gave the slower time",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Speed needed for the rest",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A driver must cover 240 km in 5 hours. He does the first 90 km at 45 km/h. At what speed must he cover the rest to arrive on time?",
+  "correct": "50 km/h",
+  "wrong": [
+   [
+    "48 km/h",
+    "used the overall average"
+   ],
+   [
+    "30 km/h",
+    "used the full time"
+   ],
+   [
+    "55 km/h",
+    "slipped by 5"
+   ],
+   [
+    "51 km/h",
+    "balanced the speeds"
+   ]
+  ],
+  "method": "Time used 2 h; left 3 h for 150 km → 50 km/h.",
+  "p": {
+   "d": 240,
+   "t": 5,
+   "part": 90,
+   "s_first": 45
+  },
+  "no": 40,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "55 km/h",
+   "B": "48 km/h",
+   "C": "51 km/h",
+   "D": "50 km/h",
+   "E": "30 km/h"
+  },
+  "why": {
+   "A": "slipped by 5",
+   "B": "used the overall average",
+   "C": "balanced the speeds",
+   "E": "used the full time"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Other speed from meeting",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "Two cars 330 km apart start towards each other and meet after 3 hours. One travels at 50 km/h. What is the speed of the other?",
+  "correct": "60 km/h",
+  "wrong": [
+   [
+    "110 km/h",
+    "gave the combined speed"
+   ],
+   [
+    "160 km/h",
+    "added the speeds"
+   ],
+   [
+    "65 km/h",
+    "slipped by 5"
+   ],
+   [
+    "50 km/h",
+    "assumed equal speeds"
+   ]
+  ],
+  "method": "Combined speed 110; other = 110 − 50 = 60 km/h.",
+  "p": {
+   "d": 330,
+   "t_meet": 3,
+   "a": 50
+  },
+  "no": 41,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "160 km/h",
+   "B": "65 km/h",
+   "C": "50 km/h",
+   "D": "60 km/h",
+   "E": "110 km/h"
+  },
+  "why": {
+   "A": "added the speeds",
+   "B": "slipped by 5",
+   "C": "assumed equal speeds",
+   "E": "gave the combined speed"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Same direction gap",
+  "fmt": "hours",
+  "scenario": "",
+  "stem": "Two hikers start together from the same point and walk in the same direction at 5 km/h and 7 km/h. After how long will they be 6 km apart?",
+  "correct": "3 hours",
+  "wrong": [
+   [
+    "4 hours",
+    "slipped by 1"
+   ],
+   [
+    "6 hours",
+    "doubled"
+   ],
+   [
+    "5 hours",
+    "slipped by 2"
+   ],
+   [
+    "1 hours",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Gap grows at 2 km/h; 6/2 = 3 hours.",
+  "p": {
+   "a": 5,
+   "b": 7,
+   "gap": 6
+  },
+  "no": 42,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "1 hours",
+   "B": "3 hours",
+   "C": "6 hours",
+   "D": "4 hours",
+   "E": "5 hours"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "C": "doubled",
+   "D": "slipped by 1",
+   "E": "slipped by 2"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Speed ratio from scaled distance and time",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "A runner covers a distance in some time. A walker covers 1/3 of that distance in 2/3 of that time. What is the ratio of the walker's speed to the runner's?",
+  "correct": "1 : 2",
+  "wrong": [
+   [
+    "2 : 1",
+    "inverted"
+   ],
+   [
+    "2 : 9",
+    "multiplied"
+   ],
+   [
+    "1 : 1",
+    "added"
+   ],
+   [
+    "3 : 1",
+    "mixed the terms"
+   ]
+  ],
+  "method": "Speed = distance/time → (1/3) ÷ (2/3) = 1/2 → 1 : 2.",
+  "p": {
+   "dk": [
+    1,
+    3
+   ],
+   "tk": [
+    2,
+    3
+   ]
+  },
+  "no": 43,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "1 : 2",
+   "B": "3 : 1",
+   "C": "2 : 1",
+   "D": "2 : 9",
+   "E": "1 : 1"
+  },
+  "why": {
+   "B": "mixed the terms",
+   "C": "inverted",
+   "D": "multiplied",
+   "E": "added"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Time ratio in a relay",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "In a relay, two runners each run one 400 m lap, at 45 km/h and 60 km/h. What is the ratio of their lap times?",
+  "correct": "4 : 3",
+  "wrong": [
+   [
+    "3 : 4",
+    "used the speeds directly"
+   ],
+   [
+    "1 : 1",
+    "assumed equal times"
+   ],
+   [
+    "7 : 4",
+    "added"
+   ],
+   [
+    "9 : 16",
+    "squared"
+   ]
+  ],
+  "method": "Time ∝ 1/speed → 60 : 45 = 4 : 3.",
+  "p": {
+   "a": 45,
+   "b": 60
+  },
+  "no": 44,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "1 : 1",
+   "B": "7 : 4",
+   "C": "3 : 4",
+   "D": "9 : 16",
+   "E": "4 : 3"
+  },
+  "why": {
+   "A": "assumed equal times",
+   "B": "added",
+   "C": "used the speeds directly",
+   "D": "squared"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "Late and early",
+  "fmt": "km",
+  "scenario": "",
+  "stem": "Driving at 40 km/h a man reaches his office 15 minutes late; at 50 km/h he reaches 15 minutes early. How far is his office?",
+  "correct": "100 km",
+  "wrong": [
+   [
+    "50 km",
+    "used only one delay"
+   ],
+   [
+    "110 km",
+    "slipped by 10"
+   ],
+   [
+    "90 km",
+    "slipped by 10"
+   ],
+   [
+    "200 km",
+    "doubled"
+   ]
+  ],
+  "method": "Time gap = 30 min = 1/2 h; d/40 − d/50 = 1/2 → d = 100 km.",
+  "p": {
+   "s1": 40,
+   "s2": 50,
+   "late": 15
+  },
+  "no": 45,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "100 km",
+   "B": "90 km",
+   "C": "200 km",
+   "D": "50 km",
+   "E": "110 km"
+  },
+  "why": {
+   "B": "slipped by 10",
+   "C": "doubled",
+   "D": "used only one delay",
+   "E": "slipped by 10"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Time ratio in a relay",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "In a relay, two runners each run one 400 m lap, at 36 km/h and 54 km/h. What is the ratio of their lap times?",
+  "correct": "3 : 2",
+  "wrong": [
+   [
+    "2 : 3",
+    "used the speeds directly"
+   ],
+   [
+    "1 : 1",
+    "assumed equal times"
+   ],
+   [
+    "5 : 3",
+    "added"
+   ],
+   [
+    "4 : 9",
+    "squared"
+   ]
+  ],
+  "method": "Time ∝ 1/speed → 54 : 36 = 3 : 2.",
+  "p": {
+   "a": 36,
+   "b": 54
+  },
+  "no": 46,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "5 : 3",
+   "B": "4 : 9",
+   "C": "1 : 1",
+   "D": "3 : 2",
+   "E": "2 : 3"
+  },
+  "why": {
+   "A": "added",
+   "B": "squared",
+   "C": "assumed equal times",
+   "E": "used the speeds directly"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Speed increase to save time",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A car covers 240 km in 6 hours. By how much must it increase its speed to cover the same distance in 5 hours?",
+  "correct": "8 km/h",
+  "wrong": [
+   [
+    "48 km/h",
+    "gave the new speed"
+   ],
+   [
+    "240 km/h",
+    "divided by the time saved"
+   ],
+   [
+    "12 km/h",
+    "slipped by 4"
+   ],
+   [
+    "40 km/h",
+    "gave the old speed"
+   ]
+  ],
+  "method": "240/5 − 240/6 = 8 km/h.",
+  "p": {
+   "d": 240,
+   "t1": 6,
+   "t2": 5
+  },
+  "no": 47,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "48 km/h",
+   "B": "40 km/h",
+   "C": "8 km/h",
+   "D": "240 km/h",
+   "E": "12 km/h"
+  },
+  "why": {
+   "A": "gave the new speed",
+   "B": "gave the old speed",
+   "D": "divided by the time saved",
+   "E": "slipped by 4"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Other speed from meeting",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "Two cars 200 km apart start towards each other and meet after 2 hours. One travels at 45 km/h. What is the speed of the other?",
+  "correct": "55 km/h",
+  "wrong": [
+   [
+    "100 km/h",
+    "gave the combined speed"
+   ],
+   [
+    "145 km/h",
+    "added the speeds"
+   ],
+   [
+    "60 km/h",
+    "slipped by 5"
+   ],
+   [
+    "45 km/h",
+    "assumed equal speeds"
+   ]
+  ],
+  "method": "Combined speed 100; other = 100 − 45 = 55 km/h.",
+  "p": {
+   "d": 200,
+   "t_meet": 2,
+   "a": 45
+  },
+  "no": 48,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "45 km/h",
+   "B": "55 km/h",
+   "C": "145 km/h",
+   "D": "100 km/h",
+   "E": "60 km/h"
+  },
+  "why": {
+   "A": "assumed equal speeds",
+   "C": "added the speeds",
+   "D": "gave the combined speed",
+   "E": "slipped by 5"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Speed with stoppages",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "Without stops a bus averages 54 km/h; with stops it averages 43.2 km/h. For how many minutes per hour does the bus stop?",
+  "correct": "12 minutes",
+  "wrong": [
+   [
+    "15 minutes",
+    "divided by the slower speed"
+   ],
+   [
+    "14 minutes",
+    "slipped by 2"
+   ],
+   [
+    "24 minutes",
+    "doubled"
+   ],
+   [
+    "10 minutes",
+    "slipped by 2"
+   ]
+  ],
+  "method": "Lost distance per hour = 10.8 km, which takes 10.8/54 × 60 = 12 min.",
+  "p": {
+   "s": 54,
+   "v": [
+    216,
+    5
+   ]
+  },
+  "no": 49,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "10 minutes",
+   "B": "14 minutes",
+   "C": "15 minutes",
+   "D": "24 minutes",
+   "E": "12 minutes"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 2",
+   "C": "divided by the slower speed",
+   "D": "doubled"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Rests on a walk",
+  "fmt": "minutes",
+  "scenario": "",
+  "stem": "A man walks 60 km at 15 km/h and rests 20 minutes at the end of every hour of walking, but not when he arrives. How long does the whole walk take?",
+  "correct": "5 hr",
+  "wrong": [
+   [
+    "4 hr",
+    "ignored the rests"
+   ],
+   [
+    "5 hr 20 min",
+    "added a rest at the end"
+   ],
+   [
+    "4 hr 40 min",
+    "missed one rest"
+   ],
+   [
+    "5 hr 30 min",
+    "slipped by 30 minutes"
+   ]
+  ],
+  "method": "Walking 240 min with 3 rest(s) of 20 min → 5 hr.",
+  "p": {
+   "d": 60,
+   "s": 15,
+   "rest": 20
+  },
+  "no": 50,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "5 hr 30 min",
+   "B": "4 hr 40 min",
+   "C": "4 hr",
+   "D": "5 hr",
+   "E": "5 hr 20 min"
+  },
+  "why": {
+   "A": "slipped by 30 minutes",
+   "B": "missed one rest",
+   "C": "ignored the rests",
+   "E": "added a rest at the end"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Speed to arrive early",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "Walking 12 km at 4 km/h, Ravi is 16 minutes late. At what speed must he walk to be 20 minutes early?",
+  "correct": "5 km/h",
+  "wrong": [
+   [
+    "6 km/h",
+    "slipped by 1"
+   ],
+   [
+    "8 km/h",
+    "doubled"
+   ],
+   [
+    "7 km/h",
+    "slipped by 2"
+   ],
+   [
+    "3 km/h",
+    "slipped by 2"
+   ]
+  ],
+  "method": "On-time = 180 − 16 = 164 min; needs 12 km in 144 min → 5 km/h.",
+  "p": {
+   "d": 12,
+   "s": 4,
+   "late": 16,
+   "early": 20
+  },
+  "no": 51,
+  "key": "D",
+  "time": 80,
+  "options": {
+   "A": "7 km/h",
+   "B": "8 km/h",
+   "C": "3 km/h",
+   "D": "5 km/h",
+   "E": "6 km/h"
+  },
+  "why": {
+   "A": "slipped by 2",
+   "B": "doubled",
+   "C": "slipped by 2",
+   "E": "slipped by 1"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "After-meeting times",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "Two trains start at the same time from X and Y towards each other. After they pass each other, they take 9 hours and 4 hours to reach Y and X respectively. What is the ratio of the speed of the first train to that of the second?",
+  "correct": "2 : 3",
+  "wrong": [
+   [
+    "4 : 9",
+    "forgot the square root"
+   ],
+   [
+    "3 : 2",
+    "inverted"
+   ],
+   [
+    "9 : 4",
+    "used the times directly"
+   ],
+   [
+    "5 : 9",
+    "slipped"
+   ]
+  ],
+  "method": "S1 : S2 = √4 : √9 = 2 : 3.",
+  "p": {
+   "t1": 9,
+   "t2": 4
+  },
+  "no": 52,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "9 : 4",
+   "B": "2 : 3",
+   "C": "5 : 9",
+   "D": "4 : 9",
+   "E": "3 : 2"
+  },
+  "why": {
+   "A": "used the times directly",
+   "C": "slipped",
+   "D": "forgot the square root",
+   "E": "inverted"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Dog between walkers",
+  "fmt": "km",
+  "scenario": "",
+  "stem": "Two walkers 24 km apart walk towards each other at 3 km/h and 5 km/h. A dog starts with one walker and runs back and forth between them at 12 km/h until they meet. How far does the dog run?",
+  "correct": "36 km",
+  "wrong": [
+   [
+    "24 km",
+    "gave the gap"
+   ],
+   [
+    "144 km",
+    "used the gap speed"
+   ],
+   [
+    "72 km",
+    "doubled"
+   ],
+   [
+    "41 km",
+    "slipped by 5"
+   ]
+  ],
+  "method": "They meet after 24/8 = 3 h; dog runs 12 × 3 = 36 km.",
+  "p": {
+   "a": 3,
+   "b": 5,
+   "d": 24,
+   "c": 12
+  },
+  "no": 53,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "72 km",
+   "B": "41 km",
+   "C": "144 km",
+   "D": "24 km",
+   "E": "36 km"
+  },
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 5",
+   "C": "used the gap speed",
+   "D": "gave the gap"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Speed to arrive early",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "Walking 6 km at 3 km/h, Ravi is 8 minutes late. At what speed must he walk to be 12 minutes early?",
+  "correct": "3.6 km/h",
+  "wrong": [
+   [
+    "3.21 km/h",
+    "only removed the delay"
+   ],
+   [
+    "4 km/h",
+    "added 1 km/h"
+   ],
+   [
+    "4.6 km/h",
+    "slipped by 1"
+   ],
+   [
+    "6 km/h",
+    "doubled"
+   ]
+  ],
+  "method": "On-time = 120 − 8 = 112 min; needs 6 km in 100 min → 3.6 km/h.",
+  "p": {
+   "d": 6,
+   "s": 3,
+   "late": 8,
+   "early": 12
+  },
+  "no": 54,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "3.6 km/h",
+   "B": "4.6 km/h",
+   "C": "3.21 km/h",
+   "D": "4 km/h",
+   "E": "6 km/h"
+  },
+  "why": {
+   "B": "slipped by 1",
+   "C": "only removed the delay",
+   "D": "added 1 km/h",
+   "E": "doubled"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Meeting point gap",
+  "fmt": "km",
+  "scenario": "",
+  "stem": "Two cars start at the same time from towns 150 km apart and drive towards each other at 40 km/h and 60 km/h. When they meet, how much farther has the faster car gone?",
+  "correct": "30 km",
+  "wrong": [
+   [
+    "90 km",
+    "gave the faster car's distance"
+   ],
+   [
+    "60 km",
+    "gave the slower car's distance"
+   ],
+   [
+    "75 km",
+    "halved the distance"
+   ],
+   [
+    "40 km",
+    "slipped by 10"
+   ]
+  ],
+  "method": "Meet after 1.5 h; faster goes 90 km, slower 60 km; gap 30 km.",
+  "p": {
+   "a": 40,
+   "b": 60,
+   "d": 150
+  },
+  "no": 55,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "75 km",
+   "B": "40 km",
+   "C": "90 km",
+   "D": "60 km",
+   "E": "30 km"
+  },
+  "why": {
+   "A": "halved the distance",
+   "B": "slipped by 10",
+   "C": "gave the faster car's distance",
+   "D": "gave the slower car's distance"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Average speed trap",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A car goes up a hill at 30 km/h and comes back down the same road at 60 km/h. What is the average speed for the round trip?",
+  "correct": "40 km/h",
+  "wrong": [
+   [
+    "45 km/h",
+    "averaged the speeds"
+   ],
+   [
+    "20 km/h",
+    "forgot the 2"
+   ],
+   [
+    "30 km/h",
+    "took the difference"
+   ],
+   [
+    "35 km/h",
+    "slipped by 5"
+   ]
+  ],
+  "method": "2ab/(a + b) = 2 × 30 × 60/90 = 40 km/h.",
+  "p": {
+   "s": 60,
+   "k": 2
+  },
+  "no": 56,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "35 km/h",
+   "B": "40 km/h",
+   "C": "30 km/h",
+   "D": "20 km/h",
+   "E": "45 km/h"
+  },
+  "why": {
+   "A": "slipped by 5",
+   "C": "took the difference",
+   "D": "forgot the 2",
+   "E": "averaged the speeds"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Meeting point gap",
+  "fmt": "km",
+  "scenario": "",
+  "stem": "Two cars start at the same time from towns 135 km apart and drive towards each other at 30 km/h and 45 km/h. When they meet, how much farther has the faster car gone?",
+  "correct": "27 km",
+  "wrong": [
+   [
+    "81 km",
+    "gave the faster car's distance"
+   ],
+   [
+    "54 km",
+    "gave the slower car's distance"
+   ],
+   [
+    "37 km",
+    "slipped by 10"
+   ],
+   [
+    "15 km",
+    "gave the speed gap"
+   ]
+  ],
+  "method": "Meet after 1.8 h; faster goes 81 km, slower 54 km; gap 27 km.",
+  "p": {
+   "a": 30,
+   "b": 45,
+   "d": 135
+  },
+  "no": 57,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "81 km",
+   "B": "15 km",
+   "C": "37 km",
+   "D": "54 km",
+   "E": "27 km"
+  },
+  "why": {
+   "A": "gave the faster car's distance",
+   "B": "gave the speed gap",
+   "C": "slipped by 10",
+   "D": "gave the slower car's distance"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Dog between walkers",
+  "fmt": "km",
+  "scenario": "",
+  "stem": "Two walkers 20 km apart walk towards each other at 4 km/h and 6 km/h. A dog starts with one walker and runs back and forth between them at 15 km/h until they meet. How far does the dog run?",
+  "correct": "30 km",
+  "wrong": [
+   [
+    "20 km",
+    "gave the gap"
+   ],
+   [
+    "150 km",
+    "used the gap speed"
+   ],
+   [
+    "60 km",
+    "doubled"
+   ],
+   [
+    "35 km",
+    "slipped by 5"
+   ]
+  ],
+  "method": "They meet after 20/10 = 2 h; dog runs 15 × 2 = 30 km.",
+  "p": {
+   "a": 4,
+   "b": 6,
+   "d": 20,
+   "c": 15
+  },
+  "no": 58,
+  "key": "C",
+  "time": 80,
+  "options": {
+   "A": "150 km",
+   "B": "20 km",
+   "C": "30 km",
+   "D": "60 km",
+   "E": "35 km"
+  },
+  "why": {
+   "A": "used the gap speed",
+   "B": "gave the gap",
+   "D": "doubled",
+   "E": "slipped by 5"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Average speed trap",
+  "fmt": "km/h",
+  "scenario": "",
+  "stem": "A car goes up a hill at 20 km/h and comes back down the same road at 60 km/h. What is the average speed for the round trip?",
+  "correct": "30 km/h",
+  "wrong": [
+   [
+    "40 km/h",
+    "averaged the speeds"
+   ],
+   [
+    "15 km/h",
+    "forgot the 2"
+   ],
+   [
+    "35 km/h",
+    "slipped by 5"
+   ],
+   [
+    "25 km/h",
+    "slipped by 5"
+   ]
+  ],
+  "method": "2ab/(a + b) = 2 × 20 × 60/80 = 30 km/h.",
+  "p": {
+   "s": 60,
+   "k": 3
+  },
+  "no": 59,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "35 km/h",
+   "B": "30 km/h",
+   "C": "40 km/h",
+   "D": "15 km/h",
+   "E": "25 km/h"
+  },
+  "why": {
+   "A": "slipped by 5",
+   "C": "averaged the speeds",
+   "D": "forgot the 2",
+   "E": "slipped by 5"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "After-meeting times",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "Two trains start at the same time from X and Y towards each other. After they pass each other, they take 16 hours and 9 hours to reach Y and X respectively. What is the ratio of the speed of the first train to that of the second?",
+  "correct": "3 : 4",
+  "wrong": [
+   [
+    "9 : 16",
+    "forgot the square root"
+   ],
+   [
+    "4 : 3",
+    "inverted"
+   ],
+   [
+    "16 : 9",
+    "used the times directly"
+   ],
+   [
+    "5 : 8",
+    "slipped"
+   ]
+  ],
+  "method": "S1 : S2 = √9 : √16 = 3 : 4.",
+  "p": {
+   "t1": 16,
+   "t2": 9
+  },
+  "no": 60,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "3 : 4",
+   "B": "4 : 3",
+   "C": "16 : 9",
+   "D": "9 : 16",
+   "E": "5 : 8"
+  },
+  "why": {
+   "B": "inverted",
+   "C": "used the times directly",
+   "D": "forgot the square root",
+   "E": "slipped"
+  }
+ }
+]

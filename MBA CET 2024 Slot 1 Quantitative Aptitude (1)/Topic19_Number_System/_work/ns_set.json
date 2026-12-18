@@ -1,0 +1,2970 @@
+[
+ {
+  "tid": "E7",
+  "diff": "easy",
+  "concept": "HCF × LCM = product",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "The product of two numbers is 2940 and their HCF is 14. What is their LCM?",
+  "correct": "210",
+  "wrong": [
+   [
+    "41160",
+    "multiplied by the HCF instead of dividing"
+   ],
+   [
+    "15",
+    "divided by the HCF twice"
+   ],
+   [
+    "14",
+    "gave the HCF"
+   ],
+   [
+    "105",
+    "halved the product first"
+   ]
+  ],
+  "method": "HCF × LCM = product of the two numbers, so LCM = 2940 ÷ 14 = 210.",
+  "data": {
+   "P": 2940,
+   "h": 14
+  },
+  "no": 1,
+  "key": "A",
+  "options": {
+   "A": "210",
+   "B": "41160",
+   "C": "105",
+   "D": "15",
+   "E": "14"
+  },
+  "why": {
+   "B": "multiplied by the HCF instead of dividing",
+   "C": "halved the product first",
+   "D": "divided by the HCF twice",
+   "E": "gave the HCF"
+  },
+  "time": 30
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "LCM",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the least number that is exactly divisible by both 84 and 126?",
+  "correct": "252",
+  "wrong": [
+   [
+    "42",
+    "HCF found instead of LCM"
+   ],
+   [
+    "10584",
+    "product of the two numbers (common factor counted twice)"
+   ],
+   [
+    "504",
+    "a common multiple, but not the least one"
+   ],
+   [
+    "6",
+    "LCM divided by the HCF again"
+   ]
+  ],
+  "method": "84 = 42 × 2, 126 = 42 × 3. LCM = 42 × 2 × 3 = 252.",
+  "data": {
+   "a": 84,
+   "b": 126
+  },
+  "no": 2,
+  "key": "E",
+  "options": {
+   "A": "10584",
+   "B": "6",
+   "C": "504",
+   "D": "42",
+   "E": "252"
+  },
+  "why": {
+   "A": "product of the two numbers (common factor counted twice)",
+   "B": "LCM divided by the HCF again",
+   "C": "a common multiple, but not the least one",
+   "D": "HCF found instead of LCM"
+  },
+  "time": 30
+ },
+ {
+  "tid": "E10",
+  "diff": "easy",
+  "concept": "Prime check",
+  "fmt": "which-number",
+  "scenario": "pure",
+  "stem": "Only one of the following numbers has exactly two factors (1 and itself). Which one?",
+  "correct": "211",
+  "wrong": [
+   [
+    "221",
+    "composite: 221 = 13 × 17"
+   ],
+   [
+    "187",
+    "composite: 187 = 11 × 17"
+   ],
+   [
+    "209",
+    "composite: 209 = 11 × 19"
+   ],
+   [
+    "161",
+    "composite: 161 = 7 × 23"
+   ]
+  ],
+  "method": "Test divisibility by primes up to √211 ≈ 14: none divides 211, so it is prime. Each other option has a factor (shown below).",
+  "data": {},
+  "no": 3,
+  "key": "C",
+  "options": {
+   "A": "161",
+   "B": "187",
+   "C": "211",
+   "D": "221",
+   "E": "209"
+  },
+  "why": {
+   "A": "composite: 161 = 7 × 23",
+   "B": "composite: 187 = 11 × 17",
+   "D": "composite: 221 = 13 × 17",
+   "E": "composite: 209 = 11 × 19"
+  },
+  "time": 30
+ },
+ {
+  "tid": "E9",
+  "diff": "easy",
+  "concept": "Dividend = divisor × quotient + remainder",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "On dividing a number by 47, the quotient is 236 and the remainder is 29. What is the number?",
+  "correct": "11121",
+  "wrong": [
+   [
+    "11092",
+    "forgot to add the remainder"
+   ],
+   [
+    "11063",
+    "subtracted the remainder"
+   ],
+   [
+    "12455",
+    "added the remainder to the quotient"
+   ],
+   [
+    "6891",
+    "mixed up divisor and remainder"
+   ]
+  ],
+  "method": "Number = 47 × 236 + 29 = 11092 + 29 = 11121.",
+  "data": {
+   "d": 47,
+   "q": 236,
+   "r": 29
+  },
+  "no": 4,
+  "key": "D",
+  "options": {
+   "A": "11092",
+   "B": "11063",
+   "C": "12455",
+   "D": "11121",
+   "E": "6891"
+  },
+  "why": {
+   "A": "forgot to add the remainder",
+   "B": "subtracted the remainder",
+   "C": "added the remainder to the quotient",
+   "E": "mixed up divisor and remainder"
+  },
+  "time": 30
+ },
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Remainder by 9",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the remainder when 735421 is divided by 9?",
+  "correct": "4",
+  "wrong": [
+   [
+    "1",
+    "remainder on division by 3"
+   ],
+   [
+    "22",
+    "stopped at the digit sum without reducing it"
+   ],
+   [
+    "5",
+    "gave the shortfall to the next multiple instead of the remainder"
+   ],
+   [
+    "2",
+    "last digit of the digit sum"
+   ]
+  ],
+  "method": "Remainder by 9 = remainder of the digit sum. Digit sum = 22; 22 ÷ 9 leaves 4.",
+  "data": {
+   "n": 735421
+  },
+  "no": 5,
+  "key": "A",
+  "options": {
+   "A": "4",
+   "B": "1",
+   "C": "2",
+   "D": "22",
+   "E": "5"
+  },
+  "why": {
+   "B": "remainder on division by 3",
+   "C": "last digit of the digit sum",
+   "D": "stopped at the digit sum without reducing it",
+   "E": "gave the shortfall to the next multiple instead of the remainder"
+  },
+  "time": 30
+ },
+ {
+  "tid": "E6",
+  "diff": "easy",
+  "concept": "Number of divisors",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "How many positive divisors does 360 have?",
+  "correct": "24",
+  "wrong": [
+   [
+    "6",
+    "multiplied the exponents without adding 1"
+   ],
+   [
+    "7",
+    "added the exponents"
+   ],
+   [
+    "22",
+    "left out 1 and the number itself"
+   ],
+   [
+    "12",
+    "counted divisor pairs instead of divisors"
+   ]
+  ],
+  "method": "360 = 2^{3} × 3^{2} × 5. Number of divisors = (3+1) × (2+1) × (1+1) = 24.",
+  "data": {
+   "n": 360
+  },
+  "no": 6,
+  "key": "D",
+  "options": {
+   "A": "12",
+   "B": "6",
+   "C": "7",
+   "D": "24",
+   "E": "22"
+  },
+  "why": {
+   "A": "counted divisor pairs instead of divisors",
+   "B": "multiplied the exponents without adding 1",
+   "C": "added the exponents",
+   "E": "left out 1 and the number itself"
+  },
+  "time": 30
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "HCF",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the largest number that divides both 468 and 756 exactly?",
+  "correct": "36",
+  "wrong": [
+   [
+    "9828",
+    "LCM found instead of HCF"
+   ],
+   [
+    "18",
+    "a common divisor, but not the greatest"
+   ],
+   [
+    "72",
+    "double the HCF; it does not divide both numbers"
+   ],
+   [
+    "288",
+    "difference of the numbers; it need not divide them"
+   ]
+  ],
+  "method": "468 = 36 × 13 and 756 = 36 × 21; 13 and 21 have no common factor, so HCF = 36.",
+  "data": {
+   "a": 468,
+   "b": 756
+  },
+  "no": 7,
+  "key": "E",
+  "options": {
+   "A": "9828",
+   "B": "18",
+   "C": "288",
+   "D": "72",
+   "E": "36"
+  },
+  "why": {
+   "A": "LCM found instead of HCF",
+   "B": "a common divisor, but not the greatest",
+   "C": "difference of the numbers; it need not divide them",
+   "D": "double the HCF; it does not divide both numbers"
+  },
+  "time": 30
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Unit digit of a power",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the unit digit of 7^{38}?",
+  "correct": "9",
+  "wrong": [
+   [
+    "3",
+    "position in the 4-cycle off by one"
+   ],
+   [
+    "7",
+    "position in the 4-cycle off by one"
+   ],
+   [
+    "6",
+    "multiplied base by exponent"
+   ],
+   [
+    "1",
+    "assumed every long power ends in 1"
+   ]
+  ],
+  "method": "Unit digits of powers of 7 repeat every 4: 7, 9, 3, 1. 38 = 4 × 9 + 2, so the unit digit is that of 7^{2} = 9.",
+  "data": {
+   "b": 7,
+   "e": 38
+  },
+  "no": 8,
+  "key": "D",
+  "options": {
+   "A": "3",
+   "B": "7",
+   "C": "6",
+   "D": "9",
+   "E": "1"
+  },
+  "why": {
+   "A": "position in the 4-cycle off by one",
+   "B": "position in the 4-cycle off by one",
+   "C": "multiplied base by exponent",
+   "E": "assumed every long power ends in 1"
+  },
+  "time": 30
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Divisibility by 9",
+  "fmt": "number",
+  "scenario": "missing digit",
+  "stem": "What is the smallest digit that can replace * in 52<b>*</b>847 so that the number is divisible by 9?",
+  "correct": "1",
+  "wrong": [
+   [
+    "4",
+    "makes the number divisible by 3 only, not by 9"
+   ],
+   [
+    "7",
+    "makes the number divisible by 3 only, not by 9"
+   ],
+   [
+    "8",
+    "took the remainder of the digit sum instead of the shortfall"
+   ],
+   [
+    "2",
+    "miscounted the digit sum by one"
+   ]
+  ],
+  "method": "Sum of the known digits = 26. The next multiple of 9 is 27, so * = 1.",
+  "data": {
+   "digs": "52*847"
+  },
+  "no": 9,
+  "key": "A",
+  "options": {
+   "A": "1",
+   "B": "8",
+   "C": "2",
+   "D": "4",
+   "E": "7"
+  },
+  "why": {
+   "B": "took the remainder of the digit sum instead of the shortfall",
+   "C": "miscounted the digit sum by one",
+   "D": "makes the number divisible by 3 only, not by 9",
+   "E": "makes the number divisible by 3 only, not by 9"
+  },
+  "time": 30
+ },
+ {
+  "tid": "E8",
+  "diff": "easy",
+  "concept": "Count of multiples",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "How many integers from 1 to 500 are divisible by 7?",
+  "correct": "71",
+  "wrong": [
+   [
+    "72",
+    "rounded 500/7 up"
+   ],
+   [
+    "70",
+    "left out the last multiple"
+   ],
+   [
+    "429",
+    "counted the numbers NOT divisible"
+   ],
+   [
+    "62",
+    "divided by the wrong number"
+   ]
+  ],
+  "method": "Multiples of 7 up to 500: ⌊500 ÷ 7⌋ = 71.",
+  "data": {
+   "N": 500,
+   "d": 7
+  },
+  "no": 10,
+  "key": "C",
+  "options": {
+   "A": "70",
+   "B": "62",
+   "C": "71",
+   "D": "72",
+   "E": "429"
+  },
+  "why": {
+   "A": "left out the last multiple",
+   "B": "divided by the wrong number",
+   "D": "rounded 500/7 up",
+   "E": "counted the numbers NOT divisible"
+  },
+  "time": 30
+ },
+ {
+  "tid": "M5a",
+  "diff": "medium",
+  "concept": "Ratio + HCF → LCM",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "The HCF of three numbers is 12 and the numbers are proportional to 2, 3 and 4. What is their least common multiple?",
+  "correct": "144",
+  "wrong": [
+   [
+    "288",
+    "multiplied the ratio terms instead of taking their LCM"
+   ],
+   [
+    "12",
+    "forgot to multiply by the HCF"
+   ],
+   [
+    "108",
+    "added the ratio terms"
+   ],
+   [
+    "48",
+    "gave the largest number only"
+   ]
+  ],
+  "method": "Numbers = 12×2, 12×3, 12×4 = 24, 36, 48. LCM = 12 × LCM(2, 3, 4) = 12 × 12 = 144.",
+  "data": {
+   "rat": [
+    2,
+    3,
+    4
+   ],
+   "h": 12
+  },
+  "no": 11,
+  "key": "B",
+  "options": {
+   "A": "288",
+   "B": "144",
+   "C": "12",
+   "D": "108",
+   "E": "48"
+  },
+  "why": {
+   "A": "multiplied the ratio terms instead of taking their LCM",
+   "C": "forgot to multiply by the HCF",
+   "D": "added the ratio terms",
+   "E": "gave the largest number only"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "LCM (next meeting time)",
+  "fmt": "clock time",
+  "scenario": "word",
+  "stem": "Three church bells ring at intervals of 15, 20 and 36 minutes respectively. If they ring together at 7:45 a.m., at what time will they next ring together?",
+  "correct": "10:45 a.m.",
+  "wrong": [
+   [
+    "8:56 a.m.",
+    "added the intervals instead of taking their LCM"
+   ],
+   [
+    "8:45 a.m.",
+    "took the LCM of the first two intervals only"
+   ],
+   [
+    "1:45 p.m.",
+    "second meeting, not the next one"
+   ],
+   [
+    "7:46 a.m.",
+    "used the HCF of the intervals"
+   ]
+  ],
+  "method": "They meet again after LCM(15, 20, 36) = 180 minutes = 3 h 0 min. 7:45 a.m. + 180 min = 10:45 a.m.",
+  "data": {
+   "iv": [
+    15,
+    20,
+    36
+   ],
+   "start": 465
+  },
+  "no": 12,
+  "key": "E",
+  "options": {
+   "A": "8:45 a.m.",
+   "B": "1:45 p.m.",
+   "C": "7:46 a.m.",
+   "D": "8:56 a.m.",
+   "E": "10:45 a.m."
+  },
+  "why": {
+   "A": "took the LCM of the first two intervals only",
+   "B": "second meeting, not the next one",
+   "C": "used the HCF of the intervals",
+   "D": "added the intervals instead of taking their LCM"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "HCF with different remainders",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the greatest number that divides 837 and 1865 leaving remainders 5 and 9 respectively?",
+  "correct": "64",
+  "wrong": [
+   [
+    "1",
+    "HCF of the original numbers"
+   ],
+   [
+    "4",
+    "subtracted the same remainder from both"
+   ],
+   [
+    "1024",
+    "difference of the adjusted numbers"
+   ],
+   [
+    "128",
+    "double the HCF"
+   ]
+  ],
+  "method": "Subtract the remainders: 837−5 = 832 and 1865−9 = 1856. HCF(832, 1856) = 64.",
+  "data": {
+   "x": 837,
+   "y": 1865,
+   "r1": 5,
+   "r2": 9
+  },
+  "no": 13,
+  "key": "B",
+  "options": {
+   "A": "1024",
+   "B": "64",
+   "C": "1",
+   "D": "4",
+   "E": "128"
+  },
+  "why": {
+   "A": "difference of the adjusted numbers",
+   "C": "HCF of the original numbers",
+   "D": "subtracted the same remainder from both",
+   "E": "double the HCF"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Inclusion–exclusion (or)",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "How many integers from 1 to 300 are divisible by 4 or 6?",
+  "correct": "100",
+  "wrong": [
+   [
+    "125",
+    "did not subtract the common multiples"
+   ],
+   [
+    "113",
+    "used 4×6 instead of LCM 12 for 'both'"
+   ],
+   [
+    "25",
+    "counted 'both' only"
+   ],
+   [
+    "200",
+    "counted numbers divisible by neither"
+   ]
+  ],
+  "method": "⌊300/4⌋ + ⌊300/6⌋ − ⌊300/12⌋ = 75 + 50 − 25 = 100 (LCM of 4 and 6 is 12).",
+  "data": {
+   "N": 300,
+   "a": 4,
+   "b": 6
+  },
+  "no": 14,
+  "key": "D",
+  "options": {
+   "A": "25",
+   "B": "125",
+   "C": "200",
+   "D": "100",
+   "E": "113"
+  },
+  "why": {
+   "A": "counted 'both' only",
+   "B": "did not subtract the common multiples",
+   "C": "counted numbers divisible by neither",
+   "E": "used 4×6 instead of LCM 12 for 'both'"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Divisibility by 88 = 8 × 11",
+  "fmt": "number",
+  "scenario": "missing digits",
+  "stem": "The number 873<i>x</i>1<i>y</i> is divisible by 88, where <i>x</i> and <i>y</i> are digits. What is the value of <i>x</i> + <i>y</i>?",
+  "correct": "5",
+  "wrong": [
+   [
+    "6",
+    "gave x × y instead of x + y"
+   ],
+   [
+    "1",
+    "gave x − y instead of x + y"
+   ],
+   [
+    "3",
+    "x + y for a number divisible by 8 but not 88"
+   ],
+   [
+    "7",
+    "x + y for a number divisible by 8 but not 88"
+   ]
+  ],
+  "method": "88 = 8 × 11 (co-prime), so test both. Only x = 3, y = 2 works: 873312 ÷ 88 = 9924. x + y = 5.",
+  "data": {
+   "tmpl": "873x1y",
+   "D": 88
+  },
+  "no": 15,
+  "key": "C",
+  "options": {
+   "A": "7",
+   "B": "3",
+   "C": "5",
+   "D": "1",
+   "E": "6"
+  },
+  "why": {
+   "A": "x + y for a number divisible by 8 but not 88",
+   "B": "x + y for a number divisible by 8 but not 88",
+   "D": "gave x − y instead of x + y",
+   "E": "gave x × y instead of x + y"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "LCM + same remainder",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "Find the least number which, when divided by 12, 15 and 20, leaves a remainder of 7 in each case.",
+  "correct": "67",
+  "wrong": [
+   [
+    "60",
+    "forgot to add the remainder"
+   ],
+   [
+    "53",
+    "subtracted the remainder"
+   ],
+   [
+    "127",
+    "not the least such number"
+   ],
+   [
+    "81",
+    "added the remainder once for every divisor"
+   ]
+  ],
+  "method": "The number minus 7 is divisible by every divisor, so it is a multiple of LCM = 60. Least number = 60 + 7 = 67.",
+  "data": {
+   "dv": [
+    12,
+    15,
+    20
+   ],
+   "r": 7
+  },
+  "no": 16,
+  "key": "B",
+  "options": {
+   "A": "81",
+   "B": "67",
+   "C": "53",
+   "D": "60",
+   "E": "127"
+  },
+  "why": {
+   "A": "added the remainder once for every divisor",
+   "C": "subtracted the remainder",
+   "D": "forgot to add the remainder",
+   "E": "not the least such number"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M5b",
+  "diff": "medium",
+  "concept": "Ratio + LCM → numbers",
+  "fmt": "number",
+  "scenario": "word",
+  "stem": "Two rods have lengths in the proportion 5 to 7. The shortest length that can be measured exactly with either rod (laid end to end) is 1050 cm. What is the total length of the two rods, in cm?",
+  "correct": "360",
+  "wrong": [
+   [
+    "30",
+    "gave the HCF"
+   ],
+   [
+    "60",
+    "found the difference"
+   ],
+   [
+    "87",
+    "divided the LCM by the sum of ratio terms"
+   ],
+   [
+    "210",
+    "gave only the larger number"
+   ]
+  ],
+  "method": "Numbers = 5k and 7k with LCM 5×7×k = 1050, so k = 30. Sum = 12k = 360.",
+  "data": {
+   "a": 5,
+   "b": 7,
+   "L": 1050
+  },
+  "no": 17,
+  "key": "B",
+  "options": {
+   "A": "87",
+   "B": "360",
+   "C": "60",
+   "D": "210",
+   "E": "30"
+  },
+  "why": {
+   "A": "divided the LCM by the sum of ratio terms",
+   "C": "found the difference",
+   "D": "gave only the larger number",
+   "E": "gave the HCF"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Trailing zeros of n!",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "How many zeros are there at the end of 120! (factorial 120)?",
+  "correct": "28",
+  "wrong": [
+   [
+    "24",
+    "counted only multiples of 5"
+   ],
+   [
+    "12",
+    "counted only multiples of 10"
+   ],
+   [
+    "29",
+    "counted the number 10 twice"
+   ],
+   [
+    "116",
+    "counted factors of 2 instead of 5"
+   ]
+  ],
+  "method": "Zeros = number of 5s in 120!: ⌊120/5⌋ + ⌊120/25⌋ = 28.",
+  "data": {
+   "n": 120
+  },
+  "no": 18,
+  "key": "D",
+  "options": {
+   "A": "116",
+   "B": "24",
+   "C": "29",
+   "D": "28",
+   "E": "12"
+  },
+  "why": {
+   "A": "counted factors of 2 instead of 5",
+   "B": "counted only multiples of 5",
+   "C": "counted the number 10 twice",
+   "E": "counted only multiples of 10"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "HCF × LCM = product (find other)",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "The HCF and LCM of two numbers are 16 and 1344. If one of the numbers is 112, find the other.",
+  "correct": "192",
+  "wrong": [
+   [
+    "12",
+    "forgot to multiply by the HCF"
+   ],
+   [
+    "84",
+    "divided the LCM by the HCF"
+   ],
+   [
+    "1232",
+    "subtracted the given number"
+   ],
+   [
+    "384",
+    "doubled the answer"
+   ]
+  ],
+  "method": "Other number = HCF × LCM ÷ given number = 16 × 1344 ÷ 112 = 192.",
+  "data": {
+   "h": 16,
+   "L": 1344,
+   "n": 112
+  },
+  "no": 19,
+  "key": "C",
+  "options": {
+   "A": "384",
+   "B": "84",
+   "C": "192",
+   "D": "1232",
+   "E": "12"
+  },
+  "why": {
+   "A": "doubled the answer",
+   "B": "divided the LCM by the HCF",
+   "D": "subtracted the given number",
+   "E": "forgot to multiply by the HCF"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M9a",
+  "diff": "medium",
+  "concept": "Divisibility by 11",
+  "fmt": "which-number",
+  "scenario": "pure",
+  "stem": "Exactly one of the numbers below leaves no remainder on division by 11. Identify it.",
+  "correct": "918082",
+  "wrong": [
+   [
+    "91719",
+    "a palindrome of odd length; that does not guarantee 11"
+   ],
+   [
+    "918400",
+    "used the plain digit sum (22), not the alternating sum"
+   ],
+   [
+    "911011",
+    "ends in 11, which is not the test"
+   ],
+   [
+    "918183",
+    "alternating difference is 20, not a multiple of 11"
+   ]
+  ],
+  "method": "Rule for 11: (sum of digits in odd places) − (sum in even places) must be 0 or a multiple of 11. For 918082 this difference is 0 or ±11.",
+  "data": {},
+  "no": 20,
+  "key": "A",
+  "options": {
+   "A": "918082",
+   "B": "918400",
+   "C": "911011",
+   "D": "91719",
+   "E": "918183"
+  },
+  "why": {
+   "B": "used the plain digit sum (22), not the alternating sum",
+   "C": "ends in 11, which is not the test",
+   "D": "a palindrome of odd length; that does not guarantee 11",
+   "E": "alternating difference is 20, not a multiple of 11"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M18b",
+  "diff": "medium",
+  "concept": "Sum of divisors",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the sum of all the divisors of 72?",
+  "correct": "195",
+  "wrong": [
+   [
+    "123",
+    "left out the number itself"
+   ],
+   [
+    "194",
+    "left out 1"
+   ],
+   [
+    "12",
+    "gave the number of divisors"
+   ],
+   [
+    "122",
+    "left out 1 and the number"
+   ]
+  ],
+  "method": "72 = 2^{3} × 3^{2}. Sum = (1 + 2 + 4 + 8) × (1 + 3 + 9) = 195.",
+  "data": {
+   "n": 72
+  },
+  "no": 21,
+  "key": "B",
+  "options": {
+   "A": "194",
+   "B": "195",
+   "C": "122",
+   "D": "123",
+   "E": "12"
+  },
+  "why": {
+   "A": "left out 1",
+   "C": "left out 1 and the number",
+   "D": "left out the number itself",
+   "E": "gave the number of divisors"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Remainder of a power (cycle)",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the remainder when 2^{100} is divided by 7?",
+  "correct": "2",
+  "wrong": [
+   [
+    "4",
+    "position in the cycle off by one"
+   ],
+   [
+    "0",
+    "assumed the power is a multiple of the divisor"
+   ],
+   [
+    "6",
+    "took divisor − 1"
+   ],
+   [
+    "1",
+    "picked the wrong element of the cycle"
+   ]
+  ],
+  "method": "Powers of 2 mod 7 repeat with cycle 2, 4, 1 (length 3). 100 = 3 × 33 + 1, so the remainder is 2.",
+  "data": {
+   "b": 2,
+   "e": 100,
+   "m": 7
+  },
+  "no": 22,
+  "key": "D",
+  "options": {
+   "A": "0",
+   "B": "4",
+   "C": "1",
+   "D": "2",
+   "E": "6"
+  },
+  "why": {
+   "A": "assumed the power is a multiple of the divisor",
+   "B": "position in the cycle off by one",
+   "C": "picked the wrong element of the cycle",
+   "E": "took divisor − 1"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M20a",
+  "diff": "medium",
+  "concept": "Least multiplier for a perfect square",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the least number by which 1176 must be multiplied to make it a perfect square?",
+  "correct": "6",
+  "wrong": [
+   [
+    "2",
+    "fixed only one odd power"
+   ],
+   [
+    "3",
+    "fixed only one odd power"
+   ],
+   [
+    "36",
+    "squared the multiplier"
+   ],
+   [
+    "7",
+    "multiplied by the largest prime factor"
+   ]
+  ],
+  "method": "1176 = 2^{3} × 3 × 7^{2}. Primes with odd powers: 2, 3. Multiply by 6: 1176 × 6 = 7056 = 84^{2}.",
+  "data": {
+   "n": 1176
+  },
+  "no": 23,
+  "key": "B",
+  "options": {
+   "A": "2",
+   "B": "6",
+   "C": "7",
+   "D": "3",
+   "E": "36"
+  },
+  "why": {
+   "A": "fixed only one odd power",
+   "C": "multiplied by the largest prime factor",
+   "D": "fixed only one odd power",
+   "E": "squared the multiplier"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "HCF of differences",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "Find the greatest number which divides 977, 1736 and 2334 leaving the same remainder in each case.",
+  "correct": "23",
+  "wrong": [
+   [
+    "1",
+    "HCF of the numbers themselves, not of their differences"
+   ],
+   [
+    "11",
+    "gave the common remainder"
+   ],
+   [
+    "759",
+    "took one difference only"
+   ],
+   [
+    "7",
+    "a common divisor of the differences, not the greatest"
+   ]
+  ],
+  "method": "Same remainder ⇒ the divisor divides every difference: 1736−977 = 759, 2334−1736 = 598. HCF = 23.",
+  "data": {
+   "xs": [
+    977,
+    1736,
+    2334
+   ]
+  },
+  "no": 24,
+  "key": "E",
+  "options": {
+   "A": "759",
+   "B": "1",
+   "C": "11",
+   "D": "7",
+   "E": "23"
+  },
+  "why": {
+   "A": "took one difference only",
+   "B": "HCF of the numbers themselves, not of their differences",
+   "C": "gave the common remainder",
+   "D": "a common divisor of the differences, not the greatest"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M7a",
+  "diff": "medium",
+  "concept": "abcabc = abc × 1001",
+  "fmt": "'only' vs combined",
+  "scenario": "general",
+  "stem": "A six-digit number is formed by writing any three-digit number twice (for example, 418418). Every such number is always divisible by",
+  "correct": "7, 11 and 13",
+  "wrong": [
+   [
+    "7 only",
+    "true but incomplete: 11 and 13 also always divide"
+   ],
+   [
+    "11 only",
+    "true but incomplete: 7 and 13 also always divide"
+   ],
+   [
+    "7 and 13 only",
+    "misses 11"
+   ],
+   [
+    "9 and 11",
+    "9 need not divide (e.g. 100100 has digit sum 2)"
+   ]
+  ],
+  "method": "abcabc = abc × 1000 + abc = abc × 1001 = abc × 7 × 11 × 13. So 7, 11 and 13 always divide it.",
+  "data": {},
+  "no": 25,
+  "key": "C",
+  "options": {
+   "A": "9 and 11",
+   "B": "7 and 13 only",
+   "C": "7, 11 and 13",
+   "D": "11 only",
+   "E": "7 only"
+  },
+  "why": {
+   "A": "9 need not divide (e.g. 100100 has digit sum 2)",
+   "B": "misses 11",
+   "D": "true but incomplete: 7 and 13 also always divide",
+   "E": "true but incomplete: 11 and 13 also always divide"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Least number to be added",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the least number that must be added to 8765 so that the result is exactly divisible by 39?",
+  "correct": "10",
+  "wrong": [
+   [
+    "29",
+    "this is the number to be subtracted"
+   ],
+   [
+    "224",
+    "gave the quotient"
+   ],
+   [
+    "39",
+    "gave the divisor"
+   ],
+   [
+    "49",
+    "not the least"
+   ]
+  ],
+  "method": "8765 = 39 × 224 + 29. Add 39 − 29 = 10.",
+  "data": {
+   "N": 8765,
+   "d": 39,
+   "mode": "add"
+  },
+  "no": 26,
+  "key": "B",
+  "options": {
+   "A": "29",
+   "B": "10",
+   "C": "224",
+   "D": "39",
+   "E": "49"
+  },
+  "why": {
+   "A": "this is the number to be subtracted",
+   "C": "gave the quotient",
+   "D": "gave the divisor",
+   "E": "not the least"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "LCM + same remainder",
+  "fmt": "number",
+  "scenario": "word",
+  "stem": "A shopkeeper has a stock of sweets. If he packs them in boxes of 16, 18 or 30, exactly 9 sweets are left over each time. What is the least possible number of sweets?",
+  "correct": "729",
+  "wrong": [
+   [
+    "720",
+    "forgot to add the remainder"
+   ],
+   [
+    "711",
+    "subtracted the remainder"
+   ],
+   [
+    "1449",
+    "not the least such number"
+   ],
+   [
+    "747",
+    "added the remainder once for every divisor"
+   ]
+  ],
+  "method": "The number minus 9 is divisible by every divisor, so it is a multiple of LCM = 720. Least number = 720 + 9 = 729.",
+  "data": {
+   "dv": [
+    16,
+    18,
+    30
+   ],
+   "r": 9
+  },
+  "no": 27,
+  "key": "A",
+  "options": {
+   "A": "729",
+   "B": "720",
+   "C": "747",
+   "D": "1449",
+   "E": "711"
+  },
+  "why": {
+   "B": "forgot to add the remainder",
+   "C": "added the remainder once for every divisor",
+   "D": "not the least such number",
+   "E": "subtracted the remainder"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Trailing zeros of n!",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "How many zeros are there at the end of 250! (factorial 250)?",
+  "correct": "62",
+  "wrong": [
+   [
+    "50",
+    "counted only multiples of 5"
+   ],
+   [
+    "60",
+    "missed the extra 5 in multiples of 125"
+   ],
+   [
+    "25",
+    "counted only multiples of 10"
+   ],
+   [
+    "63",
+    "counted the number 10 twice"
+   ]
+  ],
+  "method": "Zeros = number of 5s in 250!: ⌊250/5⌋ + ⌊250/25⌋ + ⌊250/125⌋ = 62.",
+  "data": {
+   "n": 250
+  },
+  "no": 28,
+  "key": "C",
+  "options": {
+   "A": "25",
+   "B": "60",
+   "C": "62",
+   "D": "50",
+   "E": "63"
+  },
+  "why": {
+   "A": "counted only multiples of 10",
+   "B": "missed the extra 5 in multiples of 125",
+   "D": "counted only multiples of 5",
+   "E": "counted the number 10 twice"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "LCM of fractions",
+  "fmt": "fraction",
+  "scenario": "pure",
+  "stem": "What is the LCM of <frac>3/4</frac>, <frac>5/6</frac> and <frac>9/10</frac>?",
+  "correct": "<frac>45/2</frac>",
+  "wrong": [
+   [
+    "<frac>1/60</frac>",
+    "used the HCF formula"
+   ],
+   [
+    "<frac>3/4</frac>",
+    "took the same operation on numerators and denominators"
+   ],
+   [
+    "<frac>45/4</frac>",
+    "halved the result"
+   ],
+   [
+    "45",
+    "doubled the numerator"
+   ]
+  ],
+  "method": "LCM of fractions = LCM of numerators ÷ HCF of denominators = 45 / 2 = <frac>45/2</frac>.",
+  "data": {
+   "fr": [
+    "3/4",
+    "5/6",
+    "9/10"
+   ],
+   "mode": "lcm"
+  },
+  "no": 29,
+  "key": "C",
+  "options": {
+   "A": "<frac>45/4</frac>",
+   "B": "45",
+   "C": "<frac>45/2</frac>",
+   "D": "<frac>1/60</frac>",
+   "E": "<frac>3/4</frac>"
+  },
+  "why": {
+   "A": "halved the result",
+   "B": "doubled the numerator",
+   "D": "used the HCF formula",
+   "E": "took the same operation on numerators and denominators"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "HCF × LCM = product (find other)",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "The HCF and LCM of two numbers are 13 and 1638. If one of the numbers is 117, find the other.",
+  "correct": "182",
+  "wrong": [
+   [
+    "14",
+    "forgot to multiply by the HCF"
+   ],
+   [
+    "126",
+    "divided the LCM by the HCF"
+   ],
+   [
+    "1521",
+    "subtracted the given number"
+   ],
+   [
+    "364",
+    "doubled the answer"
+   ]
+  ],
+  "method": "Other number = HCF × LCM ÷ given number = 13 × 1638 ÷ 117 = 182.",
+  "data": {
+   "h": 13,
+   "L": 1638,
+   "n": 117
+  },
+  "no": 30,
+  "key": "D",
+  "options": {
+   "A": "126",
+   "B": "364",
+   "C": "14",
+   "D": "182",
+   "E": "1521"
+  },
+  "why": {
+   "A": "divided the LCM by the HCF",
+   "B": "doubled the answer",
+   "C": "forgot to multiply by the HCF",
+   "E": "subtracted the given number"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "LCM (next meeting time)",
+  "fmt": "clock time",
+  "scenario": "word",
+  "stem": "Three traffic signals at a junction change at intervals of 18, 24 and 40 minutes respectively. If they change together at 6:00 a.m., at what time will they next change together?",
+  "correct": "12:00 p.m.",
+  "wrong": [
+   [
+    "7:22 a.m.",
+    "added the intervals instead of taking their LCM"
+   ],
+   [
+    "7:12 a.m.",
+    "took the LCM of the first two intervals only"
+   ],
+   [
+    "6:00 p.m.",
+    "second meeting, not the next one"
+   ],
+   [
+    "6:02 a.m.",
+    "used the HCF of the intervals"
+   ]
+  ],
+  "method": "They meet again after LCM(18, 24, 40) = 360 minutes = 6 h 0 min. 6:00 a.m. + 360 min = 12:00 p.m.",
+  "data": {
+   "iv": [
+    18,
+    24,
+    40
+   ],
+   "start": 360
+  },
+  "no": 31,
+  "key": "E",
+  "options": {
+   "A": "6:02 a.m.",
+   "B": "7:12 a.m.",
+   "C": "6:00 p.m.",
+   "D": "7:22 a.m.",
+   "E": "12:00 p.m."
+  },
+  "why": {
+   "A": "used the HCF of the intervals",
+   "B": "took the LCM of the first two intervals only",
+   "C": "second meeting, not the next one",
+   "D": "added the intervals instead of taking their LCM"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M21",
+  "diff": "medium",
+  "concept": "Divisible by both = divisible by LCM",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "How many numbers between 100 and 400 are divisible by both 6 and 8?",
+  "correct": "12",
+  "wrong": [
+   [
+    "6",
+    "used 6 × 8 = 48 instead of LCM 24"
+   ],
+   [
+    "75",
+    "counted 'either' instead of 'both'"
+   ],
+   [
+    "13",
+    "included a multiple outside the range"
+   ],
+   [
+    "11",
+    "left out an end multiple"
+   ]
+  ],
+  "method": "Divisible by both ⇔ divisible by LCM(6, 8) = 24. Multiples of 24 between 100 and 400: 120 to 384 → 12 numbers.",
+  "data": {
+   "lo": 100,
+   "hi": 400,
+   "a": 6,
+   "b": 8
+  },
+  "no": 32,
+  "key": "C",
+  "options": {
+   "A": "75",
+   "B": "13",
+   "C": "12",
+   "D": "11",
+   "E": "6"
+  },
+  "why": {
+   "A": "counted 'either' instead of 'both'",
+   "B": "included a multiple outside the range",
+   "D": "left out an end multiple",
+   "E": "used 6 × 8 = 48 instead of LCM 24"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "HCF with different remainders",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the greatest number that divides 1657 and 2037 leaving remainders 6 and 5 respectively?",
+  "correct": "127",
+  "wrong": [
+   [
+    "1",
+    "HCF of the original numbers"
+   ],
+   [
+    "381",
+    "difference of the adjusted numbers"
+   ],
+   [
+    "254",
+    "double the HCF"
+   ],
+   [
+    "42",
+    "a common divisor, not the greatest"
+   ]
+  ],
+  "method": "Subtract the remainders: 1657−6 = 1651 and 2037−5 = 2032. HCF(1651, 2032) = 127.",
+  "data": {
+   "x": 1657,
+   "y": 2037,
+   "r1": 6,
+   "r2": 5
+  },
+  "no": 33,
+  "key": "E",
+  "options": {
+   "A": "254",
+   "B": "42",
+   "C": "381",
+   "D": "1",
+   "E": "127"
+  },
+  "why": {
+   "A": "double the HCF",
+   "B": "a common divisor, not the greatest",
+   "C": "difference of the adjusted numbers",
+   "D": "HCF of the original numbers"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M9b",
+  "diff": "medium",
+  "concept": "Divisibility by 12 = 3 × 4",
+  "fmt": "which-number",
+  "scenario": "pure",
+  "stem": "Eggs are packed in cartons of 12. For exactly one of the egg counts below, every carton is full and no egg is left over. Which count is it?",
+  "correct": "735432",
+  "wrong": [
+   [
+    "735438",
+    "digit sum divisible by 3 but last two digits (38) not by 4"
+   ],
+   [
+    "735436",
+    "last two digits divisible by 4 but digit sum not by 3"
+   ],
+   [
+    "735414",
+    "divisible by 6 but not by 4"
+   ],
+   [
+    "735442",
+    "even but neither test holds"
+   ]
+  ],
+  "method": "12 = 3 × 4: the digit sum must be divisible by 3 AND the last two digits by 4. 735432: digit sum 24, last two digits 32.",
+  "data": {},
+  "no": 34,
+  "key": "A",
+  "options": {
+   "A": "735432",
+   "B": "735442",
+   "C": "735436",
+   "D": "735438",
+   "E": "735414"
+  },
+  "why": {
+   "B": "even but neither test holds",
+   "C": "last two digits divisible by 4 but digit sum not by 3",
+   "D": "digit sum divisible by 3 but last two digits (38) not by 4",
+   "E": "divisible by 6 but not by 4"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Largest/smallest n-digit multiple of an LCM",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the smallest five-digit number exactly divisible by 16, 24 and 36?",
+  "correct": "10080",
+  "wrong": [
+   [
+    "13824",
+    "used the product of the divisors instead of their LCM"
+   ],
+   [
+    "10224",
+    "a multiple, but not the smallest"
+   ],
+   [
+    "9936",
+    "rounded the wrong way past the limit"
+   ],
+   [
+    "10064",
+    "adjusted by the remainder incorrectly"
+   ]
+  ],
+  "method": "LCM(16, 24, 36) = 144. 10000 = 144 × 69 + 64, so the answer is 10000 + (144 − 64) = 10080.",
+  "data": {
+   "dv": [
+    16,
+    24,
+    36
+   ],
+   "mode": "smallest5"
+  },
+  "no": 35,
+  "key": "C",
+  "options": {
+   "A": "9936",
+   "B": "10064",
+   "C": "10080",
+   "D": "10224",
+   "E": "13824"
+  },
+  "why": {
+   "A": "rounded the wrong way past the limit",
+   "B": "adjusted by the remainder incorrectly",
+   "D": "a multiple, but not the smallest",
+   "E": "used the product of the divisors instead of their LCM"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Remainder transfer (d2 divides d1)",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "A number, when divided by 342, leaves a remainder of 47. What will be the remainder when the same number is divided by 18?",
+  "correct": "11",
+  "wrong": [
+   [
+    "47",
+    "kept the old remainder"
+   ],
+   [
+    "29",
+    "subtracted the new divisor only once"
+   ],
+   [
+    "7",
+    "gave divisor − remainder"
+   ],
+   [
+    "0",
+    "remainder of the old divisor"
+   ]
+  ],
+  "method": "N = 342k + 47. Since 18 divides 342, N ÷ 18 leaves the same remainder as 47 ÷ 18 = 11.",
+  "data": {
+   "d1": 342,
+   "r1": 47,
+   "d2": 18
+  },
+  "no": 36,
+  "key": "A",
+  "options": {
+   "A": "11",
+   "B": "47",
+   "C": "7",
+   "D": "29",
+   "E": "0"
+  },
+  "why": {
+   "B": "kept the old remainder",
+   "C": "gave divisor − remainder",
+   "D": "subtracted the new divisor only once",
+   "E": "remainder of the old divisor"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Least number to be subtracted",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the least number that must be subtracted from 59876 so that the result is exactly divisible by 46?",
+  "correct": "30",
+  "wrong": [
+   [
+    "16",
+    "this is the number to be added"
+   ],
+   [
+    "1301",
+    "gave the quotient"
+   ],
+   [
+    "46",
+    "gave the divisor"
+   ],
+   [
+    "76",
+    "not the least"
+   ]
+  ],
+  "method": "59876 = 46 × 1301 + 30. Subtract the remainder 30.",
+  "data": {
+   "N": 59876,
+   "d": 46,
+   "mode": "sub"
+  },
+  "no": 37,
+  "key": "E",
+  "options": {
+   "A": "46",
+   "B": "1301",
+   "C": "16",
+   "D": "76",
+   "E": "30"
+  },
+  "why": {
+   "A": "gave the divisor",
+   "B": "gave the quotient",
+   "C": "this is the number to be added",
+   "D": "not the least"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Divisibility by 72 = 8 × 9",
+  "fmt": "number",
+  "scenario": "missing digits",
+  "stem": "The number 958<i>x</i>7<i>y</i> is divisible by 72, where <i>x</i> and <i>y</i> are digits. What is the value of <i>x</i> + <i>y</i>?",
+  "correct": "7",
+  "wrong": [
+   [
+    "6",
+    "gave x × y instead of x + y"
+   ],
+   [
+    "5",
+    "gave x − y instead of x + y"
+   ],
+   [
+    "2",
+    "x + y for a number divisible by 8 but not 72"
+   ],
+   [
+    "4",
+    "x + y for a number divisible by 8 but not 72"
+   ]
+  ],
+  "method": "72 = 8 × 9 (co-prime), so test both. Only x = 1, y = 6 works: 958176 ÷ 72 = 13308. x + y = 7.",
+  "data": {
+   "tmpl": "958x7y",
+   "D": 72
+  },
+  "no": 38,
+  "key": "C",
+  "options": {
+   "A": "2",
+   "B": "6",
+   "C": "7",
+   "D": "4",
+   "E": "5"
+  },
+  "why": {
+   "A": "x + y for a number divisible by 8 but not 72",
+   "B": "gave x × y instead of x + y",
+   "D": "x + y for a number divisible by 8 but not 72",
+   "E": "gave x − y instead of x + y"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Unit digit of a product of powers",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the unit digit of 2^{43} × 9^{26} × 3^{37}?",
+  "correct": "4",
+  "wrong": [
+   [
+    "2",
+    "added the unit digits instead of multiplying"
+   ],
+   [
+    "6",
+    "cycle position off by one for each base"
+   ],
+   [
+    "1",
+    "assumed each power ends in 1"
+   ],
+   [
+    "0",
+    "assumed an even × 5 product"
+   ]
+  ],
+  "method": "Unit digits: 2^{43} → 8; 9^{26} → 1; 3^{37} → 3. Product of these ends in 4.",
+  "data": {
+   "terms": [
+    [
+     2,
+     43
+    ],
+    [
+     9,
+     26
+    ],
+    [
+     3,
+     37
+    ]
+   ]
+  },
+  "no": 39,
+  "key": "A",
+  "options": {
+   "A": "4",
+   "B": "1",
+   "C": "6",
+   "D": "2",
+   "E": "0"
+  },
+  "why": {
+   "B": "assumed each power ends in 1",
+   "C": "cycle position off by one for each base",
+   "D": "added the unit digits instead of multiplying",
+   "E": "assumed an even × 5 product"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Unit digit of squares (count %)",
+  "fmt": "percentage",
+  "scenario": "pure",
+  "stem": "A number n is picked from the integers 1 to 40. For what percentage of the possible choices does n^{2} + 1 end in the digit 0?",
+  "correct": "20%",
+  "wrong": [
+   [
+    "10%",
+    "counted only numbers ending in 3"
+   ],
+   [
+    "8%",
+    "gave the count, not the percentage"
+   ],
+   [
+    "5/2%",
+    "counted only perfect squares up to 40 ending in 9"
+   ],
+   [
+    "30%",
+    "also counted numbers ending in 9"
+   ]
+  ],
+  "method": "n^{2} + 1 ends in 0 ⇔ n^{2} ends in 9. A square ends in 9 only when the number ends in 3 or 7. There are 8 such numbers in 1–40: 8/40 = 20%.",
+  "data": {
+   "N": 40,
+   "k": 9
+  },
+  "no": 40,
+  "key": "D",
+  "options": {
+   "A": "5/2%",
+   "B": "10%",
+   "C": "30%",
+   "D": "20%",
+   "E": "8%"
+  },
+  "why": {
+   "A": "counted only perfect squares up to 40 ending in 9",
+   "B": "counted only numbers ending in 3",
+   "C": "also counted numbers ending in 9",
+   "E": "gave the count, not the percentage"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M20b",
+  "diff": "medium",
+  "concept": "Least divisor for a perfect cube",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the least number by which 12960 must be divided so that the quotient is a perfect cube?",
+  "correct": "60",
+  "wrong": [
+   [
+    "450",
+    "found the multiplier, not the divisor"
+   ],
+   [
+    "30",
+    "removed only one factor of each extra prime"
+   ],
+   [
+    "10",
+    "worked for a perfect square instead"
+   ],
+   [
+    "120",
+    "removed an extra 2"
+   ]
+  ],
+  "method": "12960 = 2^{5} × 3^{4} × 5. Remove the powers left over after multiples of 3: divide by 60; 12960 ÷ 60 = 216 = 6^{3}.",
+  "data": {
+   "n": 12960
+  },
+  "no": 41,
+  "key": "D",
+  "options": {
+   "A": "30",
+   "B": "10",
+   "C": "120",
+   "D": "60",
+   "E": "450"
+  },
+  "why": {
+   "A": "removed only one factor of each extra prime",
+   "B": "worked for a perfect square instead",
+   "C": "removed an extra 2",
+   "E": "found the multiplier, not the divisor"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "HCF of fractions",
+  "fmt": "fraction",
+  "scenario": "pure",
+  "stem": "What is the HCF of <frac>2/3</frac>, <frac>8/9</frac> and <frac>16/81</frac>?",
+  "correct": "<frac>2/81</frac>",
+  "wrong": [
+   [
+    "<frac>16/3</frac>",
+    "used the LCM formula"
+   ],
+   [
+    "<frac>2/3</frac>",
+    "took the same operation on numerators and denominators"
+   ],
+   [
+    "<frac>1/81</frac>",
+    "halved the result"
+   ],
+   [
+    "<frac>4/81</frac>",
+    "doubled the numerator"
+   ]
+  ],
+  "method": "HCF of fractions = HCF of numerators ÷ LCM of denominators = 2 / 81 = <frac>2/81</frac>.",
+  "data": {
+   "fr": [
+    "2/3",
+    "8/9",
+    "16/81"
+   ],
+   "mode": "hcf"
+  },
+  "no": 42,
+  "key": "B",
+  "options": {
+   "A": "<frac>4/81</frac>",
+   "B": "<frac>2/81</frac>",
+   "C": "<frac>2/3</frac>",
+   "D": "<frac>16/3</frac>",
+   "E": "<frac>1/81</frac>"
+  },
+  "why": {
+   "A": "doubled the numerator",
+   "C": "took the same operation on numerators and denominators",
+   "D": "used the LCM formula",
+   "E": "halved the result"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "HCF of differences",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "Find the greatest number which divides 1301, 4645 and 6901 leaving the same remainder in each case.",
+  "correct": "16",
+  "wrong": [
+   [
+    "1",
+    "HCF of the numbers themselves, not of their differences"
+   ],
+   [
+    "5",
+    "gave the common remainder"
+   ],
+   [
+    "3344",
+    "took one difference only"
+   ],
+   [
+    "8",
+    "a common divisor of the differences, not the greatest"
+   ]
+  ],
+  "method": "Same remainder ⇒ the divisor divides every difference: 4645−1301 = 3344, 6901−4645 = 2256. HCF = 16.",
+  "data": {
+   "xs": [
+    1301,
+    4645,
+    6901
+   ]
+  },
+  "no": 43,
+  "key": "A",
+  "options": {
+   "A": "16",
+   "B": "8",
+   "C": "1",
+   "D": "5",
+   "E": "3344"
+  },
+  "why": {
+   "B": "a common divisor of the differences, not the greatest",
+   "C": "HCF of the numbers themselves, not of their differences",
+   "D": "gave the common remainder",
+   "E": "took one difference only"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Remainder transfer (d2 divides d1)",
+  "fmt": "number",
+  "scenario": "word",
+  "stem": "Some students are seated in rows of 364; the last row has only 61 students. If the same students are seated in rows of 13, how many students will be in the last (incomplete) row?",
+  "correct": "9",
+  "wrong": [
+   [
+    "61",
+    "kept the old remainder"
+   ],
+   [
+    "48",
+    "subtracted the new divisor only once"
+   ],
+   [
+    "4",
+    "gave divisor − remainder"
+   ],
+   [
+    "0",
+    "remainder of the old divisor"
+   ]
+  ],
+  "method": "N = 364k + 61. Since 13 divides 364, N ÷ 13 leaves the same remainder as 61 ÷ 13 = 9.",
+  "data": {
+   "d1": 364,
+   "r1": 61,
+   "d2": 13
+  },
+  "no": 44,
+  "key": "E",
+  "options": {
+   "A": "48",
+   "B": "4",
+   "C": "61",
+   "D": "0",
+   "E": "9"
+  },
+  "why": {
+   "A": "subtracted the new divisor only once",
+   "B": "gave divisor − remainder",
+   "C": "kept the old remainder",
+   "D": "remainder of the old divisor"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Remainder of a power (cycle)",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the remainder when 5^{40} is divided by 9?",
+  "correct": "4",
+  "wrong": [
+   [
+    "2",
+    "position in the cycle off by one"
+   ],
+   [
+    "0",
+    "assumed the power is a multiple of the divisor"
+   ],
+   [
+    "8",
+    "took divisor − 1"
+   ],
+   [
+    "5",
+    "ignored the exponent"
+   ]
+  ],
+  "method": "Powers of 5 mod 9 repeat with cycle 5, 7, 8, 4, 2, 1 (length 6). 40 = 6 × 6 + 4, so the remainder is 4.",
+  "data": {
+   "b": 5,
+   "e": 40,
+   "m": 9
+  },
+  "no": 45,
+  "key": "A",
+  "options": {
+   "A": "4",
+   "B": "8",
+   "C": "5",
+   "D": "2",
+   "E": "0"
+  },
+  "why": {
+   "B": "took divisor − 1",
+   "C": "ignored the exponent",
+   "D": "position in the cycle off by one",
+   "E": "assumed the power is a multiple of the divisor"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M7b",
+  "diff": "medium",
+  "concept": "abab = ab × 101",
+  "fmt": "'only' vs combined",
+  "scenario": "general",
+  "stem": "A four-digit number has the form abab, where ab is a two-digit number (for example, 3737). Every such number is always divisible by",
+  "correct": "101 only",
+  "wrong": [
+   [
+    "11 only",
+    "11 divides abab only when it divides ab"
+   ],
+   [
+    "11 and 101",
+    "11 is not always a factor (e.g. 3737 = 37 × 101)"
+   ],
+   [
+    "7, 11 and 13",
+    "that rule is for abcabc numbers"
+   ],
+   [
+    "1001",
+    "abab = ab × 101, not ab × 1001"
+   ]
+  ],
+  "method": "abab = ab × 100 + ab = ab × 101. Only 101 (among the options) divides every such number.",
+  "data": {},
+  "no": 46,
+  "key": "D",
+  "options": {
+   "A": "7, 11 and 13",
+   "B": "1001",
+   "C": "11 and 101",
+   "D": "101 only",
+   "E": "11 only"
+  },
+  "why": {
+   "A": "that rule is for abcabc numbers",
+   "B": "abab = ab × 101, not ab × 1001",
+   "C": "11 is not always a factor (e.g. 3737 = 37 × 101)",
+   "E": "11 divides abab only when it divides ab"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M18a",
+  "diff": "medium",
+  "concept": "Number of even divisors",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "How many even divisors does 720 have?",
+  "correct": "24",
+  "wrong": [
+   [
+    "30",
+    "counted all divisors"
+   ],
+   [
+    "6",
+    "counted the odd divisors"
+   ],
+   [
+    "25",
+    "added 1 to the count"
+   ],
+   [
+    "10",
+    "forgot +1 for the other primes"
+   ]
+  ],
+  "method": "720 = 2^{4} × 3^{2} × 5. An even divisor needs at least one 2: 4 choices for the power of 2 × (2+1) × (1+1) = 24.",
+  "data": {
+   "n": 720
+  },
+  "no": 47,
+  "key": "C",
+  "options": {
+   "A": "30",
+   "B": "10",
+   "C": "24",
+   "D": "6",
+   "E": "25"
+  },
+  "why": {
+   "A": "counted all divisors",
+   "B": "forgot +1 for the other primes",
+   "D": "counted the odd divisors",
+   "E": "added 1 to the count"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Inclusion–exclusion (or)",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "How many integers from 1 to 500 are divisible by 6 or 10?",
+  "correct": "117",
+  "wrong": [
+   [
+    "133",
+    "did not subtract the common multiples"
+   ],
+   [
+    "125",
+    "used 6×10 instead of LCM 30 for 'both'"
+   ],
+   [
+    "16",
+    "counted 'both' only"
+   ],
+   [
+    "383",
+    "counted numbers divisible by neither"
+   ]
+  ],
+  "method": "⌊500/6⌋ + ⌊500/10⌋ − ⌊500/30⌋ = 83 + 50 − 16 = 117 (LCM of 6 and 10 is 30).",
+  "data": {
+   "N": 500,
+   "a": 6,
+   "b": 10
+  },
+  "no": 48,
+  "key": "B",
+  "options": {
+   "A": "383",
+   "B": "117",
+   "C": "125",
+   "D": "133",
+   "E": "16"
+  },
+  "why": {
+   "A": "counted numbers divisible by neither",
+   "C": "used 6×10 instead of LCM 30 for 'both'",
+   "D": "did not subtract the common multiples",
+   "E": "counted 'both' only"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Unit digit of a product of powers",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the unit digit of 3^{65} × 6^{59} × 7^{71}?",
+  "correct": "4",
+  "wrong": [
+   [
+    "2",
+    "added the unit digits instead of multiplying"
+   ],
+   [
+    "6",
+    "ignored the exponents"
+   ],
+   [
+    "9",
+    "dropped the 6-term (6 to any power ends in 6)"
+   ],
+   [
+    "1",
+    "assumed each power ends in 1"
+   ]
+  ],
+  "method": "Unit digits: 3^{65} → 3; 6^{59} → 6; 7^{71} → 3. Product of these ends in 4.",
+  "data": {
+   "terms": [
+    [
+     3,
+     65
+    ],
+    [
+     6,
+     59
+    ],
+    [
+     7,
+     71
+    ]
+   ]
+  },
+  "no": 49,
+  "key": "E",
+  "options": {
+   "A": "1",
+   "B": "6",
+   "C": "2",
+   "D": "9",
+   "E": "4"
+  },
+  "why": {
+   "A": "assumed each power ends in 1",
+   "B": "ignored the exponents",
+   "C": "added the unit digits instead of multiplying",
+   "D": "dropped the 6-term (6 to any power ends in 6)"
+  },
+  "time": 50
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Largest/smallest n-digit multiple of an LCM",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the largest four-digit number exactly divisible by 12, 15 and 18?",
+  "correct": "9900",
+  "wrong": [
+   [
+    "9720",
+    "used the product of the divisors instead of their LCM"
+   ],
+   [
+    "9981",
+    "rounded the wrong way past the limit"
+   ],
+   [
+    "9888",
+    "adjusted by the remainder incorrectly"
+   ],
+   [
+    "9990",
+    "divisible by 18 only"
+   ]
+  ],
+  "method": "LCM(12, 15, 18) = 180. 9999 = 180 × 55 + 99, so the answer is 9999 − 99 = 9900.",
+  "data": {
+   "dv": [
+    12,
+    15,
+    18
+   ],
+   "mode": "largest4"
+  },
+  "no": 50,
+  "key": "D",
+  "options": {
+   "A": "9990",
+   "B": "9888",
+   "C": "9720",
+   "D": "9900",
+   "E": "9981"
+  },
+  "why": {
+   "A": "divisible by 18 only",
+   "B": "adjusted by the remainder incorrectly",
+   "C": "used the product of the divisors instead of their LCM",
+   "E": "rounded the wrong way past the limit"
+  },
+  "time": 50
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Inclusion–exclusion with exclusion",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "How many integers from 1 to 600 are divisible by 4 or 6 but not by 9?",
+  "correct": "167",
+  "wrong": [
+   [
+    "200",
+    "ignored 'not by 9'"
+   ],
+   [
+    "151",
+    "did not add back multiples of 36"
+   ],
+   [
+    "201",
+    "did not remove the common multiples of 4 and 6"
+   ],
+   [
+    "183",
+    "added back multiples of 36 twice"
+   ]
+  ],
+  "method": "|4 or 6| = 150 + 100 − 50 = 200. Of these, divisible by 9: ⌊600/36⌋ + ⌊600/18⌋ − ⌊600/36⌋ = 16 + 33 − 16 = 33. Answer = 200 − 33 = 167.",
+  "data": {
+   "N": 600,
+   "a": 4,
+   "b": 6,
+   "c": 9
+  },
+  "no": 51,
+  "key": "D",
+  "options": {
+   "A": "201",
+   "B": "151",
+   "C": "183",
+   "D": "167",
+   "E": "200"
+  },
+  "why": {
+   "A": "did not remove the common multiples of 4 and 6",
+   "B": "did not add back multiples of 36",
+   "C": "added back multiples of 36 twice",
+   "E": "ignored 'not by 9'"
+  },
+  "time": 80
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Constant shortfall (LCM − k) + extra divisibility",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "Find the least number which, when divided by 10, 15 and 20, leaves remainders 7, 12 and 17 respectively and is also divisible by 11.",
+  "correct": "297",
+  "wrong": [
+   [
+    "67",
+    "added the first remainder to the LCM"
+   ],
+   [
+    "63",
+    "added the common difference instead of subtracting"
+   ],
+   [
+    "57",
+    "ignored the extra divisibility condition"
+   ],
+   [
+    "60",
+    "ignored the remainders"
+   ]
+  ],
+  "method": "Each remainder is 3 less than its divisor, so N + 3 is a multiple of LCM(10, 15, 20) = 60: N = 60k − 3. Least such N divisible by 11: try k = 1, 2, … → k = 5, N = 297.",
+  "data": {
+   "dv": [
+    10,
+    15,
+    20
+   ],
+   "rs": [
+    7,
+    12,
+    17
+   ],
+   "extra": 11
+  },
+  "no": 52,
+  "key": "B",
+  "options": {
+   "A": "57",
+   "B": "297",
+   "C": "60",
+   "D": "67",
+   "E": "63"
+  },
+  "why": {
+   "A": "ignored the extra divisibility condition",
+   "C": "ignored the remainders",
+   "D": "added the first remainder to the LCM",
+   "E": "added the common difference instead of subtracting"
+  },
+  "time": 80
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Highest power of a composite in n!",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the highest power of 6 that divides 80! exactly?",
+  "correct": "36",
+  "wrong": [
+   [
+    "13",
+    "divided 80 by 6 once"
+   ],
+   [
+    "15",
+    "used Legendre's formula directly with 6 (not a prime)"
+   ],
+   [
+    "78",
+    "took the larger count, not the smaller"
+   ],
+   [
+    "114",
+    "added the two limits instead of taking the smaller"
+   ]
+  ],
+  "method": "6 = 2 × 3. 2s in 80! = 78 → 78÷1 = 78; 3s in 80! = 36 → 36÷1 = 36. The smaller value limits: 36.",
+  "data": {
+   "n": 80,
+   "base": 6
+  },
+  "no": 53,
+  "key": "E",
+  "options": {
+   "A": "78",
+   "B": "114",
+   "C": "15",
+   "D": "13",
+   "E": "36"
+  },
+  "why": {
+   "A": "took the larger count, not the smaller",
+   "B": "added the two limits instead of taking the smaller",
+   "C": "used Legendre's formula directly with 6 (not a prime)",
+   "D": "divided 80 by 6 once"
+  },
+  "time": 80
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Inclusion–exclusion with exclusion",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "How many integers from 1 to 500 are divisible by 3 or 5 but not by 7?",
+  "correct": "200",
+  "wrong": [
+   [
+    "233",
+    "ignored 'not by 7'"
+   ],
+   [
+    "196",
+    "did not add back multiples of 105"
+   ],
+   [
+    "229",
+    "did not remove the common multiples of 3 and 5"
+   ],
+   [
+    "204",
+    "added back multiples of 105 twice"
+   ]
+  ],
+  "method": "|3 or 5| = 166 + 100 − 33 = 233. Of these, divisible by 7: ⌊500/21⌋ + ⌊500/35⌋ − ⌊500/105⌋ = 23 + 14 − 4 = 33. Answer = 233 − 33 = 200.",
+  "data": {
+   "N": 500,
+   "a": 3,
+   "b": 5,
+   "c": 7
+  },
+  "no": 54,
+  "key": "A",
+  "options": {
+   "A": "200",
+   "B": "229",
+   "C": "233",
+   "D": "196",
+   "E": "204"
+  },
+  "why": {
+   "B": "did not remove the common multiples of 3 and 5",
+   "C": "ignored 'not by 7'",
+   "D": "did not add back multiples of 105",
+   "E": "added back multiples of 105 twice"
+  },
+  "time": 80
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Remainder transfer + operation",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "When a number N is divided by 357, the remainder is 39. What is the remainder when N^{2} is divided by 17?",
+  "correct": "8",
+  "wrong": [
+   [
+    "5",
+    "forgot to apply the operation"
+   ],
+   [
+    "93",
+    "worked with the old divisor 357"
+   ],
+   [
+    "25",
+    "did not reduce the final result"
+   ],
+   [
+    "9",
+    "gave divisor − remainder"
+   ]
+  ],
+  "method": "17 divides 357, so N leaves 39 mod 17 = 5. Then N^{2} leaves 5² = 25 → 8.",
+  "data": {
+   "d1": 357,
+   "r1": 39,
+   "d2": 17,
+   "kind": "square"
+  },
+  "no": 55,
+  "key": "E",
+  "options": {
+   "A": "25",
+   "B": "9",
+   "C": "5",
+   "D": "93",
+   "E": "8"
+  },
+  "why": {
+   "A": "did not reduce the final result",
+   "B": "gave divisor − remainder",
+   "C": "forgot to apply the operation",
+   "D": "worked with the old divisor 357"
+  },
+  "time": 80
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Pairs with given HCF and sum",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "The sum of two numbers is 384 and their HCF is 48. How many such pairs of numbers are possible?",
+  "correct": "2",
+  "wrong": [
+   [
+    "3",
+    "did not require a and b to be co-prime"
+   ],
+   [
+    "4",
+    "counted ordered pairs"
+   ],
+   [
+    "8",
+    "gave 384 ÷ 48"
+   ],
+   [
+    "1",
+    "missed a pair"
+   ]
+  ],
+  "method": "Numbers = 48a and 48b with a + b = 8 and HCF(a, b) = 1: (1, 7), (3, 5) → 2 pair(s).",
+  "data": {
+   "h": 48,
+   "total": 384,
+   "mode": "sum"
+  },
+  "no": 56,
+  "key": "B",
+  "options": {
+   "A": "1",
+   "B": "2",
+   "C": "8",
+   "D": "4",
+   "E": "3"
+  },
+  "why": {
+   "A": "missed a pair",
+   "C": "gave 384 ÷ 48",
+   "D": "counted ordered pairs",
+   "E": "did not require a and b to be co-prime"
+  },
+  "time": 80
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Highest power of a composite in n!",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "What is the highest power of 12 that divides 50! exactly?",
+  "correct": "22",
+  "wrong": [
+   [
+    "4",
+    "divided 50 by 12 once"
+   ],
+   [
+    "23",
+    "took the larger count, not the smaller"
+   ],
+   [
+    "47",
+    "count of 2s only"
+   ],
+   [
+    "45",
+    "added the two limits instead of taking the smaller"
+   ]
+  ],
+  "method": "12 = 2^{2} × 3. 2s in 50! = 47 → 47÷2 = 23; 3s in 50! = 22 → 22÷1 = 22. The smaller value limits: 22.",
+  "data": {
+   "n": 50,
+   "base": 12
+  },
+  "no": 57,
+  "key": "E",
+  "options": {
+   "A": "4",
+   "B": "45",
+   "C": "47",
+   "D": "23",
+   "E": "22"
+  },
+  "why": {
+   "A": "divided 50 by 12 once",
+   "B": "added the two limits instead of taking the smaller",
+   "C": "count of 2s only",
+   "D": "took the larger count, not the smaller"
+  },
+  "time": 80
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Pairs with given HCF and product",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "The product of two numbers is 2592 and their HCF is 6. How many such pairs of numbers are possible?",
+  "correct": "2",
+  "wrong": [
+   [
+    "6",
+    "did not require a and b to be co-prime"
+   ],
+   [
+    "4",
+    "counted ordered pairs"
+   ],
+   [
+    "72",
+    "gave 2592 ÷ 36"
+   ],
+   [
+    "3",
+    "included a pair with a common factor"
+   ]
+  ],
+  "method": "Numbers = 6a and 6b with ab = 2592/36 = 72 and HCF(a, b) = 1: (1, 72), (8, 9) → 2 pair(s).",
+  "data": {
+   "h": 6,
+   "total": 2592,
+   "mode": "product"
+  },
+  "no": 58,
+  "key": "C",
+  "options": {
+   "A": "4",
+   "B": "6",
+   "C": "2",
+   "D": "72",
+   "E": "3"
+  },
+  "why": {
+   "A": "counted ordered pairs",
+   "B": "did not require a and b to be co-prime",
+   "D": "gave 2592 ÷ 36",
+   "E": "included a pair with a common factor"
+  },
+  "time": 80
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Constant shortfall (LCM − k)",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "Find the least number which, when divided by 12, 16 and 18, leaves remainders 5, 9 and 11 respectively.",
+  "correct": "137",
+  "wrong": [
+   [
+    "149",
+    "added the first remainder to the LCM"
+   ],
+   [
+    "151",
+    "added the common difference instead of subtracting"
+   ],
+   [
+    "281",
+    "not the least"
+   ],
+   [
+    "144",
+    "ignored the remainders"
+   ]
+  ],
+  "method": "Each remainder is 7 less than its divisor, so N + 7 is a multiple of LCM(12, 16, 18) = 144: N = 144k − 7. Least N = 137.",
+  "data": {
+   "dv": [
+    12,
+    16,
+    18
+   ],
+   "rs": [
+    5,
+    9,
+    11
+   ],
+   "extra": null
+  },
+  "no": 59,
+  "key": "B",
+  "options": {
+   "A": "281",
+   "B": "137",
+   "C": "149",
+   "D": "151",
+   "E": "144"
+  },
+  "why": {
+   "A": "not the least",
+   "C": "added the first remainder to the LCM",
+   "D": "added the common difference instead of subtracting",
+   "E": "ignored the remainders"
+  },
+  "time": 80
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Remainder transfer + operation",
+  "fmt": "number",
+  "scenario": "pure",
+  "stem": "When a number N is divided by 221, the remainder is 50. What is the remainder when 4N is divided by 13?",
+  "correct": "5",
+  "wrong": [
+   [
+    "11",
+    "forgot to apply the operation"
+   ],
+   [
+    "200",
+    "worked with the old divisor 221"
+   ],
+   [
+    "44",
+    "did not reduce the final result"
+   ],
+   [
+    "8",
+    "gave divisor − remainder"
+   ]
+  ],
+  "method": "13 divides 221, so N leaves 50 mod 13 = 11. Then 4N leaves 4 × 11 = 44 → 5.",
+  "data": {
+   "d1": 221,
+   "r1": 50,
+   "d2": 13,
+   "kind": 4
+  },
+  "no": 60,
+  "key": "A",
+  "options": {
+   "A": "5",
+   "B": "200",
+   "C": "44",
+   "D": "11",
+   "E": "8"
+  },
+  "why": {
+   "B": "worked with the old divisor 221",
+   "C": "did not reduce the final result",
+   "D": "forgot to apply the operation",
+   "E": "gave divisor − remainder"
+  },
+  "time": 80
+ }
+]

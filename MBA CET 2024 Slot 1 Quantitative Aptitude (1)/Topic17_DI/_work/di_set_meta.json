@@ -1,0 +1,516 @@
+{
+ "times": {
+  "easy": 45,
+  "medium": 60,
+  "difficult": 90
+ },
+ "sets": {
+  "S1": {
+   "diff": "easy",
+   "directions": "Study the table, which gives the number of units of five products sold by a stationery shop in 2022 and 2023, and answer the questions that follow.",
+   "data": {
+    "products": [
+     "Pens",
+     "Notebooks",
+     "Files",
+     "Markers",
+     "Erasers"
+    ],
+    "y2022": [
+     420,
+     360,
+     150,
+     240,
+     180
+    ],
+    "y2023": [
+     504,
+     330,
+     180,
+     300,
+     162
+    ]
+   },
+   "chart": null,
+   "table": [
+    [
+     "Product",
+     "Pens",
+     "Notebooks",
+     "Files",
+     "Markers",
+     "Erasers"
+    ],
+    [
+     "2022",
+     "420",
+     "360",
+     "150",
+     "240",
+     "180"
+    ],
+    [
+     "2023",
+     "504",
+     "330",
+     "180",
+     "300",
+     "162"
+    ]
+   ],
+   "table_widths": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "title": "Units sold by a stationery shop",
+   "note": null,
+   "width": 150,
+   "first": 1,
+   "last": 5
+  },
+  "S2": {
+   "diff": "easy",
+   "directions": "The pie chart shows how a family divides its monthly income of Rs 60,000. Study it and answer the questions that follow.",
+   "data": {
+    "parts": {
+     "Rent": 25,
+     "Food": 30,
+     "Education": 15,
+     "Transport": 10,
+     "Savings": 12,
+     "Others": 8
+    },
+    "total": 60000
+   },
+   "chart": "S2.png",
+   "table": null,
+   "table_widths": null,
+   "title": null,
+   "note": null,
+   "width": 88,
+   "first": 6,
+   "last": 10
+  },
+  "S3": {
+   "diff": "medium",
+   "directions": "The bar graph gives the number of cars (in thousands) produced by three plants P, Q and R of a company from 2016 to 2020. Study it and answer the questions that follow.",
+   "data": {
+    "years": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020
+    ],
+    "series": {
+     "Plant P": [
+      40,
+      55,
+      50,
+      60,
+      45
+     ],
+     "Plant Q": [
+      35,
+      40,
+      55,
+      50,
+      70
+     ],
+     "Plant R": [
+      50,
+      45,
+      40,
+      65,
+      55
+     ]
+    }
+   },
+   "chart": "S3.png",
+   "table": null,
+   "table_widths": null,
+   "title": null,
+   "note": null,
+   "width": 150,
+   "first": 36,
+   "last": 40
+  },
+  "S4": {
+   "diff": "medium",
+   "directions": "The pie chart shows how a company's annual expenditure of Rs 72 crore is divided among six heads (central angles in degrees). Study it and answer the questions that follow.",
+   "data": {
+    "parts": {
+     "Salaries": 108,
+     "Raw material": 90,
+     "Marketing": 54,
+     "Transport": 36,
+     "R&D": 45,
+     "Taxes": 27
+    },
+    "total": 72
+   },
+   "chart": "S4.png",
+   "table": null,
+   "table_widths": null,
+   "title": null,
+   "note": null,
+   "width": 88,
+   "first": 16,
+   "last": 20
+  },
+  "S5": {
+   "diff": "medium",
+   "directions": "The bar graph gives the exports (in Rs crore) of a firm from 2015 to 2020. Study it and answer the questions that follow.",
+   "data": {
+    "years": [
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020
+    ],
+    "values": [
+     120,
+     150,
+     135,
+     180,
+     162,
+     213
+    ]
+   },
+   "chart": "S5.png",
+   "table": null,
+   "table_widths": null,
+   "title": null,
+   "note": null,
+   "width": 150,
+   "first": 31,
+   "last": 35
+  },
+  "S6": {
+   "diff": "medium",
+   "directions": "The pie chart shows how the 2400 students of a university are spread over five streams. The table gives the ratio of boys to girls in each stream. Study both and answer the questions that follow.",
+   "data": {
+    "parts": {
+     "Commerce": 30,
+     "Science": 25,
+     "Arts": 20,
+     "Management": 15,
+     "Law": 10
+    },
+    "total": 2400,
+    "ratio": {
+     "Commerce": [
+      5,
+      3
+     ],
+     "Science": [
+      7,
+      5
+     ],
+     "Arts": [
+      1,
+      2
+     ],
+     "Management": [
+      2,
+      1
+     ],
+     "Law": [
+      3,
+      1
+     ]
+    }
+   },
+   "chart": "S6.png",
+   "table": [
+    [
+     "Stream",
+     "Commerce",
+     "Science",
+     "Arts",
+     "Management",
+     "Law"
+    ],
+    [
+     "Boys : Girls",
+     "5 : 3",
+     "7 : 5",
+     "1 : 2",
+     "2 : 1",
+     "3 : 1"
+    ]
+   ],
+   "table_widths": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "title": null,
+   "note": null,
+   "width": 85,
+   "first": 46,
+   "last": 50
+  },
+  "S7": {
+   "diff": "medium",
+   "directions": "The bar graph gives the income and expenditure (in Rs lakh) of a company from 2017 to 2021. Profit = Income − Expenditure; Profit % = Profit ÷ Expenditure × 100. Answer the questions that follow.",
+   "data": {
+    "years": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021
+    ],
+    "income": [
+     80,
+     96,
+     110,
+     120,
+     150
+    ],
+    "expenditure": [
+     64,
+     72,
+     88,
+     100,
+     120
+    ]
+   },
+   "chart": "S7.png",
+   "table": null,
+   "table_widths": null,
+   "title": null,
+   "note": null,
+   "width": 150,
+   "first": 26,
+   "last": 30
+  },
+  "S8": {
+   "diff": "medium",
+   "directions": "The pie chart shows how the 1800 acres of cultivated land in a village are shared among crops (central angles in degrees). Yields (quintals per acre): Wheat 12, Rice 18, Maize 10, Pulses 6. Study the data and answer the questions that follow.",
+   "data": {
+    "parts": {
+     "Wheat": 100,
+     "Rice": 80,
+     "Maize": 60,
+     "Pulses": 40,
+     "Sugarcane": 50,
+     "Others": 30
+    },
+    "total": 1800,
+    "yields": {
+     "Wheat": 12,
+     "Rice": 18,
+     "Maize": 10,
+     "Pulses": 6
+    }
+   },
+   "chart": "S8.png",
+   "table": null,
+   "table_widths": null,
+   "title": null,
+   "note": null,
+   "width": 88,
+   "first": 21,
+   "last": 25
+  },
+  "S9": {
+   "diff": "medium",
+   "directions": "The bar graph gives the number of students (in hundreds) enrolled in three courses A, B and C of an institute from 2019 to 2023. Study it and answer the questions that follow.",
+   "data": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "series": {
+     "Course A": [
+      12,
+      15,
+      18,
+      16,
+      20
+     ],
+     "Course B": [
+      10,
+      14,
+      12,
+      18,
+      16
+     ],
+     "Course C": [
+      14,
+      11,
+      15,
+      16,
+      24
+     ]
+    }
+   },
+   "chart": "S9.png",
+   "table": null,
+   "table_widths": null,
+   "title": null,
+   "note": null,
+   "width": 150,
+   "first": 41,
+   "last": 45
+  },
+  "S10": {
+   "diff": "medium",
+   "directions": "The pie chart shows how the cost of publishing an edition of 1,000 copies of a book is divided among six heads (central angles in degrees). The printing cost of the edition is Rs 18,000. Study the data and answer the questions that follow.",
+   "data": {
+    "parts": {
+     "Paper": 90,
+     "Printing": 72,
+     "Binding": 54,
+     "Royalty": 54,
+     "Promotion": 36,
+     "Transport": 54
+    },
+    "printing": 18000,
+    "copies": 1000
+   },
+   "chart": "S10.png",
+   "table": null,
+   "table_widths": null,
+   "title": null,
+   "note": null,
+   "width": 88,
+   "first": 11,
+   "last": 15
+  },
+  "S11": {
+   "diff": "difficult",
+   "directions": "The line graph shows the percentage growth in the revenue of two firms, M and N, over the previous year. In 2018 the revenue of M was Rs 200 crore and that of N was Rs 250 crore. Study the graph and answer the questions that follow.",
+   "data": {
+    "years": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023
+    ],
+    "gM": [
+     10,
+     20,
+     -5,
+     15,
+     10
+    ],
+    "gN": [
+     20,
+     0,
+     10,
+     -10,
+     25
+    ],
+    "baseM": 200,
+    "baseN": 250
+   },
+   "chart": "S11.png",
+   "table": null,
+   "table_widths": null,
+   "title": null,
+   "note": null,
+   "width": 125,
+   "first": 51,
+   "last": 55
+  },
+  "S12": {
+   "diff": "difficult",
+   "directions": "The pie chart shows how the 4,800 employees of a company are spread over five departments. The table gives the ratio of female to male employees in each department. Answer the questions that follow.",
+   "data": {
+    "parts": {
+     "Production": 35,
+     "Sales": 20,
+     "Accounts": 10,
+     "HR": 10,
+     "IT": 25
+    },
+    "total": 4800,
+    "ratio": {
+     "Production": [
+      1,
+      3
+     ],
+     "Sales": [
+      3,
+      5
+     ],
+     "Accounts": [
+      1,
+      1
+     ],
+     "HR": [
+      3,
+      1
+     ],
+     "IT": [
+      2,
+      3
+     ]
+    }
+   },
+   "chart": "S12.png",
+   "table": [
+    [
+     "Department",
+     "Production",
+     "Sales",
+     "Accounts",
+     "HR",
+     "IT"
+    ],
+    [
+     "Female : Male",
+     "1 : 3",
+     "3 : 5",
+     "1 : 1",
+     "3 : 1",
+     "2 : 3"
+    ]
+   ],
+   "table_widths": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "title": null,
+   "note": null,
+   "width": 85,
+   "first": 56,
+   "last": 60
+  }
+ },
+ "set_order": [
+  "S1",
+  "S2",
+  "S10",
+  "S4",
+  "S8",
+  "S7",
+  "S5",
+  "S3",
+  "S9",
+  "S6",
+  "S11",
+  "S12"
+ ],
+ "pattern": "MAH-CET DI format: data sets of 5 questions each with options A–E, single correct, no negative marking. Medium sets mirror the paper (grouped bar graph and pie chart in degrees) and its option styles: ratios, percentages, amounts with units, unit options (thousand / lakh), named choices with ties ('P and Q both'), and year options with combinations. Easy sets use a table and a % pie; difficult sets combine a growth-rate line graph, and a pie chart with a ratio table."
+}

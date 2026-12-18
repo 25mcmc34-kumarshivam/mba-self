@@ -1,0 +1,8 @@
+{
+ "pattern": "PYQ Q4 and Q13 (2 marks): money divided in a three-term ratio and then re-divided, and a pass : fail ratio that changes when some candidates move; options are amounts and ratios. Medium questions use ratio combining, proportionals, income/expenditure, coins, componendo–dividendo and changes to both terms.",
+ "times": {
+  "easy": 30,
+  "medium": 50,
+  "difficult": 80
+ }
+}

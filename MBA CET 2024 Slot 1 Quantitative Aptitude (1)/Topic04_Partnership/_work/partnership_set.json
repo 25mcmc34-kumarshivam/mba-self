@@ -1,0 +1,3128 @@
+[
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Capital × time",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "Rohit invests Rs 30,000 for 8 months and Sohan invests Rs 40,000 for 9 months. In what ratio should they share the profit (Rohit : Sohan)?",
+  "correct": "2 : 3",
+  "wrong": [
+   [
+    "3 : 4",
+    "ignored the time"
+   ],
+   [
+    "8 : 9",
+    "ignored the capital"
+   ],
+   [
+    "3 : 2",
+    "reversed the ratio"
+   ],
+   [
+    "27 : 32",
+    "paired each capital with the other's time"
+   ]
+  ],
+  "method": "30000 × 8 : 40000 × 9 = 2 : 3.",
+  "p": {
+   "x": 30000,
+   "t1": 8,
+   "y": 40000,
+   "t2": 9
+  },
+  "no": 1,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "2 : 3",
+   "B": "3 : 4",
+   "C": "27 : 32",
+   "D": "8 : 9",
+   "E": "3 : 2"
+  },
+  "why": {
+   "B": "ignored the time",
+   "C": "paired each capital with the other's time",
+   "D": "ignored the capital",
+   "E": "reversed the ratio"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Difference of shares",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Profit of Rs 66,000 is divided between two partners in the ratio 7 : 4. By how much does the larger share exceed the smaller?",
+  "correct": "Rs 18,000",
+  "wrong": [
+   [
+    "Rs 42,000",
+    "gave the larger share"
+   ],
+   [
+    "Rs 24,000",
+    "gave the smaller share"
+   ],
+   [
+    "Rs 6,000",
+    "gave one ratio part"
+   ],
+   [
+    "Rs 28,285",
+    "divided by the larger term"
+   ]
+  ],
+  "method": "Difference = 3 parts of 11: Rs 66,000 × 3/11 = Rs 18,000.",
+  "p": {
+   "a": 7,
+   "b": 4,
+   "P": 66000
+  },
+  "no": 2,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "Rs 24,000",
+   "B": "Rs 28,285",
+   "C": "Rs 6,000",
+   "D": "Rs 42,000",
+   "E": "Rs 18,000"
+  },
+  "why": {
+   "A": "gave the smaller share",
+   "B": "divided by the larger term",
+   "C": "gave one ratio part",
+   "D": "gave the larger share"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Same capital, different time",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "P and Q put in equal amounts of money. P stays for the whole year, while Q joins 3 months after the start. In what ratio should the profit be shared (P : Q)?",
+  "correct": "4 : 3",
+  "wrong": [
+   [
+    "3 : 4",
+    "reversed the ratio"
+   ],
+   [
+    "1 : 4",
+    "used the months Q missed"
+   ],
+   [
+    "4 : 1",
+    "used the months Q missed, reversed"
+   ],
+   [
+    "3 : 1",
+    "compared Q's time with its gap"
+   ]
+  ],
+  "method": "Equal capitals, so the ratio = time ratio = 12 : 9 = 4 : 3.",
+  "p": {
+   "m": 3
+  },
+  "no": 3,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "3 : 1",
+   "B": "1 : 4",
+   "C": "4 : 3",
+   "D": "3 : 4",
+   "E": "4 : 1"
+  },
+  "why": {
+   "A": "compared Q's time with its gap",
+   "B": "used the months Q missed",
+   "D": "reversed the ratio",
+   "E": "used the months Q missed, reversed"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Total from one share",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Two partners share profit in the ratio 4 : 7. The first partner receives Rs 36,000. What is the total profit?",
+  "correct": "Rs 99,000",
+  "wrong": [
+   [
+    "Rs 63,000",
+    "gave the second partner's share"
+   ],
+   [
+    "Rs 56,571",
+    "divided by the wrong term"
+   ],
+   [
+    "Rs 72,000",
+    "doubled the share"
+   ],
+   [
+    "Rs 1,08,000",
+    "added one part too many"
+   ]
+  ],
+  "method": "One part = 36000/4 = 9000; total = 11 parts = Rs 99,000.",
+  "p": {
+   "a": 4,
+   "b": 7,
+   "S": 36000
+  },
+  "no": 4,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "Rs 63,000",
+   "B": "Rs 56,571",
+   "C": "Rs 72,000",
+   "D": "Rs 99,000",
+   "E": "Rs 1,08,000"
+  },
+  "why": {
+   "A": "gave the second partner's share",
+   "B": "divided by the wrong term",
+   "C": "doubled the share",
+   "E": "added one part too many"
+  }
+ },
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Capital × time",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "Rohit invests Rs 50,000 for 6 months and Sohan invests Rs 20,000 for 10 months. In what ratio should they share the profit (Rohit : Sohan)?",
+  "correct": "3 : 2",
+  "wrong": [
+   [
+    "5 : 2",
+    "ignored the time"
+   ],
+   [
+    "3 : 5",
+    "ignored the capital"
+   ],
+   [
+    "2 : 3",
+    "reversed the ratio"
+   ],
+   [
+    "25 : 6",
+    "paired each capital with the other's time"
+   ]
+  ],
+  "method": "50000 × 6 : 20000 × 10 = 3 : 2.",
+  "p": {
+   "x": 50000,
+   "t1": 6,
+   "y": 20000,
+   "t2": 10
+  },
+  "no": 5,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "3 : 2",
+   "B": "5 : 2",
+   "C": "25 : 6",
+   "D": "3 : 5",
+   "E": "2 : 3"
+  },
+  "why": {
+   "B": "ignored the time",
+   "C": "paired each capital with the other's time",
+   "D": "ignored the capital",
+   "E": "reversed the ratio"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Capital ratio",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Two friends start a shop with Rs 35,000 and Rs 45,000 for the same period. The year's profit is Rs 32,000. What is the share of the friend who invested Rs 35,000?",
+  "correct": "Rs 14,000",
+  "wrong": [
+   [
+    "Rs 18,000",
+    "gave the other friend's share"
+   ],
+   [
+    "Rs 16,000",
+    "split the profit equally"
+   ],
+   [
+    "Rs 24,888",
+    "used a : b as a fraction of the profit"
+   ],
+   [
+    "Rs 4,000",
+    "gave the difference of the shares"
+   ]
+  ],
+  "method": "Share = Rs 32,000 × 35000/80000 = Rs 14,000.",
+  "p": {
+   "a": 35000,
+   "b": 45000,
+   "P": 32000
+  },
+  "no": 6,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "Rs 4,000",
+   "B": "Rs 18,000",
+   "C": "Rs 16,000",
+   "D": "Rs 14,000",
+   "E": "Rs 24,888"
+  },
+  "why": {
+   "A": "gave the difference of the shares",
+   "B": "gave the other friend's share",
+   "C": "split the profit equally",
+   "E": "used a : b as a fraction of the profit"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Total from one share",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Two partners share profit in the ratio 3 : 5. The first partner receives Rs 27,000. What is the total profit?",
+  "correct": "Rs 72,000",
+  "wrong": [
+   [
+    "Rs 45,000",
+    "gave the second partner's share"
+   ],
+   [
+    "Rs 43,200",
+    "divided by the wrong term"
+   ],
+   [
+    "Rs 54,000",
+    "doubled the share"
+   ],
+   [
+    "Rs 81,000",
+    "added one part too many"
+   ]
+  ],
+  "method": "One part = 27000/3 = 9000; total = 8 parts = Rs 72,000.",
+  "p": {
+   "a": 3,
+   "b": 5,
+   "S": 27000
+  },
+  "no": 7,
+  "key": "E",
+  "time": 30,
+  "options": {
+   "A": "Rs 45,000",
+   "B": "Rs 43,200",
+   "C": "Rs 81,000",
+   "D": "Rs 54,000",
+   "E": "Rs 72,000"
+  },
+  "why": {
+   "A": "gave the second partner's share",
+   "B": "divided by the wrong term",
+   "C": "added one part too many",
+   "D": "doubled the share"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Same capital, different time",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "P and Q put in equal amounts of money. P stays for the whole year, while Q joins 4 months after the start. In what ratio should the profit be shared (P : Q)?",
+  "correct": "3 : 2",
+  "wrong": [
+   [
+    "2 : 3",
+    "reversed the ratio"
+   ],
+   [
+    "1 : 3",
+    "used the months Q missed"
+   ],
+   [
+    "3 : 1",
+    "used the months Q missed, reversed"
+   ],
+   [
+    "2 : 1",
+    "compared Q's time with its gap"
+   ]
+  ],
+  "method": "Equal capitals, so the ratio = time ratio = 12 : 8 = 3 : 2.",
+  "p": {
+   "m": 4
+  },
+  "no": 8,
+  "key": "D",
+  "time": 30,
+  "options": {
+   "A": "2 : 3",
+   "B": "1 : 3",
+   "C": "3 : 1",
+   "D": "3 : 2",
+   "E": "2 : 1"
+  },
+  "why": {
+   "A": "reversed the ratio",
+   "B": "used the months Q missed",
+   "C": "used the months Q missed, reversed",
+   "E": "compared Q's time with its gap"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Capital ratio",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Two friends start a shop with Rs 40,000 and Rs 60,000 for the same period. The year's profit is Rs 25,000. What is the share of the friend who invested Rs 40,000?",
+  "correct": "Rs 10,000",
+  "wrong": [
+   [
+    "Rs 15,000",
+    "gave the other friend's share"
+   ],
+   [
+    "Rs 12,500",
+    "split the profit equally"
+   ],
+   [
+    "Rs 16,666",
+    "used a : b as a fraction of the profit"
+   ],
+   [
+    "Rs 5,000",
+    "gave the difference of the shares"
+   ]
+  ],
+  "method": "Share = Rs 25,000 × 40000/100000 = Rs 10,000.",
+  "p": {
+   "a": 40000,
+   "b": 60000,
+   "P": 25000
+  },
+  "no": 9,
+  "key": "A",
+  "time": 30,
+  "options": {
+   "A": "Rs 10,000",
+   "B": "Rs 16,666",
+   "C": "Rs 5,000",
+   "D": "Rs 15,000",
+   "E": "Rs 12,500"
+  },
+  "why": {
+   "B": "used a : b as a fraction of the profit",
+   "C": "gave the difference of the shares",
+   "D": "gave the other friend's share",
+   "E": "split the profit equally"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Difference of shares",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Profit of Rs 48,000 is divided between two partners in the ratio 5 : 3. By how much does the larger share exceed the smaller?",
+  "correct": "Rs 12,000",
+  "wrong": [
+   [
+    "Rs 30,000",
+    "gave the larger share"
+   ],
+   [
+    "Rs 18,000",
+    "gave the smaller share"
+   ],
+   [
+    "Rs 6,000",
+    "gave one ratio part"
+   ],
+   [
+    "Rs 19,200",
+    "divided by the larger term"
+   ]
+  ],
+  "method": "Difference = 2 parts of 8: Rs 48,000 × 2/8 = Rs 12,000.",
+  "p": {
+   "a": 5,
+   "b": 3,
+   "P": 48000
+  },
+  "no": 10,
+  "key": "C",
+  "time": 30,
+  "options": {
+   "A": "Rs 18,000",
+   "B": "Rs 19,200",
+   "C": "Rs 12,000",
+   "D": "Rs 30,000",
+   "E": "Rs 6,000"
+  },
+  "why": {
+   "A": "gave the smaller share",
+   "B": "divided by the larger term",
+   "D": "gave the larger share",
+   "E": "gave one ratio part"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Sharing a loss",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "S invests Rs 36,000 for 10 months and T invests Rs 27,000 for 12 months. The business makes a loss of Rs 9,500. How much of the loss does S bear?",
+  "correct": "Rs 5,000",
+  "wrong": [
+   [
+    "Rs 4,500",
+    "gave T's part of the loss"
+   ],
+   [
+    "Rs 4,750",
+    "split equally"
+   ],
+   [
+    "Rs 4,318",
+    "ignored the capital"
+   ],
+   [
+    "Rs 500",
+    "gave the difference"
+   ]
+  ],
+  "method": "S : T = 360000 : 324000 = 10 : 9; S bears Rs 5,000.",
+  "p": {
+   "a": 36000,
+   "ta": 10,
+   "b": 27000,
+   "tb": 12,
+   "L": 9500
+  },
+  "no": 11,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "Rs 4,500",
+   "B": "Rs 5,000",
+   "C": "Rs 4,750",
+   "D": "Rs 4,318",
+   "E": "Rs 500"
+  },
+  "why": {
+   "A": "gave T's part of the loss",
+   "C": "split equally",
+   "D": "ignored the capital",
+   "E": "gave the difference"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Half withdrawn",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "E invests Rs 60,000 and F invests Rs 45,000. After 8 months E withdraws half of his money. In what ratio is the year's profit shared (E : F)?",
+  "correct": "10 : 9",
+  "wrong": [
+   [
+    "4 : 3",
+    "ignored the withdrawal"
+   ],
+   [
+    "2 : 3",
+    "used half for the whole year"
+   ],
+   [
+    "8 : 9",
+    "dropped E's later months"
+   ],
+   [
+    "9 : 10",
+    "reversed the ratio"
+   ]
+  ],
+  "method": "E: 60000 × 8 + 30000 × 4 = 600000; F: 45000 × 12 = 540000.",
+  "p": {
+   "A0": 60000,
+   "m": 8,
+   "B0": 45000
+  },
+  "no": 12,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "2 : 3",
+   "B": "8 : 9",
+   "C": "9 : 10",
+   "D": "4 : 3",
+   "E": "10 : 9"
+  },
+  "why": {
+   "A": "used half for the whole year",
+   "B": "dropped E's later months",
+   "C": "reversed the ratio",
+   "D": "ignored the withdrawal"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Late joiners (three partners)",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "X starts a business with Rs 45,000. Y joins 3 months later with Rs 60,000, and Z joins 4 months after the start with Rs 75,000. In what ratio should the first year's profit be shared?",
+  "correct": "9 : 9 : 10",
+  "wrong": [
+   [
+    "3 : 4 : 5",
+    "ignored the time"
+   ],
+   [
+    "12 : 9 : 8",
+    "ignored the capital"
+   ],
+   [
+    "39 : 40 : 45",
+    "counted one extra month for each"
+   ],
+   [
+    "9 : 3 : 5",
+    "multiplied by the months missed"
+   ]
+  ],
+  "method": "Capital × months: 45k × 12 : 60k × 9 : 75k × 8 = 9 : 9 : 10.",
+  "p": {
+   "c": [
+    45000,
+    60000,
+    75000
+   ],
+   "j": [
+    0,
+    3,
+    4
+   ]
+  },
+  "no": 13,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "39 : 40 : 45",
+   "B": "9 : 9 : 10",
+   "C": "3 : 4 : 5",
+   "D": "12 : 9 : 8",
+   "E": "9 : 3 : 5"
+  },
+  "why": {
+   "A": "counted one extra month for each",
+   "C": "ignored the time",
+   "D": "ignored the capital",
+   "E": "multiplied by the months missed"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Fractions of capital and time",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "P supplies 1/5 of the capital for 1/2 of the time, Q supplies 3/10 of the capital for 2/3 of the time, and R supplies the rest of the capital for the whole time. Out of a profit of Rs 16,000, what is R's share?",
+  "correct": "Rs 10,000",
+  "wrong": [
+   [
+    "Rs 8,000",
+    "used R's capital fraction only"
+   ],
+   [
+    "Rs 2,000",
+    "gave P's share"
+   ],
+   [
+    "Rs 4,000",
+    "gave Q's share"
+   ],
+   [
+    "Rs 6,000",
+    "gave P and Q together"
+   ]
+  ],
+  "method": "Weights: 1/10 : 1/5 : 1/2 = 1 : 2 : 5; R = Rs 10,000.",
+  "p": {
+   "fa": [
+    1,
+    5
+   ],
+   "ta": [
+    1,
+    2
+   ],
+   "fb": [
+    3,
+    10
+   ],
+   "tb": [
+    2,
+    3
+   ],
+   "P": 16000
+  },
+  "no": 14,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 4,000",
+   "B": "Rs 8,000",
+   "C": "Rs 6,000",
+   "D": "Rs 10,000",
+   "E": "Rs 2,000"
+  },
+  "why": {
+   "A": "gave Q's share",
+   "B": "used R's capital fraction only",
+   "C": "gave P and Q together",
+   "E": "gave P's share"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Unknown capital",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Lata invests Rs 24,000 and Mona invests some money for the same period. Out of a profit of Rs 50,000, Lata gets Rs 20,000. How much did Mona invest?",
+  "correct": "Rs 36,000",
+  "wrong": [
+   [
+    "Rs 30,000",
+    "gave Mona's profit"
+   ],
+   [
+    "Rs 16,000",
+    "inverted the ratio"
+   ],
+   [
+    "Rs 60,000",
+    "used the total profit"
+   ],
+   [
+    "Rs 26,000",
+    "subtracted capital from profit"
+   ]
+  ],
+  "method": "Lata : Mona = 20000 : 30000; Mona = 24000 × 30000/20000 = Rs 36,000.",
+  "p": {
+   "c": 24000,
+   "P": 50000,
+   "S": 20000
+  },
+  "no": 15,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "Rs 26,000",
+   "B": "Rs 60,000",
+   "C": "Rs 36,000",
+   "D": "Rs 16,000",
+   "E": "Rs 30,000"
+  },
+  "why": {
+   "A": "subtracted capital from profit",
+   "B": "used the total profit",
+   "D": "inverted the ratio",
+   "E": "gave Mona's profit"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Charity first",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A firm first gives 10% of its profit to charity and then shares the rest between X and Y in the ratio 5 : 4. X gets Rs 30,000. What was the total profit?",
+  "correct": "Rs 60,000",
+  "wrong": [
+   [
+    "Rs 54,000",
+    "forgot the charity"
+   ],
+   [
+    "Rs 59,400",
+    "added 10% instead of dividing"
+   ],
+   [
+    "Rs 67,500",
+    "used Y's term"
+   ],
+   [
+    "Rs 6,000",
+    "gave the charity amount"
+   ]
+  ],
+  "method": "Shared part = 30000 × 9/5 = 54000, which is 90% of the profit; profit = Rs 60,000.",
+  "p": {
+   "k": 10,
+   "a": 5,
+   "b": 4,
+   "S": 30000
+  },
+  "no": 16,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "Rs 6,000",
+   "B": "Rs 60,000",
+   "C": "Rs 59,400",
+   "D": "Rs 54,000",
+   "E": "Rs 67,500"
+  },
+  "why": {
+   "A": "gave the charity amount",
+   "C": "added 10% instead of dividing",
+   "D": "forgot the charity",
+   "E": "used Y's term"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Working partner's commission",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A runs the business and gets 10% of the profit as commission; the rest is shared by A and B in the ratio 3 : 2. If the profit is Rs 50,000, how much does A receive in all?",
+  "correct": "Rs 32,000",
+  "wrong": [
+   [
+    "Rs 30,000",
+    "forgot the commission"
+   ],
+   [
+    "Rs 35,000",
+    "shared the full profit after paying commission"
+   ],
+   [
+    "Rs 5,000",
+    "gave the commission only"
+   ],
+   [
+    "Rs 18,000",
+    "gave B's share"
+   ]
+  ],
+  "method": "Commission = Rs 5,000; rest Rs 45,000 × 3/5 = Rs 27,000; total Rs 32,000.",
+  "p": {
+   "k": 10,
+   "a": 3,
+   "b": 2,
+   "P": 50000
+  },
+  "no": 17,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "Rs 5,000",
+   "B": "Rs 32,000",
+   "C": "Rs 35,000",
+   "D": "Rs 18,000",
+   "E": "Rs 30,000"
+  },
+  "why": {
+   "A": "gave the commission only",
+   "C": "shared the full profit after paying commission",
+   "D": "gave B's share",
+   "E": "forgot the commission"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Unknown joining time",
+  "fmt": "months",
+  "scenario": "",
+  "stem": "M starts a business with Rs 36,000. Some months later N joins with Rs 48,000. At the end of the year the profit is shared in the ratio 9 : 8. After how many months did N join?",
+  "correct": "4 months",
+  "wrong": [
+   [
+    "8 months",
+    "gave the months N stayed"
+   ],
+   [
+    "5 months",
+    "counted one month too many"
+   ],
+   [
+    "9 months",
+    "took the first ratio term as months"
+   ],
+   [
+    "10 months",
+    "scaled 12 by the profit ratio"
+   ]
+  ],
+  "method": "36000 × 12 : 48000 × (12 − x) = 9 : 8 → 12 − x = 8 → x = 4.",
+  "p": {
+   "a": 36000,
+   "b": 48000,
+   "r1": 9,
+   "r2": 8
+  },
+  "no": 18,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "10 months",
+   "B": "8 months",
+   "C": "9 months",
+   "D": "4 months",
+   "E": "5 months"
+  },
+  "why": {
+   "A": "scaled 12 by the profit ratio",
+   "B": "gave the months N stayed",
+   "C": "took the first ratio term as months",
+   "E": "counted one month too many"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Capital from profit and time",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "Two partners share profit in the ratio 4 : 3. Their money was in the business for 8 months and 9 months respectively. What was the ratio of their capitals?",
+  "correct": "3 : 2",
+  "wrong": [
+   [
+    "32 : 27",
+    "multiplied by the time instead of dividing"
+   ],
+   [
+    "4 : 3",
+    "took the profit ratio as the capital ratio"
+   ],
+   [
+    "2 : 3",
+    "reversed the ratio"
+   ],
+   [
+    "8 : 9",
+    "gave the time ratio"
+   ]
+  ],
+  "method": "Capital = profit ÷ time: 4/8 : 3/9 = 3 : 2.",
+  "p": {
+   "p": 4,
+   "q": 3,
+   "t1": 8,
+   "t2": 9
+  },
+  "no": 19,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "8 : 9",
+   "B": "4 : 3",
+   "C": "3 : 2",
+   "D": "2 : 3",
+   "E": "32 : 27"
+  },
+  "why": {
+   "A": "gave the time ratio",
+   "B": "took the profit ratio as the capital ratio",
+   "D": "reversed the ratio",
+   "E": "multiplied by the time instead of dividing"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Total from a difference of shares",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Three partners invest Rs 40,000, Rs 60,000 and Rs 1,00,000 for the same period. The third partner's share of the profit is Rs 9,000 more than the first's. What is the total profit?",
+  "correct": "Rs 30,000",
+  "wrong": [
+   [
+    "Rs 18,000",
+    "divided by the third term"
+   ],
+   [
+    "Rs 27,000",
+    "multiplied the gap by the number of partners"
+   ],
+   [
+    "Rs 15,000",
+    "gave the third partner's share"
+   ],
+   [
+    "Rs 9,000",
+    "gave the second partner's share"
+   ]
+  ],
+  "method": "Ratio 2 : 3 : 5; difference = 3 parts = 9000 → part = 3000; total = 10 parts = Rs 30,000.",
+  "p": {
+   "c": [
+    40000,
+    60000,
+    100000
+   ],
+   "D": 9000
+  },
+  "no": 20,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "Rs 30,000",
+   "B": "Rs 27,000",
+   "C": "Rs 15,000",
+   "D": "Rs 18,000",
+   "E": "Rs 9,000"
+  },
+  "why": {
+   "B": "multiplied the gap by the number of partners",
+   "C": "gave the third partner's share",
+   "D": "divided by the third term",
+   "E": "gave the second partner's share"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Working partner's commission",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A runs the business and gets 20% of the profit as commission; the rest is shared by A and B in the ratio 2 : 3. If the profit is Rs 75,000, how much does A receive in all?",
+  "correct": "Rs 39,000",
+  "wrong": [
+   [
+    "Rs 30,000",
+    "forgot the commission"
+   ],
+   [
+    "Rs 45,000",
+    "shared the full profit after paying commission"
+   ],
+   [
+    "Rs 15,000",
+    "gave the commission only"
+   ],
+   [
+    "Rs 36,000",
+    "gave B's share"
+   ]
+  ],
+  "method": "Commission = Rs 15,000; rest Rs 60,000 × 2/5 = Rs 24,000; total Rs 39,000.",
+  "p": {
+   "k": 20,
+   "a": 2,
+   "b": 3,
+   "P": 75000
+  },
+  "no": 21,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "Rs 45,000",
+   "B": "Rs 39,000",
+   "C": "Rs 36,000",
+   "D": "Rs 30,000",
+   "E": "Rs 15,000"
+  },
+  "why": {
+   "A": "shared the full profit after paying commission",
+   "C": "gave B's share",
+   "D": "forgot the commission",
+   "E": "gave the commission only"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Ratio of capitals and of times",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Three partners' capitals are in the ratio 3 : 4 : 5 and the periods of their investments are in the ratio 4 : 3 : 2. The profit is Rs 85,000. What is the third partner's share?",
+  "correct": "Rs 25,000",
+  "wrong": [
+   [
+    "Rs 35,416",
+    "used the capital ratio only"
+   ],
+   [
+    "Rs 18,888",
+    "used the time ratio only"
+   ],
+   [
+    "Rs 30,000",
+    "gave the first partner's share"
+   ],
+   [
+    "Rs 28,333",
+    "split equally"
+   ]
+  ],
+  "method": "Products: 12 : 12 : 10; third = Rs 85,000 × 10/34 = Rs 25,000.",
+  "p": {
+   "c": [
+    3,
+    4,
+    5
+   ],
+   "t": [
+    4,
+    3,
+    2
+   ],
+   "P": 85000
+  },
+  "no": 22,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 18,888",
+   "B": "Rs 35,416",
+   "C": "Rs 28,333",
+   "D": "Rs 25,000",
+   "E": "Rs 30,000"
+  },
+  "why": {
+   "A": "used the time ratio only",
+   "B": "used the capital ratio only",
+   "C": "split equally",
+   "E": "gave the first partner's share"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Capital from profit and time",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "Two partners share profit in the ratio 5 : 8. Their money was in the business for 12 months and 16 months respectively. What was the ratio of their capitals?",
+  "correct": "5 : 6",
+  "wrong": [
+   [
+    "15 : 32",
+    "multiplied by the time instead of dividing"
+   ],
+   [
+    "5 : 8",
+    "took the profit ratio as the capital ratio"
+   ],
+   [
+    "6 : 5",
+    "reversed the ratio"
+   ],
+   [
+    "3 : 4",
+    "gave the time ratio"
+   ]
+  ],
+  "method": "Capital = profit ÷ time: 5/12 : 8/16 = 5 : 6.",
+  "p": {
+   "p": 5,
+   "q": 8,
+   "t1": 12,
+   "t2": 16
+  },
+  "no": 23,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "15 : 32",
+   "B": "5 : 6",
+   "C": "3 : 4",
+   "D": "5 : 8",
+   "E": "6 : 5"
+  },
+  "why": {
+   "A": "multiplied by the time instead of dividing",
+   "C": "gave the time ratio",
+   "D": "took the profit ratio as the capital ratio",
+   "E": "reversed the ratio"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Charity first",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A firm first gives 20% of its profit to charity and then shares the rest between X and Y in the ratio 3 : 5. X gets Rs 21,000. What was the total profit?",
+  "correct": "Rs 70,000",
+  "wrong": [
+   [
+    "Rs 56,000",
+    "forgot the charity"
+   ],
+   [
+    "Rs 67,200",
+    "added 20% instead of dividing"
+   ],
+   [
+    "Rs 33,600",
+    "used Y's term"
+   ],
+   [
+    "Rs 14,000",
+    "gave the charity amount"
+   ]
+  ],
+  "method": "Shared part = 21000 × 8/3 = 56000, which is 80% of the profit; profit = Rs 70,000.",
+  "p": {
+   "k": 20,
+   "a": 3,
+   "b": 5,
+   "S": 21000
+  },
+  "no": 24,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "Rs 33,600",
+   "B": "Rs 56,000",
+   "C": "Rs 67,200",
+   "D": "Rs 14,000",
+   "E": "Rs 70,000"
+  },
+  "why": {
+   "A": "used Y's term",
+   "B": "forgot the charity",
+   "C": "added 20% instead of dividing",
+   "D": "gave the charity amount"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "One leaves, one joins",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "U and V start a business with Rs 60,000 and Rs 40,000. After 4 months V leaves and W joins with Rs 50,000 for the rest of the year. In what ratio is the year's profit shared (U : V : W)?",
+  "correct": "9 : 2 : 5",
+  "wrong": [
+   [
+    "6 : 4 : 5",
+    "ignored the time"
+   ],
+   [
+    "9 : 6 : 5",
+    "kept V for the whole year"
+   ],
+   [
+    "18 : 8 : 5",
+    "swapped V's and W's months"
+   ],
+   [
+    "3 : 2 : 5",
+    "gave U only the first 4 months"
+   ]
+  ],
+  "method": "U 60000 × 12, V 40000 × 4, W 50000 × 8 → 9 : 2 : 5.",
+  "p": {
+   "a": 60000,
+   "b": 40000,
+   "m": 4,
+   "c": 50000
+  },
+  "no": 25,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "3 : 2 : 5",
+   "B": "18 : 8 : 5",
+   "C": "9 : 2 : 5",
+   "D": "9 : 6 : 5",
+   "E": "6 : 4 : 5"
+  },
+  "why": {
+   "A": "gave U only the first 4 months",
+   "B": "swapped V's and W's months",
+   "D": "kept V for the whole year",
+   "E": "ignored the time"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Multiples of capital and time",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Q's capital is 2 times P's, but P's money stays in the business 5 times as long as Q's. The total profit is Rs 56,000. What is P's share?",
+  "correct": "Rs 40,000",
+  "wrong": [
+   [
+    "Rs 16,000",
+    "gave Q's share"
+   ],
+   [
+    "Rs 28,000",
+    "split equally"
+   ],
+   [
+    "Rs 18,666",
+    "ignored the time"
+   ],
+   [
+    "Rs 46,666",
+    "ignored the capital"
+   ]
+  ],
+  "method": "P : Q = 1 × 5 : 2 × 1 = 5 : 2; P = Rs 56,000 × 5/7 = Rs 40,000.",
+  "p": {
+   "k": 2,
+   "m": 5,
+   "P": 56000
+  },
+  "no": 26,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "Rs 16,000",
+   "B": "Rs 40,000",
+   "C": "Rs 28,000",
+   "D": "Rs 18,666",
+   "E": "Rs 46,666"
+  },
+  "why": {
+   "A": "gave Q's share",
+   "C": "split equally",
+   "D": "ignored the time",
+   "E": "ignored the capital"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Sharing a loss",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "S invests Rs 50,000 for 6 months and T invests Rs 40,000 for 12 months. The business makes a loss of Rs 6,500. How much of the loss does S bear?",
+  "correct": "Rs 2,500",
+  "wrong": [
+   [
+    "Rs 4,000",
+    "gave T's part of the loss"
+   ],
+   [
+    "Rs 3,500",
+    "ignored the time"
+   ],
+   [
+    "Rs 3,250",
+    "split equally"
+   ],
+   [
+    "Rs 2,166",
+    "ignored the capital"
+   ]
+  ],
+  "method": "S : T = 300000 : 480000 = 5 : 8; S bears Rs 2,500.",
+  "p": {
+   "a": 50000,
+   "ta": 6,
+   "b": 40000,
+   "tb": 12,
+   "L": 6500
+  },
+  "no": 27,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "Rs 2,500",
+   "B": "Rs 4,000",
+   "C": "Rs 2,166",
+   "D": "Rs 3,250",
+   "E": "Rs 3,500"
+  },
+  "why": {
+   "B": "gave T's part of the loss",
+   "C": "ignored the capital",
+   "D": "split equally",
+   "E": "ignored the time"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Monthly salary to a partner",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Partner A is paid Rs 1,500 a month for managing the firm. The profit left after this salary is shared by A and B in the ratio 3 : 5. If the year's profit before the salary is Rs 98,000, what does A receive in all?",
+  "correct": "Rs 48,000",
+  "wrong": [
+   [
+    "Rs 36,750",
+    "forgot the salary"
+   ],
+   [
+    "Rs 30,000",
+    "left out the salary from A's total"
+   ],
+   [
+    "Rs 37,687",
+    "took one month's salary"
+   ],
+   [
+    "Rs 50,000",
+    "gave B's share"
+   ]
+  ],
+  "method": "Salary = 12 × 1500 = 18000; rest 80000 × 3/8 = 30000; total Rs 48,000.",
+  "p": {
+   "s": 1500,
+   "a": 3,
+   "b": 5,
+   "P": 98000
+  },
+  "no": 28,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "Rs 37,687",
+   "B": "Rs 30,000",
+   "C": "Rs 48,000",
+   "D": "Rs 36,750",
+   "E": "Rs 50,000"
+  },
+  "why": {
+   "A": "took one month's salary",
+   "B": "left out the salary from A's total",
+   "D": "forgot the salary",
+   "E": "gave B's share"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Unknown joining time",
+  "fmt": "months",
+  "scenario": "",
+  "stem": "M starts a business with Rs 50,000. Some months later N joins with Rs 75,000. At the end of the year the profit is shared in the ratio 4 : 3. After how many months did N join?",
+  "correct": "6 months",
+  "wrong": [
+   [
+    "7 months",
+    "counted one month too many"
+   ],
+   [
+    "9 months",
+    "subtracted the ratio term from 12"
+   ],
+   [
+    "12 months",
+    "doubled the gap"
+   ],
+   [
+    "4 months",
+    "took the first ratio term as months"
+   ]
+  ],
+  "method": "50000 × 12 : 75000 × (12 − x) = 4 : 3 → 12 − x = 6 → x = 6.",
+  "p": {
+   "a": 50000,
+   "b": 75000,
+   "r1": 4,
+   "r2": 3
+  },
+  "no": 29,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "12 months",
+   "B": "4 months",
+   "C": "6 months",
+   "D": "7 months",
+   "E": "9 months"
+  },
+  "why": {
+   "A": "doubled the gap",
+   "B": "took the first ratio term as months",
+   "D": "counted one month too many",
+   "E": "subtracted the ratio term from 12"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Grazing rent",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Three farmers rent a pasture for Rs 6,600. The first grazes 12 cows for 6 months, the second 10 cows for 9 months and the third 9 cows for 4 months. How much rent should the third farmer pay?",
+  "correct": "Rs 1,200",
+  "wrong": [
+   [
+    "Rs 2,300",
+    "used the number of cows only"
+   ],
+   [
+    "Rs 2,200",
+    "split equally"
+   ],
+   [
+    "Rs 2,400",
+    "gave the first farmer's rent"
+   ],
+   [
+    "Rs 3,000",
+    "gave the second farmer's rent"
+   ]
+  ],
+  "method": "Cow-months: 72 : 90 : 36; third = Rs 6,600 × 36/198 = Rs 1,200.",
+  "p": {
+   "g": [
+    [
+     12,
+     6
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     9,
+     4
+    ]
+   ],
+   "R": 6600
+  },
+  "no": 30,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 2,200",
+   "B": "Rs 3,000",
+   "C": "Rs 2,300",
+   "D": "Rs 1,200",
+   "E": "Rs 2,400"
+  },
+  "why": {
+   "A": "split equally",
+   "B": "gave the second farmer's rent",
+   "C": "used the number of cows only",
+   "E": "gave the first farmer's rent"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Total from a difference of shares",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Three partners invest Rs 30,000, Rs 45,000 and Rs 50,000 for the same period. The third partner's share of the profit is Rs 8,000 more than the first's. What is the total profit?",
+  "correct": "Rs 50,000",
+  "wrong": [
+   [
+    "Rs 20,000",
+    "divided by the third term"
+   ],
+   [
+    "Rs 24,000",
+    "multiplied the gap by the number of partners"
+   ],
+   [
+    "Rs 18,000",
+    "gave the second partner's share"
+   ],
+   [
+    "Rs 33,333",
+    "divided by the first term"
+   ]
+  ],
+  "method": "Ratio 6 : 9 : 10; difference = 4 parts = 8000 → part = 2000; total = 25 parts = Rs 50,000.",
+  "p": {
+   "c": [
+    30000,
+    45000,
+    50000
+   ],
+   "D": 8000
+  },
+  "no": 31,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "Rs 33,333",
+   "B": "Rs 24,000",
+   "C": "Rs 18,000",
+   "D": "Rs 20,000",
+   "E": "Rs 50,000"
+  },
+  "why": {
+   "A": "divided by the first term",
+   "B": "multiplied the gap by the number of partners",
+   "C": "gave the second partner's share",
+   "D": "divided by the third term"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "Add and withdraw",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "A starts with Rs 30,000 and adds Rs 15,000 after 8 months. B starts with Rs 50,000 and withdraws Rs 10,000 after 3 months. In what ratio should the year's profit be shared (A : B)?",
+  "correct": "14 : 17",
+  "wrong": [
+   [
+    "3 : 5",
+    "used the starting capitals"
+   ],
+   [
+    "9 : 8",
+    "used the final capitals"
+   ],
+   [
+    "29 : 40",
+    "ignored B's withdrawal"
+   ],
+   [
+    "16 : 19",
+    "swapped the before/after periods"
+   ]
+  ],
+  "method": "A: 30000 × 8 + 45000 × 4 = 420000; B: 50000 × 3 + 40000 × 9 = 510000; ratio 14 : 17.",
+  "p": {
+   "A0": 30000,
+   "Ad": 15000,
+   "Am": 8,
+   "B0": 50000,
+   "Bd": 10000,
+   "Bm": 3
+  },
+  "no": 32,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "9 : 8",
+   "B": "29 : 40",
+   "C": "14 : 17",
+   "D": "16 : 19",
+   "E": "3 : 5"
+  },
+  "why": {
+   "A": "used the final capitals",
+   "B": "ignored B's withdrawal",
+   "D": "swapped the before/after periods",
+   "E": "used the starting capitals"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Equal profits",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "G starts with Rs 42,000. H joins 5 months later. At the year end both get equal profit. How much did H invest?",
+  "correct": "Rs 72,000",
+  "wrong": [
+   [
+    "Rs 42,000",
+    "ignored the late start"
+   ],
+   [
+    "Rs 24,500",
+    "scaled the wrong way"
+   ],
+   [
+    "Rs 1,00,800",
+    "divided by the months missed"
+   ],
+   [
+    "Rs 59,500",
+    "added a part for the gap"
+   ]
+  ],
+  "method": "42000 × 12 = y × 7 → y = Rs 72,000.",
+  "p": {
+   "a": 42000,
+   "x": 5
+  },
+  "no": 33,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "Rs 1,00,800",
+   "B": "Rs 59,500",
+   "C": "Rs 24,500",
+   "D": "Rs 42,000",
+   "E": "Rs 72,000"
+  },
+  "why": {
+   "A": "divided by the months missed",
+   "B": "added a part for the gap",
+   "C": "scaled the wrong way",
+   "D": "ignored the late start"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "One leaves, one joins",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "U and V start a business with Rs 30,000 and Rs 45,000. After 8 months V leaves and W joins with Rs 60,000 for the rest of the year. In what ratio is the year's profit shared (U : V : W)?",
+  "correct": "3 : 3 : 2",
+  "wrong": [
+   [
+    "2 : 3 : 4",
+    "ignored the time"
+   ],
+   [
+    "6 : 9 : 4",
+    "kept V for the whole year"
+   ],
+   [
+    "6 : 3 : 8",
+    "swapped V's and W's months"
+   ],
+   [
+    "2 : 3 : 2",
+    "gave U only the first 8 months"
+   ]
+  ],
+  "method": "U 30000 × 12, V 45000 × 8, W 60000 × 4 → 3 : 3 : 2.",
+  "p": {
+   "a": 30000,
+   "b": 45000,
+   "m": 8,
+   "c": 60000
+  },
+  "no": 34,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "3 : 3 : 2",
+   "B": "2 : 3 : 2",
+   "C": "6 : 9 : 4",
+   "D": "2 : 3 : 4",
+   "E": "6 : 3 : 8"
+  },
+  "why": {
+   "B": "gave U only the first 8 months",
+   "C": "kept V for the whole year",
+   "D": "ignored the time",
+   "E": "swapped V's and W's months"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Fractions of capital and time",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "P supplies 1/3 of the capital for 1/4 of the time, Q supplies 1/4 of the capital for 1/2 of the time, and R supplies the rest of the capital for the whole time. Out of a profit of Rs 7,500, what is R's share?",
+  "correct": "Rs 5,000",
+  "wrong": [
+   [
+    "Rs 3,125",
+    "used R's capital fraction only"
+   ],
+   [
+    "Rs 1,000",
+    "gave P's share"
+   ],
+   [
+    "Rs 1,500",
+    "gave Q's share"
+   ],
+   [
+    "Rs 2,500",
+    "split equally"
+   ]
+  ],
+  "method": "Weights: 1/12 : 1/8 : 5/12 = 2 : 3 : 10; R = Rs 5,000.",
+  "p": {
+   "fa": [
+    1,
+    3
+   ],
+   "ta": [
+    1,
+    4
+   ],
+   "fb": [
+    1,
+    4
+   ],
+   "tb": [
+    1,
+    2
+   ],
+   "P": 7500
+  },
+  "no": 35,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "Rs 1,500",
+   "B": "Rs 2,500",
+   "C": "Rs 5,000",
+   "D": "Rs 1,000",
+   "E": "Rs 3,125"
+  },
+  "why": {
+   "A": "gave Q's share",
+   "B": "split equally",
+   "D": "gave P's share",
+   "E": "used R's capital fraction only"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Withdrawal changes the ratio",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A, B and C invest in the ratio 3 : 4 : 5. After 4 months A takes out half of his capital. The year's profit is Rs 55,000. What is A's share?",
+  "correct": "Rs 10,000",
+  "wrong": [
+   [
+    "Rs 13,750",
+    "ignored the withdrawal"
+   ],
+   [
+    "Rs 7,857",
+    "used half capital for the whole year"
+   ],
+   [
+    "Rs 20,000",
+    "gave B's share"
+   ],
+   [
+    "Rs 25,000",
+    "gave C's share"
+   ]
+  ],
+  "method": "A: 3 × 4 + 1.5 × 8 = 24; B: 48; C: 60; A's share = Rs 10,000.",
+  "p": {
+   "r": [
+    3,
+    4,
+    5
+   ],
+   "m": 4,
+   "P": 55000
+  },
+  "no": 36,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "Rs 10,000",
+   "B": "Rs 13,750",
+   "C": "Rs 20,000",
+   "D": "Rs 7,857",
+   "E": "Rs 25,000"
+  },
+  "why": {
+   "B": "ignored the withdrawal",
+   "C": "gave B's share",
+   "D": "used half capital for the whole year",
+   "E": "gave C's share"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Equal profits",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "G starts with Rs 30,000. H joins 4 months later. At the year end both get equal profit. How much did H invest?",
+  "correct": "Rs 45,000",
+  "wrong": [
+   [
+    "Rs 30,000",
+    "ignored the late start"
+   ],
+   [
+    "Rs 20,000",
+    "scaled the wrong way"
+   ],
+   [
+    "Rs 90,000",
+    "divided by the months missed"
+   ],
+   [
+    "Rs 40,000",
+    "added a part for the gap"
+   ]
+  ],
+  "method": "30000 × 12 = y × 8 → y = Rs 45,000.",
+  "p": {
+   "a": 30000,
+   "x": 4
+  },
+  "no": 37,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "Rs 90,000",
+   "B": "Rs 20,000",
+   "C": "Rs 30,000",
+   "D": "Rs 40,000",
+   "E": "Rs 45,000"
+  },
+  "why": {
+   "A": "divided by the months missed",
+   "B": "scaled the wrong way",
+   "C": "ignored the late start",
+   "D": "added a part for the gap"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Withdrawal changes the ratio",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A, B and C invest in the ratio 4 : 5 : 6. After 6 months A takes out half of his capital. The year's profit is Rs 70,000. What is A's share?",
+  "correct": "Rs 15,000",
+  "wrong": [
+   [
+    "Rs 18,666",
+    "ignored the withdrawal"
+   ],
+   [
+    "Rs 10,769",
+    "used half capital for the whole year"
+   ],
+   [
+    "Rs 25,000",
+    "gave B's share"
+   ],
+   [
+    "Rs 30,000",
+    "gave C's share"
+   ]
+  ],
+  "method": "A: 4 × 6 + 2 × 6 = 36; B: 60; C: 72; A's share = Rs 15,000.",
+  "p": {
+   "r": [
+    4,
+    5,
+    6
+   ],
+   "m": 6,
+   "P": 70000
+  },
+  "no": 38,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "Rs 25,000",
+   "B": "Rs 18,666",
+   "C": "Rs 15,000",
+   "D": "Rs 30,000",
+   "E": "Rs 10,769"
+  },
+  "why": {
+   "A": "gave B's share",
+   "B": "ignored the withdrawal",
+   "D": "gave C's share",
+   "E": "used half capital for the whole year"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Multiples of capital and time",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Q's capital is 3 times P's, but P's money stays in the business 2 times as long as Q's. The total profit is Rs 50,000. What is P's share?",
+  "correct": "Rs 20,000",
+  "wrong": [
+   [
+    "Rs 30,000",
+    "gave Q's share"
+   ],
+   [
+    "Rs 25,000",
+    "split equally"
+   ],
+   [
+    "Rs 12,500",
+    "ignored the time"
+   ],
+   [
+    "Rs 33,333",
+    "ignored the capital"
+   ]
+  ],
+  "method": "P : Q = 1 × 2 : 3 × 1 = 2 : 3; P = Rs 50,000 × 2/5 = Rs 20,000.",
+  "p": {
+   "k": 3,
+   "m": 2,
+   "P": 50000
+  },
+  "no": 39,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "Rs 20,000",
+   "B": "Rs 12,500",
+   "C": "Rs 25,000",
+   "D": "Rs 30,000",
+   "E": "Rs 33,333"
+  },
+  "why": {
+   "B": "ignored the time",
+   "C": "split equally",
+   "D": "gave Q's share",
+   "E": "ignored the capital"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Grazing rent",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Three farmers rent a pasture for Rs 8,100. The first grazes 15 cows for 4 months, the second 20 cows for 6 months and the third 18 cows for 5 months. How much rent should the third farmer pay?",
+  "correct": "Rs 2,700",
+  "wrong": [
+   [
+    "Rs 2,800",
+    "used the number of cows only"
+   ],
+   [
+    "Rs 1,800",
+    "gave the first farmer's rent"
+   ],
+   [
+    "Rs 3,600",
+    "gave the second farmer's rent"
+   ],
+   [
+    "Rs 4,050",
+    "divided by the other two only"
+   ]
+  ],
+  "method": "Cow-months: 60 : 120 : 90; third = Rs 8,100 × 90/270 = Rs 2,700.",
+  "p": {
+   "g": [
+    [
+     15,
+     4
+    ],
+    [
+     20,
+     6
+    ],
+    [
+     18,
+     5
+    ]
+   ],
+   "R": 8100
+  },
+  "no": 40,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 3,600",
+   "B": "Rs 2,800",
+   "C": "Rs 4,050",
+   "D": "Rs 2,700",
+   "E": "Rs 1,800"
+  },
+  "why": {
+   "A": "gave the second farmer's rent",
+   "B": "used the number of cows only",
+   "C": "divided by the other two only",
+   "E": "gave the first farmer's rent"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Equal shares, unknown split",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "J and K together invest Rs 1,00,000. J's money is used for 8 months and K's for 12 months, and they share the profit equally. How much did J invest?",
+  "correct": "Rs 60,000",
+  "wrong": [
+   [
+    "Rs 40,000",
+    "gave K's capital"
+   ],
+   [
+    "Rs 50,000",
+    "split the capital equally"
+   ],
+   [
+    "Rs 20,000",
+    "doubled the gap"
+   ],
+   [
+    "Rs 1,50,000",
+    "scaled the total by K's time over J's"
+   ]
+  ],
+  "method": "J × 8 = K × 12 with J + K = 100000 → J = 100000 × 12/20 = Rs 60,000.",
+  "p": {
+   "S": 100000,
+   "t1": 8,
+   "t2": 12
+  },
+  "no": 41,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 50,000",
+   "B": "Rs 20,000",
+   "C": "Rs 1,50,000",
+   "D": "Rs 60,000",
+   "E": "Rs 40,000"
+  },
+  "why": {
+   "A": "split the capital equally",
+   "B": "doubled the gap",
+   "C": "scaled the total by K's time over J's",
+   "E": "gave K's capital"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Ratio of capitals and of times",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Three partners' capitals are in the ratio 2 : 3 : 4 and the periods of their investments are in the ratio 6 : 5 : 3. The profit is Rs 65,000. What is the third partner's share?",
+  "correct": "Rs 20,000",
+  "wrong": [
+   [
+    "Rs 28,888",
+    "used the capital ratio only"
+   ],
+   [
+    "Rs 13,928",
+    "used the time ratio only"
+   ],
+   [
+    "Rs 21,666",
+    "split equally"
+   ],
+   [
+    "Rs 25,000",
+    "gave the second partner's share"
+   ]
+  ],
+  "method": "Products: 12 : 15 : 12; third = Rs 65,000 × 12/39 = Rs 20,000.",
+  "p": {
+   "c": [
+    2,
+    3,
+    4
+   ],
+   "t": [
+    6,
+    5,
+    3
+   ],
+   "P": 65000
+  },
+  "no": 42,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "Rs 25,000",
+   "B": "Rs 20,000",
+   "C": "Rs 13,928",
+   "D": "Rs 28,888",
+   "E": "Rs 21,666"
+  },
+  "why": {
+   "A": "gave the second partner's share",
+   "C": "used the time ratio only",
+   "D": "used the capital ratio only",
+   "E": "split equally"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Late joiners (three partners)",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "X starts a business with Rs 2,00,000. Y joins 2 months later with Rs 3,00,000, and Z joins 6 months after the start with Rs 4,00,000. In what ratio should the first year's profit be shared?",
+  "correct": "4 : 5 : 4",
+  "wrong": [
+   [
+    "2 : 3 : 4",
+    "ignored the time"
+   ],
+   [
+    "6 : 5 : 3",
+    "ignored the capital"
+   ],
+   [
+    "26 : 33 : 28",
+    "counted one extra month for each"
+   ],
+   [
+    "4 : 1 : 4",
+    "multiplied by the months missed"
+   ]
+  ],
+  "method": "Capital × months: 200k × 12 : 300k × 10 : 400k × 6 = 4 : 5 : 4.",
+  "p": {
+   "c": [
+    200000,
+    300000,
+    400000
+   ],
+   "j": [
+    0,
+    2,
+    6
+   ]
+  },
+  "no": 43,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "4 : 5 : 4",
+   "B": "4 : 1 : 4",
+   "C": "2 : 3 : 4",
+   "D": "6 : 5 : 3",
+   "E": "26 : 33 : 28"
+  },
+  "why": {
+   "B": "multiplied by the months missed",
+   "C": "ignored the time",
+   "D": "ignored the capital",
+   "E": "counted one extra month for each"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Share as a percentage",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "K starts a business with Rs 20,000. L joins 4 months later with Rs 45,000. What percentage of the year's profit goes to K?",
+  "correct": "40%",
+  "wrong": [
+   [
+    "60%",
+    "gave L's percentage"
+   ],
+   [
+    "50%",
+    "split equally"
+   ],
+   [
+    "30.77%",
+    "ignored the time"
+   ],
+   [
+    "66.67%",
+    "compared K with L instead of the total"
+   ]
+  ],
+  "method": "K : L = 20000 × 12 : 45000 × 8 = 2 : 3; K = 40%.",
+  "p": {
+   "a": 20000,
+   "b": 45000,
+   "j": 4
+  },
+  "no": 44,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "50%",
+   "B": "30.77%",
+   "C": "60%",
+   "D": "66.67%",
+   "E": "40%"
+  },
+  "why": {
+   "A": "split equally",
+   "B": "ignored the time",
+   "C": "gave L's percentage",
+   "D": "compared K with L instead of the total"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "Add and withdraw",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "A starts with Rs 40,000 and adds Rs 20,000 after 4 months. B starts with Rs 70,000 and withdraws Rs 20,000 after 6 months. In what ratio should the year's profit be shared (A : B)?",
+  "correct": "8 : 9",
+  "wrong": [
+   [
+    "4 : 7",
+    "used the starting capitals"
+   ],
+   [
+    "6 : 5",
+    "used the final capitals"
+   ],
+   [
+    "11 : 14",
+    "ignored B's withdrawal"
+   ],
+   [
+    "7 : 9",
+    "swapped the before/after periods"
+   ]
+  ],
+  "method": "A: 40000 × 4 + 60000 × 8 = 640000; B: 70000 × 6 + 50000 × 6 = 720000; ratio 8 : 9.",
+  "p": {
+   "A0": 40000,
+   "Ad": 20000,
+   "Am": 4,
+   "B0": 70000,
+   "Bd": 20000,
+   "Bm": 6
+  },
+  "no": 45,
+  "key": "A",
+  "time": 50,
+  "options": {
+   "A": "8 : 9",
+   "B": "11 : 14",
+   "C": "7 : 9",
+   "D": "4 : 7",
+   "E": "6 : 5"
+  },
+  "why": {
+   "B": "ignored B's withdrawal",
+   "C": "swapped the before/after periods",
+   "D": "used the starting capitals",
+   "E": "used the final capitals"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Share as a percentage",
+  "fmt": "percentage",
+  "scenario": "",
+  "stem": "K starts a business with Rs 30,000. L joins 6 months later with Rs 40,000. What percentage of the year's profit goes to K?",
+  "correct": "60%",
+  "wrong": [
+   [
+    "40%",
+    "gave L's percentage"
+   ],
+   [
+    "50%",
+    "split equally"
+   ],
+   [
+    "150%",
+    "compared K with L instead of the total"
+   ],
+   [
+    "42.86%",
+    "ignored the time"
+   ]
+  ],
+  "method": "K : L = 30000 × 12 : 40000 × 6 = 3 : 2; K = 60%.",
+  "p": {
+   "a": 30000,
+   "b": 40000,
+   "j": 6
+  },
+  "no": 46,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "150%",
+   "B": "42.86%",
+   "C": "50%",
+   "D": "60%",
+   "E": "40%"
+  },
+  "why": {
+   "A": "compared K with L instead of the total",
+   "B": "ignored the time",
+   "C": "split equally",
+   "E": "gave L's percentage"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Half withdrawn",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "E invests Rs 80,000 and F invests Rs 50,000. After 6 months E withdraws half of his money. In what ratio is the year's profit shared (E : F)?",
+  "correct": "6 : 5",
+  "wrong": [
+   [
+    "8 : 5",
+    "ignored the withdrawal"
+   ],
+   [
+    "4 : 5",
+    "used half for the whole year"
+   ],
+   [
+    "5 : 6",
+    "reversed the ratio"
+   ],
+   [
+    "12 : 5",
+    "gave F only the later months"
+   ]
+  ],
+  "method": "E: 80000 × 6 + 40000 × 6 = 720000; F: 50000 × 12 = 600000.",
+  "p": {
+   "A0": 80000,
+   "m": 6,
+   "B0": 50000
+  },
+  "no": 47,
+  "key": "C",
+  "time": 50,
+  "options": {
+   "A": "8 : 5",
+   "B": "12 : 5",
+   "C": "6 : 5",
+   "D": "4 : 5",
+   "E": "5 : 6"
+  },
+  "why": {
+   "A": "ignored the withdrawal",
+   "B": "gave F only the later months",
+   "D": "used half for the whole year",
+   "E": "reversed the ratio"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Equal shares, unknown split",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "J and K together invest Rs 90,000. J's money is used for 10 months and K's for 8 months, and they share the profit equally. How much did J invest?",
+  "correct": "Rs 40,000",
+  "wrong": [
+   [
+    "Rs 50,000",
+    "gave K's capital"
+   ],
+   [
+    "Rs 45,000",
+    "split the capital equally"
+   ],
+   [
+    "Rs 80,000",
+    "doubled the gap"
+   ],
+   [
+    "Rs 10,000",
+    "gave the difference of the capitals"
+   ]
+  ],
+  "method": "J × 10 = K × 8 with J + K = 90000 → J = 90000 × 8/18 = Rs 40,000.",
+  "p": {
+   "S": 90000,
+   "t1": 10,
+   "t2": 8
+  },
+  "no": 48,
+  "key": "B",
+  "time": 50,
+  "options": {
+   "A": "Rs 10,000",
+   "B": "Rs 40,000",
+   "C": "Rs 45,000",
+   "D": "Rs 50,000",
+   "E": "Rs 80,000"
+  },
+  "why": {
+   "A": "gave the difference of the capitals",
+   "C": "split the capital equally",
+   "D": "gave K's capital",
+   "E": "doubled the gap"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Unknown capital",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Lata invests Rs 45,000 and Mona invests some money for the same period. Out of a profit of Rs 64,000, Lata gets Rs 24,000. How much did Mona invest?",
+  "correct": "Rs 75,000",
+  "wrong": [
+   [
+    "Rs 40,000",
+    "gave Mona's profit"
+   ],
+   [
+    "Rs 27,000",
+    "inverted the ratio"
+   ],
+   [
+    "Rs 1,20,000",
+    "used the total profit"
+   ],
+   [
+    "Rs 19,000",
+    "subtracted capital from profit"
+   ]
+  ],
+  "method": "Lata : Mona = 24000 : 40000; Mona = 45000 × 40000/24000 = Rs 75,000.",
+  "p": {
+   "c": 45000,
+   "P": 64000,
+   "S": 24000
+  },
+  "no": 49,
+  "key": "E",
+  "time": 50,
+  "options": {
+   "A": "Rs 19,000",
+   "B": "Rs 27,000",
+   "C": "Rs 40,000",
+   "D": "Rs 1,20,000",
+   "E": "Rs 75,000"
+  },
+  "why": {
+   "A": "subtracted capital from profit",
+   "B": "inverted the ratio",
+   "C": "gave Mona's profit",
+   "D": "used the total profit"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Monthly salary to a partner",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "Partner A is paid Rs 2,000 a month for managing the firm. The profit left after this salary is shared by A and B in the ratio 2 : 1. If the year's profit before the salary is Rs 84,000, what does A receive in all?",
+  "correct": "Rs 64,000",
+  "wrong": [
+   [
+    "Rs 56,000",
+    "forgot the salary"
+   ],
+   [
+    "Rs 40,000",
+    "left out the salary from A's total"
+   ],
+   [
+    "Rs 56,666",
+    "took one month's salary"
+   ],
+   [
+    "Rs 20,000",
+    "gave B's share"
+   ]
+  ],
+  "method": "Salary = 12 × 2000 = 24000; rest 60000 × 2/3 = 40000; total Rs 64,000.",
+  "p": {
+   "s": 2000,
+   "a": 2,
+   "b": 1,
+   "P": 84000
+  },
+  "no": 50,
+  "key": "D",
+  "time": 50,
+  "options": {
+   "A": "Rs 20,000",
+   "B": "Rs 56,666",
+   "C": "Rs 56,000",
+   "D": "Rs 64,000",
+   "E": "Rs 40,000"
+  },
+  "why": {
+   "A": "gave B's share",
+   "B": "took one month's salary",
+   "C": "forgot the salary",
+   "E": "left out the salary from A's total"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Time ratio from two ratios",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "Three partners' investments are in the ratio 2 : 3 : 5 and their profits are in the ratio 4 : 9 : 15. What is the ratio of the periods of their investments?",
+  "correct": "2 : 3 : 3",
+  "wrong": [
+   [
+    "8 : 27 : 75",
+    "multiplied instead of dividing"
+   ],
+   [
+    "3 : 2 : 2",
+    "divided the wrong way"
+   ],
+   [
+    "4 : 9 : 15",
+    "gave the profit ratio"
+   ],
+   [
+    "2 : 3 : 5",
+    "gave the investment ratio"
+   ]
+  ],
+  "method": "Time = profit ÷ investment: 4/2 : 9/3 : 15/5 = 2 : 3 : 3.",
+  "p": {
+   "inv": [
+    2,
+    3,
+    5
+   ],
+   "pr": [
+    4,
+    9,
+    15
+   ]
+  },
+  "no": 51,
+  "key": "D",
+  "time": 80,
+  "options": {
+   "A": "4 : 9 : 15",
+   "B": "3 : 2 : 2",
+   "C": "2 : 3 : 5",
+   "D": "2 : 3 : 3",
+   "E": "8 : 27 : 75"
+  },
+  "why": {
+   "A": "gave the profit ratio",
+   "B": "divided the wrong way",
+   "C": "gave the investment ratio",
+   "E": "multiplied instead of dividing"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Mid-year restructuring",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A and B start with Rs 50,000 and Rs 40,000. After 6 months A withdraws 20% of his capital, B adds Rs 10,000, and C joins with Rs 60,000. The year's profit is Rs 64,000. By how much does B's share exceed C's?",
+  "correct": "Rs 8,000",
+  "wrong": [
+   [
+    "Rs 24,000",
+    "gave B's share"
+   ],
+   [
+    "Rs 16,000",
+    "gave C's share"
+   ],
+   [
+    "Rs 8,533",
+    "used starting capitals"
+   ],
+   [
+    "Rs 5,333",
+    "ignored the mid-year changes"
+   ]
+  ],
+  "method": "A 540000, B 540000, C 360000 (capital-months) → 3 : 3 : 2; B − C = Rs 64,000 × 180000/1440000 = Rs 8,000.",
+  "p": {
+   "a": 50000,
+   "b": 40000,
+   "m": 6,
+   "wp": 20,
+   "add_": 10000,
+   "c": 60000,
+   "P": 64000
+  },
+  "no": 52,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "Rs 8,533",
+   "B": "Rs 8,000",
+   "C": "Rs 5,333",
+   "D": "Rs 24,000",
+   "E": "Rs 16,000"
+  },
+  "why": {
+   "A": "used starting capitals",
+   "C": "ignored the mid-year changes",
+   "D": "gave B's share",
+   "E": "gave C's share"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Unknown time after charity",
+  "fmt": "months",
+  "scenario": "",
+  "stem": "M starts a business with Rs 50,000; N joins some months later with Rs 75,000. Of the year's profit of Rs 1,05,000, 20% goes to charity and M gets Rs 48,000 of the rest. After how many months did N join?",
+  "correct": "6 months",
+  "wrong": [
+   [
+    "8 months",
+    "ignored the charity"
+   ],
+   [
+    "7 months",
+    "counted one month too many"
+   ],
+   [
+    "5 months",
+    "counted one month too few"
+   ],
+   [
+    "12 months",
+    "doubled the months"
+   ]
+  ],
+  "method": "Rest = 84000; M : N = 48000 : 36000 = 4 : 3 = 50000 × 12 : 75000 × (12 − x) → x = 6.",
+  "p": {
+   "a": 50000,
+   "b": 75000,
+   "k": 20,
+   "P": 105000,
+   "A": 48000
+  },
+  "no": 53,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "5 months",
+   "B": "12 months",
+   "C": "7 months",
+   "D": "8 months",
+   "E": "6 months"
+  },
+  "why": {
+   "A": "counted one month too few",
+   "B": "doubled the months",
+   "C": "counted one month too many",
+   "D": "ignored the charity"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Time ratio from two ratios",
+  "fmt": "ratio",
+  "scenario": "",
+  "stem": "Three partners' investments are in the ratio 4 : 3 : 2 and their profits are in the ratio 2 : 3 : 2. What is the ratio of the periods of their investments?",
+  "correct": "1 : 2 : 2",
+  "wrong": [
+   [
+    "8 : 9 : 4",
+    "multiplied instead of dividing"
+   ],
+   [
+    "2 : 1 : 1",
+    "divided the wrong way"
+   ],
+   [
+    "2 : 3 : 2",
+    "gave the profit ratio"
+   ],
+   [
+    "4 : 3 : 2",
+    "gave the investment ratio"
+   ]
+  ],
+  "method": "Time = profit ÷ investment: 2/4 : 3/3 : 2/2 = 1 : 2 : 2.",
+  "p": {
+   "inv": [
+    4,
+    3,
+    2
+   ],
+   "pr": [
+    2,
+    3,
+    2
+   ]
+  },
+  "no": 54,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "1 : 2 : 2",
+   "B": "2 : 3 : 2",
+   "C": "8 : 9 : 4",
+   "D": "2 : 1 : 1",
+   "E": "4 : 3 : 2"
+  },
+  "why": {
+   "B": "gave the profit ratio",
+   "C": "multiplied instead of dividing",
+   "D": "divided the wrong way",
+   "E": "gave the investment ratio"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Changes + commission",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "X starts with Rs 40,000 and adds Rs 20,000 after 6 months. Y starts with Rs 50,000 and withdraws Rs 10,000 after 6 months. Z joins after 3 months with Rs 60,000. X, who manages the firm, first takes 12.5% of the profit. The year's profit is Rs 64,000. What is Z's share?",
+  "correct": "Rs 18,000",
+  "wrong": [
+   [
+    "Rs 22,400",
+    "used starting capitals only"
+   ],
+   [
+    "Rs 20,000",
+    "gave X's share without commission"
+   ],
+   [
+    "Rs 56,000",
+    "gave the amount left after commission"
+   ],
+   [
+    "Rs 8,000",
+    "gave the commission"
+   ]
+  ],
+  "method": "Capital-months: X 600000, Y 540000, Z 540000 → 10 : 9 : 9. Commission = 8000; rest 56000; Z = Rs 18,000.",
+  "p": {
+   "A": [
+    40000,
+    20000,
+    6
+   ],
+   "B": [
+    50000,
+    10000,
+    6
+   ],
+   "C": [
+    60000,
+    3
+   ],
+   "k": 12.5,
+   "P": 64000
+  },
+  "no": 55,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "Rs 56,000",
+   "B": "Rs 8,000",
+   "C": "Rs 22,400",
+   "D": "Rs 20,000",
+   "E": "Rs 18,000"
+  },
+  "why": {
+   "A": "gave the amount left after commission",
+   "B": "gave the commission",
+   "C": "used starting capitals only",
+   "D": "gave X's share without commission"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Unknown herd size",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "Three farmers share a pasture rent of Rs 8,500. The first grazes 24 cows for 3 months, the second 10 cows for 5 months, and the third grazes some cows for 4 months and pays Rs 2,400. How many cows did the third farmer graze?",
+  "correct": "12",
+  "wrong": [
+   [
+    "48",
+    "gave the cow-months, not the cows"
+   ],
+   [
+    "16",
+    "added the months"
+   ],
+   [
+    "6",
+    "halved the herd"
+   ],
+   [
+    "24",
+    "doubled the herd"
+   ]
+  ],
+  "method": "Third's share = 2400/8500 = 24/85 of the total. Others = 122 cow-months, so total = 170; third = 48 = x × 4 → x = 12.",
+  "p": {
+   "g": [
+    [
+     24,
+     3
+    ],
+    [
+     10,
+     5
+    ]
+   ],
+   "m": 4,
+   "R": 8500,
+   "Cs": 2400
+  },
+  "no": 56,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "24",
+   "B": "12",
+   "C": "6",
+   "D": "16",
+   "E": "48"
+  },
+  "why": {
+   "A": "doubled the herd",
+   "C": "halved the herd",
+   "D": "added the months",
+   "E": "gave the cow-months, not the cows"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Changes + commission",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "X starts with Rs 30,000 and adds Rs 30,000 after 4 months. Y starts with Rs 60,000 and withdraws Rs 20,000 after 8 months. Z joins after 6 months with Rs 80,000. X, who manages the firm, first takes 14% of the profit. The year's profit is Rs 50,000. What is Z's share?",
+  "correct": "Rs 12,000",
+  "wrong": [
+   [
+    "Rs 15,000",
+    "gave X's share without commission"
+   ],
+   [
+    "Rs 16,000",
+    "gave Y's share"
+   ],
+   [
+    "Rs 43,000",
+    "gave the amount left after commission"
+   ],
+   [
+    "Rs 7,000",
+    "gave the commission"
+   ]
+  ],
+  "method": "Capital-months: X 600000, Y 640000, Z 480000 → 15 : 16 : 12. Commission = 7000; rest 43000; Z = Rs 12,000.",
+  "p": {
+   "A": [
+    30000,
+    30000,
+    4
+   ],
+   "B": [
+    60000,
+    20000,
+    8
+   ],
+   "C": [
+    80000,
+    6
+   ],
+   "k": 14.0,
+   "P": 50000
+  },
+  "no": 57,
+  "key": "E",
+  "time": 80,
+  "options": {
+   "A": "Rs 15,000",
+   "B": "Rs 7,000",
+   "C": "Rs 43,000",
+   "D": "Rs 16,000",
+   "E": "Rs 12,000"
+  },
+  "why": {
+   "A": "gave X's share without commission",
+   "B": "gave the commission",
+   "C": "gave the amount left after commission",
+   "D": "gave Y's share"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Unknown time after charity",
+  "fmt": "months",
+  "scenario": "",
+  "stem": "M starts a business with Rs 60,000; N joins some months later with Rs 80,000. Of the year's profit of Rs 1,40,000, 10% goes to charity and M gets Rs 63,000 of the rest. After how many months did N join?",
+  "correct": "3 months",
+  "wrong": [
+   [
+    "9 months",
+    "gave the months N stayed"
+   ],
+   [
+    "1 months",
+    "ignored the charity"
+   ],
+   [
+    "4 months",
+    "counted one month too many"
+   ],
+   [
+    "2 months",
+    "counted one month too few"
+   ]
+  ],
+  "method": "Rest = 126000; M : N = 63000 : 63000 = 1 : 1 = 60000 × 12 : 80000 × (12 − x) → x = 3.",
+  "p": {
+   "a": 60000,
+   "b": 80000,
+   "k": 10,
+   "P": 140000,
+   "A": 63000
+  },
+  "no": 58,
+  "key": "C",
+  "time": 80,
+  "options": {
+   "A": "1 months",
+   "B": "9 months",
+   "C": "3 months",
+   "D": "4 months",
+   "E": "2 months"
+  },
+  "why": {
+   "A": "ignored the charity",
+   "B": "gave the months N stayed",
+   "D": "counted one month too many",
+   "E": "counted one month too few"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Unknown herd size",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "Three farmers share a pasture rent of Rs 5,400. The first grazes 15 cows for 4 months, the second 12 cows for 5 months, and the third grazes some cows for 3 months and pays Rs 1,800. How many cows did the third farmer graze?",
+  "correct": "20",
+  "wrong": [
+   [
+    "60",
+    "gave the cow-months, not the cows"
+   ],
+   [
+    "23",
+    "added the months"
+   ],
+   [
+    "10",
+    "halved the herd"
+   ],
+   [
+    "40",
+    "doubled the herd"
+   ]
+  ],
+  "method": "Third's share = 1800/5400 = 1/3 of the total. Others = 120 cow-months, so total = 180; third = 60 = x × 3 → x = 20.",
+  "p": {
+   "g": [
+    [
+     15,
+     4
+    ],
+    [
+     12,
+     5
+    ]
+   ],
+   "m": 3,
+   "R": 5400,
+   "Cs": 1800
+  },
+  "no": 59,
+  "key": "B",
+  "time": 80,
+  "options": {
+   "A": "10",
+   "B": "20",
+   "C": "60",
+   "D": "23",
+   "E": "40"
+  },
+  "why": {
+   "A": "halved the herd",
+   "C": "gave the cow-months, not the cows",
+   "D": "added the months",
+   "E": "doubled the herd"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Mid-year restructuring",
+  "fmt": "amount",
+  "scenario": "",
+  "stem": "A and B start with Rs 60,000 and Rs 45,000. After 4 months A withdraws 25% of his capital, B adds Rs 15,000, and C joins with Rs 75,000. The year's profit is Rs 93,000. By how much does B's share exceed C's?",
+  "correct": "Rs 3,000",
+  "wrong": [
+   [
+    "Rs 33,000",
+    "gave B's share"
+   ],
+   [
+    "Rs 30,000",
+    "gave C's share"
+   ],
+   [
+    "Rs 15,500",
+    "used starting capitals"
+   ],
+   [
+    "Rs 6,000",
+    "doubled the gap"
+   ]
+  ],
+  "method": "A 600000, B 660000, C 600000 (capital-months) → 10 : 11 : 10; B − C = Rs 93,000 × 60000/1860000 = Rs 3,000.",
+  "p": {
+   "a": 60000,
+   "b": 45000,
+   "m": 4,
+   "wp": 25,
+   "add_": 15000,
+   "c": 75000,
+   "P": 93000
+  },
+  "no": 60,
+  "key": "A",
+  "time": 80,
+  "options": {
+   "A": "Rs 3,000",
+   "B": "Rs 30,000",
+   "C": "Rs 15,500",
+   "D": "Rs 33,000",
+   "E": "Rs 6,000"
+  },
+  "why": {
+   "B": "gave C's share",
+   "C": "used starting capitals",
+   "D": "gave B's share",
+   "E": "doubled the gap"
+  }
+ }
+]

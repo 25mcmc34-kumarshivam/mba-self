@@ -1,0 +1,8 @@
+{
+ "pattern": "PYQ Q1, Q20, Q37 (3 marks): 'find the wrong number' in a 7–8 term series; the options are terms of the series. Rules used: ÷ by decreasing numbers, ÷ 4 with a planted error, ×2 + 1 / ×3 + 1 alternation. Medium questions: 10 wrong-term and 10 missing-term series with new rules (×a ± b, growing differences, n² / n³ ± k, alternating operations, Fibonacci-type, prime gaps).",
+ "times": {
+  "easy": 30,
+  "medium": 50,
+  "difficult": 80
+ }
+}
