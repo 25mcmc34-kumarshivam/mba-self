@@ -1,0 +1,33 @@
+{
+ "topic": "Algebra",
+ "slug": "Topic20_Algebra",
+ "pdf": "Algebra_60_Practice.pdf",
+ "pages": 16,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  36,
+  0.551,
+  22
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "PYQ Q22 and Q39 (1–2 marks): a number put through operations (double, add, treble) equal to a value, and a two-item purchase ax + by = total with whole-number counts. Medium questions use linear equations in one and two variables, positive-integer solutions, consecutive numbers, digit problems, simple quadratics and sum/product of roots.",
+ "skel_by_rule": false
+}

@@ -1,0 +1,2998 @@
+[
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "One ball of a colour",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A box has 3 red, 5 white balls. One ball is picked at random. What is the probability that it is white?",
+  "correct": "5/8",
+  "wrong": [
+   [
+    "3/8",
+    "gave the complement"
+   ],
+   [
+    "5/3",
+    "used odds"
+   ],
+   [
+    "1/2",
+    "treated colours as equally likely"
+   ],
+   [
+    "5/9",
+    "miscounted the total"
+   ]
+  ],
+  "method": "5 white of 8 → 5/8.",
+  "p": {
+   "cols": [
+    [
+     "red",
+     3
+    ],
+    [
+     "white",
+     5
+    ]
+   ],
+   "c": "white"
+  },
+  "no": 1,
+  "key": "A",
+  "time": 30,
+  "why": {
+   "B": "gave the complement",
+   "C": "miscounted the total",
+   "D": "used odds",
+   "E": "treated colours as equally likely"
+  },
+  "options": {
+   "A": "5/8",
+   "B": "3/8",
+   "C": "5/9",
+   "D": "5/3",
+   "E": "1/2"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "All heads",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "3 fair coins are tossed together. What is the probability that all of them show heads?",
+  "correct": "1/8",
+  "wrong": [
+   [
+    "1/2",
+    "considered one coin"
+   ],
+   [
+    "1/6",
+    "multiplied instead of powering"
+   ],
+   [
+    "1/4",
+    "counted the number of heads as outcomes"
+   ],
+   [
+    "7/8",
+    "gave the complement"
+   ]
+  ],
+  "method": "8 equally likely outcomes, one is all heads → 1/8.",
+  "p": {
+   "n": 3
+  },
+  "no": 2,
+  "key": "E",
+  "time": 30,
+  "why": {
+   "A": "multiplied instead of powering",
+   "B": "gave the complement",
+   "C": "counted the number of heads as outcomes",
+   "D": "considered one coin"
+  },
+  "options": {
+   "A": "1/6",
+   "B": "7/8",
+   "C": "1/4",
+   "D": "1/2",
+   "E": "1/8"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "One die, a range",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A fair die is rolled once. What is the probability of getting a number from 2 to 5, both included?",
+  "correct": "2/3",
+  "wrong": [
+   [
+    "1/2",
+    "left out an end"
+   ],
+   [
+    "5/6",
+    "counted one extra"
+   ],
+   [
+    "1/6",
+    "counted one face"
+   ],
+   [
+    "1/3",
+    "used 12 outcomes"
+   ]
+  ],
+  "method": "Faces 2–5: 4 of 6 → 2/3.",
+  "p": {
+   "lo": 2,
+   "hi": 5
+  },
+  "no": 3,
+  "key": "C",
+  "time": 30,
+  "why": {
+   "A": "used 12 outcomes",
+   "B": "counted one extra",
+   "D": "left out an end",
+   "E": "counted one face"
+  },
+  "options": {
+   "A": "1/3",
+   "B": "5/6",
+   "C": "2/3",
+   "D": "1/2",
+   "E": "1/6"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Card category",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "In a game, a player wins if the top card of a shuffled 52-card deck is a red card. What is the chance of winning?",
+  "correct": "1/2",
+  "wrong": [
+   [
+    "4/13",
+    "counted aces as face cards"
+   ],
+   [
+    "3/52",
+    "counted one suit"
+   ],
+   [
+    "1/13",
+    "counted one rank"
+   ],
+   [
+    "1/4",
+    "counted one red suit"
+   ]
+  ],
+  "method": "26 favourable of 52 → 1/2.",
+  "p": {
+   "kind": "red"
+  },
+  "no": 4,
+  "key": "D",
+  "time": 30,
+  "why": {
+   "A": "counted aces as face cards",
+   "B": "counted one suit",
+   "C": "counted one rank",
+   "E": "counted one red suit"
+  },
+  "options": {
+   "A": "4/13",
+   "B": "3/52",
+   "C": "1/13",
+   "D": "1/2",
+   "E": "1/4"
+  }
+ },
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "One ball of a colour",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A box has 4 black, 6 yellow, 2 pink balls. One ball is picked at random. What is the probability that it is pink?",
+  "correct": "1/6",
+  "wrong": [
+   [
+    "5/6",
+    "gave the complement"
+   ],
+   [
+    "1/5",
+    "used odds"
+   ],
+   [
+    "1/3",
+    "treated colours as equally likely"
+   ],
+   [
+    "2/13",
+    "miscounted the total"
+   ]
+  ],
+  "method": "2 pink of 12 → 1/6.",
+  "p": {
+   "cols": [
+    [
+     "black",
+     4
+    ],
+    [
+     "yellow",
+     6
+    ],
+    [
+     "pink",
+     2
+    ]
+   ],
+   "c": "pink"
+  },
+  "no": 5,
+  "key": "A",
+  "time": 30,
+  "why": {
+   "B": "gave the complement",
+   "C": "miscounted the total",
+   "D": "used odds",
+   "E": "treated colours as equally likely"
+  },
+  "options": {
+   "A": "1/6",
+   "B": "5/6",
+   "C": "2/13",
+   "D": "1/5",
+   "E": "1/3"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "One named card",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Priya shuffles a standard deck and turns over the top card. How likely is it to be the 7 of hearts?",
+  "correct": "1/52",
+  "wrong": [
+   [
+    "1/13",
+    "counted the whole rank"
+   ],
+   [
+    "1/4",
+    "counted the whole suit"
+   ],
+   [
+    "1/26",
+    "counted two cards"
+   ],
+   [
+    "1/12",
+    "used odds"
+   ]
+  ],
+  "method": "Only 1 of the 52 cards → 1/52.",
+  "p": {
+   "k": "one"
+  },
+  "no": 6,
+  "key": "D",
+  "time": 30,
+  "why": {
+   "A": "used odds",
+   "B": "counted the whole rank",
+   "C": "counted the whole suit",
+   "E": "counted two cards"
+  },
+  "options": {
+   "A": "1/12",
+   "B": "1/13",
+   "C": "1/4",
+   "D": "1/52",
+   "E": "1/26"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "Card category",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "In a game, a player wins if the top card of a shuffled 52-card deck is a face card (J, Q or K). What is the chance of winning?",
+  "correct": "3/13",
+  "wrong": [
+   [
+    "4/13",
+    "counted aces as face cards"
+   ],
+   [
+    "3/52",
+    "counted one suit"
+   ],
+   [
+    "10/13",
+    "gave the complement"
+   ],
+   [
+    "1/13",
+    "counted one rank"
+   ]
+  ],
+  "method": "12 favourable of 52 → 3/13.",
+  "p": {
+   "kind": "face"
+  },
+  "no": 7,
+  "key": "E",
+  "time": 30,
+  "why": {
+   "A": "counted aces as face cards",
+   "B": "counted one suit",
+   "C": "counted one rank",
+   "D": "gave the complement"
+  },
+  "options": {
+   "A": "4/13",
+   "B": "3/52",
+   "C": "1/13",
+   "D": "10/13",
+   "E": "3/13"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "One die, a range",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A fair die is rolled once. What is the probability of getting a number from 3 to 4, both included?",
+  "correct": "1/3",
+  "wrong": [
+   [
+    "1/6",
+    "left out an end"
+   ],
+   [
+    "1/2",
+    "counted one extra"
+   ],
+   [
+    "2/3",
+    "gave the complement"
+   ],
+   [
+    "2/5",
+    "used 5 faces"
+   ]
+  ],
+  "method": "Faces 3–4: 2 of 6 → 1/3.",
+  "p": {
+   "lo": 3,
+   "hi": 4
+  },
+  "no": 8,
+  "key": "D",
+  "time": 30,
+  "why": {
+   "A": "left out an end",
+   "B": "counted one extra",
+   "C": "gave the complement",
+   "E": "used 5 faces"
+  },
+  "options": {
+   "A": "1/6",
+   "B": "1/2",
+   "C": "2/3",
+   "D": "1/3",
+   "E": "2/5"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "One named card",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Priya shuffles a standard deck and turns over the top card. How likely is it to be the king of spades?",
+  "correct": "1/52",
+  "wrong": [
+   [
+    "1/13",
+    "counted the whole rank"
+   ],
+   [
+    "1/4",
+    "counted the whole suit"
+   ],
+   [
+    "1/26",
+    "counted two cards"
+   ],
+   [
+    "1/12",
+    "used odds"
+   ]
+  ],
+  "method": "Only 1 of the 52 cards → 1/52.",
+  "p": {
+   "k": "one"
+  },
+  "no": 9,
+  "key": "A",
+  "time": 30,
+  "why": {
+   "B": "counted two cards",
+   "C": "used odds",
+   "D": "counted the whole rank",
+   "E": "counted the whole suit"
+  },
+  "options": {
+   "A": "1/52",
+   "B": "1/26",
+   "C": "1/12",
+   "D": "1/13",
+   "E": "1/4"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "All heads",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "2 fair coins are tossed together. What is the probability that all of them show heads?",
+  "correct": "1/4",
+  "wrong": [
+   [
+    "1/2",
+    "considered one coin"
+   ],
+   [
+    "1/3",
+    "counted the number of heads as outcomes"
+   ],
+   [
+    "3/4",
+    "gave the complement"
+   ],
+   [
+    "1/5",
+    "added a case"
+   ]
+  ],
+  "method": "4 equally likely outcomes, one is all heads → 1/4.",
+  "p": {
+   "n": 2
+  },
+  "no": 10,
+  "key": "C",
+  "time": 30,
+  "why": {
+   "A": "counted the number of heads as outcomes",
+   "B": "added a case",
+   "D": "considered one coin",
+   "E": "gave the complement"
+  },
+  "options": {
+   "A": "1/3",
+   "B": "1/5",
+   "C": "1/4",
+   "D": "1/2",
+   "E": "3/4"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Three drawn, two of one colour",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Three marbles are taken at random from 5 red and 3 green marbles. What is the probability of exactly two red?",
+  "correct": "15/28",
+  "wrong": [
+   [
+    "5/28",
+    "forgot the third marble"
+   ],
+   [
+    "15/256",
+    "used ordered draws with replacement"
+   ],
+   [
+    "13/56",
+    "added the choices"
+   ],
+   [
+    "13/28",
+    "gave the complement"
+   ]
+  ],
+  "method": "5C2 × 3C1 / 8C3 = 30/56 = 15/28.",
+  "p": {
+   "cols": [
+    [
+     "red",
+     5
+    ],
+    [
+     "green",
+     3
+    ]
+   ]
+  },
+  "no": 11,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "forgot the third marble",
+   "C": "used ordered draws with replacement",
+   "D": "added the choices",
+   "E": "gave the complement"
+  },
+  "options": {
+   "A": "5/28",
+   "B": "15/28",
+   "C": "15/256",
+   "D": "13/56",
+   "E": "13/28"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Exactly k heads",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "4 coins are tossed together. What is the probability of getting exactly 2 heads?",
+  "correct": "3/8",
+  "wrong": [
+   [
+    "1/16",
+    "counted one arrangement"
+   ],
+   [
+    "1/2",
+    "used k/n"
+   ],
+   [
+    "1/5",
+    "treated head counts as equally likely"
+   ],
+   [
+    "11/16",
+    "gave at least k heads"
+   ]
+  ],
+  "method": "4C2 = 6 of 16 outcomes → 3/8.",
+  "p": {
+   "n": 4,
+   "k": 2
+  },
+  "no": 12,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "used k/n",
+   "B": "treated head counts as equally likely",
+   "C": "gave at least k heads",
+   "D": "counted one arrangement"
+  },
+  "options": {
+   "A": "1/2",
+   "B": "1/5",
+   "C": "11/16",
+   "D": "1/16",
+   "E": "3/8"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Either of two named cards",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "From a pack of 52 cards one card is pulled out. Find the chance that the card is either the jack of diamonds or the ace of spades.",
+  "correct": "1/26",
+  "wrong": [
+   [
+    "1/52",
+    "counted one card"
+   ],
+   [
+    "1/2704",
+    "multiplied the chances"
+   ],
+   [
+    "2/13",
+    "counted both ranks"
+   ],
+   [
+    "1/13",
+    "counted one rank"
+   ]
+  ],
+  "method": "Two distinct cards favourable → 2/52 = 1/26.",
+  "p": {
+   "k": "two"
+  },
+  "no": 13,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "counted both ranks",
+   "C": "counted one card",
+   "D": "multiplied the chances",
+   "E": "counted one rank"
+  },
+  "options": {
+   "A": "2/13",
+   "B": "1/26",
+   "C": "1/52",
+   "D": "1/2704",
+   "E": "1/13"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "At least one defective",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A lot of 20 bulbs has 4 defective ones. Two bulbs are chosen together. What is the probability that at least one is defective?",
+  "correct": "7/19",
+  "wrong": [
+   [
+    "3/95",
+    "gave both defective"
+   ],
+   [
+    "12/19",
+    "gave none defective"
+   ],
+   [
+    "32/95",
+    "gave exactly one"
+   ],
+   [
+    "2/5",
+    "doubled one draw"
+   ]
+  ],
+  "method": "1 − 16C2/20C2 = 1 − 120/190 = 7/19.",
+  "p": {
+   "tot": 20,
+   "bad": 4
+  },
+  "no": 14,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "gave exactly one",
+   "B": "gave both defective",
+   "C": "doubled one draw",
+   "E": "gave none defective"
+  },
+  "options": {
+   "A": "32/95",
+   "B": "3/95",
+   "C": "2/5",
+   "D": "7/19",
+   "E": "12/19"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Two-dice event",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A pair of fair dice is rolled. What is the probability of a doublet (the same number on both)?",
+  "correct": "1/6",
+  "wrong": [
+   [
+    "1/36",
+    "counted one outcome"
+   ],
+   [
+    "1/2",
+    "considered one die"
+   ],
+   [
+    "1/3",
+    "double-counted"
+   ],
+   [
+    "5/6",
+    "gave the complement"
+   ]
+  ],
+  "method": "6 of 36 → 1/6.",
+  "p": {
+   "kind": "doublet"
+  },
+  "no": 15,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "gave the complement",
+   "B": "double-counted",
+   "D": "considered one die",
+   "E": "counted one outcome"
+  },
+  "options": {
+   "A": "5/6",
+   "B": "1/3",
+   "C": "1/6",
+   "D": "1/2",
+   "E": "1/36"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Letter of a word",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A letter is chosen at random from the word ORANGE. What is the probability that it is a vowel?",
+  "correct": "1/2",
+  "wrong": [
+   [
+    "5/26",
+    "used the alphabet"
+   ],
+   [
+    "1",
+    "used odds"
+   ],
+   [
+    "2/3",
+    "counted one extra"
+   ],
+   [
+    "1/6",
+    "counted one letter"
+   ]
+  ],
+  "method": "3 vowels in 6 letters → 1/2.",
+  "p": {
+   "word": "ORANGE"
+  },
+  "no": 16,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "counted one letter",
+   "C": "used odds",
+   "D": "used the alphabet",
+   "E": "counted one extra"
+  },
+  "options": {
+   "A": "1/6",
+   "B": "1/2",
+   "C": "1",
+   "D": "5/26",
+   "E": "2/3"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Overlapping 'or' events",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A magician fans out a full 52-card deck and you pick one card at random. What is the chance your card is a king or a spade?",
+  "correct": "4/13",
+  "wrong": [
+   [
+    "17/52",
+    "double-counted the overlap"
+   ],
+   [
+    "1/52",
+    "multiplied"
+   ],
+   [
+    "1/4",
+    "used one event"
+   ],
+   [
+    "9/13",
+    "gave the complement"
+   ]
+  ],
+  "method": "4 + 13 − 1 = 16 of 52 → 4/13.",
+  "p": {
+   "kind": [
+    "king",
+    "spade"
+   ]
+  },
+  "no": 17,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "used one event",
+   "C": "multiplied",
+   "D": "gave the complement",
+   "E": "double-counted the overlap"
+  },
+  "options": {
+   "A": "1/4",
+   "B": "4/13",
+   "C": "1/52",
+   "D": "9/13",
+   "E": "17/52"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "At least one head",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A fair coin is tossed 3 times. What is the probability of getting at least one head?",
+  "correct": "7/8",
+  "wrong": [
+   [
+    "1/8",
+    "gave all heads"
+   ],
+   [
+    "1/2",
+    "considered one toss"
+   ],
+   [
+    "3/8",
+    "gave exactly one head"
+   ],
+   [
+    "3/4",
+    "counted heads totals as equally likely"
+   ]
+  ],
+  "method": "1 − P(no head) = 1 − 1/8 = 7/8.",
+  "p": {
+   "n": 3
+  },
+  "no": 18,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "counted heads totals as equally likely",
+   "B": "gave all heads",
+   "C": "gave exactly one head",
+   "E": "considered one toss"
+  },
+  "options": {
+   "A": "3/4",
+   "B": "1/8",
+   "C": "3/8",
+   "D": "7/8",
+   "E": "1/2"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Sum of two dice",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Two fair dice are thrown. What is the probability that the total is 7?",
+  "correct": "1/6",
+  "wrong": [
+   [
+    "1/11",
+    "treated the 11 totals as equally likely"
+   ],
+   [
+    "1/12",
+    "counted unordered pairs"
+   ],
+   [
+    "7/36",
+    "counted a pair twice"
+   ],
+   [
+    "5/6",
+    "gave the complement"
+   ]
+  ],
+  "method": "6 of 36 ordered outcomes → 1/6.",
+  "p": {
+   "tgt": 7
+  },
+  "no": 19,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "gave the complement",
+   "B": "counted unordered pairs",
+   "D": "counted a pair twice",
+   "E": "treated the 11 totals as equally likely"
+  },
+  "options": {
+   "A": "5/6",
+   "B": "1/12",
+   "C": "1/6",
+   "D": "7/36",
+   "E": "1/11"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "53 Sundays",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "What is the probability that a randomly chosen ordinary year has 53 Sundays?",
+  "correct": "1/7",
+  "wrong": [
+   [
+    "2/7",
+    "used the other kind of year"
+   ],
+   [
+    "53/365",
+    "divided days"
+   ],
+   [
+    "1/52",
+    "used weeks"
+   ],
+   [
+    "6/7",
+    "gave the complement"
+   ]
+  ],
+  "method": "1 extra day, 1 in 7 is Sunday → 1/7.",
+  "p": {
+   "yrs": "ordinary"
+  },
+  "no": 20,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "divided days",
+   "C": "used weeks",
+   "D": "used the other kind of year",
+   "E": "gave the complement"
+  },
+  "options": {
+   "A": "1/7",
+   "B": "53/365",
+   "C": "1/52",
+   "D": "2/7",
+   "E": "6/7"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Overlapping 'or' events",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A magician fans out a full 52-card deck and you pick one card at random. What is the chance your card is a queen or a red card?",
+  "correct": "7/13",
+  "wrong": [
+   [
+    "15/26",
+    "double-counted the overlap"
+   ],
+   [
+    "1/26",
+    "multiplied"
+   ],
+   [
+    "1/2",
+    "used one event"
+   ],
+   [
+    "6/13",
+    "gave the complement"
+   ]
+  ],
+  "method": "4 + 26 − 2 = 28 of 52 → 7/13.",
+  "p": {
+   "kind": [
+    "queen",
+    "red"
+   ]
+  },
+  "no": 21,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "multiplied",
+   "C": "gave the complement",
+   "D": "double-counted the overlap",
+   "E": "used one event"
+  },
+  "options": {
+   "A": "1/26",
+   "B": "7/13",
+   "C": "6/13",
+   "D": "15/26",
+   "E": "1/2"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Multiple of a number",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A number is chosen at random from 1 to 50. What is the probability that it is a multiple of 6?",
+  "correct": "4/25",
+  "wrong": [
+   [
+    "9/50",
+    "counted one extra"
+   ],
+   [
+    "1/6",
+    "assumed exactly 1/6"
+   ],
+   [
+    "4/21",
+    "used odds"
+   ],
+   [
+    "21/25",
+    "gave the complement"
+   ]
+  ],
+  "method": "Multiples of 6 up to 50: 8 → 4/25.",
+  "p": {
+   "hi": 50,
+   "m": 6
+  },
+  "no": 22,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "assumed exactly 1/6",
+   "B": "counted one extra",
+   "C": "gave the complement",
+   "E": "used odds"
+  },
+  "options": {
+   "A": "1/6",
+   "B": "9/50",
+   "C": "21/25",
+   "D": "4/25",
+   "E": "4/21"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "Sum of two dice",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Two fair dice are thrown. What is the probability that the total is 9?",
+  "correct": "1/9",
+  "wrong": [
+   [
+    "1/11",
+    "treated the 11 totals as equally likely"
+   ],
+   [
+    "1/18",
+    "counted unordered pairs"
+   ],
+   [
+    "1/6",
+    "assumed 1/6"
+   ],
+   [
+    "5/36",
+    "counted a pair twice"
+   ]
+  ],
+  "method": "4 of 36 ordered outcomes → 1/9.",
+  "p": {
+   "tgt": 9
+  },
+  "no": 23,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "treated the 11 totals as equally likely",
+   "C": "counted a pair twice",
+   "D": "counted unordered pairs",
+   "E": "assumed 1/6"
+  },
+  "options": {
+   "A": "1/11",
+   "B": "1/9",
+   "C": "5/36",
+   "D": "1/18",
+   "E": "1/6"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Letter of a word",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A letter is chosen at random from the word PENCIL. What is the probability that it is a vowel?",
+  "correct": "1/3",
+  "wrong": [
+   [
+    "2/3",
+    "counted consonants"
+   ],
+   [
+    "5/26",
+    "used the alphabet"
+   ],
+   [
+    "1/2",
+    "used odds"
+   ],
+   [
+    "1/6",
+    "counted one letter"
+   ]
+  ],
+  "method": "2 vowels in 6 letters → 1/3.",
+  "p": {
+   "word": "PENCIL"
+  },
+  "no": 24,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "used odds",
+   "B": "counted consonants",
+   "C": "used the alphabet",
+   "D": "counted one letter"
+  },
+  "options": {
+   "A": "1/2",
+   "B": "2/3",
+   "C": "5/26",
+   "D": "1/6",
+   "E": "1/3"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Sum at least a value",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Two dice are rolled. What is the probability that the sum is 9 or more?",
+  "correct": "5/18",
+  "wrong": [
+   [
+    "1/6",
+    "left out the sum 9"
+   ],
+   [
+    "1/9",
+    "counted only the sum 9"
+   ],
+   [
+    "4/11",
+    "treated totals as equally likely"
+   ],
+   [
+    "13/18",
+    "gave the complement"
+   ]
+  ],
+  "method": "10 of 36 → 5/18.",
+  "p": {
+   "gt": 9
+  },
+  "no": 25,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "gave the complement",
+   "B": "treated totals as equally likely",
+   "D": "counted only the sum 9",
+   "E": "left out the sum 9"
+  },
+  "options": {
+   "A": "13/18",
+   "B": "4/11",
+   "C": "5/18",
+   "D": "1/9",
+   "E": "1/6"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "One of each colour",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Kiran takes two beads at once from a pouch of 4 green and 6 yellow beads. What is the chance the two beads differ in colour?",
+  "correct": "8/15",
+  "wrong": [
+   [
+    "6/25",
+    "drew with replacement"
+   ],
+   [
+    "4/15",
+    "used ordered draws for one order"
+   ],
+   [
+    "7/15",
+    "gave the same-colour case"
+   ],
+   [
+    "1/2",
+    "assumed 1/2"
+   ]
+  ],
+  "method": "4 × 6/10C2 = 24/45 = 8/15.",
+  "p": {
+   "cols": [
+    [
+     "green",
+     4
+    ],
+    [
+     "yellow",
+     6
+    ]
+   ]
+  },
+  "no": 26,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "drew with replacement",
+   "C": "used ordered draws for one order",
+   "D": "gave the same-colour case",
+   "E": "assumed 1/2"
+  },
+  "options": {
+   "A": "6/25",
+   "B": "8/15",
+   "C": "4/15",
+   "D": "7/15",
+   "E": "1/2"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "Three drawn, two of one colour",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Three marbles are taken at random from 4 red and 4 green marbles. What is the probability of exactly two red?",
+  "correct": "3/7",
+  "wrong": [
+   [
+    "3/28",
+    "forgot the third marble"
+   ],
+   [
+    "3/64",
+    "used ordered draws with replacement"
+   ],
+   [
+    "1/14",
+    "took all three red"
+   ],
+   [
+    "5/28",
+    "added the choices"
+   ]
+  ],
+  "method": "4C2 × 4C1 / 8C3 = 24/56 = 3/7.",
+  "p": {
+   "cols": [
+    [
+     "red",
+     4
+    ],
+    [
+     "green",
+     4
+    ]
+   ]
+  },
+  "no": 27,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "forgot the third marble",
+   "C": "added the choices",
+   "D": "took all three red",
+   "E": "used ordered draws with replacement"
+  },
+  "options": {
+   "A": "3/7",
+   "B": "3/28",
+   "C": "5/28",
+   "D": "1/14",
+   "E": "3/64"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Odds to probability",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "The odds in favour of an event are 2 : 7. What is the probability that the event occurs?",
+  "correct": "2/9",
+  "wrong": [
+   [
+    "2/7",
+    "used the odds as a probability"
+   ],
+   [
+    "7/9",
+    "gave the event not occurring"
+   ],
+   [
+    "7/2",
+    "inverted the odds"
+   ],
+   [
+    "1/5",
+    "miscounted the total"
+   ]
+  ],
+  "method": "P = 2/(2 + 7) = 2/9.",
+  "p": {
+   "a": 2,
+   "b": 7
+  },
+  "no": 28,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "inverted the odds",
+   "B": "gave the event not occurring",
+   "D": "used the odds as a probability",
+   "E": "miscounted the total"
+  },
+  "options": {
+   "A": "7/2",
+   "B": "7/9",
+   "C": "2/9",
+   "D": "2/7",
+   "E": "1/5"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "At least one head",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A fair coin is tossed 4 times. What is the probability of getting at least one head?",
+  "correct": "15/16",
+  "wrong": [
+   [
+    "1/16",
+    "gave all heads"
+   ],
+   [
+    "1/2",
+    "considered one toss"
+   ],
+   [
+    "1/4",
+    "gave exactly one head"
+   ],
+   [
+    "4/5",
+    "counted heads totals as equally likely"
+   ]
+  ],
+  "method": "1 − P(no head) = 1 − 1/16 = 15/16.",
+  "p": {
+   "n": 4
+  },
+  "no": 29,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "gave exactly one head",
+   "B": "counted heads totals as equally likely",
+   "D": "gave all heads",
+   "E": "considered one toss"
+  },
+  "options": {
+   "A": "1/4",
+   "B": "4/5",
+   "C": "15/16",
+   "D": "1/16",
+   "E": "1/2"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "'And' within one card",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Ravi cuts a full deck of 52 at random and looks at the exposed card. What is the chance it is a black ace?",
+  "correct": "1/26",
+  "wrong": [
+   [
+    "15/26",
+    "used 'or' instead of 'and'"
+   ],
+   [
+    "1/13",
+    "counted the rank only"
+   ],
+   [
+    "1/2",
+    "counted the colour/suit only"
+   ],
+   [
+    "1/52",
+    "multiplied too many chances"
+   ]
+  ],
+  "method": "2 card(s) of 52 → 1/26.",
+  "p": {
+   "r": "ace"
+  },
+  "no": 30,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "counted the rank only",
+   "B": "multiplied too many chances",
+   "C": "used 'or' instead of 'and'",
+   "E": "counted the colour/suit only"
+  },
+  "options": {
+   "A": "1/13",
+   "B": "1/52",
+   "C": "15/26",
+   "D": "1/26",
+   "E": "1/2"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "53 Sundays",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "What is the probability that a randomly chosen leap year has 53 Sundays?",
+  "correct": "2/7",
+  "wrong": [
+   [
+    "1/7",
+    "used the other kind of year"
+   ],
+   [
+    "53/365",
+    "divided days"
+   ],
+   [
+    "1/52",
+    "used weeks"
+   ],
+   [
+    "5/7",
+    "gave the complement"
+   ]
+  ],
+  "method": "2 extra days → 7 pairs, 2 contain Sunday → 2/7.",
+  "p": {
+   "yrs": "leap"
+  },
+  "no": 31,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "gave the complement",
+   "B": "divided days",
+   "C": "used weeks",
+   "D": "used the other kind of year"
+  },
+  "options": {
+   "A": "5/7",
+   "B": "53/365",
+   "C": "1/52",
+   "D": "1/7",
+   "E": "2/7"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "Both of one colour",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Two counters are taken out together from a jar holding 6 white, 3 black, 3 blue counters. What is the probability that both are black?",
+  "correct": "1/22",
+  "wrong": [
+   [
+    "1/16",
+    "replaced the first counter"
+   ],
+   [
+    "1/4",
+    "considered one draw"
+   ],
+   [
+    "1/2",
+    "doubled one draw"
+   ],
+   [
+    "1/24",
+    "mixed with and without replacement"
+   ]
+  ],
+  "method": "3C2/12C2 = 3/66 = 1/22.",
+  "p": {
+   "cols": [
+    [
+     "white",
+     6
+    ],
+    [
+     "black",
+     3
+    ],
+    [
+     "blue",
+     3
+    ]
+   ],
+   "c": "black"
+  },
+  "no": 32,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "considered one draw",
+   "B": "doubled one draw",
+   "D": "mixed with and without replacement",
+   "E": "replaced the first counter"
+  },
+  "options": {
+   "A": "1/4",
+   "B": "1/2",
+   "C": "1/22",
+   "D": "1/24",
+   "E": "1/16"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Both of the same colour",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A drawer has 2 red, 4 white, 6 black socks. Two socks are pulled out blindly. Find the chance that they match in colour.",
+  "correct": "1/3",
+  "wrong": [
+   [
+    "7/18",
+    "drew with replacement"
+   ],
+   [
+    "2/3",
+    "gave different colours"
+   ],
+   [
+    "5/22",
+    "counted one colour"
+   ],
+   [
+    "1/22",
+    "counted colours, not balls"
+   ]
+  ],
+  "method": "(2C2 + 4C2 + 6C2)/12C2 = 22/66 = 1/3.",
+  "p": {
+   "cols": [
+    [
+     "red",
+     2
+    ],
+    [
+     "white",
+     4
+    ],
+    [
+     "black",
+     6
+    ]
+   ]
+  },
+  "no": 33,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "counted one colour",
+   "B": "counted colours, not balls",
+   "C": "gave different colours",
+   "D": "drew with replacement"
+  },
+  "options": {
+   "A": "5/22",
+   "B": "1/22",
+   "C": "2/3",
+   "D": "7/18",
+   "E": "1/3"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Sum at least a value",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Two dice are rolled. What is the probability that the sum is 10 or more?",
+  "correct": "1/6",
+  "wrong": [
+   [
+    "1/12",
+    "left out the sum 10"
+   ],
+   [
+    "3/11",
+    "treated totals as equally likely"
+   ],
+   [
+    "5/6",
+    "gave the complement"
+   ],
+   [
+    "1/3",
+    "doubled"
+   ]
+  ],
+  "method": "6 of 36 → 1/6.",
+  "p": {
+   "gt": 10
+  },
+  "no": 34,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "doubled",
+   "C": "treated totals as equally likely",
+   "D": "left out the sum 10",
+   "E": "gave the complement"
+  },
+  "options": {
+   "A": "1/6",
+   "B": "1/3",
+   "C": "3/11",
+   "D": "1/12",
+   "E": "5/6"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "At least one defective",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A lot of 12 bulbs has 3 defective ones. Two bulbs are chosen together. What is the probability that at least one is defective?",
+  "correct": "5/11",
+  "wrong": [
+   [
+    "1/22",
+    "gave both defective"
+   ],
+   [
+    "6/11",
+    "gave none defective"
+   ],
+   [
+    "9/22",
+    "gave exactly one"
+   ],
+   [
+    "1/2",
+    "doubled one draw"
+   ]
+  ],
+  "method": "1 − 9C2/12C2 = 1 − 36/66 = 5/11.",
+  "p": {
+   "tot": 12,
+   "bad": 3
+  },
+  "no": 35,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "gave exactly one",
+   "B": "doubled one draw",
+   "D": "gave none defective",
+   "E": "gave both defective"
+  },
+  "options": {
+   "A": "9/22",
+   "B": "1/2",
+   "C": "5/11",
+   "D": "6/11",
+   "E": "1/22"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Both independent events",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "The probability that Asha solves a puzzle is 3/4 and that Ravi solves it is 1/2, independently. What is the probability that both solve it?",
+  "correct": "3/8",
+  "wrong": [
+   [
+    "7/8",
+    "gave at least one"
+   ],
+   [
+    "1/8",
+    "gave neither"
+   ],
+   [
+    "1/2",
+    "gave exactly one"
+   ],
+   [
+    "2/3",
+    "added the fractions wrongly"
+   ]
+  ],
+  "method": "3/4 × 1/2 = 3/8.",
+  "p": {
+   "pa": [
+    3,
+    4
+   ],
+   "pb": [
+    1,
+    2
+   ]
+  },
+  "no": 36,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "gave at least one",
+   "C": "gave exactly one",
+   "D": "gave neither",
+   "E": "added the fractions wrongly"
+  },
+  "options": {
+   "A": "3/8",
+   "B": "7/8",
+   "C": "1/2",
+   "D": "1/8",
+   "E": "2/3"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Both of the same colour",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A drawer has 4 red, 3 white, 5 black socks. Two socks are pulled out blindly. Find the chance that they match in colour.",
+  "correct": "19/66",
+  "wrong": [
+   [
+    "25/72",
+    "drew with replacement"
+   ],
+   [
+    "47/66",
+    "gave different colours"
+   ],
+   [
+    "5/33",
+    "counted one colour"
+   ],
+   [
+    "1/22",
+    "counted colours, not balls"
+   ]
+  ],
+  "method": "(4C2 + 3C2 + 5C2)/12C2 = 19/66 = 19/66.",
+  "p": {
+   "cols": [
+    [
+     "red",
+     4
+    ],
+    [
+     "white",
+     3
+    ],
+    [
+     "black",
+     5
+    ]
+   ]
+  },
+  "no": 37,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "counted one colour",
+   "B": "gave different colours",
+   "C": "drew with replacement",
+   "D": "counted colours, not balls"
+  },
+  "options": {
+   "A": "5/33",
+   "B": "47/66",
+   "C": "25/72",
+   "D": "1/22",
+   "E": "19/66"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Both independent events",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "The probability that Asha solves a puzzle is 2/3 and that Ravi solves it is 3/5, independently. What is the probability that both solve it?",
+  "correct": "2/5",
+  "wrong": [
+   [
+    "13/15",
+    "gave at least one"
+   ],
+   [
+    "2/15",
+    "gave neither"
+   ],
+   [
+    "7/15",
+    "gave exactly one"
+   ],
+   [
+    "5/8",
+    "added the fractions wrongly"
+   ]
+  ],
+  "method": "2/3 × 3/5 = 2/5.",
+  "p": {
+   "pa": [
+    2,
+    3
+   ],
+   "pb": [
+    3,
+    5
+   ]
+  },
+  "no": 38,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "gave exactly one",
+   "B": "gave at least one",
+   "D": "added the fractions wrongly",
+   "E": "gave neither"
+  },
+  "options": {
+   "A": "7/15",
+   "B": "13/15",
+   "C": "2/5",
+   "D": "5/8",
+   "E": "2/15"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "One of each colour",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Kiran takes two beads at once from a pouch of 3 red and 5 blue beads. What is the chance the two beads differ in colour?",
+  "correct": "15/28",
+  "wrong": [
+   [
+    "15/64",
+    "drew with replacement"
+   ],
+   [
+    "15/56",
+    "used ordered draws for one order"
+   ],
+   [
+    "13/28",
+    "gave the same-colour case"
+   ],
+   [
+    "1/2",
+    "assumed 1/2"
+   ]
+  ],
+  "method": "3 × 5/8C2 = 15/28 = 15/28.",
+  "p": {
+   "cols": [
+    [
+     "red",
+     3
+    ],
+    [
+     "blue",
+     5
+    ]
+   ]
+  },
+  "no": 39,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "gave the same-colour case",
+   "C": "used ordered draws for one order",
+   "D": "drew with replacement",
+   "E": "assumed 1/2"
+  },
+  "options": {
+   "A": "15/28",
+   "B": "13/28",
+   "C": "15/56",
+   "D": "15/64",
+   "E": "1/2"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "'And' within one card",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Ravi cuts a full deck of 52 at random and looks at the exposed card. What is the chance it is the 10 of hearts?",
+  "correct": "1/52",
+  "wrong": [
+   [
+    "17/52",
+    "used 'or' instead of 'and'"
+   ],
+   [
+    "1/13",
+    "counted the rank only"
+   ],
+   [
+    "1/4",
+    "counted the colour/suit only"
+   ],
+   [
+    "51/52",
+    "gave the complement"
+   ]
+  ],
+  "method": "1 card(s) of 52 → 1/52.",
+  "p": {
+   "r": "10"
+  },
+  "no": 40,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "counted the colour/suit only",
+   "B": "used 'or' instead of 'and'",
+   "C": "gave the complement",
+   "E": "counted the rank only"
+  },
+  "options": {
+   "A": "1/4",
+   "B": "17/52",
+   "C": "51/52",
+   "D": "1/52",
+   "E": "1/13"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "At least one of two hits",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Two archers shoot at a target. Their chances of hitting it are 2/5 and 1/2, independently. What is the probability that the target is hit?",
+  "correct": "7/10",
+  "wrong": [
+   [
+    "1/5",
+    "required both to hit"
+   ],
+   [
+    "3/10",
+    "gave neither hit"
+   ],
+   [
+    "9/10",
+    "added without the overlap"
+   ],
+   [
+    "1/2",
+    "gave exactly one hit"
+   ]
+  ],
+  "method": "1 − (1 − 2/5)(1 − 1/2) = 1 − 3/10 = 7/10.",
+  "p": {
+   "pa": [
+    2,
+    5
+   ],
+   "pb": [
+    1,
+    2
+   ]
+  },
+  "no": 41,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "gave neither hit",
+   "B": "added without the overlap",
+   "C": "gave exactly one hit",
+   "E": "required both to hit"
+  },
+  "options": {
+   "A": "3/10",
+   "B": "9/10",
+   "C": "1/2",
+   "D": "7/10",
+   "E": "1/5"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Multiple of a number",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A number is chosen at random from 1 to 30. What is the probability that it is a multiple of 4?",
+  "correct": "7/30",
+  "wrong": [
+   [
+    "4/15",
+    "counted one extra"
+   ],
+   [
+    "1/4",
+    "assumed exactly 1/4"
+   ],
+   [
+    "7/23",
+    "used odds"
+   ],
+   [
+    "23/30",
+    "gave the complement"
+   ]
+  ],
+  "method": "Multiples of 4 up to 30: 7 → 7/30.",
+  "p": {
+   "hi": 30,
+   "m": 4
+  },
+  "no": 42,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "gave the complement",
+   "C": "assumed exactly 1/4",
+   "D": "counted one extra",
+   "E": "used odds"
+  },
+  "options": {
+   "A": "23/30",
+   "B": "7/30",
+   "C": "1/4",
+   "D": "4/15",
+   "E": "7/23"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Either of two named cards",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "From a pack of 52 cards one card is pulled out. Find the chance that the card is either the 10 of clubs or the Q of hearts.",
+  "correct": "1/26",
+  "wrong": [
+   [
+    "1/52",
+    "counted one card"
+   ],
+   [
+    "1/2704",
+    "multiplied the chances"
+   ],
+   [
+    "2/13",
+    "counted both ranks"
+   ],
+   [
+    "1/13",
+    "counted one rank"
+   ]
+  ],
+  "method": "Two distinct cards favourable → 2/52 = 1/26.",
+  "p": {
+   "k": "two"
+  },
+  "no": 43,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "counted one rank",
+   "C": "counted one card",
+   "D": "multiplied the chances",
+   "E": "counted both ranks"
+  },
+  "options": {
+   "A": "1/26",
+   "B": "1/13",
+   "C": "1/52",
+   "D": "1/2704",
+   "E": "2/13"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Two people side by side",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "6 friends, including Anu and Bela, sit in a row of 6 chairs at random. What is the probability that Anu and Bela sit next to each other?",
+  "correct": "1/3",
+  "wrong": [
+   [
+    "2/3",
+    "gave not together"
+   ],
+   [
+    "1/6",
+    "assumed 1/n"
+   ],
+   [
+    "1/15",
+    "fixed one order only"
+   ],
+   [
+    "5/6",
+    "counted adjacent seats as n − 1 of n"
+   ]
+  ],
+  "method": "Together: 2 × 5! = 240 of 720 → 1/3.",
+  "p": {
+   "n": 6
+  },
+  "no": 44,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "assumed 1/n",
+   "B": "fixed one order only",
+   "C": "gave not together",
+   "D": "counted adjacent seats as n − 1 of n"
+  },
+  "options": {
+   "A": "1/6",
+   "B": "1/15",
+   "C": "2/3",
+   "D": "5/6",
+   "E": "1/3"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "Both of one colour",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Two counters are taken out together from a jar holding 5 orange, 4 purple, 3 grey counters. What is the probability that both are orange?",
+  "correct": "5/33",
+  "wrong": [
+   [
+    "25/144",
+    "replaced the first counter"
+   ],
+   [
+    "5/12",
+    "considered one draw"
+   ],
+   [
+    "5/6",
+    "doubled one draw"
+   ],
+   [
+    "5/36",
+    "mixed with and without replacement"
+   ]
+  ],
+  "method": "5C2/12C2 = 10/66 = 5/33.",
+  "p": {
+   "cols": [
+    [
+     "orange",
+     5
+    ],
+    [
+     "purple",
+     4
+    ],
+    [
+     "grey",
+     3
+    ]
+   ],
+   "c": "orange"
+  },
+  "no": 45,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "doubled one draw",
+   "C": "mixed with and without replacement",
+   "D": "replaced the first counter",
+   "E": "considered one draw"
+  },
+  "options": {
+   "A": "5/33",
+   "B": "5/6",
+   "C": "5/36",
+   "D": "25/144",
+   "E": "5/12"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Two people side by side",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "5 friends, including Anu and Bela, sit in a row of 5 chairs at random. What is the probability that Anu and Bela sit next to each other?",
+  "correct": "2/5",
+  "wrong": [
+   [
+    "3/5",
+    "gave not together"
+   ],
+   [
+    "1/5",
+    "assumed 1/n"
+   ],
+   [
+    "1/10",
+    "fixed one order only"
+   ],
+   [
+    "4/5",
+    "counted adjacent seats as n − 1 of n"
+   ]
+  ],
+  "method": "Together: 2 × 4! = 48 of 120 → 2/5.",
+  "p": {
+   "n": 5
+  },
+  "no": 46,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "fixed one order only",
+   "B": "counted adjacent seats as n − 1 of n",
+   "C": "assumed 1/n",
+   "E": "gave not together"
+  },
+  "options": {
+   "A": "1/10",
+   "B": "4/5",
+   "C": "1/5",
+   "D": "2/5",
+   "E": "3/5"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "Exactly k heads",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "3 coins are tossed together. What is the probability of getting exactly 2 heads?",
+  "correct": "3/8",
+  "wrong": [
+   [
+    "1/8",
+    "counted one arrangement"
+   ],
+   [
+    "2/3",
+    "used k/n"
+   ],
+   [
+    "1/4",
+    "treated head counts as equally likely"
+   ],
+   [
+    "1/2",
+    "gave at least k heads"
+   ]
+  ],
+  "method": "3C2 = 3 of 8 outcomes → 3/8.",
+  "p": {
+   "n": 3,
+   "k": 2
+  },
+  "no": 47,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "counted one arrangement",
+   "B": "gave at least k heads",
+   "D": "used k/n",
+   "E": "treated head counts as equally likely"
+  },
+  "options": {
+   "A": "1/8",
+   "B": "1/2",
+   "C": "3/8",
+   "D": "2/3",
+   "E": "1/4"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "At least one of two hits",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Two archers shoot at a target. Their chances of hitting it are 1/3 and 1/4, independently. What is the probability that the target is hit?",
+  "correct": "1/2",
+  "wrong": [
+   [
+    "1/12",
+    "required both to hit"
+   ],
+   [
+    "7/12",
+    "added without the overlap"
+   ],
+   [
+    "5/12",
+    "gave exactly one hit"
+   ],
+   [
+    "1/3",
+    "took the larger"
+   ]
+  ],
+  "method": "1 − (1 − 1/3)(1 − 1/4) = 1 − 1/2 = 1/2.",
+  "p": {
+   "pa": [
+    1,
+    3
+   ],
+   "pb": [
+    1,
+    4
+   ]
+  },
+  "no": 48,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "took the larger",
+   "C": "added without the overlap",
+   "D": "required both to hit",
+   "E": "gave exactly one hit"
+  },
+  "options": {
+   "A": "1/3",
+   "B": "1/2",
+   "C": "7/12",
+   "D": "1/12",
+   "E": "5/12"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Two-dice event",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A pair of fair dice is rolled. What is the probability of an even number on each die?",
+  "correct": "1/4",
+  "wrong": [
+   [
+    "1/2",
+    "considered one die"
+   ],
+   [
+    "1/12",
+    "counted unordered pairs"
+   ],
+   [
+    "1/6",
+    "assumed one face"
+   ],
+   [
+    "3/4",
+    "gave the complement"
+   ]
+  ],
+  "method": "9 of 36 → 1/4.",
+  "p": {
+   "kind": "both even"
+  },
+  "no": 49,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "gave the complement",
+   "B": "counted unordered pairs",
+   "C": "considered one die",
+   "D": "assumed one face"
+  },
+  "options": {
+   "A": "3/4",
+   "B": "1/12",
+   "C": "1/2",
+   "D": "1/6",
+   "E": "1/4"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Odds to probability",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "The odds in favour of an event are 3 : 5. What is the probability that the event occurs?",
+  "correct": "3/8",
+  "wrong": [
+   [
+    "3/5",
+    "used the odds as a probability"
+   ],
+   [
+    "5/8",
+    "gave the event not occurring"
+   ],
+   [
+    "5/3",
+    "inverted the odds"
+   ],
+   [
+    "1/3",
+    "miscounted the total"
+   ]
+  ],
+  "method": "P = 3/(3 + 5) = 3/8.",
+  "p": {
+   "a": 3,
+   "b": 5
+  },
+  "no": 50,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "miscounted the total",
+   "B": "inverted the odds",
+   "C": "used the odds as a probability",
+   "E": "gave the event not occurring"
+  },
+  "options": {
+   "A": "1/3",
+   "B": "5/3",
+   "C": "3/5",
+   "D": "3/8",
+   "E": "5/8"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Conditional on the first die",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Two dice are thrown. Given that the first die shows an even number, what is the probability that the sum is 6?",
+  "correct": "1/9",
+  "wrong": [
+   [
+    "5/36",
+    "ignored the condition"
+   ],
+   [
+    "1/18",
+    "kept 36 outcomes"
+   ],
+   [
+    "1/6",
+    "assumed 1/6"
+   ],
+   [
+    "8/9",
+    "gave the complement"
+   ]
+  ],
+  "method": "18 outcomes with an even first die; 2 give 6 → 1/9.",
+  "p": {
+   "tgt": 6
+  },
+  "no": 51,
+  "key": "D",
+  "time": 80,
+  "why": {
+   "A": "assumed 1/6",
+   "B": "kept 36 outcomes",
+   "C": "gave the complement",
+   "E": "ignored the condition"
+  },
+  "options": {
+   "A": "1/6",
+   "B": "1/18",
+   "C": "8/9",
+   "D": "1/9",
+   "E": "5/36"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Random arrangement spells the word",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "The letters of the word CAT are written on cards, shuffled and laid in a row. What is the probability that they spell CAT?",
+  "correct": "1/6",
+  "wrong": [
+   [
+    "1/3",
+    "fixed only the first letter"
+   ],
+   [
+    "1/9",
+    "squared n"
+   ],
+   [
+    "1/2",
+    "multiplied by n"
+   ],
+   [
+    "1/27",
+    "allowed repeats"
+   ]
+  ],
+  "method": "3! = 6 equally likely orders, one spells CAT → 1/6.",
+  "p": {
+   "word": "CAT"
+  },
+  "no": 52,
+  "key": "B",
+  "time": 80,
+  "why": {
+   "A": "multiplied by n",
+   "C": "allowed repeats",
+   "D": "fixed only the first letter",
+   "E": "squared n"
+  },
+  "options": {
+   "A": "1/2",
+   "B": "1/6",
+   "C": "1/27",
+   "D": "1/3",
+   "E": "1/9"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Several cards of a kind",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Three cards are drawn together from a pack of 52. What is the probability that all three are spades?",
+  "correct": "11/850",
+  "wrong": [
+   [
+    "1/64",
+    "replaced each card"
+   ],
+   [
+    "1/4",
+    "considered one card"
+   ],
+   [
+    "3/4",
+    "added the cards"
+   ],
+   [
+    "1/22100",
+    "counted one hand"
+   ]
+  ],
+  "method": "13C3/52C3 = 286/22100 = 11/850.",
+  "p": {
+   "n": 3
+  },
+  "no": 53,
+  "key": "E",
+  "time": 80,
+  "why": {
+   "A": "added the cards",
+   "B": "counted one hand",
+   "C": "considered one card",
+   "D": "replaced each card"
+  },
+  "options": {
+   "A": "3/4",
+   "B": "1/22100",
+   "C": "1/4",
+   "D": "1/64",
+   "E": "11/850"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Conditional on the first die",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Two dice are thrown. Given that the first die shows an even number, what is the probability that the sum is 8?",
+  "correct": "1/6",
+  "wrong": [
+   [
+    "5/36",
+    "ignored the condition"
+   ],
+   [
+    "1/12",
+    "kept 36 outcomes"
+   ],
+   [
+    "5/6",
+    "gave the complement"
+   ],
+   [
+    "1/3",
+    "doubled"
+   ]
+  ],
+  "method": "18 outcomes with an even first die; 3 give 8 → 1/6.",
+  "p": {
+   "tgt": 8
+  },
+  "no": 54,
+  "key": "A",
+  "time": 80,
+  "why": {
+   "B": "gave the complement",
+   "C": "ignored the condition",
+   "D": "kept 36 outcomes",
+   "E": "doubled"
+  },
+  "options": {
+   "A": "1/6",
+   "B": "5/6",
+   "C": "5/36",
+   "D": "1/12",
+   "E": "1/3"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Order matters without replacement",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A bag has 4 white and 6 black balls. Two balls are drawn one after the other without replacement. What is the probability that the first is white and the second is black?",
+  "correct": "4/15",
+  "wrong": [
+   [
+    "6/25",
+    "replaced the first ball"
+   ],
+   [
+    "8/15",
+    "allowed either order"
+   ],
+   [
+    "2/9",
+    "removed a ball of the wrong colour"
+   ],
+   [
+    "1/10",
+    "added counts"
+   ]
+  ],
+  "method": "4/10 × 6/9 = 4/15.",
+  "p": {
+   "cols": [
+    [
+     "white",
+     4
+    ],
+    [
+     "black",
+     6
+    ]
+   ]
+  },
+  "no": 55,
+  "key": "E",
+  "time": 80,
+  "why": {
+   "A": "removed a ball of the wrong colour",
+   "B": "added counts",
+   "C": "replaced the first ball",
+   "D": "allowed either order"
+  },
+  "options": {
+   "A": "2/9",
+   "B": "1/10",
+   "C": "6/25",
+   "D": "8/15",
+   "E": "4/15"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Impossible event (trap)",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A single fair die is rolled. What is the probability that the number shown is 7?",
+  "correct": "0",
+  "wrong": [
+   [
+    "1/6",
+    "assumed one outcome"
+   ],
+   [
+    "1/7",
+    "used the number as the total"
+   ],
+   [
+    "1",
+    "confused impossible with certain"
+   ],
+   [
+    "1/2",
+    "assumed even odds"
+   ]
+  ],
+  "method": "No outcome gives 7, so the probability is 0.",
+  "p": {
+   "n": 1
+  },
+  "no": 56,
+  "key": "B",
+  "time": 80,
+  "why": {
+   "A": "assumed even odds",
+   "C": "confused impossible with certain",
+   "D": "used the number as the total",
+   "E": "assumed one outcome"
+  },
+  "options": {
+   "A": "1/2",
+   "B": "0",
+   "C": "1",
+   "D": "1/7",
+   "E": "1/6"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Order matters without replacement",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "A bag has 5 white and 3 black balls. Two balls are drawn one after the other without replacement. What is the probability that the first is white and the second is black?",
+  "correct": "15/56",
+  "wrong": [
+   [
+    "15/64",
+    "replaced the first ball"
+   ],
+   [
+    "15/28",
+    "allowed either order"
+   ],
+   [
+    "5/28",
+    "removed a ball of the wrong colour"
+   ],
+   [
+    "1/8",
+    "added counts"
+   ]
+  ],
+  "method": "5/8 × 3/7 = 15/56.",
+  "p": {
+   "cols": [
+    [
+     "white",
+     5
+    ],
+    [
+     "black",
+     3
+    ]
+   ]
+  },
+  "no": 57,
+  "key": "E",
+  "time": 80,
+  "why": {
+   "A": "replaced the first ball",
+   "B": "added counts",
+   "C": "removed a ball of the wrong colour",
+   "D": "allowed either order"
+  },
+  "options": {
+   "A": "15/64",
+   "B": "1/8",
+   "C": "5/28",
+   "D": "15/28",
+   "E": "15/56"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Several cards of a kind",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Two cards are drawn together from a pack of 52. What is the probability that both are aces?",
+  "correct": "1/221",
+  "wrong": [
+   [
+    "1/169",
+    "replaced each card"
+   ],
+   [
+    "1/13",
+    "considered one card"
+   ],
+   [
+    "2/13",
+    "added the cards"
+   ],
+   [
+    "1/1326",
+    "counted one hand"
+   ]
+  ],
+  "method": "4C2/52C2 = 6/1326 = 1/221.",
+  "p": {
+   "n": 2
+  },
+  "no": 58,
+  "key": "C",
+  "time": 80,
+  "why": {
+   "A": "considered one card",
+   "B": "replaced each card",
+   "D": "added the cards",
+   "E": "counted one hand"
+  },
+  "options": {
+   "A": "1/13",
+   "B": "1/169",
+   "C": "1/221",
+   "D": "2/13",
+   "E": "1/1326"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Impossible event (trap)",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Two fair dice are rolled. What is the probability that the total is 13?",
+  "correct": "0",
+  "wrong": [
+   [
+    "1/36",
+    "assumed one outcome"
+   ],
+   [
+    "1/13",
+    "used the number as the total"
+   ],
+   [
+    "1",
+    "confused impossible with certain"
+   ],
+   [
+    "1/2",
+    "assumed even odds"
+   ]
+  ],
+  "method": "No outcome gives 13, so the probability is 0.",
+  "p": {
+   "n": 2
+  },
+  "no": 59,
+  "key": "B",
+  "time": 80,
+  "why": {
+   "A": "confused impossible with certain",
+   "C": "assumed one outcome",
+   "D": "used the number as the total",
+   "E": "assumed even odds"
+  },
+  "options": {
+   "A": "1",
+   "B": "0",
+   "C": "1/36",
+   "D": "1/13",
+   "E": "1/2"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Random arrangement spells the word",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "The letters of the word SEAT are written on cards, shuffled and laid in a row. What is the probability that they spell SEAT?",
+  "correct": "1/24",
+  "wrong": [
+   [
+    "1/4",
+    "fixed only the first letter"
+   ],
+   [
+    "1/16",
+    "squared n"
+   ],
+   [
+    "1/6",
+    "multiplied by n"
+   ],
+   [
+    "1/256",
+    "allowed repeats"
+   ]
+  ],
+  "method": "4! = 24 equally likely orders, one spells SEAT → 1/24.",
+  "p": {
+   "word": "SEAT"
+  },
+  "no": 60,
+  "key": "A",
+  "time": 80,
+  "why": {
+   "B": "squared n",
+   "C": "multiplied by n",
+   "D": "fixed only the first letter",
+   "E": "allowed repeats"
+  },
+  "options": {
+   "A": "1/24",
+   "B": "1/16",
+   "C": "1/6",
+   "D": "1/4",
+   "E": "1/256"
+  }
+ }
+]

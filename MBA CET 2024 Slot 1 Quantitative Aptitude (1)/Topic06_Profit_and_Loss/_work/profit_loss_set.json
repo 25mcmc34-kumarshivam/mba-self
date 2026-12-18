@@ -32,18 +32,18 @@
   "no": 1,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "kept the same percentage",
+   "C": "slipped by 5",
+   "D": "gave the cost as % of SP",
+   "E": "doubled"
+  },
   "options": {
    "A": "25%",
    "B": "20%",
    "C": "30%",
    "D": "80%",
    "E": "40%"
-  },
-  "why": {
-   "B": "kept the same percentage",
-   "C": "slipped by 5",
-   "D": "gave the cost as % of SP",
-   "E": "doubled"
   }
  },
  {
@@ -80,18 +80,18 @@
   "no": 2,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "took 15% off the SP",
+   "B": "mixed the bases",
+   "C": "added the rate as rupees",
+   "D": "added 15% to the SP"
+  },
   "options": {
    "A": "Rs 1,156",
    "B": "Rs 1,396",
    "C": "Rs 1,375",
    "D": "Rs 1,564",
    "E": "Rs 1,600"
-  },
-  "why": {
-   "A": "took 15% off the SP",
-   "B": "mixed the bases",
-   "C": "added the rate as rupees",
-   "D": "added 15% to the SP"
   }
  },
  {
@@ -128,18 +128,18 @@
   "no": 3,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "slipped by 10",
+   "B": "gave only the profit",
+   "D": "added the rate as rupees",
+   "E": "took a loss instead"
+  },
   "options": {
    "A": "Rs 1,850",
    "B": "Rs 240",
    "C": "Rs 1,840",
    "D": "Rs 1,615",
    "E": "Rs 1,360"
-  },
-  "why": {
-   "A": "slipped by 10",
-   "B": "gave only the profit",
-   "D": "added the rate as rupees",
-   "E": "took a loss instead"
   }
  },
  {
@@ -176,18 +176,18 @@
   "no": 4,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "divided by the wrong count",
+   "B": "gave the difference in pens",
+   "C": "gave the ratio as a percentage",
+   "E": "doubled"
+  },
   "options": {
    "A": "20%",
    "B": "3%",
    "C": "120%",
    "D": "16.67%",
    "E": "33.33%"
-  },
-  "why": {
-   "A": "divided by the wrong count",
-   "B": "gave the difference in pens",
-   "C": "gave the ratio as a percentage",
-   "E": "doubled"
   }
  },
  {
@@ -223,18 +223,18 @@
   "no": 5,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "kept the same percentage",
+   "C": "doubled",
+   "D": "used (100 + g) as the base",
+   "E": "gave the cost as % of SP"
+  },
   "options": {
    "A": "33.33%",
    "B": "25%",
    "C": "50%",
    "D": "20%",
    "E": "75%"
-  },
-  "why": {
-   "B": "kept the same percentage",
-   "C": "doubled",
-   "D": "used (100 + g) as the base",
-   "E": "gave the cost as % of SP"
   }
  },
  {
@@ -271,18 +271,18 @@
   "no": 6,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "doubled",
+   "B": "divided the gain by 10",
+   "C": "gave SP as % of CP",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "24%",
    "B": "15%",
    "C": "88%",
    "D": "12%",
    "E": "14%"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "divided the gain by 10",
-   "C": "gave SP as % of CP",
-   "E": "slipped by 2"
   }
  },
  {
@@ -319,18 +319,18 @@
   "no": 7,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "divided by the wrong count",
+   "B": "gave the difference in pens",
+   "C": "doubled",
+   "D": "gave the ratio as a percentage"
+  },
   "options": {
    "A": "20%",
    "B": "4%",
    "C": "50%",
    "D": "80%",
    "E": "25%"
-  },
-  "why": {
-   "A": "divided by the wrong count",
-   "B": "gave the difference in pens",
-   "C": "doubled",
-   "D": "gave the ratio as a percentage"
   }
  },
  {
@@ -367,18 +367,18 @@
   "no": 8,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "added the rate as rupees",
+   "B": "gave only the profit",
+   "C": "took a loss instead",
+   "E": "slipped by 10"
+  },
   "options": {
    "A": "Rs 474",
    "B": "Rs 108",
    "C": "Rs 342",
    "D": "Rs 558",
    "E": "Rs 568"
-  },
-  "why": {
-   "A": "added the rate as rupees",
-   "B": "gave only the profit",
-   "C": "took a loss instead",
-   "E": "slipped by 10"
   }
  },
  {
@@ -415,18 +415,18 @@
   "no": 9,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "gave SP as % of CP",
+   "C": "slipped by 2",
+   "D": "used the selling price as the base",
+   "E": "divided the gain by 10"
+  },
   "options": {
    "A": "17.5%",
    "B": "117.5%",
    "C": "19.5%",
    "D": "14.89%",
    "E": "11%"
-  },
-  "why": {
-   "B": "gave SP as % of CP",
-   "C": "slipped by 2",
-   "D": "used the selling price as the base",
-   "E": "divided the gain by 10"
   }
  },
  {
@@ -463,18 +463,18 @@
   "no": 10,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "slipped by 20",
+   "B": "slipped by 60",
+   "D": "added the rate as rupees",
+   "E": "added 5% of the SP, rounded"
+  },
   "options": {
    "A": "Rs 920",
    "B": "Rs 840",
    "C": "Rs 900",
    "D": "Rs 860",
    "E": "Rs 895"
-  },
-  "why": {
-   "A": "slipped by 20",
-   "B": "slipped by 60",
-   "D": "added the rate as rupees",
-   "E": "added 5% of the SP, rounded"
   }
  },
  {
@@ -511,18 +511,18 @@
   "no": 11,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "treated the gain as the SP of the metres",
+   "C": "gave the metres",
+   "D": "added the counts",
+   "E": "doubled"
+  },
   "options": {
    "A": "14.29%",
    "B": "12.5%",
    "C": "5%",
    "D": "11.11%",
    "E": "25%"
-  },
-  "why": {
-   "A": "treated the gain as the SP of the metres",
-   "C": "gave the metres",
-   "D": "added the counts",
-   "E": "doubled"
   }
  },
  {
@@ -560,18 +560,18 @@
   "no": 12,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "gave the cost price",
+   "B": "applied the gain to the SP",
+   "C": "mixed the bases",
+   "D": "added both rates to the SP"
+  },
   "options": {
    "A": "Rs 5,000",
    "B": "Rs 4,200",
    "C": "Rs 4,950",
    "D": "Rs 5,250",
    "E": "Rs 6,000"
-  },
-  "why": {
-   "A": "gave the cost price",
-   "B": "applied the gain to the SP",
-   "C": "mixed the bases",
-   "D": "added both rates to the SP"
   }
  },
  {
@@ -611,18 +611,18 @@
   "no": 13,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "added the rates",
+   "C": "averaged the rates",
+   "D": "weighted the rates but slipped by 1",
+   "E": "swapped the quantities"
+  },
   "options": {
    "A": "20%",
    "B": "7%",
    "C": "10%",
    "D": "8%",
    "E": "13%"
-  },
-  "why": {
-   "A": "added the rates",
-   "C": "averaged the rates",
-   "D": "weighted the rates but slipped by 1",
-   "E": "swapped the quantities"
   }
  },
  {
@@ -660,18 +660,18 @@
   "no": 14,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "gave the first SP",
+   "B": "subtracted the rates",
+   "C": "doubled",
+   "E": "used only the loss"
+  },
   "options": {
    "A": "Rs 1,840",
    "B": "Rs 14,000",
    "C": "Rs 4,000",
    "D": "Rs 2,000",
    "E": "Rs 3,500"
-  },
-  "why": {
-   "A": "gave the first SP",
-   "B": "subtracted the rates",
-   "C": "doubled",
-   "E": "used only the loss"
   }
  },
  {
@@ -708,18 +708,18 @@
   "no": 15,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 10",
+   "B": "gave the sum",
+   "D": "gave the profit",
+   "E": "gave the difference"
+  },
   "options": {
    "A": "Rs 1,010",
    "B": "Rs 2,000",
    "C": "Rs 1,000",
    "D": "Rs 60",
    "E": "Rs 120"
-  },
-  "why": {
-   "A": "slipped by 10",
-   "B": "gave the sum",
-   "D": "gave the profit",
-   "E": "gave the difference"
   }
  },
  {
@@ -756,18 +756,18 @@
   "no": 16,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 5",
+   "C": "gave SP as % of CP",
+   "D": "used SP as the base",
+   "E": "multiplied the gap by 10"
+  },
   "options": {
    "A": "30%",
    "B": "25%",
    "C": "125%",
    "D": "20%",
    "E": "10%"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "C": "gave SP as % of CP",
-   "D": "used SP as the base",
-   "E": "multiplied the gap by 10"
   }
  },
  {
@@ -803,18 +803,18 @@
   "no": 17,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "kept one rate",
+   "C": "got the direction wrong",
+   "D": "doubled",
+   "E": "assumed the rates cancel"
+  },
   "options": {
    "A": "10% loss",
    "B": "1% loss",
    "C": "1% gain",
    "D": "2% loss",
    "E": "No profit, no loss"
-  },
-  "why": {
-   "A": "kept one rate",
-   "C": "got the direction wrong",
-   "D": "doubled",
-   "E": "assumed the rates cancel"
   }
  },
  {
@@ -850,18 +850,18 @@
   "no": 18,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "took the shortfall over 1000",
+   "C": "inverted",
+   "E": "used 1000 g as the base and slipped"
+  },
   "options": {
    "A": "22.22%",
    "B": "10%",
    "C": "9%",
    "D": "11.11%",
    "E": "11%"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "took the shortfall over 1000",
-   "C": "inverted",
-   "E": "used 1000 g as the base and slipped"
   }
  },
  {
@@ -900,18 +900,18 @@
   "no": 19,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "used only the second rate",
+   "B": "doubled the total",
+   "D": "used only the first rate",
+   "E": "gave one grade only"
+  },
   "options": {
    "A": "30 kg",
    "B": "100 kg",
    "C": "50 kg",
    "D": "150 kg",
    "E": "25 kg"
-  },
-  "why": {
-   "A": "used only the second rate",
-   "B": "doubled the total",
-   "D": "used only the first rate",
-   "E": "gave one grade only"
   }
  },
  {
@@ -949,18 +949,18 @@
   "no": 20,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "applied 25% to the SP",
+   "C": "gave the cost",
+   "D": "added the extra rate to the SP",
+   "E": "slipped by 20"
+  },
   "options": {
    "A": "Rs 1,500",
    "B": "Rs 1,725",
    "C": "Rs 1,200",
    "D": "Rs 1,518",
    "E": "Rs 1,520"
-  },
-  "why": {
-   "B": "applied 25% to the SP",
-   "C": "gave the cost",
-   "D": "added the extra rate to the SP",
-   "E": "slipped by 20"
   }
  },
  {
@@ -996,18 +996,18 @@
   "no": 21,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "got the direction wrong",
+   "C": "doubled",
+   "D": "assumed the rates cancel",
+   "E": "kept one rate"
+  },
   "options": {
    "A": "4% gain",
    "B": "4% loss",
    "C": "8% loss",
    "D": "No profit, no loss",
    "E": "20% loss"
-  },
-  "why": {
-   "A": "got the direction wrong",
-   "C": "doubled",
-   "D": "assumed the rates cancel",
-   "E": "kept one rate"
   }
  },
  {
@@ -1045,18 +1045,18 @@
   "no": 22,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "undid only A's margin",
+   "B": "undid only B's margin",
+   "C": "slipped by 100",
+   "E": "gave C's price"
+  },
   "options": {
    "A": "Rs 1,200",
    "B": "Rs 1,650",
    "C": "Rs 1,600",
    "D": "Rs 1,500",
    "E": "Rs 1,320"
-  },
-  "why": {
-   "A": "undid only A's margin",
-   "B": "undid only B's margin",
-   "C": "slipped by 100",
-   "E": "gave C's price"
   }
  },
  {
@@ -1095,18 +1095,18 @@
   "no": 23,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave one grade only",
+   "C": "slipped by 10",
+   "D": "doubled the total",
+   "E": "used only the first rate"
+  },
   "options": {
    "A": "25 kg",
    "B": "50 kg",
    "C": "60 kg",
    "D": "100 kg",
    "E": "20 kg"
-  },
-  "why": {
-   "A": "gave one grade only",
-   "C": "slipped by 10",
-   "D": "doubled the total",
-   "E": "used only the first rate"
   }
  },
  {
@@ -1143,18 +1143,18 @@
   "no": 24,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "multiplied the gap by 10",
+   "B": "used SP as the base",
+   "C": "gave SP as % of CP",
+   "D": "slipped by 5"
+  },
   "options": {
    "A": "10%",
    "B": "14.29%",
    "C": "87.5%",
    "D": "17.5%",
    "E": "12.5%"
-  },
-  "why": {
-   "A": "multiplied the gap by 10",
-   "B": "used SP as the base",
-   "C": "gave SP as % of CP",
-   "D": "slipped by 5"
   }
  },
  {
@@ -1191,18 +1191,18 @@
   "no": 25,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "used the count sold as base",
+   "B": "slipped by 2",
+   "D": "doubled",
+   "E": "gave the toys"
+  },
   "options": {
    "A": "11.11%",
    "B": "12%",
    "C": "10%",
    "D": "20%",
    "E": "4%"
-  },
-  "why": {
-   "A": "used the count sold as base",
-   "B": "slipped by 2",
-   "D": "doubled",
-   "E": "gave the toys"
   }
  },
  {
@@ -1238,18 +1238,18 @@
   "no": 26,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used k − 1",
+   "C": "divided by k",
+   "D": "multiplied by k",
+   "E": "used k − 1 as divisor"
+  },
   "options": {
    "A": "300%",
    "B": "50%",
    "C": "25%",
    "D": "400%",
    "E": "33.33%"
-  },
-  "why": {
-   "A": "used k − 1",
-   "C": "divided by k",
-   "D": "multiplied by k",
-   "E": "used k − 1 as divisor"
   }
  },
  {
@@ -1286,18 +1286,18 @@
   "no": 27,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "treated the gain as the SP of the metres",
+   "C": "slipped by 3",
+   "D": "doubled",
+   "E": "gave the metres"
+  },
   "options": {
    "A": "20%",
    "B": "25%",
    "C": "23%",
    "D": "40%",
    "E": "6%"
-  },
-  "why": {
-   "B": "treated the gain as the SP of the metres",
-   "C": "slipped by 3",
-   "D": "doubled",
-   "E": "gave the metres"
   }
  },
  {
@@ -1335,18 +1335,18 @@
   "no": 28,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "halved",
+   "B": "gave the higher SP",
+   "D": "subtracted the rates",
+   "E": "added the gap"
+  },
   "options": {
    "A": "Rs 2,500",
    "B": "Rs 5,750",
    "C": "Rs 5,000",
    "D": "Rs 10,000",
    "E": "Rs 6,000"
-  },
-  "why": {
-   "A": "halved",
-   "B": "gave the higher SP",
-   "D": "subtracted the rates",
-   "E": "added the gap"
   }
  },
  {
@@ -1382,18 +1382,18 @@
   "no": 29,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "inverted",
+   "B": "doubled",
+   "D": "took the shortfall over 1000",
+   "E": "used 1000 g as the base and slipped"
+  },
   "options": {
    "A": "4%",
    "B": "50%",
    "C": "25%",
    "D": "20%",
    "E": "21%"
-  },
-  "why": {
-   "A": "inverted",
-   "B": "doubled",
-   "D": "took the shortfall over 1000",
-   "E": "used 1000 g as the base and slipped"
   }
  },
  {
@@ -1431,18 +1431,18 @@
   "no": 30,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "split equally",
+   "B": "slipped by 100",
+   "C": "gave the second item",
+   "E": "slipped by 100"
+  },
   "options": {
    "A": "Rs 1,500",
    "B": "Rs 900",
    "C": "Rs 2,000",
    "D": "Rs 1,000",
    "E": "Rs 1,100"
-  },
-  "why": {
-   "A": "split equally",
-   "B": "slipped by 100",
-   "C": "gave the second item",
-   "E": "slipped by 100"
   }
  },
  {
@@ -1480,18 +1480,18 @@
   "no": 31,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 20",
+   "B": "applied 30% to the SP",
+   "C": "gave the cost",
+   "D": "added the extra rate to the SP"
+  },
   "options": {
    "A": "Rs 800",
    "B": "Rs 936",
    "C": "Rs 600",
    "D": "Rs 792",
    "E": "Rs 780"
-  },
-  "why": {
-   "A": "slipped by 20",
-   "B": "applied 30% to the SP",
-   "C": "gave the cost",
-   "D": "added the extra rate to the SP"
   }
  },
  {
@@ -1504,6 +1504,10 @@
   "correct": "25%",
   "wrong": [
    [
+    "−25%",
+    "compared the bundle prices"
+   ],
+   [
     "20%",
     "used SP as the base"
    ],
@@ -1514,10 +1518,6 @@
    [
     "66.67%",
     "compared the counts"
-   ],
-   [
-    "12.5%",
-    "halved"
    ]
   ],
   "method": "CP per pen 2.4, SP per pen 3; profit = 25%.",
@@ -1530,18 +1530,18 @@
   "no": 32,
   "key": "C",
   "time": 50,
-  "options": {
-   "A": "35%",
-   "B": "66.67%",
-   "C": "25%",
-   "D": "12.5%",
-   "E": "20%"
-  },
   "why": {
-   "A": "slipped by 10",
-   "B": "compared the counts",
-   "D": "halved",
-   "E": "used SP as the base"
+   "A": "used SP as the base",
+   "B": "slipped by 10",
+   "D": "compared the counts",
+   "E": "compared the bundle prices"
+  },
+  "options": {
+   "A": "20%",
+   "B": "35%",
+   "C": "25%",
+   "D": "66.67%",
+   "E": "−25%"
   }
  },
  {
@@ -1579,18 +1579,18 @@
   "no": 33,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "left repairs out of the base",
+   "B": "used SP as the base",
+   "C": "ignored the repairs",
+   "D": "slipped by 2"
+  },
   "options": {
    "A": "16.36%",
    "B": "13.04%",
    "C": "25.45%",
    "D": "17%",
    "E": "15%"
-  },
-  "why": {
-   "A": "left repairs out of the base",
-   "B": "used SP as the base",
-   "C": "ignored the repairs",
-   "D": "slipped by 2"
   }
  },
  {
@@ -1627,18 +1627,18 @@
   "no": 34,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "used the count sold as base",
+   "C": "doubled",
+   "D": "gave the toys",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "10%",
    "B": "11.11%",
    "C": "20%",
    "D": "5%",
    "E": "12%"
-  },
-  "why": {
-   "B": "used the count sold as base",
-   "C": "doubled",
-   "D": "gave the toys",
-   "E": "slipped by 2"
   }
  },
  {
@@ -1676,18 +1676,18 @@
   "no": 35,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave the first SP",
+   "B": "doubled",
+   "D": "used only the loss",
+   "E": "subtracted the rates"
+  },
   "options": {
    "A": "Rs 540",
    "B": "Rs 1,200",
    "C": "Rs 600",
    "D": "Rs 900",
    "E": "Rs 1,800"
-  },
-  "why": {
-   "A": "gave the first SP",
-   "B": "doubled",
-   "D": "used only the loss",
-   "E": "subtracted the rates"
   }
  },
  {
@@ -1726,18 +1726,18 @@
   "no": 36,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "ignored the broken eggs",
+   "C": "charged cost only on eggs sold",
+   "D": "used sales as the base",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "27.5%",
    "B": "50%",
    "C": "42.5%",
    "D": "21.57%",
    "E": "32.5%"
-  },
-  "why": {
-   "B": "ignored the broken eggs",
-   "C": "charged cost only on eggs sold",
-   "D": "used sales as the base",
-   "E": "slipped by 5"
   }
  },
  {
@@ -1775,18 +1775,18 @@
   "no": 37,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "ignored the repairs",
+   "B": "added the repairs to the profit",
+   "C": "slipped by 2",
+   "D": "left repairs out of the base"
+  },
   "options": {
    "A": "28.89%",
    "B": "36%",
    "C": "18%",
    "D": "17.78%",
    "E": "16%"
-  },
-  "why": {
-   "A": "ignored the repairs",
-   "B": "added the repairs to the profit",
-   "C": "slipped by 2",
-   "D": "left repairs out of the base"
   }
  },
  {
@@ -1825,18 +1825,18 @@
   "no": 38,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "charged cost only on eggs sold",
+   "B": "ignored the broken eggs",
+   "D": "slipped by 5",
+   "E": "used sales as the base"
+  },
   "options": {
    "A": "33.33%",
    "B": "40%",
    "C": "16.67%",
    "D": "21.67%",
    "E": "14.29%"
-  },
-  "why": {
-   "A": "charged cost only on eggs sold",
-   "B": "ignored the broken eggs",
-   "D": "slipped by 5",
-   "E": "used sales as the base"
   }
  },
  {
@@ -1872,18 +1872,18 @@
   "no": 39,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "multiplied by k",
+   "C": "used k − 1 as divisor",
+   "D": "used k − 1",
+   "E": "divided by k"
+  },
   "options": {
    "A": "100%",
    "B": "300%",
    "C": "50%",
    "D": "200%",
    "E": "33.33%"
-  },
-  "why": {
-   "B": "multiplied by k",
-   "C": "used k − 1 as divisor",
-   "D": "used k − 1",
-   "E": "divided by k"
   }
  },
  {
@@ -1921,18 +1921,18 @@
   "no": 40,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 100",
+   "B": "gave the second item",
+   "C": "divided by one rate only",
+   "E": "split equally"
+  },
   "options": {
    "A": "Rs 2,100",
    "B": "Rs 2,500",
    "C": "Rs 3,600",
    "D": "Rs 2,000",
    "E": "Rs 2,250"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "B": "gave the second item",
-   "C": "divided by one rate only",
-   "E": "split equally"
   }
  },
  {
@@ -1973,18 +1973,18 @@
   "no": 41,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "swapped the fractions",
+   "B": "slipped by 2",
+   "C": "doubled",
+   "E": "added the rates"
+  },
   "options": {
    "A": "16%",
    "B": "11%",
    "C": "18%",
    "D": "9%",
    "E": "25%"
-  },
-  "why": {
-   "A": "swapped the fractions",
-   "B": "slipped by 2",
-   "C": "doubled",
-   "E": "added the rates"
   }
  },
  {
@@ -2022,18 +2022,18 @@
   "no": 42,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 100",
+   "C": "undid only A's margin",
+   "D": "undid only B's margin",
+   "E": "gave C's price"
+  },
   "options": {
    "A": "Rs 1,100",
    "B": "Rs 1,000",
    "C": "Rs 1,250",
    "D": "Rs 1,200",
    "E": "Rs 1,500"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "C": "undid only A's margin",
-   "D": "undid only B's margin",
-   "E": "gave C's price"
   }
  },
  {
@@ -2073,18 +2073,18 @@
   "no": 43,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "swapped the quantities",
+   "C": "averaged the rates",
+   "D": "weighted the rates but slipped by 1",
+   "E": "added the rates"
+  },
   "options": {
    "A": "10%",
    "B": "14%",
    "C": "12%",
    "D": "11%",
    "E": "24%"
-  },
-  "why": {
-   "B": "swapped the quantities",
-   "C": "averaged the rates",
-   "D": "weighted the rates but slipped by 1",
-   "E": "added the rates"
   }
  },
  {
@@ -2121,18 +2121,18 @@
   "no": 44,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "gave the free pens",
+   "B": "gave the ratio as %",
+   "C": "used the pens received as base",
+   "D": "slipped by 5"
+  },
   "options": {
    "A": "5%",
    "B": "111.11%",
    "C": "10%",
    "D": "16.11%",
    "E": "11.11%"
-  },
-  "why": {
-   "A": "gave the free pens",
-   "B": "gave the ratio as %",
-   "C": "used the pens received as base",
-   "D": "slipped by 5"
   }
  },
  {
@@ -2145,6 +2145,10 @@
   "correct": "20%",
   "wrong": [
    [
+    "−20%",
+    "compared the bundle prices"
+   ],
+   [
     "50%",
     "compared the counts"
    ],
@@ -2155,10 +2159,6 @@
    [
     "30%",
     "slipped by 10"
-   ],
-   [
-    "16.67%",
-    "used SP as the base"
    ]
   ],
   "method": "CP per pen 1.67, SP per pen 2; profit = 20%.",
@@ -2171,18 +2171,18 @@
   "no": 45,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "halved",
+   "C": "slipped by 10",
+   "D": "compared the bundle prices",
+   "E": "compared the counts"
+  },
   "options": {
    "A": "20%",
-   "B": "30%",
-   "C": "16.67%",
-   "D": "50%",
-   "E": "10%"
-  },
-  "why": {
-   "B": "slipped by 10",
-   "C": "used SP as the base",
-   "D": "compared the counts",
-   "E": "halved"
+   "B": "10%",
+   "C": "30%",
+   "D": "−20%",
+   "E": "50%"
   }
  },
  {
@@ -2219,18 +2219,18 @@
   "no": 46,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 5",
+   "B": "halved",
+   "C": "gave the ratio as %",
+   "E": "gave the free pens"
+  },
   "options": {
    "A": "25%",
    "B": "10%",
    "C": "120%",
    "D": "20%",
    "E": "8%"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "B": "halved",
-   "C": "gave the ratio as %",
-   "E": "gave the free pens"
   }
  },
  {
@@ -2268,18 +2268,18 @@
   "no": 47,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "added both rates to the SP",
+   "B": "mixed the bases",
+   "D": "gave the cost price",
+   "E": "applied the gain to the SP"
+  },
   "options": {
    "A": "Rs 2,700",
    "B": "Rs 2,544",
    "C": "Rs 2,760",
    "D": "Rs 2,400",
    "E": "Rs 2,484"
-  },
-  "why": {
-   "A": "added both rates to the SP",
-   "B": "mixed the bases",
-   "D": "gave the cost price",
-   "E": "applied the gain to the SP"
   }
  },
  {
@@ -2320,18 +2320,18 @@
   "no": 48,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "C": "added the rates",
+   "D": "averaged the rates",
+   "E": "swapped the fractions"
+  },
   "options": {
    "A": "5%",
    "B": "3%",
    "C": "20%",
    "D": "10%",
    "E": "17%"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "C": "added the rates",
-   "D": "averaged the rates",
-   "E": "swapped the fractions"
   }
  },
  {
@@ -2368,18 +2368,18 @@
   "no": 49,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 10",
+   "B": "gave the profit",
+   "C": "gave the difference",
+   "D": "gave the sum"
+  },
   "options": {
    "A": "Rs 1,610",
    "B": "Rs 134",
    "C": "Rs 268",
    "D": "Rs 3,200",
    "E": "Rs 1,600"
-  },
-  "why": {
-   "A": "slipped by 10",
-   "B": "gave the profit",
-   "C": "gave the difference",
-   "D": "gave the sum"
   }
  },
  {
@@ -2417,18 +2417,18 @@
   "no": 50,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "halved",
+   "B": "gave the higher SP",
+   "C": "subtracted the rates",
+   "E": "used the gain only"
+  },
   "options": {
    "A": "Rs 1,500",
    "B": "Rs 3,360",
    "C": "Rs 15,000",
    "D": "Rs 3,000",
    "E": "Rs 5,000"
-  },
-  "why": {
-   "A": "halved",
-   "B": "gave the higher SP",
-   "C": "subtracted the rates",
-   "E": "used the gain only"
   }
  },
  {
@@ -2465,18 +2465,18 @@
   "no": 51,
   "key": "D",
   "time": 80,
+  "why": {
+   "A": "used 1000 g as base",
+   "B": "ignored the stated margin",
+   "C": "slipped by 5",
+   "E": "added the rates"
+  },
   "options": {
    "A": "10%",
    "B": "25%",
    "C": "17.5%",
    "D": "12.5%",
    "E": "15%"
-  },
-  "why": {
-   "A": "used 1000 g as base",
-   "B": "ignored the stated margin",
-   "C": "slipped by 5",
-   "E": "added the rates"
   }
  },
  {
@@ -2519,18 +2519,18 @@
   "no": 52,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "doubled",
+   "C": "slipped by 5",
+   "D": "pooled the bundles",
+   "E": "used only the first rate"
+  },
   "options": {
    "A": "40%",
    "B": "20%",
    "C": "25%",
    "D": "44%",
    "E": "140%"
-  },
-  "why": {
-   "A": "doubled",
-   "C": "slipped by 5",
-   "D": "pooled the bundles",
-   "E": "used only the first rate"
   }
  },
  {
@@ -2567,18 +2567,18 @@
   "no": 53,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "took the % loss of the SP total",
+   "B": "doubled",
+   "C": "took 20% of one SP",
+   "D": "assumed no loss"
+  },
   "options": {
    "A": "Rs 192",
    "B": "Rs 400",
    "C": "Rs 480",
    "D": "Rs 0",
    "E": "Rs 200"
-  },
-  "why": {
-   "A": "took the % loss of the SP total",
-   "B": "doubled",
-   "C": "took 20% of one SP",
-   "D": "assumed no loss"
   }
  },
  {
@@ -2615,18 +2615,18 @@
   "no": 54,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "used 1000 g as base",
+   "C": "added the rates",
+   "D": "ignored the stated margin",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "33.33%",
    "B": "30%",
    "C": "31.11%",
    "D": "11.11%",
    "E": "38.33%"
-  },
-  "why": {
-   "B": "used 1000 g as base",
-   "C": "added the rates",
-   "D": "ignored the stated margin",
-   "E": "slipped by 5"
   }
  },
  {
@@ -2665,18 +2665,18 @@
   "no": 55,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 25",
+   "C": "added the rates",
+   "D": "gave the selling price"
+  },
   "options": {
    "A": "Rs 750",
    "B": "Rs 400",
    "C": "Rs 300",
    "D": "Rs 450",
    "E": "Rs 375"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "slipped by 25",
-   "C": "added the rates",
-   "D": "gave the selling price"
   }
  },
  {
@@ -2713,18 +2713,18 @@
   "no": 56,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "assumed balance",
+   "C": "got the direction wrong",
+   "D": "subtracted the rates",
+   "E": "averaged the rates"
+  },
   "options": {
    "A": "No profit, no loss",
    "B": "20% loss",
    "C": "20% profit",
    "D": "50% profit",
    "E": "25% profit"
-  },
-  "why": {
-   "A": "assumed balance",
-   "C": "got the direction wrong",
-   "D": "subtracted the rates",
-   "E": "averaged the rates"
   }
  },
  {
@@ -2763,18 +2763,18 @@
   "no": 57,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "added the rates",
+   "B": "gave the new cost",
+   "C": "gave the selling price",
+   "D": "used only the cheaper buying"
+  },
   "options": {
    "A": "Rs 120",
    "B": "Rs 216",
    "C": "Rs 288",
    "D": "Rs 180",
    "E": "Rs 240"
-  },
-  "why": {
-   "A": "added the rates",
-   "B": "gave the new cost",
-   "C": "gave the selling price",
-   "D": "used only the cheaper buying"
   }
  },
  {
@@ -2811,18 +2811,18 @@
   "no": 58,
   "key": "C",
   "time": 80,
+  "why": {
+   "A": "took 10% of one SP",
+   "B": "assumed no loss",
+   "D": "doubled",
+   "E": "gave the cost difference"
+  },
   "options": {
    "A": "Rs 198",
    "B": "Rs 0",
    "C": "Rs 40",
    "D": "Rs 80",
    "E": "Rs 400"
-  },
-  "why": {
-   "A": "took 10% of one SP",
-   "B": "assumed no loss",
-   "D": "doubled",
-   "E": "gave the cost difference"
   }
  },
  {
@@ -2859,18 +2859,18 @@
   "no": 59,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "halved the loss rate",
+   "C": "subtracted the rates",
+   "D": "averaged the rates",
+   "E": "compared the loss to the first cost"
+  },
   "options": {
    "A": "12.5% loss",
    "B": "No profit, no loss",
    "C": "25% profit",
    "D": "12.5% profit",
    "E": "16.67% loss"
-  },
-  "why": {
-   "A": "halved the loss rate",
-   "C": "subtracted the rates",
-   "D": "averaged the rates",
-   "E": "compared the loss to the first cost"
   }
  },
  {
@@ -2913,18 +2913,18 @@
   "no": 60,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "used only the first rate",
+   "C": "slipped by 5",
+   "D": "pooled the bundles",
+   "E": "slipped by 10"
+  },
   "options": {
    "A": "20%",
    "B": "40%",
    "C": "25%",
    "D": "10%",
    "E": "30%"
-  },
-  "why": {
-   "B": "used only the first rate",
-   "C": "slipped by 5",
-   "D": "pooled the bundles",
-   "E": "slipped by 10"
   }
  }
 ]

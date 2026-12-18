@@ -1,0 +1,8 @@
+{
+ "pattern": "No pattern in this paper: the 2024 Slot 1 QA paper asked no trigonometry question. The set follows the syllabus: standard-angle values, ratios from one given ratio, identities, complementary angles, and heights and distances (elevation, depression, shadows, ladders).",
+ "times": {
+  "easy": 30,
+  "medium": 50,
+  "difficult": 80
+ }
+}

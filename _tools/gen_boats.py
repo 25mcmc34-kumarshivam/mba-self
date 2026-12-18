@@ -124,7 +124,7 @@ def build(add):
     for s, d, gap in [(2, 24, 1), (3, 36, 3)]:
         # upstream takes 'gap' hours more than downstream for d km; stream s → still b
         b = bf(lambda b: F(d, b - s) - F(d, b + s) == gap if b > s else False, 1, 100)
-        add("M18", "Still speed from a time gap", "km/h", f"A boat takes {gap} hours longer to go {d} km upstream than {d} km downstream. If the stream flows at {s} km/h, what is the boat's speed in still water?", kmh(b),
+        add("M18", "Still speed from a time gap", "km/h", f"A boat takes {gap} hour{'s' if gap > 1 else ''} longer to go {d} km upstream than {d} km downstream. If the stream flows at {s} km/h, what is the boat's speed in still water?", kmh(b),
             [(kmh(b + s), "gave the downstream speed"), (kmh(b - s), "gave the upstream speed"), (kmh(F(d, gap)), "divided the distance by the gap"), (kmh(b * 2), "doubled")],
             f"{d}/(b − {s}) − {d}/(b + {s}) = {gap} → b = {b} km/h.", dict(s=s, d=d, gap=gap))
     for b, frac in [(10, (2, 5)), (12, (1, 3))]:

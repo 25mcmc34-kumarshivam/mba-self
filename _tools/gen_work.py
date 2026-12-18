@@ -105,7 +105,7 @@ def build(add):
         # 1 man = 2 women in work; m1 men + w1 women finish in d1 days; how long for m2 men + w2 women?
         e = 2
         v = F((m1 * e + w1) * d1, m2 * e + w2)
-        add("M12", "Men and women", "days", f"One man does as much work as two women. {m1} men and {w1} women finish a job in {d1} days. How long will {m2} men and {w2} women take?", days(v),
+        add("M12", "Men and women", "days", f"One man does as much work as two women. {m1} men and {w1} women finish a job in {d1} days. How long will {m2} {'man' if m2 == 1 else 'men'} and {w2} women take?", days(v),
             [(days(F((m1 + w1) * d1, m2 + w2)), "counted men and women alike"), (days(F((m1 + w1 * e) * d1, m2 + w2 * e)), "doubled the women instead"), (days(v + 2), "slipped by 2"), (days(v - 2), "slipped by 2"), (days(F(m2 * e + w2, (m1 * e + w1)) * d1), "inverted"), (days(v + 4), "slipped by 4")],
             f"In women-units: ({m1} × 2 + {w1}) × {d1} = ({m2} × 2 + {w2}) × D → D = {num(v)}.", dict(m1=m1, w1=w1, d1=d1, m2=m2, w2=w2))
     for a, t, k in [(24, 6, 9), (30, 9, 14)]:

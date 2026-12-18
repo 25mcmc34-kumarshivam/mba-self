@@ -33,18 +33,18 @@
   "no": 1,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "took the average",
+   "C": "added the roots",
+   "D": "forgot the square root",
+   "E": "took the difference"
+  },
   "options": {
    "A": "15",
    "B": "17",
    "C": "8",
    "D": "225",
    "E": "16"
-  },
-  "why": {
-   "B": "took the average",
-   "C": "added the roots",
-   "D": "forgot the square root",
-   "E": "took the difference"
   }
  },
  {
@@ -82,18 +82,18 @@
   "no": 2,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "added the difference",
+   "B": "added the first term",
+   "C": "forgot to divide",
+   "D": "swapped the first two"
+  },
   "options": {
    "A": "22",
    "B": "35",
    "C": "216",
    "D": "12",
    "E": "27"
-  },
-  "why": {
-   "A": "added the difference",
-   "B": "added the first term",
-   "C": "forgot to divide",
-   "D": "swapped the first two"
   }
  },
  {
@@ -132,18 +132,18 @@
   "no": 3,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "mixed the operations",
+   "B": "cross-multiplied",
+   "D": "added the terms",
+   "E": "inverted"
+  },
   "options": {
    "A": "12 : 17",
    "B": "32 : 27",
    "C": "1 : 6",
    "D": "7 : 17",
    "E": "6 : 1"
-  },
-  "why": {
-   "A": "mixed the operations",
-   "B": "cross-multiplied",
-   "D": "added the terms",
-   "E": "inverted"
   }
  },
  {
@@ -180,18 +180,18 @@
   "no": 4,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "continued the difference",
+   "B": "forgot to divide",
+   "C": "multiplied",
+   "E": "added the two numbers"
+  },
   "options": {
    "A": "15",
    "B": "144",
    "C": "108",
    "D": "16",
    "E": "21"
-  },
-  "why": {
-   "A": "continued the difference",
-   "B": "forgot to divide",
-   "C": "multiplied",
-   "E": "added the two numbers"
   }
  },
  {
@@ -228,18 +228,18 @@
   "no": 5,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "took the average",
+   "C": "added the roots",
+   "D": "forgot the square root",
+   "E": "took the difference"
+  },
   "options": {
    "A": "24",
    "B": "26",
    "C": "10",
    "D": "576",
    "E": "20"
-  },
-  "why": {
-   "B": "took the average",
-   "C": "added the roots",
-   "D": "forgot the square root",
-   "E": "took the difference"
   }
  },
  {
@@ -280,18 +280,18 @@
   "no": 6,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "divided by the other parts only",
+   "B": "gave the smallest share",
+   "C": "gave the middle share",
+   "E": "gave one part"
+  },
   "options": {
    "A": "Rs 5,040",
    "B": "Rs 1,400",
    "C": "Rs 2,100",
    "D": "Rs 2,800",
    "E": "Rs 700"
-  },
-  "why": {
-   "A": "divided by the other parts only",
-   "B": "gave the smallest share",
-   "C": "gave the middle share",
-   "E": "gave one part"
   }
  },
  {
@@ -328,18 +328,18 @@
   "no": 7,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "gave the mean proportional",
+   "B": "continued the difference",
+   "C": "multiplied",
+   "D": "forgot to divide"
+  },
   "options": {
    "A": "7",
    "B": "16",
    "C": "40",
    "D": "100",
    "E": "25"
-  },
-  "why": {
-   "A": "gave the mean proportional",
-   "B": "continued the difference",
-   "C": "multiplied",
-   "D": "forgot to divide"
   }
  },
  {
@@ -378,18 +378,18 @@
   "no": 8,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "added the terms",
+   "B": "cross-multiplied",
+   "C": "inverted",
+   "E": "mixed the operations"
+  },
   "options": {
    "A": "7 : 10",
    "B": "14 : 15",
    "C": "21 : 10",
    "D": "10 : 21",
    "E": "1 : 1"
-  },
-  "why": {
-   "A": "added the terms",
-   "B": "cross-multiplied",
-   "C": "inverted",
-   "E": "mixed the operations"
   }
  },
  {
@@ -430,18 +430,18 @@
   "no": 9,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "gave one part",
+   "C": "divided by the other parts only",
+   "D": "gave the smallest share",
+   "E": "gave the middle share"
+  },
   "options": {
    "A": "Rs 4,200",
    "B": "Rs 600",
    "C": "Rs 7,875",
    "D": "Rs 1,800",
    "E": "Rs 3,000"
-  },
-  "why": {
-   "B": "gave one part",
-   "C": "divided by the other parts only",
-   "D": "gave the smallest share",
-   "E": "gave the middle share"
   }
  },
  {
@@ -479,18 +479,18 @@
   "no": 10,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "forgot to divide",
+   "B": "added the three numbers",
+   "D": "added the difference",
+   "E": "added the first term"
+  },
   "options": {
    "A": "126",
    "B": "29",
    "C": "21",
    "D": "17",
    "E": "27"
-  },
-  "why": {
-   "A": "forgot to divide",
-   "B": "added the three numbers",
-   "D": "added the difference",
-   "E": "added the first term"
   }
  },
  {
@@ -535,18 +535,18 @@
   "no": 11,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "divided by a",
+   "C": "inverted",
+   "D": "dropped the coefficients",
+   "E": "added 1"
+  },
   "options": {
    "A": "4",
    "B": "12/5",
    "C": "5/12",
    "D": "1",
    "E": "17/5"
-  },
-  "why": {
-   "A": "divided by a",
-   "C": "inverted",
-   "D": "dropped the coefficients",
-   "E": "added 1"
   }
  },
  {
@@ -590,18 +590,18 @@
   "no": 12,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "gave B's new salary",
+   "B": "gave one part",
+   "C": "subtracted the raise",
+   "D": "gave A's salary"
+  },
   "options": {
    "A": "Rs 48,000",
    "B": "Rs 6,000",
    "C": "Rs 36,000",
    "D": "Rs 24,000",
    "E": "Rs 42,000"
-  },
-  "why": {
-   "A": "gave B's new salary",
-   "B": "gave one part",
-   "C": "subtracted the raise",
-   "D": "gave A's salary"
   }
  },
  {
@@ -650,18 +650,18 @@
   "no": 13,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave the amount left",
+   "C": "skipped the charity",
+   "D": "gave the second child's amount",
+   "E": "gave the youngest's share"
+  },
   "options": {
    "A": "Rs 4,500",
    "B": "Rs 2,500",
    "C": "Rs 3,333",
    "D": "Rs 2,000",
    "E": "Rs 6,000"
-  },
-  "why": {
-   "A": "gave the amount left",
-   "C": "skipped the charity",
-   "D": "gave the second child's amount",
-   "E": "gave the youngest's share"
   }
  },
  {
@@ -704,18 +704,18 @@
   "no": 14,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "tripled the gap",
+   "B": "gave C's share",
+   "C": "left out B",
+   "E": "divided by C's term"
+  },
   "options": {
    "A": "Rs 3,600",
    "B": "Rs 2,700",
    "C": "Rs 3,300",
    "D": "Rs 4,800",
    "E": "Rs 2,133"
-  },
-  "why": {
-   "A": "tripled the gap",
-   "B": "gave C's share",
-   "C": "left out B",
-   "E": "divided by C's term"
   }
  },
  {
@@ -759,18 +759,18 @@
   "no": 15,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "added the saving",
+   "B": "multiplied the saving by the ratio term",
+   "D": "gave X's expenditure",
+   "E": "gave Y's income"
+  },
   "options": {
    "A": "Rs 14,000",
    "B": "Rs 6,000",
    "C": "Rs 12,000",
    "D": "Rs 10,000",
    "E": "Rs 8,000"
-  },
-  "why": {
-   "A": "added the saving",
-   "B": "multiplied the saving by the ratio term",
-   "D": "gave X's expenditure",
-   "E": "gave Y's income"
   }
  },
  {
@@ -821,18 +821,18 @@
   "no": 16,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave another part",
+   "C": "took the fraction of the whole",
+   "D": "used the denominators as the ratio",
+   "E": "split equally"
+  },
   "options": {
    "A": "360",
    "B": "540",
    "C": "585",
    "D": "260",
    "E": "390"
-  },
-  "why": {
-   "A": "gave another part",
-   "C": "took the fraction of the whole",
-   "D": "used the denominators as the ratio",
-   "E": "split equally"
   }
  },
  {
@@ -873,18 +873,18 @@
   "no": 17,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "C": "slipped by 1",
+   "D": "used the first difference",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "4",
    "B": "2",
    "C": "1",
    "D": "11",
    "E": "3"
-  },
-  "why": {
-   "A": "doubled",
-   "C": "slipped by 1",
-   "D": "used the first difference",
-   "E": "slipped by 1"
   }
  },
  {
@@ -923,18 +923,18 @@
   "no": 18,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "reversed",
+   "B": "wrote the terms side by side",
+   "C": "scaled the wrong ratio",
+   "E": "matched Q wrongly"
+  },
   "options": {
    "A": "14 : 12 : 9",
    "B": "3 : 4 : 7",
    "C": "21 : 28 : 24",
    "D": "9 : 12 : 14",
    "E": "3 : 24 : 7"
-  },
-  "why": {
-   "A": "reversed",
-   "B": "wrote the terms side by side",
-   "C": "scaled the wrong ratio",
-   "E": "matched Q wrongly"
   }
  },
  {
@@ -973,18 +973,18 @@
   "no": 19,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "added the terms",
+   "B": "cross-multiplied",
+   "D": "inverted",
+   "E": "joined the outer terms directly"
+  },
   "options": {
    "A": "3 : 4",
    "B": "5 : 6",
    "C": "8 : 15",
    "D": "15 : 8",
    "E": "2 : 5"
-  },
-  "why": {
-   "A": "added the terms",
-   "B": "cross-multiplied",
-   "D": "inverted",
-   "E": "joined the outer terms directly"
   }
  },
  {
@@ -1028,18 +1028,18 @@
   "no": 20,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "used the old total",
+   "C": "halved",
+   "D": "gave the total water needed",
+   "E": "doubled"
+  },
   "options": {
    "A": "20 litres",
    "B": "8 litres",
    "C": "10 litres",
    "D": "36 litres",
    "E": "40 litres"
-  },
-  "why": {
-   "B": "used the old total",
-   "C": "halved",
-   "D": "gave the total water needed",
-   "E": "doubled"
   }
  },
  {
@@ -1080,18 +1080,18 @@
   "no": 21,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 1",
+   "C": "used the first difference",
+   "D": "slipped by 1",
+   "E": "doubled"
+  },
   "options": {
    "A": "5",
    "B": "6",
    "C": "1",
    "D": "7",
    "E": "12"
-  },
-  "why": {
-   "A": "slipped by 1",
-   "C": "used the first difference",
-   "D": "slipped by 1",
-   "E": "doubled"
   }
  },
  {
@@ -1140,18 +1140,18 @@
   "no": 22,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "added the terms",
+   "B": "joined the outer terms",
+   "C": "skipped B : C",
+   "E": "inverted"
+  },
   "options": {
    "A": "5 : 6",
    "B": "3 : 8",
    "C": "21 : 32",
    "D": "35 : 64",
    "E": "64 : 35"
-  },
-  "why": {
-   "A": "added the terms",
-   "B": "joined the outer terms",
-   "C": "skipped B : C",
-   "E": "inverted"
   }
  },
  {
@@ -1190,18 +1190,18 @@
   "no": 23,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "joined the outer terms directly",
+   "C": "added the terms",
+   "D": "cross-multiplied",
+   "E": "inverted"
+  },
   "options": {
    "A": "1 : 2",
    "B": "3 : 4",
    "C": "7 : 8",
    "D": "25 : 27",
    "E": "4 : 3"
-  },
-  "why": {
-   "A": "joined the outer terms directly",
-   "C": "added the terms",
-   "D": "cross-multiplied",
-   "E": "inverted"
   }
  },
  {
@@ -1252,18 +1252,18 @@
   "no": 24,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "gave another part",
+   "B": "took the fraction of the whole",
+   "C": "split equally",
+   "D": "gave the other two parts together"
+  },
   "options": {
    "A": "480",
    "B": "180",
    "C": "360",
    "D": "840",
    "E": "240"
-  },
-  "why": {
-   "A": "gave another part",
-   "B": "took the fraction of the whole",
-   "C": "split equally",
-   "D": "gave the other two parts together"
   }
  },
  {
@@ -1304,18 +1304,18 @@
   "no": 25,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 5",
+   "B": "swapped the weights",
+   "D": "subtracted both percentages",
+   "E": "gave the scholarship holders"
+  },
   "options": {
    "A": "73%",
    "B": "77%",
    "C": "78%",
    "D": "55%",
    "E": "22%"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "B": "swapped the weights",
-   "D": "subtracted both percentages",
-   "E": "gave the scholarship holders"
   }
  },
  {
@@ -1357,18 +1357,18 @@
   "no": 26,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "divided the value by the number ratio",
+   "C": "gave one part",
+   "D": "doubled",
+   "E": "counted the 50-paise coins"
+  },
   "options": {
    "A": "80",
    "B": "160",
    "C": "40",
    "D": "320",
    "E": "120"
-  },
-  "why": {
-   "A": "divided the value by the number ratio",
-   "C": "gave one part",
-   "D": "doubled",
-   "E": "counted the 50-paise coins"
   }
  },
  {
@@ -1413,18 +1413,18 @@
   "no": 27,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "divided by a",
+   "C": "added 1",
+   "D": "dropped the coefficients",
+   "E": "inverted"
+  },
   "options": {
    "A": "13/4",
    "B": "9/2",
    "C": "17/4",
    "D": "5/4",
    "E": "4/13"
-  },
-  "why": {
-   "B": "divided by a",
-   "C": "added 1",
-   "D": "dropped the coefficients",
-   "E": "inverted"
   }
  },
  {
@@ -1464,18 +1464,18 @@
   "no": 28,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "added the gap again",
+   "B": "added the terms",
+   "D": "gave B's time",
+   "E": "doubled"
+  },
   "options": {
    "A": "84 minutes",
    "B": "132 minutes",
    "C": "72 minutes",
    "D": "60 minutes",
    "E": "144 minutes"
-  },
-  "why": {
-   "A": "added the gap again",
-   "B": "added the terms",
-   "D": "gave B's time",
-   "E": "doubled"
   }
  },
  {
@@ -1514,18 +1514,18 @@
   "no": 29,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "scaled the wrong ratio",
+   "B": "reversed",
+   "D": "wrote the terms side by side",
+   "E": "matched Q wrongly"
+  },
   "options": {
    "A": "8 : 20 : 15",
    "B": "20 : 15 : 6",
    "C": "6 : 15 : 20",
    "D": "2 : 5 : 4",
    "E": "2 : 15 : 4"
-  },
-  "why": {
-   "A": "scaled the wrong ratio",
-   "B": "reversed",
-   "D": "wrote the terms side by side",
-   "E": "matched Q wrongly"
   }
  },
  {
@@ -1566,18 +1566,18 @@
   "no": 30,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "gave the sum",
+   "B": "doubled",
+   "C": "multiplied by k once",
+   "E": "gave the other quantity"
+  },
   "options": {
    "A": "28",
    "B": "384",
    "C": "48",
    "D": "192",
    "E": "4"
-  },
-  "why": {
-   "A": "gave the sum",
-   "B": "doubled",
-   "C": "multiplied by k once",
-   "E": "gave the other quantity"
   }
  },
  {
@@ -1621,18 +1621,18 @@
   "no": 31,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "applied the new ratio to the whole mixture",
+   "B": "gave milk minus water",
+   "C": "gave the milk",
+   "D": "gave the total water needed"
+  },
   "options": {
    "A": "12 litres",
    "B": "15 litres",
    "C": "20 litres",
    "D": "10 litres",
    "E": "5 litres"
-  },
-  "why": {
-   "A": "applied the new ratio to the whole mixture",
-   "B": "gave milk minus water",
-   "C": "gave the milk",
-   "D": "gave the total water needed"
   }
  },
  {
@@ -1671,18 +1671,18 @@
   "no": 32,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "only added the girls",
+   "B": "moved one ratio part",
+   "D": "inverted",
+   "E": "only removed the boys"
+  },
   "options": {
    "A": "15 : 11",
    "B": "1 : 1",
    "C": "13 : 11",
    "D": "11 : 13",
    "E": "13 : 9"
-  },
-  "why": {
-   "A": "only added the girls",
-   "B": "moved one ratio part",
-   "D": "inverted",
-   "E": "only removed the boys"
   }
  },
  {
@@ -1722,18 +1722,18 @@
   "no": 33,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "used inverse proportion",
+   "B": "added 10%",
+   "C": "ignored the change in workers",
+   "D": "ignored the change in time"
+  },
   "options": {
    "A": "1024",
    "B": "990",
    "C": "1200",
    "D": "720",
    "E": "900"
-  },
-  "why": {
-   "A": "used inverse proportion",
-   "B": "added 10%",
-   "C": "ignored the change in workers",
-   "D": "ignored the change in time"
   }
  },
  {
@@ -1774,18 +1774,18 @@
   "no": 34,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "swapped the weights",
+   "C": "gave the scholarship holders",
+   "D": "averaged the percentages",
+   "E": "subtracted both percentages"
+  },
   "options": {
    "A": "65%",
    "B": "75%",
    "C": "35%",
    "D": "70%",
    "E": "40%"
-  },
-  "why": {
-   "B": "swapped the weights",
-   "C": "gave the scholarship holders",
-   "D": "averaged the percentages",
-   "E": "subtracted both percentages"
   }
  },
  {
@@ -1828,18 +1828,18 @@
   "no": 35,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "tripled the gap",
+   "B": "subtracted the gap",
+   "D": "divided by C's term",
+   "E": "gave C's share"
+  },
   "options": {
    "A": "Rs 4,800",
    "B": "Rs 4,400",
    "C": "Rs 6,000",
    "D": "Rs 3,428",
    "E": "Rs 2,800"
-  },
-  "why": {
-   "A": "tripled the gap",
-   "B": "subtracted the gap",
-   "D": "divided by C's term",
-   "E": "gave C's share"
   }
  },
  {
@@ -1884,18 +1884,18 @@
   "no": 36,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "gave the smaller",
+   "C": "gave one part",
+   "D": "gave the changed number",
+   "E": "doubled"
+  },
   "options": {
    "A": "24",
    "B": "18",
    "C": "6",
    "D": "30",
    "E": "48"
-  },
-  "why": {
-   "B": "gave the smaller",
-   "C": "gave one part",
-   "D": "gave the changed number",
-   "E": "doubled"
   }
  },
  {
@@ -1935,18 +1935,18 @@
   "no": 37,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "used inverse proportion",
+   "B": "ignored the change in workers",
+   "C": "ignored the change in time",
+   "D": "added 10%"
+  },
   "options": {
    "A": "Rs 8,100",
    "B": "Rs 7,500",
    "C": "Rs 12,000",
    "D": "Rs 11,000",
    "E": "Rs 10,000"
-  },
-  "why": {
-   "A": "used inverse proportion",
-   "B": "ignored the change in workers",
-   "C": "ignored the change in time",
-   "D": "added 10%"
   }
  },
  {
@@ -1991,18 +1991,18 @@
   "no": 38,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave one part",
+   "B": "gave the smaller",
+   "D": "multiplied the change by the term",
+   "E": "gave the changed number"
+  },
   "options": {
    "A": "27",
    "B": "135",
    "C": "189",
    "D": "63",
    "E": "180"
-  },
-  "why": {
-   "A": "gave one part",
-   "B": "gave the smaller",
-   "D": "multiplied the change by the term",
-   "E": "gave the changed number"
   }
  },
  {
@@ -2044,18 +2044,18 @@
   "no": 39,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "used the value of the coins",
+   "C": "gave one part",
+   "D": "counted another coin",
+   "E": "doubled"
+  },
   "options": {
    "A": "126",
    "B": "63",
    "C": "21",
    "D": "168",
    "E": "252"
-  },
-  "why": {
-   "B": "used the value of the coins",
-   "C": "gave one part",
-   "D": "counted another coin",
-   "E": "doubled"
   }
  },
  {
@@ -2096,18 +2096,18 @@
   "no": 40,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "gave the other quantity",
+   "B": "multiplied by k once",
+   "C": "doubled",
+   "E": "gave the sum"
+  },
   "options": {
    "A": "240",
    "B": "120",
    "C": "28",
    "D": "14",
    "E": "34"
-  },
-  "why": {
-   "A": "gave the other quantity",
-   "B": "multiplied by k once",
-   "C": "doubled",
-   "E": "gave the sum"
   }
  },
  {
@@ -2145,18 +2145,18 @@
   "no": 41,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "used the other power",
+   "B": "inverted",
+   "C": "multiplied by the power",
+   "E": "doubled the terms"
+  },
   "options": {
    "A": "4 : 9",
    "B": "27 : 8",
    "C": "6 : 9",
    "D": "8 : 27",
    "E": "4 : 6"
-  },
-  "why": {
-   "A": "used the other power",
-   "B": "inverted",
-   "C": "multiplied by the power",
-   "E": "doubled the terms"
   }
  },
  {
@@ -2205,18 +2205,18 @@
   "no": 42,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "skipped B : C",
+   "C": "added the terms",
+   "D": "joined the outer terms",
+   "E": "inverted"
+  },
   "options": {
    "A": "4 : 7",
    "B": "16 : 35",
    "C": "4 : 5",
    "D": "2 : 7",
    "E": "35 : 16"
-  },
-  "why": {
-   "A": "skipped B : C",
-   "C": "added the terms",
-   "D": "joined the outer terms",
-   "E": "inverted"
   }
  },
  {
@@ -2265,18 +2265,18 @@
   "no": 43,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "gave the youngest's share",
+   "C": "skipped the charity",
+   "D": "gave the second child's amount",
+   "E": "gave the amount left"
+  },
   "options": {
    "A": "Rs 6,300",
    "B": "Rs 10,500",
    "C": "Rs 7,875",
    "D": "Rs 2,100",
    "E": "Rs 8,400"
-  },
-  "why": {
-   "B": "gave the youngest's share",
-   "C": "skipped the charity",
-   "D": "gave the second child's amount",
-   "E": "gave the amount left"
   }
  },
  {
@@ -2313,18 +2313,18 @@
   "no": 44,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "kept the given ratio",
+   "B": "divided by b's term",
+   "C": "inverted",
+   "D": "used only one side"
+  },
   "options": {
    "A": "9 : 5",
    "B": "14 : 5",
    "C": "2 : 7",
    "D": "9 : 4",
    "E": "7 : 2"
-  },
-  "why": {
-   "A": "kept the given ratio",
-   "B": "divided by b's term",
-   "C": "inverted",
-   "D": "used only one side"
   }
  },
  {
@@ -2363,18 +2363,18 @@
   "no": 45,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "moved one ratio part",
+   "C": "inverted",
+   "D": "only removed the boys",
+   "E": "only added the girls"
+  },
   "options": {
    "A": "25 : 23",
    "B": "1 : 1",
    "C": "23 : 25",
    "D": "5 : 4",
    "E": "28 : 23"
-  },
-  "why": {
-   "B": "moved one ratio part",
-   "C": "inverted",
-   "D": "only removed the boys",
-   "E": "only added the girls"
   }
  },
  {
@@ -2411,18 +2411,18 @@
   "no": 46,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "divided by b's term",
+   "B": "used only one side",
+   "C": "kept the given ratio",
+   "E": "inverted"
+  },
   "options": {
    "A": "10 : 3",
    "B": "7 : 4",
    "C": "7 : 3",
    "D": "5 : 2",
    "E": "2 : 5"
-  },
-  "why": {
-   "A": "divided by b's term",
-   "B": "used only one side",
-   "C": "kept the given ratio",
-   "E": "inverted"
   }
  },
  {
@@ -2466,18 +2466,18 @@
   "no": 47,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave A's salary",
+   "B": "gave one part",
+   "D": "gave B's new salary",
+   "E": "multiplied the raise by the term"
+  },
   "options": {
    "A": "Rs 12,000",
    "B": "Rs 4,000",
    "C": "Rs 20,000",
    "D": "Rs 22,000",
    "E": "Rs 10,000"
-  },
-  "why": {
-   "A": "gave A's salary",
-   "B": "gave one part",
-   "D": "gave B's new salary",
-   "E": "multiplied the raise by the term"
   }
  },
  {
@@ -2515,18 +2515,18 @@
   "no": 48,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "raised only the first term",
+   "C": "used the other power",
+   "D": "doubled the terms",
+   "E": "inverted"
+  },
   "options": {
    "A": "25 : 7",
    "B": "25 : 49",
    "C": "125 : 343",
    "D": "10 : 14",
    "E": "49 : 25"
-  },
-  "why": {
-   "A": "raised only the first term",
-   "C": "used the other power",
-   "D": "doubled the terms",
-   "E": "inverted"
   }
  },
  {
@@ -2570,18 +2570,18 @@
   "no": 49,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "added the saving",
+   "C": "gave Y's income",
+   "D": "gave one part"
+  },
   "options": {
    "A": "Rs 48,000",
    "B": "Rs 30,000",
    "C": "Rs 18,000",
    "D": "Rs 6,000",
    "E": "Rs 24,000"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "added the saving",
-   "C": "gave Y's income",
-   "D": "gave one part"
   }
  },
  {
@@ -2621,18 +2621,18 @@
   "no": 50,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "added the gap again",
+   "C": "gave B's time",
+   "E": "added the terms"
+  },
   "options": {
    "A": "240 minutes",
    "B": "150 minutes",
    "C": "90 minutes",
    "D": "120 minutes",
    "E": "210 minutes"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "added the gap again",
-   "C": "gave B's time",
-   "E": "added the terms"
   }
  },
  {
@@ -2677,18 +2677,18 @@
   "no": 51,
   "key": "D",
   "time": 80,
+  "why": {
+   "A": "added the movers",
+   "B": "gave the second section",
+   "C": "gave one part",
+   "E": "gave the first section"
+  },
   "options": {
    "A": "109",
    "B": "55",
    "C": "11",
    "D": "99",
    "E": "44"
-  },
-  "why": {
-   "A": "added the movers",
-   "B": "gave the second section",
-   "C": "gave one part",
-   "E": "gave the first section"
   }
  },
  {
@@ -2745,18 +2745,18 @@
   "no": 52,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "applied the second gift to the original share",
+   "C": "used the wrong fraction",
+   "D": "ignored the hand-overs",
+   "E": "reversed the order"
+  },
   "options": {
    "A": "6 : 7 : 7",
    "B": "3 : 3 : 4",
    "C": "13 : 12 : 15",
    "D": "2 : 3 : 5",
    "E": "4 : 3 : 3"
-  },
-  "why": {
-   "A": "applied the second gift to the original share",
-   "C": "used the wrong fraction",
-   "D": "ignored the hand-overs",
-   "E": "reversed the order"
   }
  },
  {
@@ -2801,18 +2801,18 @@
   "no": 53,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "inverted",
+   "B": "compared values, not counts",
+   "C": "changed one ratio part",
+   "D": "kept the old ratio"
+  },
   "options": {
    "A": "12 : 13",
    "B": "13 : 6",
    "C": "1 : 1",
    "D": "5 : 4",
    "E": "13 : 12"
-  },
-  "why": {
-   "A": "inverted",
-   "B": "compared values, not counts",
-   "C": "changed one ratio part",
-   "D": "kept the old ratio"
   }
  },
  {
@@ -2857,18 +2857,18 @@
   "no": 54,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "added the movers",
+   "C": "gave the first section",
+   "D": "gave the second section",
+   "E": "gave one part"
+  },
   "options": {
    "A": "384",
    "B": "392",
    "C": "168",
    "D": "216",
    "E": "24"
-  },
-  "why": {
-   "B": "added the movers",
-   "C": "gave the first section",
-   "D": "gave the second section",
-   "E": "gave one part"
   }
  },
  {
@@ -2910,18 +2910,18 @@
   "no": 55,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "doubled",
+   "B": "gave the other two together",
+   "C": "gave another share",
+   "D": "reversed the order"
+  },
   "options": {
    "A": "Rs 6,000",
    "B": "Rs 4,400",
    "C": "Rs 2,400",
    "D": "Rs 2,000",
    "E": "Rs 3,000"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "gave the other two together",
-   "C": "gave another share",
-   "D": "reversed the order"
   }
  },
  {
@@ -2961,18 +2961,18 @@
   "no": 56,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "scaled one term only",
+   "C": "inverted",
+   "D": "added instead of scaling",
+   "E": "added 1 to each term"
+  },
   "options": {
    "A": "33 : 50",
    "B": "3 : 5",
    "C": "5 : 3",
    "D": "43 : 65",
    "E": "2 : 3"
-  },
-  "why": {
-   "A": "scaled one term only",
-   "C": "inverted",
-   "D": "added instead of scaling",
-   "E": "added 1 to each term"
   }
  },
  {
@@ -3014,18 +3014,18 @@
   "no": 57,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "gave another share",
+   "B": "tripled",
+   "C": "gave the other two together",
+   "D": "gave B's share"
+  },
   "options": {
    "A": "Rs 3,000",
    "B": "Rs 4,500",
    "C": "Rs 5,000",
    "D": "Rs 2,000",
    "E": "Rs 1,500"
-  },
-  "why": {
-   "A": "gave another share",
-   "B": "tripled",
-   "C": "gave the other two together",
-   "D": "gave B's share"
   }
  },
  {
@@ -3070,18 +3070,18 @@
   "no": 58,
   "key": "C",
   "time": 80,
+  "why": {
+   "A": "changed one ratio part",
+   "B": "kept the old ratio",
+   "D": "inverted",
+   "E": "compared values, not counts"
+  },
   "options": {
    "A": "1 : 1",
    "B": "3 : 2",
    "C": "6 : 5",
    "D": "5 : 6",
    "E": "3 : 5"
-  },
-  "why": {
-   "A": "changed one ratio part",
-   "B": "kept the old ratio",
-   "D": "inverted",
-   "E": "compared values, not counts"
   }
  },
  {
@@ -3121,18 +3121,18 @@
   "no": 59,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "inverted",
+   "C": "added 1 to each term",
+   "D": "added instead of scaling",
+   "E": "scaled one term only"
+  },
   "options": {
    "A": "7 : 4",
    "B": "4 : 7",
    "C": "5 : 8",
    "D": "2 : 3",
    "E": "8 : 7"
-  },
-  "why": {
-   "A": "inverted",
-   "C": "added 1 to each term",
-   "D": "added instead of scaling",
-   "E": "scaled one term only"
   }
  },
  {
@@ -3189,18 +3189,18 @@
   "no": 60,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "reversed the order",
+   "C": "applied the second gift to the original share",
+   "D": "ignored the hand-overs",
+   "E": "used the wrong fraction"
+  },
   "options": {
    "A": "1 : 1 : 2",
    "B": "2 : 1 : 1",
    "C": "9 : 10 : 17",
    "D": "1 : 2 : 3",
    "E": "19 : 18 : 35"
-  },
-  "why": {
-   "B": "reversed the order",
-   "C": "applied the second gift to the original share",
-   "D": "ignored the hand-overs",
-   "E": "used the wrong fraction"
   }
  }
 ]

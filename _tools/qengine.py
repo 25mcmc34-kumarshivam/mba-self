@@ -65,7 +65,7 @@ def pick(correct, cands, k=4):
         if len(out) == k: return out
     raise ValueError(f"not enough distractors for {correct}: {[c[0] for c in cands]}")
 
-def norm(s): return re.sub(r"[^0-9a-z/]", "", re.sub(r"&\w+;|<[^>]+>", "", s.lower()).replace("−", "-"))
+def norm(s): return re.sub(r"[^0-9a-z/√π\-]", "", re.sub(r"&\w+;|<[^>]+>", "", s.lower()).replace("−", "-"))
 
 # ---------- answer matching (used by QA) ----------
 def _num_in(o):
@@ -103,7 +103,9 @@ def slips(correct, ks=(2, 5, 3, 10)):
         for w in (v + k, v - k):
             if w > 0:
                 txt = ind(w) if "," in m.group(0) or w >= 100000 else str(w)
-                out.append((correct[:m.start()] + txt + correct[m.end():], f"slipped by {k}"))
+                t2 = correct[:m.start()] + txt + correct[m.end():]
+                if w == 1: t2 = re.sub(r"\b1 (hours|years|days|minutes|seconds|weeks|months|men|women|pipes|workers)\b", lambda q: "1 " + q[1][:-1], t2)
+                out.append((t2, f"slipped by {k}"))
     return out
 def with_slips(add):
     """Wrap add() so whole-number answers always have enough whole-number distractors."""

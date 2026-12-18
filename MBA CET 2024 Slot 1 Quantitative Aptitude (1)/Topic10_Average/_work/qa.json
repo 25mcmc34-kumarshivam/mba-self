@@ -28,5 +28,6 @@
   "difficult": 10
  },
  "max_run": 2,
- "pattern": "PYQ Q10 and Q28 (2 marks): required average for the remaining period, and a new member raising the average (answer with units: items, kg). Medium questions use total = average × count in new structures: replacement, wrong entry corrected, overlapping groups, weighted groups, innings and consecutive numbers."
+ "pattern": "PYQ Q10 and Q28 (2 marks): required average for the remaining period, and a new member raising the average (answer with units: items, kg). Medium questions use total = average × count in new structures: replacement, wrong entry corrected, overlapping groups, weighted groups, innings and consecutive numbers.",
+ "skel_by_rule": false
 }

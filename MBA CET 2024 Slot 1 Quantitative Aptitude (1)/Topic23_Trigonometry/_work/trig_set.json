@@ -1,0 +1,2862 @@
+[
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Degrees to radians",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "Express 60° in radians.",
+  "correct": "π/3",
+  "wrong": [
+   [
+    "π/6",
+    "divided by 360"
+   ],
+   [
+    "2π/3",
+    "doubled"
+   ],
+   [
+    "π/4",
+    "used 45°"
+   ],
+   [
+    "3π",
+    "multiplied by π/60"
+   ]
+  ],
+  "method": "60 × π/180 = π/3.",
+  "p": {
+   "a": 60
+  },
+  "no": 1,
+  "key": "A",
+  "time": 30,
+  "why": {
+   "B": "divided by 360",
+   "C": "multiplied by π/60",
+   "D": "doubled",
+   "E": "used 45°"
+  },
+  "options": {
+   "A": "π/3",
+   "B": "π/6",
+   "C": "3π",
+   "D": "2π/3",
+   "E": "π/4"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Complementary angles",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "What is sin 25° ÷ cos 65°?",
+  "correct": "1",
+  "wrong": [
+   [
+    "0",
+    "subtracted"
+   ],
+   [
+    "tan 25°",
+    "divided as tan"
+   ],
+   [
+    "2",
+    "added"
+   ],
+   [
+    "sin 25° cos 25°",
+    "multiplied"
+   ]
+  ],
+  "method": "cos 65° = sin 25°, so the ratio is 1.",
+  "p": {
+   "a": 25
+  },
+  "no": 2,
+  "key": "E",
+  "time": 30,
+  "why": {
+   "A": "divided as tan",
+   "B": "multiplied",
+   "C": "added",
+   "D": "subtracted"
+  },
+  "options": {
+   "A": "tan 25°",
+   "B": "sin 25° cos 25°",
+   "C": "2",
+   "D": "0",
+   "E": "1"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Pythagorean identity",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "What is sin² 52° + cos² 52°?",
+  "correct": "1",
+  "wrong": [
+   [
+    "0",
+    "subtracted the terms"
+   ],
+   [
+    "2",
+    "added the squares as 1 each"
+   ],
+   [
+    "1/√2",
+    "used the 45° value"
+   ],
+   [
+    "sin 104°",
+    "used a double-angle form"
+   ]
+  ],
+  "method": "sin²θ + cos²θ = 1 for every θ.",
+  "p": {
+   "a": 52
+  },
+  "no": 3,
+  "key": "C",
+  "time": 30,
+  "why": {
+   "A": "used a double-angle form",
+   "B": "added the squares as 1 each",
+   "D": "subtracted the terms",
+   "E": "used the 45° value"
+  },
+  "options": {
+   "A": "sin 104°",
+   "B": "2",
+   "C": "1",
+   "D": "0",
+   "E": "1/√2"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "tan from sin and cos",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "If sin θ = 5/13 and cos θ = 12/13, what is tan θ?",
+  "correct": "5/12",
+  "wrong": [
+   [
+    "12/5",
+    "gave cot θ"
+   ],
+   [
+    "60/169",
+    "multiplied"
+   ],
+   [
+    "13/12",
+    "used the hypotenuse"
+   ],
+   [
+    "17/13",
+    "added"
+   ]
+  ],
+  "method": "tan θ = sin θ/cos θ = 5/12.",
+  "p": {
+   "s": [
+    5,
+    13
+   ],
+   "c": [
+    12,
+    13
+   ]
+  },
+  "no": 4,
+  "key": "D",
+  "time": 30,
+  "why": {
+   "A": "gave cot θ",
+   "B": "multiplied",
+   "C": "used the hypotenuse",
+   "E": "added"
+  },
+  "options": {
+   "A": "12/5",
+   "B": "60/169",
+   "C": "13/12",
+   "D": "5/12",
+   "E": "17/13"
+  }
+ },
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "Degrees to radians",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "Express 135° in radians.",
+  "correct": "3π/4",
+  "wrong": [
+   [
+    "3π/2",
+    "doubled"
+   ],
+   [
+    "π/4",
+    "used the reference angle"
+   ],
+   [
+    "5π/4",
+    "added π/2"
+   ],
+   [
+    "2π/3",
+    "used 120°"
+   ]
+  ],
+  "method": "135 × π/180 = 3π/4.",
+  "p": {
+   "a": 135
+  },
+  "no": 5,
+  "key": "A",
+  "time": 30,
+  "why": {
+   "B": "doubled",
+   "C": "used 120°",
+   "D": "used the reference angle",
+   "E": "added π/2"
+  },
+  "options": {
+   "A": "3π/4",
+   "B": "3π/2",
+   "C": "2π/3",
+   "D": "π/4",
+   "E": "5π/4"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Standard value",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "What is the value of tan 45°?",
+  "correct": "1",
+  "wrong": [
+   [
+    "√3",
+    "used tan 60°"
+   ],
+   [
+    "1/√3",
+    "used tan 30°"
+   ],
+   [
+    "0",
+    "used the 0° value"
+   ],
+   [
+    "1/√2",
+    "used sin 45°"
+   ]
+  ],
+  "method": "tan 45° = 1.",
+  "p": {
+   "f": "tan",
+   "a": 45
+  },
+  "no": 6,
+  "key": "D",
+  "time": 30,
+  "why": {
+   "A": "used sin 45°",
+   "B": "used tan 60°",
+   "C": "used tan 30°",
+   "E": "used the 0° value"
+  },
+  "options": {
+   "A": "1/√2",
+   "B": "√3",
+   "C": "1/√3",
+   "D": "1",
+   "E": "0"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "tan from sin and cos",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "If sin θ = 3/5 and cos θ = 4/5, what is tan θ?",
+  "correct": "3/4",
+  "wrong": [
+   [
+    "4/3",
+    "gave cot θ"
+   ],
+   [
+    "12/25",
+    "multiplied"
+   ],
+   [
+    "5/4",
+    "used the hypotenuse"
+   ],
+   [
+    "7/5",
+    "added"
+   ]
+  ],
+  "method": "tan θ = sin θ/cos θ = 3/4.",
+  "p": {
+   "s": [
+    3,
+    5
+   ],
+   "c": [
+    4,
+    5
+   ]
+  },
+  "no": 7,
+  "key": "E",
+  "time": 30,
+  "why": {
+   "A": "gave cot θ",
+   "B": "multiplied",
+   "C": "added",
+   "D": "used the hypotenuse"
+  },
+  "options": {
+   "A": "4/3",
+   "B": "12/25",
+   "C": "7/5",
+   "D": "5/4",
+   "E": "3/4"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "Pythagorean identity",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "What is sin² 37° + cos² 37°?",
+  "correct": "1",
+  "wrong": [
+   [
+    "0",
+    "subtracted the terms"
+   ],
+   [
+    "2",
+    "added the squares as 1 each"
+   ],
+   [
+    "1/√2",
+    "used the 45° value"
+   ],
+   [
+    "sin 74°",
+    "used a double-angle form"
+   ]
+  ],
+  "method": "sin²θ + cos²θ = 1 for every θ.",
+  "p": {
+   "a": 37
+  },
+  "no": 8,
+  "key": "D",
+  "time": 30,
+  "why": {
+   "A": "subtracted the terms",
+   "B": "added the squares as 1 each",
+   "C": "used the 45° value",
+   "E": "used a double-angle form"
+  },
+  "options": {
+   "A": "0",
+   "B": "2",
+   "C": "1/√2",
+   "D": "1",
+   "E": "sin 74°"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "Standard value",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "What is the value of sin 30°?",
+  "correct": "1/2",
+  "wrong": [
+   [
+    "√3/2",
+    "used the cos 30° value"
+   ],
+   [
+    "1/√2",
+    "used the 45° value"
+   ],
+   [
+    "0",
+    "used the 0° value"
+   ],
+   [
+    "2",
+    "inverted"
+   ]
+  ],
+  "method": "sin 30° = 1/2.",
+  "p": {
+   "f": "sin",
+   "a": 30
+  },
+  "no": 9,
+  "key": "A",
+  "time": 30,
+  "why": {
+   "B": "used the 0° value",
+   "C": "inverted",
+   "D": "used the cos 30° value",
+   "E": "used the 45° value"
+  },
+  "options": {
+   "A": "1/2",
+   "B": "0",
+   "C": "2",
+   "D": "√3/2",
+   "E": "1/√2"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "Complementary angles",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "What is sin 40° ÷ cos 50°?",
+  "correct": "1",
+  "wrong": [
+   [
+    "0",
+    "subtracted"
+   ],
+   [
+    "tan 40°",
+    "divided as tan"
+   ],
+   [
+    "2",
+    "added"
+   ],
+   [
+    "sin 40° cos 40°",
+    "multiplied"
+   ]
+  ],
+  "method": "cos 50° = sin 40°, so the ratio is 1.",
+  "p": {
+   "a": 40
+  },
+  "no": 10,
+  "key": "C",
+  "time": 30,
+  "why": {
+   "A": "divided as tan",
+   "B": "multiplied",
+   "D": "subtracted",
+   "E": "added"
+  },
+  "options": {
+   "A": "tan 40°",
+   "B": "sin 40° cos 40°",
+   "C": "1",
+   "D": "0",
+   "E": "2"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "cot from cosec",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "θ is acute and cosec θ = 5/4. What is cot θ?",
+  "correct": "3/4",
+  "wrong": [
+   [
+    "4/3",
+    "gave tan θ"
+   ],
+   [
+    "4/5",
+    "gave sin θ"
+   ],
+   [
+    "5/3",
+    "gave sec θ"
+   ],
+   [
+    "1/4",
+    "subtracted"
+   ]
+  ],
+  "method": "cot²θ = cosec²θ − 1 = 9/16 → cot θ = 3/4.",
+  "p": {
+   "n": 5,
+   "d": 4
+  },
+  "no": 11,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "gave tan θ",
+   "C": "gave sin θ",
+   "D": "gave sec θ",
+   "E": "subtracted"
+  },
+  "options": {
+   "A": "4/3",
+   "B": "3/4",
+   "C": "4/5",
+   "D": "5/3",
+   "E": "1/4"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "sec from tan",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "θ is acute and tan θ = 8/15. What is sec θ?",
+  "correct": "17/15",
+  "wrong": [
+   [
+    "17/8",
+    "gave cosec θ"
+   ],
+   [
+    "15/17",
+    "gave cos θ"
+   ],
+   [
+    "23/15",
+    "used 1 + tan θ"
+   ],
+   [
+    "8/17",
+    "gave sin θ"
+   ]
+  ],
+  "method": "sec²θ = 1 + tan²θ = 289/225 → sec θ = 17/15.",
+  "p": {
+   "o": 8,
+   "a": 15
+  },
+  "no": 12,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "gave cos θ",
+   "B": "used 1 + tan θ",
+   "C": "gave sin θ",
+   "D": "gave cosec θ"
+  },
+  "options": {
+   "A": "15/17",
+   "B": "23/15",
+   "C": "8/17",
+   "D": "17/8",
+   "E": "17/15"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Sum and difference values",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "Evaluate sin 30° cos 60° + cos 30° sin 60°.",
+  "correct": "1",
+  "wrong": [
+   [
+    "1/2",
+    "used the 30° value"
+   ],
+   [
+    "√3/2",
+    "used the 60° value"
+   ],
+   [
+    "0",
+    "thought the terms cancel"
+   ],
+   [
+    "2",
+    "added 1 + 1"
+   ]
+  ],
+  "method": "It is sin(30° + 60°) = 1.",
+  "p": {
+   "kind": "plus"
+  },
+  "no": 13,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "thought the terms cancel",
+   "C": "used the 30° value",
+   "D": "used the 60° value",
+   "E": "added 1 + 1"
+  },
+  "options": {
+   "A": "0",
+   "B": "1",
+   "C": "1/2",
+   "D": "√3/2",
+   "E": "2"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Two angles of elevation",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "The angle of elevation of a tower's top is 30° from a point P. After walking 40 m towards the tower it becomes 60°. How tall is the tower?",
+  "correct": "20√3 m",
+  "wrong": [
+   [
+    "40√3 m",
+    "forgot to halve"
+   ],
+   [
+    "20 m",
+    "used sin 30°"
+   ],
+   [
+    "40 m",
+    "took the walk as the height"
+   ],
+   [
+    "40√3/3 m",
+    "used tan 30°"
+   ]
+  ],
+  "method": "h cot 30° − h cot 60° = 40 → h(√3 − 1/√3) = 40 → h = 20√3 m.",
+  "p": {
+   "walk": 40
+  },
+  "no": 14,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "took the walk as the height",
+   "B": "forgot to halve",
+   "C": "used tan 30°",
+   "E": "used sin 30°"
+  },
+  "options": {
+   "A": "40 m",
+   "B": "40√3 m",
+   "C": "40√3/3 m",
+   "D": "20√3 m",
+   "E": "20 m"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Ladder against a wall",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "A 10 m ladder leans against a wall, making 60° with the ground. How high up the wall does it reach?",
+  "correct": "5√3 m",
+  "wrong": [
+   [
+    "5 m",
+    "used cos for the height"
+   ],
+   [
+    "10 m",
+    "gave the ladder length"
+   ],
+   [
+    "10√3 m",
+    "used tan"
+   ],
+   [
+    "6 m",
+    "slipped"
+   ]
+  ],
+  "method": "height = L sin 60° = 5√3 m.",
+  "p": {
+   "L": 10,
+   "ask": "height"
+  },
+  "no": 15,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "slipped",
+   "B": "used tan",
+   "D": "gave the ladder length",
+   "E": "used cos for the height"
+  },
+  "options": {
+   "A": "6 m",
+   "B": "10√3 m",
+   "C": "5√3 m",
+   "D": "10 m",
+   "E": "5 m"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Ratio of standard values",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "Simplify tan 60° ÷ tan 30° using standard values.",
+  "correct": "3",
+  "wrong": [
+   [
+    "1",
+    "assumed equal values"
+   ],
+   [
+    "1/3",
+    "inverted"
+   ],
+   [
+    "√3",
+    "used one value"
+   ],
+   [
+    "2",
+    "doubled"
+   ]
+  ],
+  "method": "√3 ÷ (1/√3) = 3.",
+  "p": {
+   "kind": "t"
+  },
+  "no": 16,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "doubled",
+   "C": "inverted",
+   "D": "assumed equal values",
+   "E": "used one value"
+  },
+  "options": {
+   "A": "2",
+   "B": "3",
+   "C": "1/3",
+   "D": "1",
+   "E": "√3"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Height from elevation",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "From a point 30 m from the foot of a tower, the angle of elevation of its top is 30°. How tall is the tower?",
+  "correct": "10√3 m",
+  "wrong": [
+   [
+    "30√3 m",
+    "used cot instead of tan"
+   ],
+   [
+    "15 m",
+    "used sin"
+   ],
+   [
+    "15√3 m",
+    "used cos"
+   ],
+   [
+    "30 m",
+    "assumed 45°"
+   ]
+  ],
+  "method": "h = 30 × tan 30° = 10√3 m.",
+  "p": {
+   "ang": 30,
+   "d": 30
+  },
+  "no": 17,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "used cos",
+   "C": "used sin",
+   "D": "assumed 45°",
+   "E": "used cot instead of tan"
+  },
+  "options": {
+   "A": "15√3 m",
+   "B": "10√3 m",
+   "C": "15 m",
+   "D": "30 m",
+   "E": "30√3 m"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Double-angle values",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "What is 2 sin 30° cos 30°?",
+  "correct": "√3/2",
+  "wrong": [
+   [
+    "1/2",
+    "used sin 30°"
+   ],
+   [
+    "1",
+    "used the identity sin² + cos²"
+   ],
+   [
+    "√3",
+    "forgot to halve"
+   ],
+   [
+    "√3/4",
+    "did not double"
+   ]
+  ],
+  "method": "It is sin 60° = √3/2.",
+  "p": {
+   "kind": "2sc"
+  },
+  "no": 18,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "did not double",
+   "B": "used sin 30°",
+   "C": "forgot to halve",
+   "E": "used the identity sin² + cos²"
+  },
+  "options": {
+   "A": "√3/4",
+   "B": "1/2",
+   "C": "√3",
+   "D": "√3/2",
+   "E": "1"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "sin from tan",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "θ is acute and tan θ = 3/4. What is sin θ?",
+  "correct": "3/5",
+  "wrong": [
+   [
+    "4/5",
+    "gave cos θ"
+   ],
+   [
+    "3/7",
+    "used the sum of sides"
+   ],
+   [
+    "5/3",
+    "gave cosec θ"
+   ],
+   [
+    "3/4",
+    "repeated tan θ"
+   ]
+  ],
+  "method": "Hypotenuse = √(3² + 4²) = 5; sin θ = 3/5.",
+  "p": {
+   "o": 3,
+   "a": 4
+  },
+  "no": 19,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "repeated tan θ",
+   "B": "used the sum of sides",
+   "D": "gave cosec θ",
+   "E": "gave cos θ"
+  },
+  "options": {
+   "A": "3/4",
+   "B": "3/7",
+   "C": "3/5",
+   "D": "5/3",
+   "E": "4/5"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Kite string",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "A kite flies 50 m above the ground. Its string is straight and makes 45° with the ground. How long is the string?",
+  "correct": "50√2 m",
+  "wrong": [
+   [
+    "25√2 m",
+    "multiplied by sin"
+   ],
+   [
+    "50 m",
+    "gave the horizontal distance"
+   ],
+   [
+    "100 m",
+    "doubled"
+   ],
+   [
+    "25 m",
+    "halved"
+   ]
+  ],
+  "method": "L = 50 ÷ sin 45° = 50√2 m.",
+  "p": {
+   "ang": 45,
+   "h": 50
+  },
+  "no": 20,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "gave the horizontal distance",
+   "C": "doubled",
+   "D": "multiplied by sin",
+   "E": "halved"
+  },
+  "options": {
+   "A": "50√2 m",
+   "B": "50 m",
+   "C": "100 m",
+   "D": "25√2 m",
+   "E": "25 m"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "Height from elevation",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "From a point 20 m from the foot of a tower, the angle of elevation of its top is 60°. How tall is the tower?",
+  "correct": "20√3 m",
+  "wrong": [
+   [
+    "20√3/3 m",
+    "used cot instead of tan"
+   ],
+   [
+    "10√3 m",
+    "used sin"
+   ],
+   [
+    "10 m",
+    "used cos"
+   ],
+   [
+    "20 m",
+    "assumed 45°"
+   ]
+  ],
+  "method": "h = 20 × tan 60° = 20√3 m.",
+  "p": {
+   "ang": 60,
+   "d": 20
+  },
+  "no": 21,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "used sin",
+   "C": "assumed 45°",
+   "D": "used cot instead of tan",
+   "E": "used cos"
+  },
+  "options": {
+   "A": "10√3 m",
+   "B": "20√3 m",
+   "C": "20 m",
+   "D": "20√3/3 m",
+   "E": "10 m"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Angle from an equation",
+  "fmt": "angle",
+  "scenario": "",
+  "stem": "θ is acute and √3 tan θ = 3. What is θ?",
+  "correct": "60°",
+  "wrong": [
+   [
+    "30°",
+    "used the 30° values"
+   ],
+   [
+    "45°",
+    "took tan θ = 1"
+   ],
+   [
+    "90°",
+    "assumed the maximum"
+   ],
+   [
+    "75°",
+    "slipped by 15°"
+   ]
+  ],
+  "method": "tan θ = 3/√3 = √3 → θ = 60°.",
+  "p": {
+   "kind": "tan"
+  },
+  "no": 22,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "took tan θ = 1",
+   "B": "used the 30° values",
+   "C": "slipped by 15°",
+   "E": "assumed the maximum"
+  },
+  "options": {
+   "A": "45°",
+   "B": "30°",
+   "C": "75°",
+   "D": "60°",
+   "E": "90°"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "sin from tan",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "θ is acute and tan θ = 5/12. What is sin θ?",
+  "correct": "5/13",
+  "wrong": [
+   [
+    "12/13",
+    "gave cos θ"
+   ],
+   [
+    "5/17",
+    "used the sum of sides"
+   ],
+   [
+    "13/5",
+    "gave cosec θ"
+   ],
+   [
+    "5/12",
+    "repeated tan θ"
+   ]
+  ],
+  "method": "Hypotenuse = √(5² + 12²) = 13; sin θ = 5/13.",
+  "p": {
+   "o": 5,
+   "a": 12
+  },
+  "no": 23,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "gave cos θ",
+   "C": "repeated tan θ",
+   "D": "used the sum of sides",
+   "E": "gave cosec θ"
+  },
+  "options": {
+   "A": "12/13",
+   "B": "5/13",
+   "C": "5/12",
+   "D": "5/17",
+   "E": "13/5"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "Ratio of standard values",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "Simplify sin 60° ÷ cos 60° using standard values.",
+  "correct": "√3",
+  "wrong": [
+   [
+    "1",
+    "assumed equal values"
+   ],
+   [
+    "1/√3",
+    "inverted"
+   ],
+   [
+    "3",
+    "squared"
+   ],
+   [
+    "2",
+    "doubled"
+   ]
+  ],
+  "method": "tan 60° = √3.",
+  "p": {
+   "kind": "sc"
+  },
+  "no": 24,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "squared",
+   "B": "assumed equal values",
+   "C": "inverted",
+   "D": "doubled"
+  },
+  "options": {
+   "A": "3",
+   "B": "1",
+   "C": "1/√3",
+   "D": "2",
+   "E": "√3"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Maximum of a sin θ + b cos θ",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What is the greatest value of 3 sin θ + 4 cos θ?",
+  "correct": "5",
+  "wrong": [
+   [
+    "7",
+    "added the coefficients"
+   ],
+   [
+    "4",
+    "took the larger coefficient"
+   ],
+   [
+    "25",
+    "forgot the square root"
+   ],
+   [
+    "1",
+    "subtracted"
+   ]
+  ],
+  "method": "Maximum = √(3² + 4²) = 5.",
+  "p": {
+   "a": 3,
+   "b": 4
+  },
+  "no": 25,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "subtracted",
+   "B": "forgot the square root",
+   "D": "took the larger coefficient",
+   "E": "added the coefficients"
+  },
+  "options": {
+   "A": "1",
+   "B": "25",
+   "C": "5",
+   "D": "4",
+   "E": "7"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Length of a shadow",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "A pole 18 m tall casts a shadow when the sun's elevation is 60°. How long is the shadow?",
+  "correct": "6√3 m",
+  "wrong": [
+   [
+    "18√3 m",
+    "used tan instead of cot"
+   ],
+   [
+    "12√3 m",
+    "gave the sun-ray length"
+   ],
+   [
+    "36 m",
+    "doubled"
+   ],
+   [
+    "9 m",
+    "used cos"
+   ]
+  ],
+  "method": "shadow = 18 ÷ tan 60° = 6√3 m.",
+  "p": {
+   "ang": 60,
+   "h": 18
+  },
+  "no": 26,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "used tan instead of cot",
+   "C": "gave the sun-ray length",
+   "D": "doubled",
+   "E": "used cos"
+  },
+  "options": {
+   "A": "18√3 m",
+   "B": "6√3 m",
+   "C": "12√3 m",
+   "D": "36 m",
+   "E": "9 m"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "cot from cosec",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "θ is acute and cosec θ = 13/5. What is cot θ?",
+  "correct": "12/5",
+  "wrong": [
+   [
+    "5/12",
+    "gave tan θ"
+   ],
+   [
+    "5/13",
+    "gave sin θ"
+   ],
+   [
+    "13/12",
+    "gave sec θ"
+   ],
+   [
+    "8/5",
+    "subtracted"
+   ]
+  ],
+  "method": "cot²θ = cosec²θ − 1 = 144/25 → cot θ = 12/5.",
+  "p": {
+   "n": 13,
+   "d": 5
+  },
+  "no": 27,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "gave tan θ",
+   "C": "subtracted",
+   "D": "gave sec θ",
+   "E": "gave sin θ"
+  },
+  "options": {
+   "A": "12/5",
+   "B": "5/12",
+   "C": "8/5",
+   "D": "13/12",
+   "E": "5/13"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Angle of depression",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "From the top of a 30 m cliff, a boat is seen at an angle of depression of 30°. How far is the boat from the foot of the cliff?",
+  "correct": "30√3 m",
+  "wrong": [
+   [
+    "10√3 m",
+    "used tan instead of cot"
+   ],
+   [
+    "60 m",
+    "gave the line-of-sight distance"
+   ],
+   [
+    "15√3 m",
+    "used cos"
+   ],
+   [
+    "15 m",
+    "halved"
+   ]
+  ],
+  "method": "d = 30 ÷ tan 30° = 30√3 m.",
+  "p": {
+   "ang": 30,
+   "h": 30
+  },
+  "no": 28,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "used cos",
+   "B": "gave the line-of-sight distance",
+   "D": "used tan instead of cot",
+   "E": "halved"
+  },
+  "options": {
+   "A": "15√3 m",
+   "B": "60 m",
+   "C": "30√3 m",
+   "D": "10√3 m",
+   "E": "15 m"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "Double-angle values",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "What is cos² 30° − sin² 30°?",
+  "correct": "1/2",
+  "wrong": [
+   [
+    "√3/2",
+    "used sin 60°"
+   ],
+   [
+    "1",
+    "added instead of subtracting"
+   ],
+   [
+    "0",
+    "thought they cancel"
+   ],
+   [
+    "1/4",
+    "squared the 30° value"
+   ]
+  ],
+  "method": "It is cos 60° = 1/2.",
+  "p": {
+   "kind": "c2s2"
+  },
+  "no": 29,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "thought they cancel",
+   "B": "squared the 30° value",
+   "D": "used sin 60°",
+   "E": "added instead of subtracting"
+  },
+  "options": {
+   "A": "0",
+   "B": "1/4",
+   "C": "1/2",
+   "D": "√3/2",
+   "E": "1"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Double-angle form",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "What is 1 − 2 sin² 30°?",
+  "correct": "1/2",
+  "wrong": [
+   [
+    "0",
+    "took sin 30° as 1/√2"
+   ],
+   [
+    "1",
+    "dropped the squared term"
+   ],
+   [
+    "3/4",
+    "used sin² 30° = 1/8"
+   ],
+   [
+    "−1/2",
+    "flipped the sign"
+   ]
+  ],
+  "method": "cos 60° = 1/2.",
+  "p": {
+   "kind": "s"
+  },
+  "no": 30,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "dropped the squared term",
+   "B": "flipped the sign",
+   "C": "took sin 30° as 1/√2",
+   "E": "used sin² 30° = 1/8"
+  },
+  "options": {
+   "A": "1",
+   "B": "−1/2",
+   "C": "0",
+   "D": "1/2",
+   "E": "3/4"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "Kite string",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "A kite flies 60 m above the ground. Its string is straight and makes 30° with the ground. How long is the string?",
+  "correct": "120 m",
+  "wrong": [
+   [
+    "30 m",
+    "multiplied by sin"
+   ],
+   [
+    "60√3 m",
+    "gave the horizontal distance"
+   ],
+   [
+    "60 m",
+    "gave the height"
+   ],
+   [
+    "40√3 m",
+    "used cos"
+   ]
+  ],
+  "method": "L = 60 ÷ sin 30° = 120 m.",
+  "p": {
+   "ang": 30,
+   "h": 60
+  },
+  "no": 31,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "used cos",
+   "B": "gave the horizontal distance",
+   "C": "gave the height",
+   "D": "multiplied by sin"
+  },
+  "options": {
+   "A": "40√3 m",
+   "B": "60√3 m",
+   "C": "60 m",
+   "D": "30 m",
+   "E": "120 m"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "cos from sin",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "θ is acute and sin θ = 5/13. What is cos θ?",
+  "correct": "12/13",
+  "wrong": [
+   [
+    "8/13",
+    "subtracted the numerators"
+   ],
+   [
+    "5/12",
+    "gave tan θ"
+   ],
+   [
+    "13/12",
+    "gave sec θ"
+   ],
+   [
+    "5/13",
+    "repeated sin θ"
+   ]
+  ],
+  "method": "cos θ = √(1 − 25/169) = 12/13.",
+  "p": {
+   "a": 5,
+   "h": 13
+  },
+  "no": 32,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "gave tan θ",
+   "B": "gave sec θ",
+   "D": "repeated sin θ",
+   "E": "subtracted the numerators"
+  },
+  "options": {
+   "A": "5/12",
+   "B": "13/12",
+   "C": "12/13",
+   "D": "5/13",
+   "E": "8/13"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Reciprocal ratios",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "Find the value of cot 45° + cosec 90°.",
+  "correct": "2",
+  "wrong": [
+   [
+    "1",
+    "took cosec 90° as 0"
+   ],
+   [
+    "3",
+    "slipped by 1"
+   ],
+   [
+    "1 + √2",
+    "used cosec 45°"
+   ],
+   [
+    "0",
+    "took cot 45° as 0"
+   ]
+  ],
+  "method": "1 + 1 = 2.",
+  "p": {
+   "kind": "cc"
+  },
+  "no": 33,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "used cosec 45°",
+   "B": "took cot 45° as 0",
+   "C": "slipped by 1",
+   "D": "took cosec 90° as 0"
+  },
+  "options": {
+   "A": "1 + √2",
+   "B": "0",
+   "C": "3",
+   "D": "1",
+   "E": "2"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "Maximum of a sin θ + b cos θ",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "What is the greatest value of 5 sin θ + 12 cos θ?",
+  "correct": "13",
+  "wrong": [
+   [
+    "17",
+    "added the coefficients"
+   ],
+   [
+    "12",
+    "took the larger coefficient"
+   ],
+   [
+    "169",
+    "forgot the square root"
+   ],
+   [
+    "7",
+    "subtracted"
+   ]
+  ],
+  "method": "Maximum = √(5² + 12²) = 13.",
+  "p": {
+   "a": 5,
+   "b": 12
+  },
+  "no": 34,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "subtracted",
+   "C": "took the larger coefficient",
+   "D": "added the coefficients",
+   "E": "forgot the square root"
+  },
+  "options": {
+   "A": "13",
+   "B": "7",
+   "C": "12",
+   "D": "17",
+   "E": "169"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "Two angles of elevation",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "The angle of elevation of a tower's top is 30° from a point P. After walking 20 m towards the tower it becomes 60°. How tall is the tower?",
+  "correct": "10√3 m",
+  "wrong": [
+   [
+    "20√3 m",
+    "forgot to halve"
+   ],
+   [
+    "10 m",
+    "used sin 30°"
+   ],
+   [
+    "20 m",
+    "took the walk as the height"
+   ],
+   [
+    "20√3/3 m",
+    "used tan 30°"
+   ]
+  ],
+  "method": "h cot 30° − h cot 60° = 20 → h(√3 − 1/√3) = 20 → h = 10√3 m.",
+  "p": {
+   "walk": 20
+  },
+  "no": 35,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "took the walk as the height",
+   "B": "used tan 30°",
+   "D": "used sin 30°",
+   "E": "forgot to halve"
+  },
+  "options": {
+   "A": "20 m",
+   "B": "20√3/3 m",
+   "C": "10√3 m",
+   "D": "10 m",
+   "E": "20√3 m"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Co-function equation",
+  "fmt": "angle",
+  "scenario": "",
+  "stem": "θ is acute and sin(90° − θ) = 1/2. What is θ?",
+  "correct": "60°",
+  "wrong": [
+   [
+    "30°",
+    "used the other ratio"
+   ],
+   [
+    "45°",
+    "used 45°"
+   ],
+   [
+    "90°",
+    "assumed the maximum"
+   ],
+   [
+    "150°",
+    "added 90°"
+   ]
+  ],
+  "method": "sin(90° − θ) = cos θ = 1/2 → θ = 60°.",
+  "p": {
+   "f": "sin(90° − θ)"
+  },
+  "no": 36,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "used the other ratio",
+   "C": "assumed the maximum",
+   "D": "used 45°",
+   "E": "added 90°"
+  },
+  "options": {
+   "A": "60°",
+   "B": "30°",
+   "C": "90°",
+   "D": "45°",
+   "E": "150°"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "Reciprocal ratios",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "Find the value of cosec 30° + sec 60°.",
+  "correct": "4",
+  "wrong": [
+   [
+    "1",
+    "used sin 30° + cos 60°"
+   ],
+   [
+    "2",
+    "halved"
+   ],
+   [
+    "5",
+    "slipped by 1"
+   ],
+   [
+    "2 + 2/√3",
+    "used sec 30° for sec 60°"
+   ]
+  ],
+  "method": "2 + 2 = 4.",
+  "p": {
+   "kind": "cs"
+  },
+  "no": 37,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "slipped by 1",
+   "B": "halved",
+   "C": "used sin 30° + cos 60°",
+   "D": "used sec 30° for sec 60°"
+  },
+  "options": {
+   "A": "5",
+   "B": "2",
+   "C": "1",
+   "D": "2 + 2/√3",
+   "E": "4"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "Co-function equation",
+  "fmt": "angle",
+  "scenario": "",
+  "stem": "θ is acute and cos(90° − θ) = 1/2. What is θ?",
+  "correct": "30°",
+  "wrong": [
+   [
+    "60°",
+    "used the other ratio"
+   ],
+   [
+    "45°",
+    "used 45°"
+   ],
+   [
+    "90°",
+    "assumed the maximum"
+   ],
+   [
+    "120°",
+    "added 90°"
+   ]
+  ],
+  "method": "cos(90° − θ) = sin θ = 1/2 → θ = 30°.",
+  "p": {
+   "f": "cos(90° − θ)"
+  },
+  "no": 38,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "assumed the maximum",
+   "B": "used the other ratio",
+   "D": "added 90°",
+   "E": "used 45°"
+  },
+  "options": {
+   "A": "90°",
+   "B": "60°",
+   "C": "30°",
+   "D": "120°",
+   "E": "45°"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "Length of a shadow",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "A pole 25 m tall casts a shadow when the sun's elevation is 45°. How long is the shadow?",
+  "correct": "25 m",
+  "wrong": [
+   [
+    "25√2 m",
+    "gave the sun-ray length"
+   ],
+   [
+    "50 m",
+    "doubled"
+   ],
+   [
+    "25√2/2 m",
+    "used cos"
+   ],
+   [
+    "25/2 m",
+    "halved"
+   ]
+  ],
+  "method": "shadow = 25 ÷ tan 45° = 25 m.",
+  "p": {
+   "ang": 45,
+   "h": 25
+  },
+  "no": 39,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "used cos",
+   "C": "doubled",
+   "D": "gave the sun-ray length",
+   "E": "halved"
+  },
+  "options": {
+   "A": "25 m",
+   "B": "25√2/2 m",
+   "C": "50 m",
+   "D": "25√2 m",
+   "E": "25/2 m"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "Double-angle form",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "What is 2 cos² 45° − 1?",
+  "correct": "0",
+  "wrong": [
+   [
+    "1",
+    "dropped the −1"
+   ],
+   [
+    "1/2",
+    "used cos 45° = 1/2"
+   ],
+   [
+    "√2 − 1",
+    "did not square"
+   ],
+   [
+    "−1/2",
+    "flipped the sign"
+   ]
+  ],
+  "method": "cos 90° = 0.",
+  "p": {
+   "kind": "c"
+  },
+  "no": 40,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "did not square",
+   "B": "dropped the −1",
+   "C": "flipped the sign",
+   "E": "used cos 45° = 1/2"
+  },
+  "options": {
+   "A": "√2 − 1",
+   "B": "1",
+   "C": "−1/2",
+   "D": "0",
+   "E": "1/2"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Sum of squares of values",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Evaluate tan² 60° + cot² 45°.",
+  "correct": "4",
+  "wrong": [
+   [
+    "1",
+    "used the identity wrongly"
+   ],
+   [
+    "2",
+    "took tan² 60° as 1"
+   ],
+   [
+    "5",
+    "slipped by 1"
+   ],
+   [
+    "10/3",
+    "used tan 30°"
+   ]
+  ],
+  "method": "3 + 1 = 4.",
+  "p": {
+   "kind": "t"
+  },
+  "no": 41,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "took tan² 60° as 1",
+   "B": "slipped by 1",
+   "C": "used tan 30°",
+   "E": "used the identity wrongly"
+  },
+  "options": {
+   "A": "2",
+   "B": "5",
+   "C": "10/3",
+   "D": "4",
+   "E": "1"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "Angle from an equation",
+  "fmt": "angle",
+  "scenario": "",
+  "stem": "θ is acute and sin θ + cos θ = √2. What is θ?",
+  "correct": "45°",
+  "wrong": [
+   [
+    "30°",
+    "used the 30° values"
+   ],
+   [
+    "60°",
+    "used the 60° values"
+   ],
+   [
+    "90°",
+    "assumed the maximum"
+   ],
+   [
+    "0°",
+    "took the minimum"
+   ]
+  ],
+  "method": "sin 45° + cos 45° = 2/√2 = √2 → θ = 45°.",
+  "p": {
+   "kind": "sum"
+  },
+  "no": 42,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "took the minimum",
+   "C": "used the 60° values",
+   "D": "used the 30° values",
+   "E": "assumed the maximum"
+  },
+  "options": {
+   "A": "0°",
+   "B": "45°",
+   "C": "60°",
+   "D": "30°",
+   "E": "90°"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "Sum and difference values",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "Evaluate sin 60° cos 30° − cos 60° sin 30°.",
+  "correct": "1/2",
+  "wrong": [
+   [
+    "1",
+    "added instead of subtracting"
+   ],
+   [
+    "√3/2",
+    "used the 60° value"
+   ],
+   [
+    "0",
+    "thought the terms cancel"
+   ],
+   [
+    "1/√2",
+    "used the 45° value"
+   ]
+  ],
+  "method": "It is sin(60° − 30°) = 1/2.",
+  "p": {
+   "kind": "minus"
+  },
+  "no": 43,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "used the 45° value",
+   "C": "added instead of subtracting",
+   "D": "used the 60° value",
+   "E": "thought the terms cancel"
+  },
+  "options": {
+   "A": "1/2",
+   "B": "1/√2",
+   "C": "1",
+   "D": "√3/2",
+   "E": "0"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Angles beyond 90°",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "What is cos 120°?",
+  "correct": "−1/2",
+  "wrong": [
+   [
+    "1/2",
+    "got the sign wrong"
+   ],
+   [
+    "−√3/2",
+    "used sin instead of cos"
+   ],
+   [
+    "0",
+    "used 90°"
+   ],
+   [
+    "1",
+    "assumed the maximum"
+   ]
+  ],
+  "method": "cos 120° = −cos 60° = −1/2.",
+  "p": {
+   "f": "cos",
+   "a": 120
+  },
+  "no": 44,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "used sin instead of cos",
+   "B": "used 90°",
+   "C": "got the sign wrong",
+   "D": "assumed the maximum"
+  },
+  "options": {
+   "A": "−√3/2",
+   "B": "0",
+   "C": "1/2",
+   "D": "1",
+   "E": "−1/2"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "cos from sin",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "θ is acute and sin θ = 3/5. What is cos θ?",
+  "correct": "4/5",
+  "wrong": [
+   [
+    "2/5",
+    "subtracted the numerators"
+   ],
+   [
+    "3/4",
+    "gave tan θ"
+   ],
+   [
+    "5/4",
+    "gave sec θ"
+   ],
+   [
+    "3/5",
+    "repeated sin θ"
+   ]
+  ],
+  "method": "cos θ = √(1 − 9/25) = 4/5.",
+  "p": {
+   "a": 3,
+   "h": 5
+  },
+  "no": 45,
+  "key": "A",
+  "time": 50,
+  "why": {
+   "B": "gave sec θ",
+   "C": "repeated sin θ",
+   "D": "subtracted the numerators",
+   "E": "gave tan θ"
+  },
+  "options": {
+   "A": "4/5",
+   "B": "5/4",
+   "C": "3/5",
+   "D": "2/5",
+   "E": "3/4"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "Angles beyond 90°",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "What is sin 150°?",
+  "correct": "1/2",
+  "wrong": [
+   [
+    "−1/2",
+    "got the sign wrong"
+   ],
+   [
+    "√3/2",
+    "used the wrong reference ratio"
+   ],
+   [
+    "0",
+    "used 90°"
+   ],
+   [
+    "1",
+    "assumed the maximum"
+   ]
+  ],
+  "method": "sin 150° = sin 30° = 1/2.",
+  "p": {
+   "f": "sin",
+   "a": 150
+  },
+  "no": 46,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "used 90°",
+   "B": "assumed the maximum",
+   "C": "used the wrong reference ratio",
+   "E": "got the sign wrong"
+  },
+  "options": {
+   "A": "0",
+   "B": "1",
+   "C": "√3/2",
+   "D": "1/2",
+   "E": "−1/2"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "sec from tan",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "θ is acute and tan θ = 5/12. What is sec θ?",
+  "correct": "13/12",
+  "wrong": [
+   [
+    "13/5",
+    "gave cosec θ"
+   ],
+   [
+    "12/13",
+    "gave cos θ"
+   ],
+   [
+    "17/12",
+    "used 1 + tan θ"
+   ],
+   [
+    "5/13",
+    "gave sin θ"
+   ]
+  ],
+  "method": "sec²θ = 1 + tan²θ = 169/144 → sec θ = 13/12.",
+  "p": {
+   "o": 5,
+   "a": 12
+  },
+  "no": 47,
+  "key": "C",
+  "time": 50,
+  "why": {
+   "A": "gave cosec θ",
+   "B": "gave sin θ",
+   "D": "gave cos θ",
+   "E": "used 1 + tan θ"
+  },
+  "options": {
+   "A": "13/5",
+   "B": "5/13",
+   "C": "13/12",
+   "D": "12/13",
+   "E": "17/12"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "Sum of squares of values",
+  "fmt": "fraction",
+  "scenario": "",
+  "stem": "Evaluate sin² 60° + cos² 45°.",
+  "correct": "5/4",
+  "wrong": [
+   [
+    "1",
+    "used the identity wrongly"
+   ],
+   [
+    "3/2",
+    "used sin 60° = √3/2 without squaring"
+   ],
+   [
+    "9/4",
+    "slipped by 1"
+   ],
+   [
+    "1/2",
+    "dropped a term"
+   ]
+  ],
+  "method": "3/4 + 1/2 = 5/4.",
+  "p": {
+   "kind": "s"
+  },
+  "no": 48,
+  "key": "B",
+  "time": 50,
+  "why": {
+   "A": "dropped a term",
+   "C": "used sin 60° = √3/2 without squaring",
+   "D": "used the identity wrongly",
+   "E": "slipped by 1"
+  },
+  "options": {
+   "A": "1/2",
+   "B": "5/4",
+   "C": "3/2",
+   "D": "1",
+   "E": "9/4"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "Ladder against a wall",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "A 12 m ladder leans against a wall, making 60° with the ground. How far is its foot from the wall?",
+  "correct": "6 m",
+  "wrong": [
+   [
+    "6√3 m",
+    "used sin for the base"
+   ],
+   [
+    "12 m",
+    "gave the ladder length"
+   ],
+   [
+    "12√3 m",
+    "used tan"
+   ],
+   [
+    "24 m",
+    "divided by cos"
+   ]
+  ],
+  "method": "base = L cos 60° = 6 m.",
+  "p": {
+   "L": 12,
+   "ask": "foot"
+  },
+  "no": 49,
+  "key": "E",
+  "time": 50,
+  "why": {
+   "A": "divided by cos",
+   "B": "gave the ladder length",
+   "C": "used sin for the base",
+   "D": "used tan"
+  },
+  "options": {
+   "A": "24 m",
+   "B": "12 m",
+   "C": "6√3 m",
+   "D": "12√3 m",
+   "E": "6 m"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "Angle of depression",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "From the top of a 50 m cliff, a boat is seen at an angle of depression of 45°. How far is the boat from the foot of the cliff?",
+  "correct": "50 m",
+  "wrong": [
+   [
+    "50√2 m",
+    "gave the line-of-sight distance"
+   ],
+   [
+    "100 m",
+    "doubled"
+   ],
+   [
+    "25√2 m",
+    "used cos"
+   ],
+   [
+    "25 m",
+    "halved"
+   ]
+  ],
+  "method": "d = 50 ÷ tan 45° = 50 m.",
+  "p": {
+   "ang": 45,
+   "h": 50
+  },
+  "no": 50,
+  "key": "D",
+  "time": 50,
+  "why": {
+   "A": "halved",
+   "B": "used cos",
+   "C": "gave the line-of-sight distance",
+   "E": "doubled"
+  },
+  "options": {
+   "A": "25 m",
+   "B": "25√2 m",
+   "C": "50√2 m",
+   "D": "50 m",
+   "E": "100 m"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Observers on both sides",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "A tower is 30√3 m tall. Two people on opposite sides of it see its top at 30° and 60°. How far apart are they?",
+  "correct": "120 m",
+  "wrong": [
+   [
+    "60 m",
+    "put them on the same side"
+   ],
+   [
+    "90 m",
+    "counted one person"
+   ],
+   [
+    "30 m",
+    "counted the nearer person"
+   ],
+   [
+    "240 m",
+    "doubled"
+   ]
+  ],
+  "method": "90 m + 30 m = 120 m.",
+  "p": {
+   "h": 30
+  },
+  "no": 51,
+  "key": "D",
+  "time": 80,
+  "why": {
+   "A": "counted the nearer person",
+   "B": "counted one person",
+   "C": "doubled",
+   "E": "put them on the same side"
+  },
+  "options": {
+   "A": "30 m",
+   "B": "90 m",
+   "C": "240 m",
+   "D": "120 m",
+   "E": "60 m"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Eliminate θ",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "If x = 3 sec θ and y = 3 tan θ, what is x² − y²?",
+  "correct": "9",
+  "wrong": [
+   [
+    "3",
+    "forgot to square k"
+   ],
+   [
+    "1",
+    "dropped k²"
+   ],
+   [
+    "18",
+    "added instead of subtracting"
+   ],
+   [
+    "0",
+    "thought they cancel"
+   ]
+  ],
+  "method": "x² − y² = 9(sec²θ − tan²θ) = 9.",
+  "p": {
+   "k": 3
+  },
+  "no": 52,
+  "key": "B",
+  "time": 80,
+  "why": {
+   "A": "added instead of subtracting",
+   "C": "thought they cancel",
+   "D": "forgot to square k",
+   "E": "dropped k²"
+  },
+  "options": {
+   "A": "18",
+   "B": "9",
+   "C": "0",
+   "D": "3",
+   "E": "1"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Two equations in A and B",
+  "fmt": "angle",
+  "scenario": "",
+  "stem": "A and B are acute with A ≥ B, and cos(A + B) = 1/2 and cos(A − B) = 1. What is A?",
+  "correct": "30°",
+  "wrong": [
+   [
+    "60°",
+    "gave A + B"
+   ],
+   [
+    "0°",
+    "gave A − B"
+   ],
+   [
+    "15°",
+    "halved B"
+   ],
+   [
+    "45°",
+    "slipped by 15°"
+   ]
+  ],
+  "method": "A + B = 60°, A − B = 0° → A = 30°.",
+  "p": {
+   "kind": "cos"
+  },
+  "no": 53,
+  "key": "E",
+  "time": 80,
+  "why": {
+   "A": "halved B",
+   "B": "slipped by 15°",
+   "C": "gave A − B",
+   "D": "gave A + B"
+  },
+  "options": {
+   "A": "15°",
+   "B": "45°",
+   "C": "0°",
+   "D": "60°",
+   "E": "30°"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "Observers on both sides",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "A tower is 15√3 m tall. Two people on opposite sides of it see its top at 30° and 60°. How far apart are they?",
+  "correct": "60 m",
+  "wrong": [
+   [
+    "30 m",
+    "put them on the same side"
+   ],
+   [
+    "45 m",
+    "counted one person"
+   ],
+   [
+    "15 m",
+    "counted the nearer person"
+   ],
+   [
+    "120 m",
+    "doubled"
+   ]
+  ],
+  "method": "45 m + 15 m = 60 m.",
+  "p": {
+   "h": 15
+  },
+  "no": 54,
+  "key": "A",
+  "time": 80,
+  "why": {
+   "B": "counted the nearer person",
+   "C": "put them on the same side",
+   "D": "counted one person",
+   "E": "doubled"
+  },
+  "options": {
+   "A": "60 m",
+   "B": "15 m",
+   "C": "30 m",
+   "D": "45 m",
+   "E": "120 m"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Hidden value from x + 1/x = 2",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "If sin θ + cosec θ = 2, what is sin⁵θ + cosec⁵θ?",
+  "correct": "2",
+  "wrong": [
+   [
+    "32",
+    "raised 2 to the power"
+   ],
+   [
+    "10",
+    "multiplied 2 by the power"
+   ],
+   [
+    "1",
+    "took one term"
+   ],
+   [
+    "0",
+    "subtracted"
+   ]
+  ],
+  "method": "x + 1/x = 2 forces x = 1, so the value is 1 + 1 = 2.",
+  "p": {
+   "kind": "s"
+  },
+  "no": 55,
+  "key": "E",
+  "time": 80,
+  "why": {
+   "A": "took one term",
+   "B": "subtracted",
+   "C": "raised 2 to the power",
+   "D": "multiplied 2 by the power"
+  },
+  "options": {
+   "A": "1",
+   "B": "0",
+   "C": "32",
+   "D": "10",
+   "E": "2"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Impossible ratio (trap)",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "For which acute angle θ is sin θ = 4/3?",
+  "correct": "No such angle exists",
+  "wrong": [
+   [
+    "53°",
+    "used the 3-4-5 triangle"
+   ],
+   [
+    "30°",
+    "used the 30° value"
+   ],
+   [
+    "90°",
+    "assumed the largest angle"
+   ],
+   [
+    "45°",
+    "guessed 45°"
+   ]
+  ],
+  "method": "sin θ lies between −1 and 1, and 4/3 > 1, so no angle works.",
+  "p": {
+   "f": "sin",
+   "v": "4/3"
+  },
+  "no": 56,
+  "key": "B",
+  "time": 80,
+  "why": {
+   "A": "guessed 45°",
+   "C": "assumed the largest angle",
+   "D": "used the 30° value",
+   "E": "used the 3-4-5 triangle"
+  },
+  "options": {
+   "A": "45°",
+   "B": "No such angle exists",
+   "C": "90°",
+   "D": "30°",
+   "E": "53°"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "Hidden value from x + 1/x = 2",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "If tan θ + cot θ = 2, what is tan³θ + cot³θ?",
+  "correct": "2",
+  "wrong": [
+   [
+    "32",
+    "raised 2 to the power"
+   ],
+   [
+    "8",
+    "cubed 2"
+   ],
+   [
+    "1",
+    "took one term"
+   ],
+   [
+    "0",
+    "subtracted"
+   ]
+  ],
+  "method": "x + 1/x = 2 forces x = 1, so the value is 1 + 1 = 2.",
+  "p": {
+   "kind": "t"
+  },
+  "no": 57,
+  "key": "E",
+  "time": 80,
+  "why": {
+   "A": "raised 2 to the power",
+   "B": "subtracted",
+   "C": "took one term",
+   "D": "cubed 2"
+  },
+  "options": {
+   "A": "32",
+   "B": "0",
+   "C": "1",
+   "D": "8",
+   "E": "2"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "Two equations in A and B",
+  "fmt": "angle",
+  "scenario": "",
+  "stem": "A and B are acute with A ≥ B, and sin(A + B) = 1 and sin(A − B) = 1/2. What is A?",
+  "correct": "60°",
+  "wrong": [
+   [
+    "30°",
+    "gave B"
+   ],
+   [
+    "90°",
+    "gave A + B"
+   ],
+   [
+    "45°",
+    "split 90° equally"
+   ],
+   [
+    "75°",
+    "slipped by 15°"
+   ]
+  ],
+  "method": "A + B = 90°, A − B = 30° → A = 60°.",
+  "p": {
+   "kind": "sin"
+  },
+  "no": 58,
+  "key": "C",
+  "time": 80,
+  "why": {
+   "A": "gave A + B",
+   "B": "gave B",
+   "D": "split 90° equally",
+   "E": "slipped by 15°"
+  },
+  "options": {
+   "A": "90°",
+   "B": "30°",
+   "C": "60°",
+   "D": "45°",
+   "E": "75°"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "Impossible ratio (trap)",
+  "fmt": "text",
+  "scenario": "",
+  "stem": "For which acute angle θ is cos θ = 3/2?",
+  "correct": "No such angle exists",
+  "wrong": [
+   [
+    "60°",
+    "used cos 60°"
+   ],
+   [
+    "30°",
+    "used the 30° value"
+   ],
+   [
+    "90°",
+    "assumed the largest angle"
+   ],
+   [
+    "45°",
+    "guessed 45°"
+   ]
+  ],
+  "method": "cos θ lies between −1 and 1, and 3/2 > 1, so no angle works.",
+  "p": {
+   "f": "cos",
+   "v": "3/2"
+  },
+  "no": 59,
+  "key": "B",
+  "time": 80,
+  "why": {
+   "A": "assumed the largest angle",
+   "C": "used cos 60°",
+   "D": "used the 30° value",
+   "E": "guessed 45°"
+  },
+  "options": {
+   "A": "90°",
+   "B": "No such angle exists",
+   "C": "60°",
+   "D": "30°",
+   "E": "45°"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "Eliminate θ",
+  "fmt": "number",
+  "scenario": "",
+  "stem": "If x = 5 sec θ and y = 5 tan θ, what is x² − y²?",
+  "correct": "25",
+  "wrong": [
+   [
+    "5",
+    "forgot to square k"
+   ],
+   [
+    "1",
+    "dropped k²"
+   ],
+   [
+    "50",
+    "added instead of subtracting"
+   ],
+   [
+    "0",
+    "thought they cancel"
+   ]
+  ],
+  "method": "x² − y² = 25(sec²θ − tan²θ) = 25.",
+  "p": {
+   "k": 5
+  },
+  "no": 60,
+  "key": "A",
+  "time": 80,
+  "why": {
+   "B": "dropped k²",
+   "C": "added instead of subtracting",
+   "D": "forgot to square k",
+   "E": "thought they cancel"
+  },
+  "options": {
+   "A": "25",
+   "B": "1",
+   "C": "50",
+   "D": "5",
+   "E": "0"
+  }
+ }
+]

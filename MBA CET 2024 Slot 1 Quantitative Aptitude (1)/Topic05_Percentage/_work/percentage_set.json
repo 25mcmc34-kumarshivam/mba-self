@@ -33,18 +33,18 @@
   "no": 1,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "subtracted the rate",
+   "C": "slipped by 10",
+   "D": "gave only the decrease",
+   "E": "increased instead"
+  },
   "options": {
    "A": "748",
    "B": "838",
    "C": "738",
    "D": "102",
    "E": "952"
-  },
-  "why": {
-   "B": "subtracted the rate",
-   "C": "slipped by 10",
-   "D": "gave only the decrease",
-   "E": "increased instead"
   }
  },
  {
@@ -81,18 +81,18 @@
   "no": 2,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "gave only the increase",
+   "B": "slipped by 10",
+   "C": "decreased instead",
+   "D": "added the rate"
+  },
   "options": {
    "A": "300",
    "B": "1560",
    "C": "950",
    "D": "1274",
    "E": "1550"
-  },
-  "why": {
-   "A": "gave only the increase",
-   "B": "slipped by 10",
-   "C": "decreased instead",
-   "D": "added the rate"
   }
  },
  {
@@ -129,18 +129,18 @@
   "no": 3,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "used the sum as the base",
+   "B": "read the number as a percentage",
+   "D": "gave the rest",
+   "E": "inverted"
+  },
   "options": {
    "A": "15.25%",
    "B": "45%",
    "C": "18%",
    "D": "82%",
    "E": "555.56%"
-  },
-  "why": {
-   "A": "used the sum as the base",
-   "B": "read the number as a percentage",
-   "D": "gave the rest",
-   "E": "inverted"
   }
  },
  {
@@ -177,18 +177,18 @@
   "no": 4,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "inverted",
+   "B": "multiplied by 10",
+   "C": "joined the digits",
+   "E": "gave the rest"
+  },
   "options": {
    "A": "228.57%",
    "B": "4.38%",
    "C": "86%",
    "D": "43.75%",
    "E": "56.25%"
-  },
-  "why": {
-   "A": "inverted",
-   "B": "multiplied by 10",
-   "C": "joined the digits",
-   "E": "gave the rest"
   }
  },
  {
@@ -225,18 +225,18 @@
   "no": 5,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "subtracted the rate",
+   "C": "slipped by 10",
+   "D": "gave only the decrease",
+   "E": "increased instead"
+  },
   "options": {
    "A": "1560",
    "B": "2365",
    "C": "1550",
    "D": "840",
    "E": "3240"
-  },
-  "why": {
-   "B": "subtracted the rate",
-   "C": "slipped by 10",
-   "D": "gave only the decrease",
-   "E": "increased instead"
   }
  },
  {
@@ -273,18 +273,18 @@
   "no": 6,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "doubled",
+   "B": "divided by 10",
+   "C": "gave the rest",
+   "E": "added the rate"
+  },
   "options": {
    "A": "544",
    "B": "2720",
    "C": "153",
    "D": "272",
    "E": "336"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "divided by 10",
-   "C": "gave the rest",
-   "E": "added the rate"
   }
  },
  {
@@ -321,18 +321,18 @@
   "no": 7,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "inverted",
+   "B": "joined the digits",
+   "C": "slipped by 5",
+   "D": "gave the rest"
+  },
   "options": {
    "A": "266.67%",
    "B": "38%",
    "C": "42.5%",
    "D": "62.5%",
    "E": "37.5%"
-  },
-  "why": {
-   "A": "inverted",
-   "B": "joined the digits",
-   "C": "slipped by 5",
-   "D": "gave the rest"
   }
  },
  {
@@ -369,18 +369,18 @@
   "no": 8,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "gave the rest",
+   "B": "read the number as a percentage",
+   "C": "inverted",
+   "E": "used the sum as the base"
+  },
   "options": {
    "A": "65%",
    "B": "28%",
    "C": "285.71%",
    "D": "35%",
    "E": "25.93%"
-  },
-  "why": {
-   "A": "gave the rest",
-   "B": "read the number as a percentage",
-   "C": "inverted",
-   "E": "used the sum as the base"
   }
  },
  {
@@ -417,18 +417,18 @@
   "no": 9,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "added the rate",
+   "C": "used 20%",
+   "D": "divided by 10",
+   "E": "gave the rest"
+  },
   "options": {
    "A": "135",
    "B": "153",
    "C": "150",
    "D": "1350",
    "E": "615"
-  },
-  "why": {
-   "B": "added the rate",
-   "C": "used 20%",
-   "D": "divided by 10",
-   "E": "gave the rest"
   }
  },
  {
@@ -465,18 +465,18 @@
   "no": 10,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "gave only the increase",
+   "B": "slipped by 10",
+   "D": "added the rate",
+   "E": "decreased instead"
+  },
   "options": {
    "A": "96",
    "B": "746",
    "C": "736",
    "D": "655",
    "E": "544"
-  },
-  "why": {
-   "A": "gave only the increase",
-   "B": "slipped by 10",
-   "D": "added the rate",
-   "E": "decreased instead"
   }
  },
  {
@@ -513,18 +513,18 @@
   "no": 11,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "compared the rates",
+   "C": "subtracted the rates",
+   "D": "gave only the difference",
+   "E": "inverted"
+  },
   "options": {
    "A": "200%",
    "B": "120%",
    "C": "125%",
    "D": "20%",
    "E": "83.33%"
-  },
-  "why": {
-   "A": "compared the rates",
-   "C": "subtracted the rates",
-   "D": "gave only the difference",
-   "E": "inverted"
   }
  },
  {
@@ -563,18 +563,18 @@
   "no": 12,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "subtracted the gaps",
+   "B": "halved",
+   "C": "added the marks only",
+   "D": "gave the pass mark"
+  },
   "options": {
    "A": "−100",
    "B": "150",
    "C": "45",
    "D": "105",
    "E": "300"
-  },
-  "why": {
-   "A": "subtracted the gaps",
-   "B": "halved",
-   "C": "added the marks only",
-   "D": "gave the pass mark"
   }
  },
  {
@@ -611,18 +611,18 @@
   "no": 13,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "added the remainder",
+   "C": "added the rate",
+   "D": "doubled",
+   "E": "doubled the remainder"
+  },
   "options": {
    "A": "258",
    "B": "150",
    "C": "136",
    "D": "300",
    "E": "216"
-  },
-  "why": {
-   "A": "added the remainder",
-   "C": "added the rate",
-   "D": "doubled",
-   "E": "doubled the remainder"
   }
  },
  {
@@ -659,18 +659,18 @@
   "no": 14,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "added the sizes of the changes",
+   "B": "added the rates",
+   "C": "slipped by 2",
+   "E": "got the direction wrong"
+  },
   "options": {
    "A": "50% increase",
    "B": "10% increase",
    "C": "6% increase",
    "D": "4% increase",
    "E": "4% decrease"
-  },
-  "why": {
-   "A": "added the sizes of the changes",
-   "B": "added the rates",
-   "C": "slipped by 2",
-   "E": "got the direction wrong"
   }
  },
  {
@@ -707,18 +707,18 @@
   "no": 15,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "multiplied the margin by 5",
+   "B": "multiplied the margin by 10",
+   "D": "halved",
+   "E": "gave the winner's votes"
+  },
   "options": {
    "A": "12,000",
    "B": "24,000",
    "C": "15,000",
    "D": "7,500",
    "E": "8,700"
-  },
-  "why": {
-   "A": "multiplied the margin by 5",
-   "B": "multiplied the margin by 10",
-   "D": "halved",
-   "E": "gave the winner's votes"
   }
  },
  {
@@ -761,18 +761,18 @@
   "no": 16,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used the wrong result as the base",
+   "C": "halved",
+   "D": "gave the wrong result as a percentage",
+   "E": "slipped by 4"
+  },
   "options": {
    "A": "177.78%",
    "B": "64%",
    "C": "32%",
    "D": "36%",
    "E": "68%"
-  },
-  "why": {
-   "A": "used the wrong result as the base",
-   "C": "halved",
-   "D": "gave the wrong result as a percentage",
-   "E": "slipped by 4"
   }
  },
  {
@@ -808,18 +808,18 @@
   "no": 17,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "divided by (100 − r)",
+   "C": "gave the remaining consumption",
+   "D": "halved the rate",
+   "E": "cut by the same rate"
+  },
   "options": {
    "A": "33.33%",
    "B": "20%",
    "C": "80%",
    "D": "12.5%",
    "E": "25%"
-  },
-  "why": {
-   "A": "divided by (100 − r)",
-   "C": "gave the remaining consumption",
-   "D": "halved the rate",
-   "E": "cut by the same rate"
   }
  },
  {
@@ -857,18 +857,18 @@
   "no": 18,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "decreased instead",
+   "B": "added simple growth",
+   "C": "gave only the increase",
+   "E": "stopped after one year"
+  },
   "options": {
    "A": "21,160",
    "B": "29,000",
    "C": "4,160",
    "D": "29,160",
    "E": "27,000"
-  },
-  "why": {
-   "A": "decreased instead",
-   "B": "added simple growth",
-   "C": "gave only the increase",
-   "E": "stopped after one year"
   }
  },
  {
@@ -905,18 +905,18 @@
   "no": 19,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 1",
+   "B": "subtracted the rates",
+   "D": "got the direction wrong",
+   "E": "assumed the changes cancel"
+  },
   "options": {
    "A": "5% decrease",
    "B": "8% decrease",
    "C": "4% decrease",
    "D": "4% increase",
    "E": "No change"
-  },
-  "why": {
-   "A": "slipped by 1",
-   "B": "subtracted the rates",
-   "D": "got the direction wrong",
-   "E": "assumed the changes cancel"
   }
  },
  {
@@ -954,18 +954,18 @@
   "no": 20,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "divided the money by the extra kg",
+   "C": "added both prices",
+   "D": "gave the reduced price",
+   "E": "doubled"
+  },
   "options": {
    "A": "Rs 40",
    "B": "Rs 120",
    "C": "Rs 70",
    "D": "Rs 30",
    "E": "Rs 80"
-  },
-  "why": {
-   "B": "divided the money by the extra kg",
-   "C": "added both prices",
-   "D": "gave the reduced price",
-   "E": "doubled"
   }
  },
  {
@@ -1001,18 +1001,18 @@
   "no": 21,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "divided by (100 − r)",
+   "C": "slipped by 5",
+   "D": "cut by the same rate",
+   "E": "halved the rate"
+  },
   "options": {
    "A": "25%",
    "B": "16.67%",
    "C": "21.67%",
    "D": "20%",
    "E": "10%"
-  },
-  "why": {
-   "A": "divided by (100 − r)",
-   "C": "slipped by 5",
-   "D": "cut by the same rate",
-   "E": "halved the rate"
   }
  },
  {
@@ -1049,18 +1049,18 @@
   "no": 22,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "added",
+   "B": "kept the order of the percentages",
+   "C": "used the complements",
+   "E": "used the total"
+  },
   "options": {
    "A": "17 : 12",
    "B": "5 : 12",
    "C": "15 : 8",
    "D": "12 : 5",
    "E": "12 : 17"
-  },
-  "why": {
-   "A": "added",
-   "B": "kept the order of the percentages",
-   "C": "used the complements",
-   "E": "used the total"
   }
  },
  {
@@ -1097,18 +1097,18 @@
   "no": 23,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "assumed the changes cancel",
+   "C": "added a·b/100",
+   "D": "subtracted the rates",
+   "E": "got the direction wrong"
+  },
   "options": {
    "A": "No change",
    "B": "12.5% increase",
    "C": "2.5% increase",
    "D": "15% increase",
    "E": "12.5% decrease"
-  },
-  "why": {
-   "A": "assumed the changes cancel",
-   "C": "added a·b/100",
-   "D": "subtracted the rates",
-   "E": "got the direction wrong"
   }
  },
  {
@@ -1151,18 +1151,18 @@
   "no": 24,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "halved",
+   "B": "subtracted the fractions",
+   "C": "gave the wrong result as a percentage",
+   "D": "slipped by 4"
+  },
   "options": {
    "A": "18%",
    "B": "45%",
    "C": "64%",
    "D": "40%",
    "E": "36%"
-  },
-  "why": {
-   "A": "halved",
-   "B": "subtracted the fractions",
-   "C": "gave the wrong result as a percentage",
-   "D": "slipped by 4"
   }
  },
  {
@@ -1200,18 +1200,18 @@
   "no": 25,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 5",
+   "B": "gave those who failed in both",
+   "D": "subtracted the 'both' group",
+   "E": "did not add back the 'both' group"
+  },
   "options": {
    "A": "60%",
    "B": "10%",
    "C": "55%",
    "D": "35%",
    "E": "45%"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "B": "gave those who failed in both",
-   "D": "subtracted the 'both' group",
-   "E": "did not add back the 'both' group"
   }
  },
  {
@@ -1247,18 +1247,18 @@
   "no": 26,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used the same percentage",
+   "C": "used (100 − p) as the base",
+   "D": "halved",
+   "E": "gave B as a percentage of A"
+  },
   "options": {
    "A": "50%",
    "B": "33.33%",
    "C": "100%",
    "D": "25%",
    "E": "66.67%"
-  },
-  "why": {
-   "A": "used the same percentage",
-   "C": "used (100 − p) as the base",
-   "D": "halved",
-   "E": "gave B as a percentage of A"
   }
  },
  {
@@ -1295,18 +1295,18 @@
   "no": 27,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "subtracted the rates",
+   "C": "compared the rates",
+   "D": "slipped by 5",
+   "E": "gave only the difference"
+  },
   "options": {
    "A": "75%",
    "B": "60%",
    "C": "33.33%",
    "D": "80%",
    "E": "25%"
-  },
-  "why": {
-   "B": "subtracted the rates",
-   "C": "compared the rates",
-   "D": "slipped by 5",
-   "E": "gave only the difference"
   }
  },
  {
@@ -1342,18 +1342,18 @@
   "no": 28,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "halved",
+   "B": "used 100 − r as base",
+   "D": "used the same rate",
+   "E": "gave the remaining fraction"
+  },
   "options": {
    "A": "30%",
    "B": "150%",
    "C": "37.5%",
    "D": "60%",
    "E": "62.5%"
-  },
-  "why": {
-   "A": "halved",
-   "B": "used 100 − r as base",
-   "D": "used the same rate",
-   "E": "gave the remaining fraction"
   }
  },
  {
@@ -1391,18 +1391,18 @@
   "no": 29,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave only the increase",
+   "B": "decreased instead",
+   "D": "added simple growth",
+   "E": "stopped after one year"
+  },
   "options": {
    "A": "10,088",
    "B": "54,872",
    "C": "74,088",
    "D": "73,600",
    "E": "67,200"
-  },
-  "why": {
-   "A": "gave only the increase",
-   "B": "decreased instead",
-   "D": "added simple growth",
-   "E": "stopped after one year"
   }
  },
  {
@@ -1440,18 +1440,18 @@
   "no": 30,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "used the income rise",
+   "B": "halved",
+   "C": "subtracted the rates",
+   "E": "averaged the rates"
+  },
   "options": {
    "A": "20%",
    "B": "25%",
    "C": "10%",
    "D": "50%",
    "E": "15%"
-  },
-  "why": {
-   "A": "used the income rise",
-   "B": "halved",
-   "C": "subtracted the rates",
-   "E": "averaged the rates"
   }
  },
  {
@@ -1489,18 +1489,18 @@
   "no": 31,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "divided the money by the extra kg",
+   "C": "added both prices",
+   "D": "gave the reduced price"
+  },
   "options": {
    "A": "Rs 40",
    "B": "Rs 80",
    "C": "Rs 36",
    "D": "Rs 16",
    "E": "Rs 20"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "divided the money by the extra kg",
-   "C": "added both prices",
-   "D": "gave the reduced price"
   }
  },
  {
@@ -1536,18 +1536,18 @@
   "no": 32,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "10 percent of 100 = 10, not 30",
+   "B": "25 percent of 40 = 10, not 30",
+   "D": "15 percent of 100 = 15, not 30",
+   "E": "20 percent of 50 = 10, not 30"
+  },
   "options": {
    "A": "10 percent of 100",
    "B": "25 percent of 40",
    "C": "30 percent of 100",
    "D": "15 percent of 100",
    "E": "20 percent of 50"
-  },
-  "why": {
-   "A": "10 percent of 100 = 10, not 30",
-   "B": "25 percent of 40 = 10, not 30",
-   "D": "15 percent of 100 = 15, not 30",
-   "E": "20 percent of 50 = 10, not 30"
   }
  },
  {
@@ -1585,18 +1585,18 @@
   "no": 33,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "ignored rent",
+   "B": "doubled",
+   "C": "ignored food",
+   "D": "took both percentages of the whole income"
+  },
   "options": {
    "A": "Rs 60,000",
    "B": "Rs 1,50,000",
    "C": "Rs 45,000",
    "D": "Rs 90,000",
    "E": "Rs 75,000"
-  },
-  "why": {
-   "A": "ignored rent",
-   "B": "doubled",
-   "C": "ignored food",
-   "D": "took both percentages of the whole income"
   }
  },
  {
@@ -1634,18 +1634,18 @@
   "no": 34,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "gave those who failed in both",
+   "C": "gave those who failed in at least one",
+   "D": "did not add back the 'both' group",
+   "E": "subtracted the 'both' group"
+  },
   "options": {
    "A": "40%",
    "B": "15%",
    "C": "60%",
    "D": "25%",
    "E": "10%"
-  },
-  "why": {
-   "B": "gave those who failed in both",
-   "C": "gave those who failed in at least one",
-   "D": "did not add back the 'both' group",
-   "E": "subtracted the 'both' group"
   }
  },
  {
@@ -1682,18 +1682,18 @@
   "no": 35,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "added the sizes of the changes",
+   "B": "assumed the changes cancel",
+   "D": "got the direction wrong",
+   "E": "added the rates"
+  },
   "options": {
    "A": "30% increase",
    "B": "No change",
    "C": "8% increase",
    "D": "8% decrease",
    "E": "10% increase"
-  },
-  "why": {
-   "A": "added the sizes of the changes",
-   "B": "assumed the changes cancel",
-   "D": "got the direction wrong",
-   "E": "added the rates"
   }
  },
  {
@@ -1729,18 +1729,18 @@
   "no": 36,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "assumed the changes cancel",
+   "C": "added the rates",
+   "D": "got the direction wrong",
+   "E": "kept one change"
+  },
   "options": {
    "A": "1% decrease",
    "B": "No change",
    "C": "20% decrease",
    "D": "1% increase",
    "E": "10% decrease"
-  },
-  "why": {
-   "B": "assumed the changes cancel",
-   "C": "added the rates",
-   "D": "got the direction wrong",
-   "E": "kept one change"
   }
  },
  {
@@ -1778,18 +1778,18 @@
   "no": 37,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "ignored rent",
+   "C": "ignored food",
+   "D": "gave the spending"
+  },
   "options": {
    "A": "Rs 80,000",
    "B": "Rs 28,000",
    "C": "Rs 30,000",
    "D": "Rs 19,000",
    "E": "Rs 40,000"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "ignored rent",
-   "C": "ignored food",
-   "D": "gave the spending"
   }
  },
  {
@@ -1825,18 +1825,18 @@
   "no": 38,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "added the rates",
+   "B": "assumed the changes cancel",
+   "D": "kept one change",
+   "E": "got the direction wrong"
+  },
   "options": {
    "A": "40% decrease",
    "B": "No change",
    "C": "4% decrease",
    "D": "20% decrease",
    "E": "4% increase"
-  },
-  "why": {
-   "A": "added the rates",
-   "B": "assumed the changes cancel",
-   "D": "kept one change",
-   "E": "got the direction wrong"
   }
  },
  {
@@ -1872,18 +1872,18 @@
   "no": 39,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "used (100 − p) as the base",
+   "C": "gave B as a percentage of A",
+   "D": "used the same percentage",
+   "E": "halved"
+  },
   "options": {
    "A": "20%",
    "B": "33.33%",
    "C": "80%",
    "D": "25%",
    "E": "12.5%"
-  },
-  "why": {
-   "B": "used (100 − p) as the base",
-   "C": "gave B as a percentage of A",
-   "D": "used the same percentage",
-   "E": "halved"
   }
  },
  {
@@ -1921,18 +1921,18 @@
   "no": 40,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "gave the rise in points of income",
+   "B": "subtracted the rates",
+   "C": "averaged the rates",
+   "E": "used the income rise"
+  },
   "options": {
    "A": "7%",
    "B": "5%",
    "C": "12.5%",
    "D": "35%",
    "E": "15%"
-  },
-  "why": {
-   "A": "gave the rise in points of income",
-   "B": "subtracted the rates",
-   "C": "averaged the rates",
-   "E": "used the income rise"
   }
  },
  {
@@ -1970,18 +1970,18 @@
   "no": 41,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "stopped after one year",
+   "B": "gave the loss",
+   "C": "increased instead",
+   "E": "used simple depreciation"
+  },
   "options": {
    "A": "Rs 68,000",
    "B": "Rs 22,200",
    "C": "Rs 1,05,800",
    "D": "Rs 57,800",
    "E": "Rs 56,000"
-  },
-  "why": {
-   "A": "stopped after one year",
-   "B": "gave the loss",
-   "C": "increased instead",
-   "E": "used simple depreciation"
   }
  },
  {
@@ -2018,18 +2018,18 @@
   "no": 42,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used the complements",
+   "C": "added",
+   "D": "kept the order of the percentages",
+   "E": "used the total"
+  },
   "options": {
    "A": "6 : 7",
    "B": "3 : 4",
    "C": "7 : 3",
    "D": "4 : 3",
    "E": "3 : 7"
-  },
-  "why": {
-   "A": "used the complements",
-   "C": "added",
-   "D": "kept the order of the percentages",
-   "E": "used the total"
   }
  },
  {
@@ -2066,18 +2066,18 @@
   "no": 43,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "added the remainder",
+   "C": "took 91 as the 35%",
+   "D": "added the rate",
+   "E": "doubled"
+  },
   "options": {
    "A": "140",
    "B": "231",
    "C": "260",
    "D": "126",
    "E": "280"
-  },
-  "why": {
-   "B": "added the remainder",
-   "C": "took 91 as the 35%",
-   "D": "added the rate",
-   "E": "doubled"
   }
  },
  {
@@ -2114,18 +2114,18 @@
   "no": 44,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "subtracted both",
+   "B": "swapped the directions",
+   "C": "added the rates",
+   "D": "ignored the Q-to-R step"
+  },
   "options": {
    "A": "55%",
    "B": "90%",
    "C": "105%",
    "D": "80%",
    "E": "100%"
-  },
-  "why": {
-   "A": "subtracted both",
-   "B": "swapped the directions",
-   "C": "added the rates",
-   "D": "ignored the Q-to-R step"
   }
  },
  {
@@ -2161,18 +2161,18 @@
   "no": 45,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "25 percent of 40 = 10, not 12",
+   "C": "15 percent of 100 = 15, not 12",
+   "D": "20 percent of 50 = 10, not 12",
+   "E": "10 percent of 100 = 10, not 12"
+  },
   "options": {
    "A": "20 percent of 60",
    "B": "25 percent of 40",
    "C": "15 percent of 100",
    "D": "20 percent of 50",
    "E": "10 percent of 100"
-  },
-  "why": {
-   "B": "25 percent of 40 = 10, not 12",
-   "C": "15 percent of 100 = 15, not 12",
-   "D": "20 percent of 50 = 10, not 12",
-   "E": "10 percent of 100 = 10, not 12"
   }
  },
  {
@@ -2209,18 +2209,18 @@
   "no": 46,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "swapped the directions",
+   "B": "ignored the Q-to-R step",
+   "C": "subtracted both",
+   "E": "added the rates"
+  },
   "options": {
    "A": "100%",
    "B": "75%",
    "C": "55%",
    "D": "90%",
    "E": "95%"
-  },
-  "why": {
-   "A": "swapped the directions",
-   "B": "ignored the Q-to-R step",
-   "C": "subtracted both",
-   "E": "added the rates"
   }
  },
  {
@@ -2259,18 +2259,18 @@
   "no": 47,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave the pass mark",
+   "B": "halved",
+   "D": "subtracted the gaps",
+   "E": "added the percentages"
+  },
   "options": {
    "A": "102",
    "B": "150",
    "C": "300",
    "D": "100",
    "E": "50"
-  },
-  "why": {
-   "A": "gave the pass mark",
-   "B": "halved",
-   "D": "subtracted the gaps",
-   "E": "added the percentages"
   }
  },
  {
@@ -2308,18 +2308,18 @@
   "no": 48,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "increased instead",
+   "C": "stopped after one year",
+   "D": "used simple depreciation",
+   "E": "gave the loss"
+  },
   "options": {
    "A": "Rs 66,550",
    "B": "Rs 36,450",
    "C": "Rs 45,000",
    "D": "Rs 35,000",
    "E": "Rs 13,550"
-  },
-  "why": {
-   "A": "increased instead",
-   "C": "stopped after one year",
-   "D": "used simple depreciation",
-   "E": "gave the loss"
   }
  },
  {
@@ -2356,18 +2356,18 @@
   "no": 49,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "multiplied the margin by 5",
+   "B": "halved",
+   "C": "gave the winner's votes",
+   "D": "multiplied the margin by 10"
+  },
   "options": {
    "A": "24,000",
    "B": "10,000",
    "C": "12,400",
    "D": "48,000",
    "E": "20,000"
-  },
-  "why": {
-   "A": "multiplied the margin by 5",
-   "B": "halved",
-   "C": "gave the winner's votes",
-   "D": "multiplied the margin by 10"
   }
  },
  {
@@ -2403,18 +2403,18 @@
   "no": 50,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "used 100 − r as base",
+   "B": "slipped by 5",
+   "C": "used the same rate",
+   "E": "gave the remaining fraction"
+  },
   "options": {
    "A": "33.33%",
    "B": "15%",
    "C": "25%",
    "D": "20%",
    "E": "80%"
-  },
-  "why": {
-   "A": "used 100 − r as base",
-   "B": "slipped by 5",
-   "C": "used the same rate",
-   "E": "gave the remaining fraction"
   }
  },
  {
@@ -2452,18 +2452,18 @@
   "no": 51,
   "key": "D",
   "time": 80,
+  "why": {
+   "A": "halved",
+   "B": "added 10% instead of dividing",
+   "C": "added the margin",
+   "E": "forgot the invalid votes"
+  },
   "options": {
    "A": "10,000",
    "B": "19,800",
    "C": "21,800",
    "D": "20,000",
    "E": "18,000"
-  },
-  "why": {
-   "A": "halved",
-   "B": "added 10% instead of dividing",
-   "C": "added the margin",
-   "E": "forgot the invalid votes"
   }
  },
  {
@@ -2501,18 +2501,18 @@
   "no": 52,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "doubled",
+   "C": "kept 80% of the weight",
+   "D": "kept 20% of the weight",
+   "E": "subtracted the drop in water percentage"
+  },
   "options": {
    "A": "50 kg",
    "B": "25 kg",
    "C": "80 kg",
    "D": "20 kg",
    "E": "40 kg"
-  },
-  "why": {
-   "A": "doubled",
-   "C": "kept 80% of the weight",
-   "D": "kept 20% of the weight",
-   "E": "subtracted the drop in water percentage"
   }
  },
  {
@@ -2551,18 +2551,18 @@
   "no": 53,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "subtracted the shortfall",
+   "B": "added the shortfall",
+   "C": "gave the pass mark",
+   "D": "gave the maximum marks"
+  },
   "options": {
    "A": "99",
    "B": "171",
    "C": "105",
    "D": "300",
    "E": "135"
-  },
-  "why": {
-   "A": "subtracted the shortfall",
-   "B": "added the shortfall",
-   "C": "gave the pass mark",
-   "D": "gave the maximum marks"
   }
  },
  {
@@ -2600,18 +2600,18 @@
   "no": 54,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "took the margin as the winner's share",
+   "C": "forgot the invalid votes",
+   "D": "added 20% instead of dividing",
+   "E": "halved"
+  },
   "options": {
    "A": "15,000",
    "B": "4,000",
    "C": "12,000",
    "D": "14,400",
    "E": "7,500"
-  },
-  "why": {
-   "B": "took the margin as the winner's share",
-   "C": "forgot the invalid votes",
-   "D": "added 20% instead of dividing",
-   "E": "halved"
   }
  },
  {
@@ -2652,18 +2652,18 @@
   "no": 55,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 100",
+   "C": "added the rates",
+   "D": "assumed no net change"
+  },
   "options": {
    "A": "Rs 4,000",
    "B": "Rs 2,100",
    "C": "Rs 1,881",
    "D": "Rs 1,980",
    "E": "Rs 2,000"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "slipped by 100",
-   "C": "added the rates",
-   "D": "assumed no net change"
   }
  },
  {
@@ -2699,18 +2699,18 @@
   "no": 56,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "doubled",
+   "C": "kept one change",
+   "D": "got the direction wrong",
+   "E": "assumed the changes cancel"
+  },
   "options": {
    "A": "2% loss",
    "B": "1% loss",
    "C": "10% loss",
    "D": "1% gain",
    "E": "No change"
-  },
-  "why": {
-   "A": "doubled",
-   "C": "kept one change",
-   "D": "got the direction wrong",
-   "E": "assumed the changes cancel"
   }
  },
  {
@@ -2751,18 +2751,18 @@
   "no": 57,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "added the rates",
+   "B": "slipped by 100",
+   "C": "doubled",
+   "D": "assumed no net change"
+  },
   "options": {
    "A": "Rs 9,639",
    "B": "Rs 10,100",
    "C": "Rs 20,000",
    "D": "Rs 9,180",
    "E": "Rs 10,000"
-  },
-  "why": {
-   "A": "added the rates",
-   "B": "slipped by 100",
-   "C": "doubled",
-   "D": "assumed no net change"
   }
  },
  {
@@ -2801,18 +2801,18 @@
   "no": 58,
   "key": "C",
   "time": 80,
+  "why": {
+   "A": "gave the pass mark",
+   "B": "gave the maximum marks",
+   "D": "added the shortfall",
+   "E": "gave the first student's marks"
+  },
   "options": {
    "A": "80",
    "B": "200",
    "C": "104",
    "D": "128",
    "E": "56"
-  },
-  "why": {
-   "A": "gave the pass mark",
-   "B": "gave the maximum marks",
-   "D": "added the shortfall",
-   "E": "gave the first student's marks"
   }
  },
  {
@@ -2848,18 +2848,18 @@
   "no": 59,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "kept one change",
+   "C": "assumed the changes cancel",
+   "D": "got the direction wrong",
+   "E": "added the rates"
+  },
   "options": {
    "A": "50% loss",
    "B": "25% loss",
    "C": "No change",
    "D": "25% gain",
    "E": "100% loss"
-  },
-  "why": {
-   "A": "kept one change",
-   "C": "assumed the changes cancel",
-   "D": "got the direction wrong",
-   "E": "added the rates"
   }
  },
  {
@@ -2897,18 +2897,18 @@
   "no": 60,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "subtracted the drop in water percentage",
+   "C": "doubled",
+   "D": "kept 10% of the weight",
+   "E": "kept 90% of the weight"
+  },
   "options": {
    "A": "6.67 kg",
    "B": "12 kg",
    "C": "13.33 kg",
    "D": "6 kg",
    "E": "54 kg"
-  },
-  "why": {
-   "B": "subtracted the drop in water percentage",
-   "C": "doubled",
-   "D": "kept 10% of the weight",
-   "E": "kept 90% of the weight"
   }
  }
 ]

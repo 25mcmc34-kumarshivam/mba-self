@@ -1,0 +1,33 @@
+{
+ "topic": "Geometry",
+ "slug": "Topic21_Geometry",
+ "pdf": "Geometry_60_Practice.pdf",
+ "pages": 16,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  15,
+  0.595,
+  44
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "No pattern in this paper: the 2024 Slot 1 QA paper asked no geometry question. The set follows the syllabus: angles and parallel lines, triangles (angle sum, exterior angle, Pythagoras, similarity, special triangles), polygons, circles (chords, tangents, angles in a semicircle) and coordinate distance.",
+ "skel_by_rule": false
+}

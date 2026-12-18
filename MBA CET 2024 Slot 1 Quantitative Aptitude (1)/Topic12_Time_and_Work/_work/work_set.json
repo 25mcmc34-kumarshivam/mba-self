@@ -33,18 +33,18 @@
   "no": 1,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "gave the part done",
+   "C": "slipped by a day",
+   "D": "divided by the days worked",
+   "E": "compared done with left"
+  },
   "options": {
    "A": "3/4",
    "B": "1/4",
    "C": "11/16",
    "D": "3",
    "E": "1/3"
-  },
-  "why": {
-   "B": "gave the part done",
-   "C": "slipped by a day",
-   "D": "divided by the days worked",
-   "E": "compared done with left"
   }
  },
  {
@@ -81,18 +81,18 @@
   "no": 2,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "subtracted",
+   "B": "added",
+   "C": "slipped by 2",
+   "D": "multiplied"
+  },
   "options": {
    "A": "15 days",
    "B": "21 days",
    "C": "8 days",
    "D": "54 days",
    "E": "6 days"
-  },
-  "why": {
-   "A": "subtracted",
-   "B": "added",
-   "C": "slipped by 2",
-   "D": "multiplied"
   }
  },
  {
@@ -130,18 +130,18 @@
   "no": 3,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "slipped by 3",
+   "B": "slipped by 1",
+   "D": "subtracted the extra workers",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "9 days",
    "B": "13 days",
    "C": "12 days",
    "D": "15 days",
    "E": "11 days"
-  },
-  "why": {
-   "A": "slipped by 3",
-   "B": "slipped by 1",
-   "D": "subtracted the extra workers",
-   "E": "slipped by 1"
   }
  },
  {
@@ -178,18 +178,18 @@
   "no": 4,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "subtracted the days",
+   "B": "added the days",
+   "C": "slipped by 3",
+   "E": "doubled the joint time"
+  },
   "options": {
    "A": "8 days",
    "B": "32 days",
    "C": "33 days",
    "D": "30 days",
    "E": "24 days"
-  },
-  "why": {
-   "A": "subtracted the days",
-   "B": "added the days",
-   "C": "slipped by 3",
-   "E": "doubled the joint time"
   }
  },
  {
@@ -226,18 +226,18 @@
   "no": 5,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "gave the part done",
+   "C": "slipped by a day",
+   "D": "divided by the days worked",
+   "E": "compared done with left"
+  },
   "options": {
    "A": "4/5",
    "B": "1/5",
    "C": "19/25",
    "D": "4",
    "E": "1/4"
-  },
-  "why": {
-   "B": "gave the part done",
-   "C": "slipped by a day",
-   "D": "divided by the days worked",
-   "E": "compared done with left"
   }
  },
  {
@@ -274,18 +274,18 @@
   "no": 6,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "subtracted the rates",
+   "B": "added the days",
+   "C": "took the difference",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "30 days",
    "B": "25 days",
    "C": "5 days",
    "D": "6 days",
    "E": "8 days"
-  },
-  "why": {
-   "A": "subtracted the rates",
-   "B": "added the days",
-   "C": "took the difference",
-   "E": "slipped by 2"
   }
  },
  {
@@ -322,18 +322,18 @@
   "no": 7,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "subtracted the days",
+   "B": "added the days",
+   "C": "doubled the joint time",
+   "D": "slipped by 3"
+  },
   "options": {
    "A": "4 days",
    "B": "16 days",
    "C": "12 days",
    "D": "18 days",
    "E": "15 days"
-  },
-  "why": {
-   "A": "subtracted the days",
-   "B": "added the days",
-   "C": "doubled the joint time",
-   "D": "slipped by 3"
   }
  },
  {
@@ -371,18 +371,18 @@
   "no": 8,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "used direct proportion",
+   "B": "subtracted the extra workers",
+   "C": "slipped by 1",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "25 days",
    "B": "7 days",
    "C": "10 days",
    "D": "9 days",
    "E": "8 days"
-  },
-  "why": {
-   "A": "used direct proportion",
-   "B": "subtracted the extra workers",
-   "C": "slipped by 1",
-   "E": "slipped by 1"
   }
  },
  {
@@ -419,18 +419,18 @@
   "no": 9,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "took the difference",
+   "C": "slipped by 2",
+   "D": "averaged the days",
+   "E": "added the days"
+  },
   "options": {
    "A": "8 days",
    "B": "12 days",
    "C": "10 days",
    "D": "18 days",
    "E": "36 days"
-  },
-  "why": {
-   "B": "took the difference",
-   "C": "slipped by 2",
-   "D": "averaged the days",
-   "E": "added the days"
   }
  },
  {
@@ -467,18 +467,18 @@
   "no": 10,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "subtracted",
+   "B": "added",
+   "D": "multiplied",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "18 days",
    "B": "22 days",
    "C": "10 days",
    "D": "40 days",
    "E": "12 days"
-  },
-  "why": {
-   "A": "subtracted",
-   "B": "added",
-   "D": "multiplied",
-   "E": "slipped by 2"
   }
  },
  {
@@ -518,18 +518,18 @@
   "no": 11,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "ignored the workers",
+   "C": "ignored the lengths",
+   "D": "slipped by 2",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "18 days",
    "B": "12 days",
    "C": "8 days",
    "D": "14 days",
    "E": "10 days"
-  },
-  "why": {
-   "A": "ignored the workers",
-   "C": "ignored the lengths",
-   "D": "slipped by 2",
-   "E": "slipped by 2"
   }
  },
  {
@@ -566,18 +566,18 @@
   "no": 12,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "multiplied by k",
+   "B": "added",
+   "C": "slipped by 4",
+   "D": "gave A's time"
+  },
   "options": {
    "A": "48 days",
    "B": "26 days",
    "C": "76 days",
    "D": "36 days",
    "E": "72 days"
-  },
-  "why": {
-   "A": "multiplied by k",
-   "B": "added",
-   "C": "slipped by 4",
-   "D": "gave A's time"
   }
  },
  {
@@ -619,18 +619,18 @@
   "no": 13,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "C": "ignored the efficiency",
+   "D": "slipped by 1",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "10 hours",
    "B": "8 hours",
    "C": "6 hours",
    "D": "9 hours",
    "E": "7 hours"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "C": "ignored the efficiency",
-   "D": "slipped by 1",
-   "E": "slipped by 1"
   }
  },
  {
@@ -670,18 +670,18 @@
   "no": 14,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "inverted",
+   "B": "slipped by 2",
+   "C": "slipped by 4",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "5 days",
    "B": "22 days",
    "C": "24 days",
    "D": "20 days",
    "E": "18 days"
-  },
-  "why": {
-   "A": "inverted",
-   "B": "slipped by 2",
-   "C": "slipped by 4",
-   "E": "slipped by 2"
   }
  },
  {
@@ -719,18 +719,18 @@
   "no": 15,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 100",
+   "B": "slipped by 100",
+   "D": "split equally",
+   "E": "gave B's share"
+  },
   "options": {
    "A": "Rs 1,500",
    "B": "Rs 1,700",
    "C": "Rs 1,600",
    "D": "Rs 1,400",
    "E": "Rs 1,200"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "B": "slipped by 100",
-   "D": "split equally",
-   "E": "gave B's share"
   }
  },
  {
@@ -769,18 +769,18 @@
   "no": 16,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "C": "slipped by 1",
+   "D": "slipped by 1",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "4 days",
    "B": "6 days",
    "C": "5 days",
    "D": "7 days",
    "E": "8 days"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "C": "slipped by 1",
-   "D": "slipped by 1",
-   "E": "slipped by 2"
   }
  },
  {
@@ -818,18 +818,18 @@
   "no": 17,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "C": "doubled",
+   "D": "slipped by 4",
+   "E": "forgot to halve"
+  },
   "options": {
    "A": "12 days",
    "B": "10 days",
    "C": "20 days",
    "D": "14 days",
    "E": "5 days"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "C": "doubled",
-   "D": "slipped by 4",
-   "E": "forgot to halve"
   }
  },
  {
@@ -867,18 +867,18 @@
   "no": 18,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 4",
+   "B": "left out C",
+   "C": "slipped by 3",
+   "E": "doubled"
+  },
   "options": {
    "A": "9 days",
    "B": "6 days",
    "C": "8 days",
    "D": "5 days",
    "E": "10 days"
-  },
-  "why": {
-   "A": "slipped by 4",
-   "B": "left out C",
-   "C": "slipped by 3",
-   "E": "doubled"
   }
  },
  {
@@ -916,18 +916,18 @@
   "no": 19,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "subtracted from the joint time",
+   "D": "counted only A's work",
+   "E": "subtracted the days"
+  },
   "options": {
    "A": "17 days",
    "B": "6 days",
    "C": "15 days",
    "D": "21 days",
    "E": "24 days"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "subtracted from the joint time",
-   "D": "counted only A's work",
-   "E": "subtracted the days"
   }
  },
  {
@@ -964,18 +964,18 @@
   "no": 20,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "added",
+   "C": "squared",
+   "D": "used the times directly",
+   "E": "used the gap"
+  },
   "options": {
    "A": "2 : 3",
    "B": "5 : 2",
    "C": "9 : 4",
    "D": "3 : 2",
    "E": "1 : 3"
-  },
-  "why": {
-   "B": "added",
-   "C": "squared",
-   "D": "used the times directly",
-   "E": "used the gap"
   }
  },
  {
@@ -1013,18 +1013,18 @@
   "no": 21,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "C": "slipped by 4",
+   "D": "forgot to halve",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "16 days",
    "B": "8 days",
    "C": "12 days",
    "D": "4 days",
    "E": "10 days"
-  },
-  "why": {
-   "A": "doubled",
-   "C": "slipped by 4",
-   "D": "forgot to halve",
-   "E": "slipped by 2"
   }
  },
  {
@@ -1063,18 +1063,18 @@
   "no": 22,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "ignored the new men",
+   "B": "assumed they joined at the start",
+   "C": "slipped by 2",
+   "E": "gave the days after joining"
+  },
   "options": {
    "A": "40 days",
    "B": "30 days",
    "C": "36 days",
    "D": "34 days",
    "E": "18 days"
-  },
-  "why": {
-   "A": "ignored the new men",
-   "B": "assumed they joined at the start",
-   "C": "slipped by 2",
-   "E": "gave the days after joining"
   }
  },
  {
@@ -1112,18 +1112,18 @@
   "no": 23,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "subtracted the days",
+   "C": "slipped by 2",
+   "D": "counted only A's work",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "18 days",
    "B": "10 days",
    "C": "8 days",
    "D": "16 days",
    "E": "12 days"
-  },
-  "why": {
-   "A": "subtracted the days",
-   "C": "slipped by 2",
-   "D": "counted only A's work",
-   "E": "slipped by 2"
   }
  },
  {
@@ -1162,18 +1162,18 @@
   "no": 24,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 1",
+   "C": "slipped by 1",
+   "D": "slipped by 2"
+  },
   "options": {
    "A": "7 days",
    "B": "6 days",
    "C": "4 days",
    "D": "3 days",
    "E": "5 days"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "slipped by 1",
-   "C": "slipped by 1",
-   "D": "slipped by 2"
   }
  },
  {
@@ -1210,18 +1210,18 @@
   "no": 25,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "used the gap",
+   "B": "gave one day's work",
+   "D": "assumed half",
+   "E": "used A's days"
+  },
   "options": {
    "A": "1/3",
    "B": "1/20",
    "C": "3/5",
    "D": "1/2",
    "E": "2/5"
-  },
-  "why": {
-   "A": "used the gap",
-   "B": "gave one day's work",
-   "D": "assumed half",
-   "E": "used A's days"
   }
  },
  {
@@ -1260,18 +1260,18 @@
   "no": 26,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave all three together",
+   "C": "halved",
+   "D": "slipped by 5",
+   "E": "forgot to halve"
+  },
   "options": {
    "A": "8 days",
    "B": "40 days",
    "C": "20 days",
    "D": "45 days",
    "E": "12 days"
-  },
-  "why": {
-   "A": "gave all three together",
-   "C": "halved",
-   "D": "slipped by 5",
-   "E": "forgot to halve"
   }
  },
  {
@@ -1311,18 +1311,18 @@
   "no": 27,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "ignored the workers",
+   "C": "slipped by 2",
+   "D": "slipped by 2",
+   "E": "ignored the lengths"
+  },
   "options": {
    "A": "18 days",
    "B": "27 days",
    "C": "16 days",
    "D": "20 days",
    "E": "10 days"
-  },
-  "why": {
-   "B": "ignored the workers",
-   "C": "slipped by 2",
-   "D": "slipped by 2",
-   "E": "ignored the lengths"
   }
  },
  {
@@ -1359,18 +1359,18 @@
   "no": 28,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "multiplied by 4",
+   "D": "doubled the days",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "17 days",
    "B": "60 days",
    "C": "15 days",
    "D": "30 days",
    "E": "13 days"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "multiplied by 4",
-   "D": "doubled the days",
-   "E": "slipped by 2"
   }
  },
  {
@@ -1408,18 +1408,18 @@
   "no": 29,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 3",
+   "D": "averaged the days",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "12 days",
    "B": "9 days",
    "C": "6 days",
    "D": "22 days",
    "E": "7 days"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "slipped by 3",
-   "D": "averaged the days",
-   "E": "slipped by 1"
   }
  },
  {
@@ -1458,18 +1458,18 @@
   "no": 30,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "gave A's pay",
+   "B": "slipped by 200",
+   "C": "gave A and B's pay",
+   "E": "slipped by 200"
+  },
   "options": {
    "A": "Rs 1,250",
    "B": "Rs 800",
    "C": "Rs 2,000",
    "D": "Rs 1,000",
    "E": "Rs 1,200"
-  },
-  "why": {
-   "A": "gave A's pay",
-   "B": "slipped by 200",
-   "C": "gave A and B's pay",
-   "E": "slipped by 200"
   }
  },
  {
@@ -1506,18 +1506,18 @@
   "no": 31,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "used the gap",
+   "B": "added",
+   "C": "squared",
+   "D": "used the times directly"
+  },
   "options": {
    "A": "1 : 2",
    "B": "5 : 3",
    "C": "4 : 9",
    "D": "2 : 3",
    "E": "3 : 2"
-  },
-  "why": {
-   "A": "used the gap",
-   "B": "added",
-   "C": "squared",
-   "D": "used the times directly"
   }
  },
  {
@@ -1557,18 +1557,18 @@
   "no": 32,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 2",
+   "D": "slipped by 4",
+   "E": "ignored the hours"
+  },
   "options": {
    "A": "32 days",
    "B": "28 days",
    "C": "30 days",
    "D": "34 days",
    "E": "24 days"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "slipped by 2",
-   "D": "slipped by 4",
-   "E": "ignored the hours"
   }
  },
  {
@@ -1605,18 +1605,18 @@
   "no": 33,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 1",
+   "B": "slipped by 2",
+   "C": "slipped by 1",
+   "D": "worked them together"
+  },
   "options": {
    "A": "11 days",
    "B": "14 days",
    "C": "13 days",
    "D": "6 days",
    "E": "12 days"
-  },
-  "why": {
-   "A": "slipped by 1",
-   "B": "slipped by 2",
-   "C": "slipped by 1",
-   "D": "worked them together"
   }
  },
  {
@@ -1653,18 +1653,18 @@
   "no": 34,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "used the gap",
+   "C": "assumed half",
+   "D": "used A's days",
+   "E": "gave one day's work"
+  },
   "options": {
    "A": "5/9",
    "B": "1/5",
    "C": "1/2",
    "D": "4/9",
    "E": "1/36"
-  },
-  "why": {
-   "B": "used the gap",
-   "C": "assumed half",
-   "D": "used A's days",
-   "E": "gave one day's work"
   }
  },
  {
@@ -1673,7 +1673,7 @@
   "concept": "Men and women",
   "fmt": "days",
   "scenario": "",
-  "stem": "One man does as much work as two women. 4 men and 6 women finish a job in 8 days. How long will 1 men and 5 women take?",
+  "stem": "One man does as much work as two women. 4 men and 6 women finish a job in 8 days. How long will 1 man and 5 women take?",
   "correct": "16 days",
   "wrong": [
    [
@@ -1704,18 +1704,18 @@
   "no": 35,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "inverted",
+   "B": "slipped by 4",
+   "D": "slipped by 2",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "4 days",
    "B": "20 days",
    "C": "16 days",
    "D": "14 days",
    "E": "18 days"
-  },
-  "why": {
-   "A": "inverted",
-   "B": "slipped by 4",
-   "D": "slipped by 2",
-   "E": "slipped by 2"
   }
  },
  {
@@ -1753,18 +1753,18 @@
   "no": 36,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "added the days",
+   "C": "gave B's days on the rest",
+   "D": "slipped by 4",
+   "E": "mixed the days"
+  },
   "options": {
    "A": "20 days",
    "B": "23 days",
    "C": "14 days",
    "D": "24 days",
    "E": "35 days"
-  },
-  "why": {
-   "B": "added the days",
-   "C": "gave B's days on the rest",
-   "D": "slipped by 4",
-   "E": "mixed the days"
   }
  },
  {
@@ -1801,18 +1801,18 @@
   "no": 37,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 1",
+   "B": "averaged",
+   "C": "worked them together",
+   "D": "slipped by 1"
+  },
   "options": {
    "A": "17 days",
    "B": "18 days",
    "C": "8 days",
    "D": "15 days",
    "E": "16 days"
-  },
-  "why": {
-   "A": "slipped by 1",
-   "B": "averaged",
-   "C": "worked them together",
-   "D": "slipped by 1"
   }
  },
  {
@@ -1850,18 +1850,18 @@
   "no": 38,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 4",
+   "B": "added the days",
+   "D": "gave B's days on the rest",
+   "E": "scaled the wrong part"
+  },
   "options": {
    "A": "16 days",
    "B": "15 days",
    "C": "12 days",
    "D": "9 days",
    "E": "18 days"
-  },
-  "why": {
-   "A": "slipped by 4",
-   "B": "added the days",
-   "D": "gave B's days on the rest",
-   "E": "scaled the wrong part"
   }
  },
  {
@@ -1900,18 +1900,18 @@
   "no": 39,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "halved",
+   "C": "averaged two pair times",
+   "D": "gave all three together",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "30 days",
    "B": "15 days",
    "C": "16 days",
    "D": "10 days",
    "E": "35 days"
-  },
-  "why": {
-   "B": "halved",
-   "C": "averaged two pair times",
-   "D": "gave all three together",
-   "E": "slipped by 5"
   }
  },
  {
@@ -1950,18 +1950,18 @@
   "no": 40,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 200",
+   "B": "split three ways",
+   "C": "slipped by 200",
+   "E": "gave A and B's pay"
+  },
   "options": {
    "A": "Rs 2,000",
    "B": "Rs 1,500",
    "C": "Rs 1,600",
    "D": "Rs 1,800",
    "E": "Rs 2,700"
-  },
-  "why": {
-   "A": "slipped by 200",
-   "B": "split three ways",
-   "C": "slipped by 200",
-   "E": "gave A and B's pay"
   }
  },
  {
@@ -1999,18 +1999,18 @@
   "no": 41,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "gave the extra men",
+   "B": "slipped by 5",
+   "C": "doubled",
+   "E": "gave the larger group"
+  },
   "options": {
    "A": "15",
    "B": "50",
    "C": "90",
    "D": "45",
    "E": "60"
-  },
-  "why": {
-   "A": "gave the extra men",
-   "B": "slipped by 5",
-   "C": "doubled",
-   "E": "gave the larger group"
   }
  },
  {
@@ -2049,18 +2049,18 @@
   "no": 42,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "C": "ignored the new men",
+   "D": "assumed they joined at the start",
+   "E": "gave the days after joining"
+  },
   "options": {
    "A": "28 days",
    "B": "26 days",
    "C": "30 days",
    "D": "24 days",
    "E": "16 days"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "C": "ignored the new men",
-   "D": "assumed they joined at the start",
-   "E": "gave the days after joining"
   }
  },
  {
@@ -2102,18 +2102,18 @@
   "no": 43,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "slipped by 3",
+   "C": "kept P's hours",
+   "D": "slipped by 2",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "9 hours",
    "B": "12 hours",
    "C": "10 hours",
    "D": "11 hours",
    "E": "8 hours"
-  },
-  "why": {
-   "B": "slipped by 3",
-   "C": "kept P's hours",
-   "D": "slipped by 2",
-   "E": "slipped by 1"
   }
  },
  {
@@ -2151,18 +2151,18 @@
   "no": 44,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 1",
+   "B": "slipped by 1",
+   "C": "subtracted the days from A's time",
+   "D": "slipped by 2"
+  },
   "options": {
    "A": "13 days",
    "B": "11 days",
    "C": "14 days",
    "D": "10 days",
    "E": "12 days"
-  },
-  "why": {
-   "A": "slipped by 1",
-   "B": "slipped by 1",
-   "C": "subtracted the days from A's time",
-   "D": "slipped by 2"
   }
  },
  {
@@ -2202,18 +2202,18 @@
   "no": 45,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "slipped by 2",
+   "C": "slipped by 4",
+   "D": "inverted the proportion",
+   "E": "ignored the hours"
+  },
   "options": {
    "A": "16 days",
    "B": "14 days",
    "C": "20 days",
    "D": "36 days",
    "E": "18 days"
-  },
-  "why": {
-   "B": "slipped by 2",
-   "C": "slipped by 4",
-   "D": "inverted the proportion",
-   "E": "ignored the hours"
   }
  },
  {
@@ -2251,18 +2251,18 @@
   "no": 46,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 2",
+   "C": "slipped by 1",
+   "E": "subtracted the days from A's time"
+  },
   "options": {
    "A": "10 days",
    "B": "6 days",
    "C": "7 days",
    "D": "8 days",
    "E": "9 days"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "slipped by 2",
-   "C": "slipped by 1",
-   "E": "subtracted the days from A's time"
   }
  },
  {
@@ -2299,18 +2299,18 @@
   "no": 47,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave A's time",
+   "B": "slipped by 4",
+   "D": "multiplied by k",
+   "E": "added"
+  },
   "options": {
    "A": "40 days",
    "B": "124 days",
    "C": "120 days",
    "D": "90 days",
    "E": "33 days"
-  },
-  "why": {
-   "A": "gave A's time",
-   "B": "slipped by 4",
-   "D": "multiplied by k",
-   "E": "added"
   }
  },
  {
@@ -2348,18 +2348,18 @@
   "no": 48,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "C": "gave the extra men",
+   "D": "gave the larger group",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "80",
    "B": "40",
    "C": "10",
    "D": "50",
    "E": "45"
-  },
-  "why": {
-   "A": "doubled",
-   "C": "gave the extra men",
-   "D": "gave the larger group",
-   "E": "slipped by 5"
   }
  },
  {
@@ -2397,18 +2397,18 @@
   "no": 49,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 100",
+   "B": "split equally",
+   "C": "gave B's share",
+   "D": "slipped by 100"
+  },
   "options": {
    "A": "Rs 2,600",
    "B": "Rs 2,250",
    "C": "Rs 1,800",
    "D": "Rs 2,800",
    "E": "Rs 2,700"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "B": "split equally",
-   "C": "gave B's share",
-   "D": "slipped by 100"
   }
  },
  {
@@ -2445,18 +2445,18 @@
   "no": 50,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "multiplied by 4",
+   "C": "doubled the days",
+   "E": "halved the days"
+  },
   "options": {
    "A": "14 days",
    "B": "48 days",
    "C": "24 days",
    "D": "12 days",
    "E": "6 days"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "multiplied by 4",
-   "C": "doubled the days",
-   "E": "halved the days"
   }
  },
  {
@@ -2495,18 +2495,18 @@
   "no": 51,
   "key": "D",
   "time": 80,
+  "why": {
+   "A": "gave the total time",
+   "B": "assumed they left at the start",
+   "C": "slipped by 2",
+   "E": "ignored the workers leaving"
+  },
   "options": {
    "A": "26 days",
    "B": "30 days",
    "C": "20 days",
    "D": "18 days",
    "E": "12 days"
-  },
-  "why": {
-   "A": "gave the total time",
-   "B": "assumed they left at the start",
-   "C": "slipped by 2",
-   "E": "ignored the workers leaving"
   }
  },
  {
@@ -2545,18 +2545,18 @@
   "no": 52,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "gave B's share",
+   "C": "slipped by 100",
+   "D": "split three ways",
+   "E": "gave A's share"
+  },
   "options": {
    "A": "Rs 900",
    "B": "Rs 600",
    "C": "Rs 700",
    "D": "Rs 1,000",
    "E": "Rs 1,500"
-  },
-  "why": {
-   "A": "gave B's share",
-   "C": "slipped by 100",
-   "D": "split three ways",
-   "E": "gave A's share"
   }
  },
  {
@@ -2594,18 +2594,18 @@
   "no": 53,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "slipped by 2",
+   "B": "doubled",
+   "C": "ignored C",
+   "D": "added C's rate"
+  },
   "options": {
    "A": "9.5 days",
    "B": "15 days",
    "C": "6 days",
    "D": "5 days",
    "E": "7.5 days"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "doubled",
-   "C": "ignored C",
-   "D": "added C's rate"
   }
  },
  {
@@ -2644,18 +2644,18 @@
   "no": 54,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "gave the total time",
+   "C": "ignored the workers leaving",
+   "D": "assumed they left at the start",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "18 days",
    "B": "24 days",
    "C": "12 days",
    "D": "27 days",
    "E": "20 days"
-  },
-  "why": {
-   "B": "gave the total time",
-   "C": "ignored the workers leaving",
-   "D": "assumed they left at the start",
-   "E": "slipped by 2"
   }
  },
  {
@@ -2697,18 +2697,18 @@
   "no": 55,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 2",
+   "C": "halved A's time",
+   "D": "slipped by 2"
+  },
   "options": {
    "A": "12 days",
    "B": "4 days",
    "C": "5 days",
    "D": "8 days",
    "E": "6 days"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "slipped by 2",
-   "C": "halved A's time",
-   "D": "slipped by 2"
   }
  },
  {
@@ -2745,18 +2745,18 @@
   "no": 56,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "added the doublings",
+   "C": "doubled three times",
+   "D": "kept the same",
+   "E": "doubled only once"
+  },
   "options": {
    "A": "18",
    "B": "24",
    "C": "48",
    "D": "6",
    "E": "12"
-  },
-  "why": {
-   "A": "added the doublings",
-   "C": "doubled three times",
-   "D": "kept the same",
-   "E": "doubled only once"
   }
  },
  {
@@ -2798,18 +2798,18 @@
   "no": 57,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "ignored B's efficiency",
+   "B": "slipped by 2",
+   "C": "doubled",
+   "D": "slipped by 2"
+  },
   "options": {
    "A": "5 days",
    "B": "2 days",
    "C": "8 days",
    "D": "6 days",
    "E": "4 days"
-  },
-  "why": {
-   "A": "ignored B's efficiency",
-   "B": "slipped by 2",
-   "C": "doubled",
-   "D": "slipped by 2"
   }
  },
  {
@@ -2847,18 +2847,18 @@
   "no": 58,
   "key": "C",
   "time": 80,
+  "why": {
+   "A": "slipped by 2",
+   "B": "added C's rate",
+   "D": "doubled",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "6 days",
    "B": "3 days",
    "C": "4 days",
    "D": "8 days",
    "E": "2 days"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "added C's rate",
-   "D": "doubled",
-   "E": "slipped by 2"
   }
  },
  {
@@ -2895,18 +2895,18 @@
   "no": 59,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "doubled three times",
+   "C": "doubled only once",
+   "D": "kept the same",
+   "E": "added the doublings"
+  },
   "options": {
    "A": "72",
    "B": "36",
    "C": "18",
    "D": "9",
    "E": "27"
-  },
-  "why": {
-   "A": "doubled three times",
-   "C": "doubled only once",
-   "D": "kept the same",
-   "E": "added the doublings"
   }
  },
  {
@@ -2945,18 +2945,18 @@
   "no": 60,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "gave A's share",
+   "C": "slipped by 100",
+   "D": "split three ways",
+   "E": "slipped by 100"
+  },
   "options": {
    "A": "Rs 1,000",
    "B": "Rs 3,000",
    "C": "Rs 1,100",
    "D": "Rs 2,000",
    "E": "Rs 900"
-  },
-  "why": {
-   "B": "gave A's share",
-   "C": "slipped by 100",
-   "D": "split three ways",
-   "E": "slipped by 100"
   }
  }
 ]

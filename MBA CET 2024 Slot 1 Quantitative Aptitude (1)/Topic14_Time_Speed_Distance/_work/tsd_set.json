@@ -33,18 +33,18 @@
   "no": 1,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "averaged the speeds",
+   "C": "slipped by 2",
+   "D": "forgot the 2",
+   "E": "took the difference"
+  },
   "options": {
    "A": "48 km/h",
    "B": "50 km/h",
    "C": "46 km/h",
    "D": "24 km/h",
    "E": "20 km/h"
-  },
-  "why": {
-   "B": "averaged the speeds",
-   "C": "slipped by 2",
-   "D": "forgot the 2",
-   "E": "took the difference"
   }
  },
  {
@@ -84,18 +84,18 @@
   "no": 2,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "divided",
+   "B": "read the minutes as a decimal",
+   "C": "slipped by 10",
+   "D": "dropped the minutes"
+  },
   "options": {
    "A": "24 km",
    "B": "138 km",
    "C": "160 km",
    "D": "120 km",
    "E": "150 km"
-  },
-  "why": {
-   "A": "divided",
-   "B": "read the minutes as a decimal",
-   "C": "slipped by 10",
-   "D": "dropped the minutes"
   }
  },
  {
@@ -132,18 +132,18 @@
   "no": 3,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 5",
+   "D": "multiplied",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "67 km/h",
    "B": "70 km/h",
    "C": "65 km/h",
    "D": "1625 km/h",
    "E": "60 km/h"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "slipped by 5",
-   "D": "multiplied",
-   "E": "slipped by 5"
   }
  },
  {
@@ -180,18 +180,18 @@
   "no": 4,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "multiplied by 3",
+   "B": "slipped by 6",
+   "C": "multiplied by 60",
+   "E": "slipped by 6"
+  },
   "options": {
    "A": "75 km/h",
    "B": "96 km/h",
    "C": "1500 km/h",
    "D": "90 km/h",
    "E": "84 km/h"
-  },
-  "why": {
-   "A": "multiplied by 3",
-   "B": "slipped by 6",
-   "C": "multiplied by 60",
-   "E": "slipped by 6"
   }
  },
  {
@@ -228,18 +228,18 @@
   "no": 5,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "averaged the speeds",
+   "C": "took the difference",
+   "D": "forgot the 2",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "37.5 km/h",
    "B": "40 km/h",
    "C": "20 km/h",
    "D": "18.75 km/h",
    "E": "39.5 km/h"
-  },
-  "why": {
-   "B": "averaged the speeds",
-   "C": "took the difference",
-   "D": "forgot the 2",
-   "E": "slipped by 2"
   }
  },
  {
@@ -276,18 +276,18 @@
   "no": 6,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 5",
+   "C": "halved",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "17 m/s",
    "B": "20 m/s",
    "C": "27 m/s",
    "D": "15 m/s",
    "E": "10 m/s"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "slipped by 5",
-   "C": "halved",
-   "E": "slipped by 5"
   }
  },
  {
@@ -324,18 +324,18 @@
   "no": 7,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "multiplied by 3",
+   "B": "slipped by 6",
+   "C": "slipped by 6",
+   "D": "multiplied by 60"
+  },
   "options": {
    "A": "45 km/h",
    "B": "60 km/h",
    "C": "48 km/h",
    "D": "900 km/h",
    "E": "54 km/h"
-  },
-  "why": {
-   "A": "multiplied by 3",
-   "B": "slipped by 6",
-   "C": "slipped by 6",
-   "D": "multiplied by 60"
   }
  },
  {
@@ -372,18 +372,18 @@
   "no": 8,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "multiplied",
+   "B": "slipped by 5",
+   "C": "slipped by 5",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "630 km/h",
    "B": "75 km/h",
    "C": "65 km/h",
    "D": "70 km/h",
    "E": "72 km/h"
-  },
-  "why": {
-   "A": "multiplied",
-   "B": "slipped by 5",
-   "C": "slipped by 5",
-   "E": "slipped by 2"
   }
  },
  {
@@ -420,18 +420,18 @@
   "no": 9,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "slipped by 5",
+   "C": "slipped by 2",
+   "D": "slipped by 5",
+   "E": "halved"
+  },
   "options": {
    "A": "20 m/s",
    "B": "15 m/s",
    "C": "22 m/s",
    "D": "25 m/s",
    "E": "36 m/s"
-  },
-  "why": {
-   "B": "slipped by 5",
-   "C": "slipped by 2",
-   "D": "slipped by 5",
-   "E": "halved"
   }
  },
  {
@@ -471,18 +471,18 @@
   "no": 10,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "slipped by 10",
+   "B": "slipped by 10",
+   "D": "dropped the minutes",
+   "E": "read the minutes as a decimal"
+  },
   "options": {
    "A": "70 km",
    "B": "50 km",
    "C": "60 km",
    "D": "45 km",
    "E": "54 km"
-  },
-  "why": {
-   "A": "slipped by 10",
-   "B": "slipped by 10",
-   "D": "dropped the minutes",
-   "E": "read the minutes as a decimal"
   }
  },
  {
@@ -520,18 +520,18 @@
   "no": 11,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "subtracted the speeds",
+   "C": "used one speed",
+   "D": "slipped by 2",
+   "E": "averaged the speeds"
+  },
   "options": {
    "A": "6 km",
    "B": "30 km",
    "C": "18 km",
    "D": "32 km",
    "E": "15 km"
-  },
-  "why": {
-   "A": "subtracted the speeds",
-   "C": "used one speed",
-   "D": "slipped by 2",
-   "E": "averaged the speeds"
   }
  },
  {
@@ -569,18 +569,18 @@
   "no": 12,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "divided by the time saved",
+   "B": "slipped by 4",
+   "C": "gave the old speed",
+   "D": "gave the new speed"
+  },
   "options": {
    "A": "300 km/h",
    "B": "19 km/h",
    "C": "60 km/h",
    "D": "75 km/h",
    "E": "15 km/h"
-  },
-  "why": {
-   "A": "divided by the time saved",
-   "B": "slipped by 4",
-   "C": "gave the old speed",
-   "D": "gave the new speed"
   }
  },
  {
@@ -623,18 +623,18 @@
   "no": 13,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used numerators only",
+   "C": "inverted",
+   "D": "multiplied",
+   "E": "mixed the terms"
+  },
   "options": {
    "A": "1 : 1",
    "B": "1 : 2",
    "C": "2 : 1",
    "D": "9 : 2",
    "E": "3 : 1"
-  },
-  "why": {
-   "A": "used numerators only",
-   "C": "inverted",
-   "D": "multiplied",
-   "E": "mixed the terms"
   }
  },
  {
@@ -671,18 +671,18 @@
   "no": 14,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "assumed equal times",
+   "B": "kept the speed ratio",
+   "C": "added",
+   "E": "squared"
+  },
   "options": {
    "A": "1 : 1",
    "B": "5 : 6",
    "C": "11 : 6",
    "D": "6 : 5",
    "E": "25 : 36"
-  },
-  "why": {
-   "A": "assumed equal times",
-   "B": "kept the speed ratio",
-   "C": "added",
-   "E": "squared"
   }
  },
  {
@@ -722,18 +722,18 @@
   "no": 15,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 5",
+   "B": "slipped by 2",
+   "D": "doubled",
+   "E": "divided by the slower speed"
+  },
   "options": {
    "A": "15 minutes",
    "B": "8 minutes",
    "C": "10 minutes",
    "D": "20 minutes",
    "E": "12 minutes"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "B": "slipped by 2",
-   "D": "doubled",
-   "E": "divided by the slower speed"
   }
  },
  {
@@ -773,18 +773,18 @@
   "no": 16,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 20",
+   "C": "slipped by 20",
+   "D": "gave B's distance",
+   "E": "used B's term as base"
+  },
   "options": {
    "A": "180 m",
    "B": "200 m",
    "C": "220 m",
    "D": "800 m",
    "E": "250 m"
-  },
-  "why": {
-   "A": "slipped by 20",
-   "C": "slipped by 20",
-   "D": "gave B's distance",
-   "E": "used B's term as base"
   }
  },
  {
@@ -823,18 +823,18 @@
   "no": 17,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 3",
+   "C": "slipped by 3",
+   "D": "weighted by distance",
+   "E": "used the equal-distance formula"
+  },
   "options": {
    "A": "47 km/h",
    "B": "50 km/h",
    "C": "53 km/h",
    "D": "52 km/h",
    "E": "48 km/h"
-  },
-  "why": {
-   "A": "slipped by 3",
-   "C": "slipped by 3",
-   "D": "weighted by distance",
-   "E": "used the equal-distance formula"
   }
  },
  {
@@ -872,18 +872,18 @@
   "no": 18,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "counted from the carrier's start",
+   "C": "doubled",
+   "E": "gave the head start"
+  },
   "options": {
    "A": "6 hours",
    "B": "10 hours",
    "C": "16 hours",
    "D": "8 hours",
    "E": "2 hours"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "counted from the carrier's start",
-   "C": "doubled",
-   "E": "gave the head start"
   }
  },
  {
@@ -921,18 +921,18 @@
   "no": 19,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 1",
+   "D": "doubled",
+   "E": "subtracted the speeds"
+  },
   "options": {
    "A": "5 hours",
    "B": "4 hours",
    "C": "3 hours",
    "D": "6 hours",
    "E": "30 hours"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "slipped by 1",
-   "D": "doubled",
-   "E": "subtracted the speeds"
   }
  },
  {
@@ -973,18 +973,18 @@
   "no": 20,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "doubled",
+   "C": "slipped by 10",
+   "D": "multiplied the speed by the time saved",
+   "E": "used the shorter time"
+  },
   "options": {
    "A": "120 km",
    "B": "240 km",
    "C": "130 km",
    "D": "20 km",
    "E": "100 km"
-  },
-  "why": {
-   "B": "doubled",
-   "C": "slipped by 10",
-   "D": "multiplied the speed by the time saved",
-   "E": "used the shorter time"
   }
  },
  {
@@ -1023,18 +1023,18 @@
   "no": 21,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 3",
+   "C": "weighted by distance",
+   "D": "used the equal-distance formula",
+   "E": "slipped by 3"
+  },
   "options": {
    "A": "40.5 km/h",
    "B": "37.5 km/h",
    "C": "41.67 km/h",
    "D": "33.33 km/h",
    "E": "34.5 km/h"
-  },
-  "why": {
-   "A": "slipped by 3",
-   "C": "weighted by distance",
-   "D": "used the equal-distance formula",
-   "E": "slipped by 3"
   }
  },
  {
@@ -1072,18 +1072,18 @@
   "no": 22,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 1",
+   "C": "slipped by 2",
+   "E": "used the slower speed"
+  },
   "options": {
    "A": "8 hours",
    "B": "5 hours",
    "C": "6 hours",
    "D": "4 hours",
    "E": "2 hours"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "slipped by 1",
-   "C": "slipped by 2",
-   "E": "used the slower speed"
   }
  },
  {
@@ -1121,18 +1121,18 @@
   "no": 23,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "subtracted the speeds",
+   "C": "slipped by 2",
+   "D": "slipped by 1",
+   "E": "doubled"
+  },
   "options": {
    "A": "30 hours",
    "B": "3 hours",
    "C": "5 hours",
    "D": "4 hours",
    "E": "6 hours"
-  },
-  "why": {
-   "A": "subtracted the speeds",
-   "C": "slipped by 2",
-   "D": "slipped by 1",
-   "E": "doubled"
   }
  },
  {
@@ -1172,18 +1172,18 @@
   "no": 24,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 20",
+   "B": "gave B's distance",
+   "C": "slipped by 20",
+   "D": "slipped by 40"
+  },
   "options": {
    "A": "80 m",
    "B": "500 m",
    "C": "120 m",
    "D": "140 m",
    "E": "100 m"
-  },
-  "why": {
-   "A": "slipped by 20",
-   "B": "gave B's distance",
-   "C": "slipped by 20",
-   "D": "slipped by 40"
   }
  },
  {
@@ -1221,18 +1221,18 @@
   "no": 25,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "divided the distances",
+   "D": "inverted the proportion",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "7.5 hours",
    "B": "0.75 hours",
    "C": "3.75 hours",
    "D": "6.67 hours",
    "E": "4.75 hours"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "divided the distances",
-   "D": "inverted the proportion",
-   "E": "slipped by 1"
   }
  },
  {
@@ -1272,18 +1272,18 @@
   "no": 26,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave the slower time",
+   "C": "slipped by 10",
+   "D": "slipped by 10",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "75 minutes",
    "B": "60 minutes",
    "C": "70 minutes",
    "D": "50 minutes",
    "E": "62 minutes"
-  },
-  "why": {
-   "A": "gave the slower time",
-   "C": "slipped by 10",
-   "D": "slipped by 10",
-   "E": "slipped by 2"
   }
  },
  {
@@ -1321,18 +1321,18 @@
   "no": 27,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "subtracted the speeds",
+   "C": "averaged the speeds",
+   "D": "slipped by 2",
+   "E": "used one speed"
+  },
   "options": {
    "A": "16 km",
    "B": "4 km",
    "C": "8 km",
    "D": "18 km",
    "E": "10 km"
-  },
-  "why": {
-   "B": "subtracted the speeds",
-   "C": "averaged the speeds",
-   "D": "slipped by 2",
-   "E": "used one speed"
   }
  },
  {
@@ -1370,18 +1370,18 @@
   "no": 28,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "missed one rest",
+   "B": "added a rest at the end",
+   "D": "ignored the rests",
+   "E": "slipped by 30 minutes"
+  },
   "options": {
    "A": "5 hr 45 min",
    "B": "6 hr 15 min",
    "C": "6 hr",
    "D": "5 hr",
    "E": "6 hr 30 min"
-  },
-  "why": {
-   "A": "missed one rest",
-   "B": "added a rest at the end",
-   "D": "ignored the rests",
-   "E": "slipped by 30 minutes"
   }
  },
  {
@@ -1419,18 +1419,18 @@
   "no": 29,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 2",
+   "D": "counted from the carrier's start",
+   "E": "gave the head start"
+  },
   "options": {
    "A": "12 hours",
    "B": "4 hours",
    "C": "6 hours",
    "D": "9 hours",
    "E": "3 hours"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "slipped by 2",
-   "D": "counted from the carrier's start",
-   "E": "gave the head start"
   }
  },
  {
@@ -1469,18 +1469,18 @@
   "no": 30,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "used the full time",
+   "B": "slipped by 5",
+   "C": "used the overall average",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "30 km/h",
    "B": "55 km/h",
    "C": "50 km/h",
    "D": "60 km/h",
    "E": "65 km/h"
-  },
-  "why": {
-   "A": "used the full time",
-   "B": "slipped by 5",
-   "C": "used the overall average",
-   "E": "slipped by 5"
   }
  },
  {
@@ -1521,18 +1521,18 @@
   "no": 31,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "used the shorter time",
+   "B": "doubled",
+   "C": "slipped by 10",
+   "D": "multiplied the speed by the time saved"
+  },
   "options": {
    "A": "80 km",
    "B": "200 km",
    "C": "110 km",
    "D": "20 km",
    "E": "100 km"
-  },
-  "why": {
-   "A": "used the shorter time",
-   "B": "doubled",
-   "C": "slipped by 10",
-   "D": "multiplied the speed by the time saved"
   }
  },
  {
@@ -1570,18 +1570,18 @@
   "no": 32,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 10",
+   "B": "slipped by 10",
+   "D": "doubled",
+   "E": "used only one delay"
+  },
   "options": {
    "A": "90 km",
    "B": "70 km",
    "C": "80 km",
    "D": "160 km",
    "E": "40 km"
-  },
-  "why": {
-   "A": "slipped by 10",
-   "B": "slipped by 10",
-   "D": "doubled",
-   "E": "used only one delay"
   }
  },
  {
@@ -1618,18 +1618,18 @@
   "no": 33,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "gave the return speed",
+   "B": "slipped by 2",
+   "C": "used one leg over the total time",
+   "D": "used the average speed"
+  },
   "options": {
    "A": "24 km/h",
    "B": "14 km/h",
    "C": "8 km/h",
    "D": "16 km/h",
    "E": "12 km/h"
-  },
-  "why": {
-   "A": "gave the return speed",
-   "B": "slipped by 2",
-   "C": "used one leg over the total time",
-   "D": "used the average speed"
   }
  },
  {
@@ -1667,18 +1667,18 @@
   "no": 34,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "doubled",
+   "C": "inverted the proportion",
+   "D": "slipped by 1",
+   "E": "divided the distances"
+  },
   "options": {
    "A": "2.5 hours",
    "B": "5 hours",
    "C": "3.6 hours",
    "D": "3.5 hours",
    "E": "0.83 hours"
-  },
-  "why": {
-   "B": "doubled",
-   "C": "inverted the proportion",
-   "D": "slipped by 1",
-   "E": "divided the distances"
   }
  },
  {
@@ -1715,18 +1715,18 @@
   "no": 35,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "assumed equal times",
+   "B": "added",
+   "D": "squared",
+   "E": "kept the speed ratio"
+  },
   "options": {
    "A": "1 : 1",
    "B": "7 : 4",
    "C": "4 : 3",
    "D": "9 : 16",
    "E": "3 : 4"
-  },
-  "why": {
-   "A": "assumed equal times",
-   "B": "added",
-   "D": "squared",
-   "E": "kept the speed ratio"
   }
  },
  {
@@ -1765,18 +1765,18 @@
   "no": 36,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "ignored the late start",
+   "C": "doubled",
+   "D": "counted from the first start",
+   "E": "slipped by 10"
+  },
   "options": {
    "A": "24 minutes",
    "B": "72 minutes",
    "C": "48 minutes",
    "D": "144 minutes",
    "E": "34 minutes"
-  },
-  "why": {
-   "B": "ignored the late start",
-   "C": "doubled",
-   "D": "counted from the first start",
-   "E": "slipped by 10"
   }
  },
  {
@@ -1813,18 +1813,18 @@
   "no": 37,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "gave the return speed",
+   "B": "used one leg over the total time",
+   "C": "used the average speed",
+   "D": "slipped by 2"
+  },
   "options": {
    "A": "18 km/h",
    "B": "6 km/h",
    "C": "12 km/h",
    "D": "11 km/h",
    "E": "9 km/h"
-  },
-  "why": {
-   "A": "gave the return speed",
-   "B": "used one leg over the total time",
-   "C": "used the average speed",
-   "D": "slipped by 2"
   }
  },
  {
@@ -1863,18 +1863,18 @@
   "no": 38,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "ignored the late start",
+   "D": "slipped by 10",
+   "E": "counted from the first start"
+  },
   "options": {
    "A": "96 minutes",
    "B": "72 minutes",
    "C": "48 minutes",
    "D": "58 minutes",
    "E": "108 minutes"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "ignored the late start",
-   "D": "slipped by 10",
-   "E": "counted from the first start"
   }
  },
  {
@@ -1914,18 +1914,18 @@
   "no": 39,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "slipped by 10",
+   "C": "slipped by 10",
+   "D": "gave the slower time",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "60 minutes",
    "B": "50 minutes",
    "C": "70 minutes",
    "D": "80 minutes",
    "E": "62 minutes"
-  },
-  "why": {
-   "B": "slipped by 10",
-   "C": "slipped by 10",
-   "D": "gave the slower time",
-   "E": "slipped by 2"
   }
  },
  {
@@ -1964,18 +1964,18 @@
   "no": 40,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 5",
+   "B": "used the overall average",
+   "C": "balanced the speeds",
+   "E": "used the full time"
+  },
   "options": {
    "A": "55 km/h",
    "B": "48 km/h",
    "C": "51 km/h",
    "D": "50 km/h",
    "E": "30 km/h"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "B": "used the overall average",
-   "C": "balanced the speeds",
-   "E": "used the full time"
   }
  },
  {
@@ -2013,18 +2013,18 @@
   "no": 41,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "added the speeds",
+   "B": "slipped by 5",
+   "C": "assumed equal speeds",
+   "E": "gave the combined speed"
+  },
   "options": {
    "A": "160 km/h",
    "B": "65 km/h",
    "C": "50 km/h",
    "D": "60 km/h",
    "E": "110 km/h"
-  },
-  "why": {
-   "A": "added the speeds",
-   "B": "slipped by 5",
-   "C": "assumed equal speeds",
-   "E": "gave the combined speed"
   }
  },
  {
@@ -2049,7 +2049,7 @@
     "slipped by 2"
    ],
    [
-    "1 hours",
+    "1 hour",
     "slipped by 2"
    ]
   ],
@@ -2062,18 +2062,18 @@
   "no": 42,
   "key": "B",
   "time": 50,
-  "options": {
-   "A": "1 hours",
-   "B": "3 hours",
-   "C": "6 hours",
-   "D": "4 hours",
-   "E": "5 hours"
-  },
   "why": {
    "A": "slipped by 2",
    "C": "doubled",
    "D": "slipped by 1",
    "E": "slipped by 2"
+  },
+  "options": {
+   "A": "1 hour",
+   "B": "3 hours",
+   "C": "6 hours",
+   "D": "4 hours",
+   "E": "5 hours"
   }
  },
  {
@@ -2116,18 +2116,18 @@
   "no": 43,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "mixed the terms",
+   "C": "inverted",
+   "D": "multiplied",
+   "E": "added"
+  },
   "options": {
    "A": "1 : 2",
    "B": "3 : 1",
    "C": "2 : 1",
    "D": "2 : 9",
    "E": "1 : 1"
-  },
-  "why": {
-   "B": "mixed the terms",
-   "C": "inverted",
-   "D": "multiplied",
-   "E": "added"
   }
  },
  {
@@ -2164,18 +2164,18 @@
   "no": 44,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "assumed equal times",
+   "B": "added",
+   "C": "used the speeds directly",
+   "D": "squared"
+  },
   "options": {
    "A": "1 : 1",
    "B": "7 : 4",
    "C": "3 : 4",
    "D": "9 : 16",
    "E": "4 : 3"
-  },
-  "why": {
-   "A": "assumed equal times",
-   "B": "added",
-   "C": "used the speeds directly",
-   "D": "squared"
   }
  },
  {
@@ -2213,18 +2213,18 @@
   "no": 45,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "slipped by 10",
+   "C": "doubled",
+   "D": "used only one delay",
+   "E": "slipped by 10"
+  },
   "options": {
    "A": "100 km",
    "B": "90 km",
    "C": "200 km",
    "D": "50 km",
    "E": "110 km"
-  },
-  "why": {
-   "B": "slipped by 10",
-   "C": "doubled",
-   "D": "used only one delay",
-   "E": "slipped by 10"
   }
  },
  {
@@ -2261,18 +2261,18 @@
   "no": 46,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "added",
+   "B": "squared",
+   "C": "assumed equal times",
+   "E": "used the speeds directly"
+  },
   "options": {
    "A": "5 : 3",
    "B": "4 : 9",
    "C": "1 : 1",
    "D": "3 : 2",
    "E": "2 : 3"
-  },
-  "why": {
-   "A": "added",
-   "B": "squared",
-   "C": "assumed equal times",
-   "E": "used the speeds directly"
   }
  },
  {
@@ -2310,18 +2310,18 @@
   "no": 47,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave the new speed",
+   "B": "gave the old speed",
+   "D": "divided by the time saved",
+   "E": "slipped by 4"
+  },
   "options": {
    "A": "48 km/h",
    "B": "40 km/h",
    "C": "8 km/h",
    "D": "240 km/h",
    "E": "12 km/h"
-  },
-  "why": {
-   "A": "gave the new speed",
-   "B": "gave the old speed",
-   "D": "divided by the time saved",
-   "E": "slipped by 4"
   }
  },
  {
@@ -2359,18 +2359,18 @@
   "no": 48,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "assumed equal speeds",
+   "C": "added the speeds",
+   "D": "gave the combined speed",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "45 km/h",
    "B": "55 km/h",
    "C": "145 km/h",
    "D": "100 km/h",
    "E": "60 km/h"
-  },
-  "why": {
-   "A": "assumed equal speeds",
-   "C": "added the speeds",
-   "D": "gave the combined speed",
-   "E": "slipped by 5"
   }
  },
  {
@@ -2410,18 +2410,18 @@
   "no": 49,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 2",
+   "C": "divided by the slower speed",
+   "D": "doubled"
+  },
   "options": {
    "A": "10 minutes",
    "B": "14 minutes",
    "C": "15 minutes",
    "D": "24 minutes",
    "E": "12 minutes"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "slipped by 2",
-   "C": "divided by the slower speed",
-   "D": "doubled"
   }
  },
  {
@@ -2459,18 +2459,18 @@
   "no": 50,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 30 minutes",
+   "B": "missed one rest",
+   "C": "ignored the rests",
+   "E": "added a rest at the end"
+  },
   "options": {
    "A": "5 hr 30 min",
    "B": "4 hr 40 min",
    "C": "4 hr",
    "D": "5 hr",
    "E": "5 hr 20 min"
-  },
-  "why": {
-   "A": "slipped by 30 minutes",
-   "B": "missed one rest",
-   "C": "ignored the rests",
-   "E": "added a rest at the end"
   }
  },
  {
@@ -2509,18 +2509,18 @@
   "no": 51,
   "key": "D",
   "time": 80,
+  "why": {
+   "A": "slipped by 2",
+   "B": "doubled",
+   "C": "slipped by 2",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "7 km/h",
    "B": "8 km/h",
    "C": "3 km/h",
    "D": "5 km/h",
    "E": "6 km/h"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "doubled",
-   "C": "slipped by 2",
-   "E": "slipped by 1"
   }
  },
  {
@@ -2557,18 +2557,18 @@
   "no": 52,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "used the times directly",
+   "C": "slipped",
+   "D": "forgot the square root",
+   "E": "inverted"
+  },
   "options": {
    "A": "9 : 4",
    "B": "2 : 3",
    "C": "5 : 9",
    "D": "4 : 9",
    "E": "3 : 2"
-  },
-  "why": {
-   "A": "used the times directly",
-   "C": "slipped",
-   "D": "forgot the square root",
-   "E": "inverted"
   }
  },
  {
@@ -2607,18 +2607,18 @@
   "no": 53,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 5",
+   "C": "used the gap speed",
+   "D": "gave the gap"
+  },
   "options": {
    "A": "72 km",
    "B": "41 km",
    "C": "144 km",
    "D": "24 km",
    "E": "36 km"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "slipped by 5",
-   "C": "used the gap speed",
-   "D": "gave the gap"
   }
  },
  {
@@ -2657,18 +2657,18 @@
   "no": 54,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "slipped by 1",
+   "C": "only removed the delay",
+   "D": "added 1 km/h",
+   "E": "doubled"
+  },
   "options": {
    "A": "3.6 km/h",
    "B": "4.6 km/h",
    "C": "3.21 km/h",
    "D": "4 km/h",
    "E": "6 km/h"
-  },
-  "why": {
-   "B": "slipped by 1",
-   "C": "only removed the delay",
-   "D": "added 1 km/h",
-   "E": "doubled"
   }
  },
  {
@@ -2706,18 +2706,18 @@
   "no": 55,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "halved the distance",
+   "B": "slipped by 10",
+   "C": "gave the faster car's distance",
+   "D": "gave the slower car's distance"
+  },
   "options": {
    "A": "75 km",
    "B": "40 km",
    "C": "90 km",
    "D": "60 km",
    "E": "30 km"
-  },
-  "why": {
-   "A": "halved the distance",
-   "B": "slipped by 10",
-   "C": "gave the faster car's distance",
-   "D": "gave the slower car's distance"
   }
  },
  {
@@ -2754,18 +2754,18 @@
   "no": 56,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "slipped by 5",
+   "C": "took the difference",
+   "D": "forgot the 2",
+   "E": "averaged the speeds"
+  },
   "options": {
    "A": "35 km/h",
    "B": "40 km/h",
    "C": "30 km/h",
    "D": "20 km/h",
    "E": "45 km/h"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "C": "took the difference",
-   "D": "forgot the 2",
-   "E": "averaged the speeds"
   }
  },
  {
@@ -2803,18 +2803,18 @@
   "no": 57,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "gave the faster car's distance",
+   "B": "gave the speed gap",
+   "C": "slipped by 10",
+   "D": "gave the slower car's distance"
+  },
   "options": {
    "A": "81 km",
    "B": "15 km",
    "C": "37 km",
    "D": "54 km",
    "E": "27 km"
-  },
-  "why": {
-   "A": "gave the faster car's distance",
-   "B": "gave the speed gap",
-   "C": "slipped by 10",
-   "D": "gave the slower car's distance"
   }
  },
  {
@@ -2853,18 +2853,18 @@
   "no": 58,
   "key": "C",
   "time": 80,
+  "why": {
+   "A": "used the gap speed",
+   "B": "gave the gap",
+   "D": "doubled",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "150 km",
    "B": "20 km",
    "C": "30 km",
    "D": "60 km",
    "E": "35 km"
-  },
-  "why": {
-   "A": "used the gap speed",
-   "B": "gave the gap",
-   "D": "doubled",
-   "E": "slipped by 5"
   }
  },
  {
@@ -2901,18 +2901,18 @@
   "no": 59,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "slipped by 5",
+   "C": "averaged the speeds",
+   "D": "forgot the 2",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "35 km/h",
    "B": "30 km/h",
    "C": "40 km/h",
    "D": "15 km/h",
    "E": "25 km/h"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "C": "averaged the speeds",
-   "D": "forgot the 2",
-   "E": "slipped by 5"
   }
  },
  {
@@ -2949,18 +2949,18 @@
   "no": 60,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "inverted",
+   "C": "used the times directly",
+   "D": "forgot the square root",
+   "E": "slipped"
+  },
   "options": {
    "A": "3 : 4",
    "B": "4 : 3",
    "C": "16 : 9",
    "D": "9 : 16",
    "E": "5 : 8"
-  },
-  "why": {
-   "B": "inverted",
-   "C": "used the times directly",
-   "D": "forgot the square root",
-   "E": "slipped"
   }
  }
 ]

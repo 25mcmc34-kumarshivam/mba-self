@@ -1,0 +1,33 @@
+{
+ "topic": "Mensuration",
+ "slug": "Topic22_Mensuration",
+ "pdf": "Mensuration_60_Practice.pdf",
+ "pages": 15,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  4,
+  0.477,
+  19
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "No pattern in this paper: the 2024 Slot 1 QA paper asked no mensuration question. The set follows the syllabus: perimeter and area of rectangles, squares, triangles, circles, paths and sectors; volume and surface area of cubes, cuboids, cylinders, cones and spheres; melting and recasting; percentage change in area.",
+ "skel_by_rule": false
+}

@@ -32,18 +32,18 @@
   "no": 1,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "took 5° per minute",
+   "C": "added an hour mark",
+   "D": "gave the angle still to go",
+   "E": "took 1° per minute"
+  },
   "options": {
    "A": "210°",
    "B": "175°",
    "C": "240°",
    "D": "150°",
    "E": "35°"
-  },
-  "why": {
-   "B": "took 5° per minute",
-   "C": "added an hour mark",
-   "D": "gave the angle still to go",
-   "E": "took 1° per minute"
   }
  },
  {
@@ -79,18 +79,18 @@
   "no": 2,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "ignored the extra minutes",
+   "B": "added an hour too many",
+   "C": "took 1° per minute",
+   "D": "used the minute hand's speed"
+  },
   "options": {
    "A": "90°",
    "B": "125°",
    "C": "190°",
    "D": "60°",
    "E": "95°"
-  },
-  "why": {
-   "A": "ignored the extra minutes",
-   "B": "added an hour too many",
-   "C": "took 1° per minute",
-   "D": "used the minute hand's speed"
   }
  },
  {
@@ -126,18 +126,18 @@
   "no": 3,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "used the wrong period",
+   "B": "counted overlaps and opposites",
+   "D": "counted once every hour",
+   "E": "left out the start"
+  },
   "options": {
    "A": "11",
    "B": "44",
    "C": "22",
    "D": "24",
    "E": "21"
-  },
-  "why": {
-   "A": "used the wrong period",
-   "B": "counted overlaps and opposites",
-   "D": "counted once every hour",
-   "E": "left out the start"
   }
  },
  {
@@ -174,18 +174,18 @@
   "no": 4,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "reflected only the hour",
+   "B": "reflected only the minutes",
+   "C": "subtracted each part from 12 and 60 separately",
+   "E": "swapped the hands"
+  },
   "options": {
    "A": "2:15",
    "B": "10:45",
    "C": "2:45",
    "D": "1:45",
    "E": "3:50"
-  },
-  "why": {
-   "A": "reflected only the hour",
-   "B": "reflected only the minutes",
-   "C": "subtracted each part from 12 and 60 separately",
-   "E": "swapped the hands"
   }
  },
  {
@@ -221,18 +221,18 @@
   "no": 5,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "used the hour hand's speed",
+   "C": "gave the angle still to go",
+   "D": "took 5° per minute",
+   "E": "gave the gain over the hour hand"
+  },
   "options": {
    "A": "288°",
    "B": "24°",
    "C": "72°",
    "D": "240°",
    "E": "264°"
-  },
-  "why": {
-   "B": "used the hour hand's speed",
-   "C": "gave the angle still to go",
-   "D": "took 5° per minute",
-   "E": "gave the gain over the hour hand"
   }
  },
  {
@@ -269,18 +269,18 @@
   "no": 6,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "gave only the hour hand's extra movement",
+   "B": "kept the hour hand fixed at 9",
+   "C": "gave the reflex angle",
+   "E": "moved the hour hand by a quarter step"
+  },
   "options": {
    "A": "15°",
    "B": "90°",
    "C": "255°",
    "D": "105°",
    "E": "120°"
-  },
-  "why": {
-   "A": "gave only the hour hand's extra movement",
-   "B": "kept the hour hand fixed at 9",
-   "C": "gave the reflex angle",
-   "E": "moved the hour hand by a quarter step"
   }
  },
  {
@@ -317,18 +317,18 @@
   "no": 7,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "reflected only the hour",
+   "B": "reflected only the minutes",
+   "C": "swapped the hands",
+   "D": "subtracted each part from 12 and 60 separately"
+  },
   "options": {
    "A": "9:20",
    "B": "3:40",
    "C": "4:15",
    "D": "9:40",
    "E": "8:40"
-  },
-  "why": {
-   "A": "reflected only the hour",
-   "B": "reflected only the minutes",
-   "C": "swapped the hands",
-   "D": "subtracted each part from 12 and 60 separately"
   }
  },
  {
@@ -364,18 +364,18 @@
   "no": 8,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "counted once every hour",
+   "B": "counted overlaps and opposites",
+   "C": "left out the start",
+   "E": "used the wrong period"
+  },
   "options": {
    "A": "12",
    "B": "22",
    "C": "10",
    "D": "11",
    "E": "24"
-  },
-  "why": {
-   "A": "counted once every hour",
-   "B": "counted overlaps and opposites",
-   "C": "left out the start",
-   "E": "used the wrong period"
   }
  },
  {
@@ -412,18 +412,18 @@
   "no": 9,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "moved the hour hand by a quarter step",
+   "C": "used 5° per minute for the minute hand",
+   "D": "kept the hour hand fixed at 3",
+   "E": "gave the reflex angle"
+  },
   "options": {
    "A": "130°",
    "B": "145°",
    "C": "110°",
    "D": "150°",
    "E": "230°"
-  },
-  "why": {
-   "B": "moved the hour hand by a quarter step",
-   "C": "used 5° per minute for the minute hand",
-   "D": "kept the hour hand fixed at 3",
-   "E": "gave the reflex angle"
   }
  },
  {
@@ -459,18 +459,18 @@
   "no": 10,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "ignored the extra minutes",
+   "B": "added an hour too many",
+   "D": "used the minute hand's speed",
+   "E": "took 1° per minute"
+  },
   "options": {
    "A": "60°",
    "B": "100°",
    "C": "70°",
    "D": "120°",
    "E": "140°"
-  },
-  "why": {
-   "A": "ignored the extra minutes",
-   "B": "added an hour too many",
-   "D": "used the minute hand's speed",
-   "E": "took 1° per minute"
   }
  },
  {
@@ -507,18 +507,18 @@
   "no": 11,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave a full circle",
+   "C": "doubled the arc",
+   "D": "gave the diameter",
+   "E": "gave three quarters of a circle"
+  },
   "options": {
    "A": "44 cm",
    "B": "11 cm",
    "C": "22 cm",
    "D": "14 cm",
    "E": "33 cm"
-  },
-  "why": {
-   "A": "gave a full circle",
-   "C": "doubled the arc",
-   "D": "gave the diameter",
-   "E": "gave three quarters of a circle"
   }
  },
  {
@@ -554,18 +554,18 @@
   "no": 12,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "gave the gain per overlap",
+   "B": "doubled the gain",
+   "C": "halved the gain",
+   "D": "divided by the true overlap interval"
+  },
   "options": {
    "A": "5 5/11 min",
    "B": "261 9/11 min",
    "C": "65 5/11 min",
    "D": "120 min",
    "E": "130 10/11 min"
-  },
-  "why": {
-   "A": "gave the gain per overlap",
-   "B": "doubled the gain",
-   "C": "halved the gain",
-   "D": "divided by the true overlap interval"
   }
  },
  {
@@ -602,18 +602,18 @@
   "no": 13,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "counted for 12 hours",
+   "C": "counted 12 per 6 hours",
+   "D": "dropped an end point",
+   "E": "counted once an hour"
+  },
   "options": {
    "A": "22",
    "B": "11",
    "C": "12",
    "D": "10",
    "E": "6"
-  },
-  "why": {
-   "A": "counted for 12 hours",
-   "C": "counted 12 per 6 hours",
-   "D": "dropped an end point",
-   "E": "counted once an hour"
   }
  },
  {
@@ -650,18 +650,18 @@
   "no": 14,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "added 180°",
+   "B": "gave the smaller angle",
+   "C": "lost one hour mark",
+   "E": "kept the hour hand fixed"
+  },
   "options": {
    "A": "342.5°",
    "B": "162.5°",
    "C": "167.5°",
    "D": "197.5°",
    "E": "210°"
-  },
-  "why": {
-   "A": "added 180°",
-   "B": "gave the smaller angle",
-   "C": "lost one hour mark",
-   "E": "kept the hour hand fixed"
   }
  },
  {
@@ -699,18 +699,18 @@
   "no": 15,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "corrected one hour only",
+   "B": "corrected in the wrong direction",
+   "D": "ignored the error",
+   "E": "removed 4 min per shown hour"
+  },
   "options": {
    "A": "1:56 p.m.",
    "B": "2:32 p.m.",
    "C": "1:30 p.m.",
    "D": "2:00 p.m.",
    "E": "1:28 p.m."
-  },
-  "why": {
-   "A": "corrected one hour only",
-   "B": "corrected in the wrong direction",
-   "D": "ignored the error",
-   "E": "removed 4 min per shown hour"
   }
  },
  {
@@ -747,18 +747,18 @@
   "no": 16,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "added one minute",
+   "C": "ignored the hour hand's start",
+   "D": "gave the second time",
+   "E": "gave the time they coincide"
+  },
   "options": {
    "A": "28 3/11 min past 7",
    "B": "27 3/11 min past 7",
    "C": "10 10/11 min past 7",
    "D": "49 1/11 min past 7",
    "E": "38 2/11 min past 7"
-  },
-  "why": {
-   "A": "added one minute",
-   "C": "ignored the hour hand's start",
-   "D": "gave the second time",
-   "E": "gave the time they coincide"
   }
  },
  {
@@ -794,18 +794,18 @@
   "no": 17,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "moved 15 minute-spaces without the hour hand",
+   "C": "gave the time they coincide",
+   "D": "added two minutes",
+   "E": "ignored the hour hand's start"
+  },
   "options": {
    "A": "25 min past 2",
    "B": "27 3/11 min past 2",
    "C": "10 10/11 min past 2",
    "D": "29 3/11 min past 2",
    "E": "16 4/11 min past 2"
-  },
-  "why": {
-   "A": "moved 15 minute-spaces without the hour hand",
-   "C": "gave the time they coincide",
-   "D": "added two minutes",
-   "E": "ignored the hour hand's start"
   }
  },
  {
@@ -841,18 +841,18 @@
   "no": 18,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "moved 30 minute-spaces without the hour hand",
+   "B": "used 90° instead of 180°",
+   "C": "gave the time they coincide",
+   "E": "subtracted an extra 60/11"
+  },
   "options": {
    "A": "40 min past 2",
    "B": "27 3/11 min past 2",
    "C": "10 10/11 min past 2",
    "D": "43 7/11 min past 2",
    "E": "38 2/11 min past 2"
-  },
-  "why": {
-   "A": "moved 30 minute-spaces without the hour hand",
-   "B": "used 90° instead of 180°",
-   "C": "gave the time they coincide",
-   "E": "subtracted an extra 60/11"
   }
  },
  {
@@ -888,18 +888,18 @@
   "no": 19,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "used 5° per minute as the relative speed",
+   "B": "added an extra 60/11",
+   "D": "subtracted one minute",
+   "E": "used 12/11 the wrong way"
+  },
   "options": {
    "A": "24 min past 4",
    "B": "27 3/11 min past 4",
    "C": "21 9/11 min past 4",
    "D": "20 9/11 min past 4",
    "E": "20 min past 4"
-  },
-  "why": {
-   "A": "used 5° per minute as the relative speed",
-   "B": "added an extra 60/11",
-   "D": "subtracted one minute",
-   "E": "used 12/11 the wrong way"
   }
  },
  {
@@ -938,18 +938,18 @@
   "no": 20,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "counted whole days only",
+   "C": "counted an extra day",
+   "D": "corrected in the wrong direction",
+   "E": "ignored the error"
+  },
   "options": {
    "A": "2:27 a.m.",
    "B": "2:24 a.m.",
    "C": "2:36 a.m.",
    "D": "1:33 a.m.",
    "E": "2:00 a.m."
-  },
-  "why": {
-   "B": "counted whole days only",
-   "C": "counted an extra day",
-   "D": "corrected in the wrong direction",
-   "E": "ignored the error"
   }
  },
  {
@@ -985,18 +985,18 @@
   "no": 21,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "ignored the hour hand's start",
+   "C": "moved 15 minute-spaces without the hour hand",
+   "D": "used the second right angle",
+   "E": "gave the time they coincide"
+  },
   "options": {
    "A": "16 4/11 min past 5",
    "B": "10 10/11 min past 5",
    "C": "40 min past 5",
    "D": "43 7/11 min past 5",
    "E": "27 3/11 min past 5"
-  },
-  "why": {
-   "A": "ignored the hour hand's start",
-   "C": "moved 15 minute-spaces without the hour hand",
-   "D": "used the second right angle",
-   "E": "gave the time they coincide"
   }
  },
  {
@@ -1032,18 +1032,18 @@
   "no": 22,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "gave the hour hand's turn",
+   "B": "gave the minute hand's turn",
+   "C": "took 5° per minute",
+   "E": "added the speeds"
+  },
   "options": {
    "A": "18°",
    "B": "216°",
    "C": "180°",
    "D": "198°",
    "E": "234°"
-  },
-  "why": {
-   "A": "gave the hour hand's turn",
-   "B": "gave the minute hand's turn",
-   "C": "took 5° per minute",
-   "E": "added the speeds"
   }
  },
  {
@@ -1079,18 +1079,18 @@
   "no": 23,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used 12/11 the wrong way",
+   "C": "used 5° per minute as the relative speed",
+   "D": "added an extra 60/11",
+   "E": "subtracted one minute"
+  },
   "options": {
    "A": "40 min past 8",
    "B": "43 7/11 min past 8",
    "C": "48 min past 8",
    "D": "49 1/11 min past 8",
    "E": "42 7/11 min past 8"
-  },
-  "why": {
-   "A": "used 12/11 the wrong way",
-   "C": "used 5° per minute as the relative speed",
-   "D": "added an extra 60/11",
-   "E": "subtracted one minute"
   }
  },
  {
@@ -1127,18 +1127,18 @@
   "no": 24,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "gave the time they coincide",
+   "B": "gave the second time",
+   "C": "ignored the hour hand's start",
+   "D": "added one minute"
+  },
   "options": {
    "A": "16 4/11 min past 3",
    "B": "21 9/11 min past 3",
    "C": "5 5/11 min past 3",
    "D": "11 10/11 min past 3",
    "E": "10 10/11 min past 3"
-  },
-  "why": {
-   "A": "gave the time they coincide",
-   "B": "gave the second time",
-   "C": "ignored the hour hand's start",
-   "D": "added one minute"
   }
  },
  {
@@ -1177,18 +1177,18 @@
   "no": 25,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "half a day early",
+   "B": "one day late",
+   "D": "used the fast part",
+   "E": "took the midpoint"
+  },
   "options": {
    "A": "2 a.m. on Wednesday",
    "B": "2 p.m. on Thursday",
    "C": "2 p.m. on Wednesday",
    "D": "12 p.m. on Saturday",
    "E": "1 a.m. on Friday"
-  },
-  "why": {
-   "A": "half a day early",
-   "B": "one day late",
-   "D": "used the fast part",
-   "E": "took the midpoint"
   }
  },
  {
@@ -1225,18 +1225,18 @@
   "no": 26,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "kept the hour hand on 11",
+   "C": "gave the reflex angle",
+   "D": "added 5°",
+   "E": "added the hour hand's movement twice"
+  },
   "options": {
    "A": "120°",
    "B": "137.5°",
    "C": "222.5°",
    "D": "142.5°",
    "E": "155°"
-  },
-  "why": {
-   "A": "kept the hour hand on 11",
-   "C": "gave the reflex angle",
-   "D": "added 5°",
-   "E": "added the hour hand's movement twice"
   }
  },
  {
@@ -1273,18 +1273,18 @@
   "no": 27,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "used the radius in place of the diameter",
+   "C": "doubled the arc",
+   "D": "gave a full circle",
+   "E": "used the area formula"
+  },
   "options": {
    "A": "66 cm",
    "B": "33 cm",
    "C": "132 cm",
    "D": "88 cm",
    "E": "462 cm"
-  },
-  "why": {
-   "B": "used the radius in place of the diameter",
-   "C": "doubled the arc",
-   "D": "gave a full circle",
-   "E": "used the area formula"
   }
  },
  {
@@ -1321,18 +1321,18 @@
   "no": 28,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "misread the hour by one",
+   "B": "kept the hour hand fixed",
+   "D": "gave the reflex angle",
+   "E": "took the supplement"
+  },
   "options": {
    "A": "47.5°",
    "B": "0°",
    "C": "17.5°",
    "D": "342.5°",
    "E": "162.5°"
-  },
-  "why": {
-   "A": "misread the hour by one",
-   "B": "kept the hour hand fixed",
-   "D": "gave the reflex angle",
-   "E": "took the supplement"
   }
  },
  {
@@ -1368,18 +1368,18 @@
   "no": 29,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave the time they coincide",
+   "B": "moved 30 minute-spaces without the hour hand",
+   "D": "used 90° instead of 180°",
+   "E": "subtracted an extra 60/11"
+  },
   "options": {
    "A": "49 1/11 min past 9",
    "B": "15 min past 9",
    "C": "16 4/11 min past 9",
    "D": "5 5/11 min past 9",
    "E": "10 10/11 min past 9"
-  },
-  "why": {
-   "A": "gave the time they coincide",
-   "B": "moved 30 minute-spaces without the hour hand",
-   "D": "used 90° instead of 180°",
-   "E": "subtracted an extra 60/11"
   }
  },
  {
@@ -1415,18 +1415,18 @@
   "no": 30,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "used 60 min as the interval",
+   "B": "counted one meeting too many",
+   "C": "used 65 min as the interval",
+   "E": "counted 12:00 as a meeting"
+  },
   "options": {
    "A": "180 min",
    "B": "261 9/11 min",
    "C": "195 min",
    "D": "196 4/11 min",
    "E": "130 10/11 min"
-  },
-  "why": {
-   "A": "used 60 min as the interval",
-   "B": "counted one meeting too many",
-   "C": "used 65 min as the interval",
-   "E": "counted 12:00 as a meeting"
   }
  },
  {
@@ -1465,18 +1465,18 @@
   "no": 31,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "ignored the error",
+   "B": "counted whole days only",
+   "C": "counted an extra day",
+   "D": "corrected in the wrong direction"
+  },
   "options": {
    "A": "6:00 a.m.",
    "B": "5:28 a.m.",
    "C": "5:12 a.m.",
    "D": "6:44 a.m.",
    "E": "5:16 a.m."
-  },
-  "why": {
-   "A": "ignored the error",
-   "B": "counted whole days only",
-   "C": "counted an extra day",
-   "D": "corrected in the wrong direction"
   }
  },
  {
@@ -1515,18 +1515,18 @@
   "no": 32,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "lost 3 min per hour",
+   "B": "lost only once",
+   "D": "doubled the loss",
+   "E": "added the loss"
+  },
   "options": {
    "A": "4:33 p.m.",
    "B": "4:57 p.m.",
    "C": "4:24 p.m.",
    "D": "3:48 p.m.",
    "E": "5:36 p.m."
-  },
-  "why": {
-   "A": "lost 3 min per hour",
-   "B": "lost only once",
-   "D": "doubled the loss",
-   "E": "added the loss"
   }
  },
  {
@@ -1563,18 +1563,18 @@
   "no": 33,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "counted only the overlaps",
+   "B": "counted for 12 hours",
+   "C": "dropped one",
+   "D": "counted 12"
+  },
   "options": {
    "A": "5",
    "B": "22",
    "C": "10",
    "D": "12",
    "E": "11"
-  },
-  "why": {
-   "A": "counted only the overlaps",
-   "B": "counted for 12 hours",
-   "C": "dropped one",
-   "D": "counted 12"
   }
  },
  {
@@ -1613,18 +1613,18 @@
   "no": 34,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "used slow : fast",
+   "C": "used the fast part",
+   "D": "took the midpoint",
+   "E": "half a day early"
+  },
   "options": {
    "A": "8 p.m. on Tuesday",
    "B": "5 p.m. on Wednesday",
    "C": "8 p.m. on Wednesday",
    "D": "8 a.m. on Wednesday",
    "E": "8 a.m. on Tuesday"
-  },
-  "why": {
-   "B": "used slow : fast",
-   "C": "used the fast part",
-   "D": "took the midpoint",
-   "E": "half a day early"
   }
  },
  {
@@ -1661,18 +1661,18 @@
   "no": 35,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "added 180°",
+   "B": "lost one hour mark",
+   "D": "kept the hour hand fixed",
+   "E": "gave the smaller angle"
+  },
   "options": {
    "A": "275°",
    "B": "235°",
    "C": "265°",
    "D": "270°",
    "E": "95°"
-  },
-  "why": {
-   "A": "added 180°",
-   "B": "lost one hour mark",
-   "D": "kept the hour hand fixed",
-   "E": "gave the smaller angle"
   }
  },
  {
@@ -1708,18 +1708,18 @@
   "no": 36,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "counted 12 hours only",
+   "C": "handled the half-hours wrongly",
+   "D": "counted up to 24 strikes",
+   "E": "added 12"
+  },
   "options": {
    "A": "180",
    "B": "78",
    "C": "156",
    "D": "300",
    "E": "192"
-  },
-  "why": {
-   "B": "counted 12 hours only",
-   "C": "handled the half-hours wrongly",
-   "D": "counted up to 24 strikes",
-   "E": "added 12"
   }
  },
  {
@@ -1756,18 +1756,18 @@
   "no": 37,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "counted only the overlaps",
+   "B": "dropped one",
+   "C": "counted 12",
+   "D": "counted for 12 hours"
+  },
   "options": {
    "A": "5",
    "B": "10",
    "C": "12",
    "D": "22",
    "E": "11"
-  },
-  "why": {
-   "A": "counted only the overlaps",
-   "B": "dropped one",
-   "C": "counted 12",
-   "D": "counted for 12 hours"
   }
  },
  {
@@ -1803,18 +1803,18 @@
   "no": 38,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "handled the half-hours wrongly",
+   "B": "counted 12 hours only",
+   "D": "added 12",
+   "E": "counted up to 24 strikes"
+  },
   "options": {
    "A": "180",
    "B": "78",
    "C": "156",
    "D": "168",
    "E": "300"
-  },
-  "why": {
-   "A": "handled the half-hours wrongly",
-   "B": "counted 12 hours only",
-   "D": "added 12",
-   "E": "counted up to 24 strikes"
   }
  },
  {
@@ -1851,18 +1851,18 @@
   "no": 39,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "added 5°",
+   "C": "gave the reflex angle",
+   "D": "kept the hour hand on 7",
+   "E": "added the hour hand's movement twice"
+  },
   "options": {
    "A": "72.5°",
    "B": "77.5°",
    "C": "287.5°",
    "D": "60°",
    "E": "85°"
-  },
-  "why": {
-   "B": "added 5°",
-   "C": "gave the reflex angle",
-   "D": "kept the hour hand on 7",
-   "E": "added the hour hand's movement twice"
   }
  },
  {
@@ -1898,18 +1898,18 @@
   "no": 40,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "counted 12:00 as a meeting",
+   "B": "used 65 min as the interval",
+   "C": "counted one meeting too many",
+   "E": "used 60 min as the interval"
+  },
   "options": {
    "A": "261 9/11 min",
    "B": "325 min",
    "C": "392 8/11 min",
    "D": "327 3/11 min",
    "E": "300 min"
-  },
-  "why": {
-   "A": "counted 12:00 as a meeting",
-   "B": "used 65 min as the interval",
-   "C": "counted one meeting too many",
-   "E": "used 60 min as the interval"
   }
  },
  {
@@ -1947,18 +1947,18 @@
   "no": 41,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "counted only the extra strikes",
+   "B": "doubled the time",
+   "C": "added only one extra gap",
+   "E": "counted strikes, not gaps, for 12"
+  },
   "options": {
    "A": "4 seconds",
    "B": "14 seconds",
    "C": "8 seconds",
    "D": "11 seconds",
    "E": "12 seconds"
-  },
-  "why": {
-   "A": "counted only the extra strikes",
-   "B": "doubled the time",
-   "C": "added only one extra gap",
-   "E": "counted strikes, not gaps, for 12"
   }
  },
  {
@@ -1994,18 +1994,18 @@
   "no": 42,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "took 5° per minute",
+   "C": "gave the hour hand's turn",
+   "D": "gave the minute hand's turn",
+   "E": "added the speeds"
+  },
   "options": {
    "A": "100°",
    "B": "110°",
    "C": "10°",
    "D": "120°",
    "E": "130°"
-  },
-  "why": {
-   "A": "took 5° per minute",
-   "C": "gave the hour hand's turn",
-   "D": "gave the minute hand's turn",
-   "E": "added the speeds"
   }
  },
  {
@@ -2042,18 +2042,18 @@
   "no": 43,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "counted once an hour",
+   "C": "counted 12 per 6 hours",
+   "D": "dropped an end point",
+   "E": "counted for 12 hours"
+  },
   "options": {
    "A": "12",
    "B": "6",
    "C": "13",
    "D": "11",
    "E": "22"
-  },
-  "why": {
-   "B": "counted once an hour",
-   "C": "counted 12 per 6 hours",
-   "D": "dropped an end point",
-   "E": "counted for 12 hours"
   }
  },
  {
@@ -2096,18 +2096,18 @@
   "no": 44,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "counted an extra hour",
+   "B": "used the minute hand",
+   "C": "counted whole hours only",
+   "D": "took 1° per minute"
+  },
   "options": {
    "A": "165°",
    "B": "180°",
    "C": "120°",
    "D": "270°",
    "E": "135°"
-  },
-  "why": {
-   "A": "counted an extra hour",
-   "B": "used the minute hand",
-   "C": "counted whole hours only",
-   "D": "took 1° per minute"
   }
  },
  {
@@ -2146,18 +2146,18 @@
   "no": 45,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "lost only once",
+   "C": "doubled the loss",
+   "D": "added the loss",
+   "E": "lost 2 min per hour"
+  },
   "options": {
    "A": "3:30 p.m.",
    "B": "3:58 p.m.",
    "C": "3:00 p.m.",
    "D": "4:30 p.m.",
    "E": "3:40 p.m."
-  },
-  "why": {
-   "B": "lost only once",
-   "C": "doubled the loss",
-   "D": "added the loss",
-   "E": "lost 2 min per hour"
   }
  },
  {
@@ -2200,18 +2200,18 @@
   "no": 46,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "dropped 30 minutes",
+   "B": "took 1° per minute",
+   "C": "counted an extra hour",
+   "E": "counted whole hours only"
+  },
   "options": {
    "A": "147.5°",
    "B": "325°",
    "C": "192.5°",
    "D": "162.5°",
    "E": "150°"
-  },
-  "why": {
-   "A": "dropped 30 minutes",
-   "B": "took 1° per minute",
-   "C": "counted an extra hour",
-   "E": "counted whole hours only"
   }
  },
  {
@@ -2247,18 +2247,18 @@
   "no": 47,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "divided by the true overlap interval",
+   "B": "used 65 min as the true interval",
+   "D": "multiplied by 24 only",
+   "E": "gave the gain per overlap"
+  },
   "options": {
    "A": "32 min",
    "B": "22 1/2 min",
    "C": "32 8/11 min",
    "D": "34 10/11 min",
    "E": "1 5/11 min"
-  },
-  "why": {
-   "A": "divided by the true overlap interval",
-   "B": "used 65 min as the true interval",
-   "D": "multiplied by 24 only",
-   "E": "gave the gain per overlap"
   }
  },
  {
@@ -2296,18 +2296,18 @@
   "no": 48,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "counted only the extra strikes",
+   "C": "counted strikes, not gaps, for 10",
+   "D": "divided by strikes, not gaps",
+   "E": "scaled and rounded up"
+  },
   "options": {
    "A": "6 seconds",
    "B": "18 seconds",
    "C": "20 seconds",
    "D": "15 seconds",
    "E": "16 seconds"
-  },
-  "why": {
-   "A": "counted only the extra strikes",
-   "C": "counted strikes, not gaps, for 10",
-   "D": "divided by strikes, not gaps",
-   "E": "scaled and rounded up"
   }
  },
  {
@@ -2345,18 +2345,18 @@
   "no": 49,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "corrected one hour only",
+   "B": "ignored the error",
+   "C": "removed 6 min per shown hour",
+   "D": "corrected in the wrong direction"
+  },
   "options": {
    "A": "3:24 p.m.",
    "B": "3:18 p.m.",
    "C": "3:55 p.m.",
    "D": "2:40 p.m.",
    "E": "4:00 p.m."
-  },
-  "why": {
-   "A": "corrected one hour only",
-   "B": "ignored the error",
-   "C": "removed 6 min per shown hour",
-   "D": "corrected in the wrong direction"
   }
  },
  {
@@ -2393,18 +2393,18 @@
   "no": 50,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "gave the hour hand's extra turn",
+   "B": "misread the hour by one",
+   "C": "gave the reflex angle",
+   "E": "kept the hour hand fixed"
+  },
   "options": {
    "A": "10°",
    "B": "80°",
    "C": "310°",
    "D": "50°",
    "E": "60°"
-  },
-  "why": {
-   "A": "gave the hour hand's extra turn",
-   "B": "misread the hour by one",
-   "C": "gave the reflex angle",
-   "E": "kept the hour hand fixed"
   }
  },
  {
@@ -2441,18 +2441,18 @@
   "no": 51,
   "key": "D",
   "time": 80,
+  "why": {
+   "A": "gave the first moment",
+   "B": "used one angle at 6° per minute",
+   "C": "gave the second moment",
+   "E": "used the minute hand's speed alone"
+  },
   "options": {
    "A": "16 4/11 min",
    "B": "5 min",
    "C": "27 3/11 min",
    "D": "10 10/11 min",
    "E": "10 min"
-  },
-  "why": {
-   "A": "gave the first moment",
-   "B": "used one angle at 6° per minute",
-   "C": "gave the second moment",
-   "E": "used the minute hand's speed alone"
   }
  },
  {
@@ -2490,18 +2490,18 @@
   "no": 52,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "moved only the hour hand for the seconds",
+   "C": "gave the reflex angle",
+   "D": "ignored the seconds",
+   "E": "moved only the minute hand for the seconds"
+  },
   "options": {
    "A": "10.25°",
    "B": "7.25°",
    "C": "352.75°",
    "D": "10°",
    "E": "7°"
-  },
-  "why": {
-   "A": "moved only the hour hand for the seconds",
-   "C": "gave the reflex angle",
-   "D": "ignored the seconds",
-   "E": "moved only the minute hand for the seconds"
   }
  },
  {
@@ -2537,18 +2537,18 @@
   "no": 53,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "added a day",
+   "B": "multiplied 12 by the hourly error",
+   "C": "gave hours, not days",
+   "D": "waited for a full 24-hour error"
+  },
   "options": {
    "A": "16 days",
    "B": "24 days",
    "C": "360 days",
    "D": "30 days",
    "E": "15 days"
-  },
-  "why": {
-   "A": "added a day",
-   "B": "multiplied 12 by the hourly error",
-   "C": "gave hours, not days",
-   "D": "waited for a full 24-hour error"
   }
  },
  {
@@ -2585,18 +2585,18 @@
   "no": 54,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "gave the first moment",
+   "C": "used the minute hand's speed alone",
+   "D": "used one angle at 6° per minute",
+   "E": "gave the second moment"
+  },
   "options": {
    "A": "21 9/11 min",
    "B": "27 3/11 min",
    "C": "20 min",
    "D": "10 min",
    "E": "49 1/11 min"
-  },
-  "why": {
-   "B": "gave the first moment",
-   "C": "used the minute hand's speed alone",
-   "D": "used one angle at 6° per minute",
-   "E": "gave the second moment"
   }
  },
  {
@@ -2634,18 +2634,18 @@
   "no": 55,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "added an hour",
+   "B": "corrected whole days only",
+   "C": "ignored the error",
+   "D": "corrected in the wrong direction"
+  },
   "options": {
    "A": "12:00 a.m.",
    "B": "10:48 p.m.",
    "C": "10:00 p.m.",
    "D": "9:00 p.m.",
    "E": "11:00 p.m."
-  },
-  "why": {
-   "A": "added an hour",
-   "B": "corrected whole days only",
-   "C": "ignored the error",
-   "D": "corrected in the wrong direction"
   }
  },
  {
@@ -2681,18 +2681,18 @@
   "no": 56,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "subtracted one minute",
+   "C": "added an extra 60/11",
+   "D": "ignored the hour hand's movement",
+   "E": "stopped when the hands meet"
+  },
   "options": {
    "A": "42 7/11 min past 4",
    "B": "43 7/11 min past 4",
    "C": "49 1/11 min past 4",
    "D": "40 min past 4",
    "E": "21 9/11 min past 4"
-  },
-  "why": {
-   "A": "subtracted one minute",
-   "C": "added an extra 60/11",
-   "D": "ignored the hour hand's movement",
-   "E": "stopped when the hands meet"
   }
  },
  {
@@ -2701,7 +2701,7 @@
   "concept": "True time over several days",
   "fmt": "time",
   "scenario": "",
-  "stem": "A clock is set right at 8:00 a.m.. It gains 12 minutes in 24 hours. What is the true time when the clock shows 9:00 a.m., 5 days and 1 hours later?",
+  "stem": "A clock is set right at 8:00 a.m.. It gains 12 minutes in 24 hours. What is the true time when the clock shows 9:00 a.m., 5 days and 1 hour later?",
   "correct": "8:00 a.m.",
   "wrong": [
    [
@@ -2730,18 +2730,18 @@
   "no": 57,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "ignored the error",
+   "B": "added one day's error",
+   "C": "subtracted an hour",
+   "D": "corrected in the wrong direction"
+  },
   "options": {
    "A": "9:00 a.m.",
    "B": "8:12 a.m.",
    "C": "7:00 a.m.",
    "D": "10:00 a.m.",
    "E": "8:00 a.m."
-  },
-  "why": {
-   "A": "ignored the error",
-   "B": "added one day's error",
-   "C": "subtracted an hour",
-   "D": "corrected in the wrong direction"
   }
  },
  {
@@ -2777,18 +2777,18 @@
   "no": 58,
   "key": "C",
   "time": 80,
+  "why": {
+   "A": "halved the error needed",
+   "B": "waited for a full 24-hour error",
+   "D": "gave hours, not days",
+   "E": "added a day"
+  },
   "options": {
    "A": "15 days",
    "B": "60 days",
    "C": "30 days",
    "D": "720 days",
    "E": "31 days"
-  },
-  "why": {
-   "A": "halved the error needed",
-   "B": "waited for a full 24-hour error",
-   "D": "gave hours, not days",
-   "E": "added a day"
   }
  },
  {
@@ -2824,18 +2824,18 @@
   "no": 59,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "added an extra 60/11",
+   "C": "stopped when the hands meet",
+   "D": "ignored the hour hand's movement",
+   "E": "subtracted one minute"
+  },
   "options": {
    "A": "27 3/11 min past 2",
    "B": "21 9/11 min past 2",
    "C": "10 10/11 min past 2",
    "D": "20 min past 2",
    "E": "20 9/11 min past 2"
-  },
-  "why": {
-   "A": "added an extra 60/11",
-   "C": "stopped when the hands meet",
-   "D": "ignored the hour hand's movement",
-   "E": "subtracted one minute"
   }
  },
  {
@@ -2873,18 +2873,18 @@
   "no": 60,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "moved only the minute hand for the seconds",
+   "C": "moved only the hour hand for the seconds",
+   "D": "ignored the seconds",
+   "E": "gave the reflex angle"
+  },
   "options": {
    "A": "107.2°",
    "B": "107.4°",
    "C": "104.8°",
    "D": "105°",
    "E": "252.8°"
-  },
-  "why": {
-   "B": "moved only the minute hand for the seconds",
-   "C": "moved only the hour hand for the seconds",
-   "D": "ignored the seconds",
-   "E": "gave the reflex angle"
   }
  }
 ]

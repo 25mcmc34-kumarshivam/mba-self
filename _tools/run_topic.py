@@ -36,19 +36,42 @@ cnt = Counter(q["diff"] for q in Qs)
 assert cnt == {"easy": 10, "medium": 40, "difficult": 10}, cnt
 assert max(Counter(q["tid"] for q in Qs).values()) <= 2, Counter(q["tid"] for q in Qs).most_common(3)
 rng = random.Random(seed); order = []
-for d in ("easy", "medium", "difficult"):
-    g = [q for q in Qs if q["diff"] == d]
-    for _ in range(500):
-        rng.shuffle(g)
-        if all(g[i]["tid"] != g[i+1]["tid"] for i in range(len(g)-1)): break
-    order += g
-while True:
-    keys = list("ABCDE" * 12); rng.shuffle(keys)
-    if all(not (keys[i] == keys[i+1] == keys[i+2]) for i in range(58)) and sum(keys[i] == keys[i+1] for i in range(59)) <= 4: break
+FIXED = getattr(M, "FIXED", None)   # fixed option list (e.g. data-sufficiency codes): the key follows the content
+def _order():
+    out = []
+    for d in ("easy", "medium", "difficult"):
+        g = [q for q in Qs if q["diff"] == d]
+        for _ in range(500):
+            rng.shuffle(g)
+            if all(g[i]["tid"] != g[i+1]["tid"] for i in range(len(g)-1)): break
+        out += g
+    return out
+if FIXED:
+    assert Counter(q["correct"] for q in Qs) == Counter({o: 12 for o in FIXED}), Counter(q["correct"] for q in Qs)
+    best = None
+    for _ in range(20000):
+        o = _order(); ks = ["ABCDE"[FIXED.index(q["correct"])] for q in o]
+        if all(not (ks[i] == ks[i+1] == ks[i+2]) for i in range(58)):
+            pairs = sum(ks[i] == ks[i+1] for i in range(59))
+            if best is None or pairs < best[0]: best = (pairs, o, ks)
+            if pairs <= 6: break
+    assert best, "no fixed-key order found"
+    _, order, keys = best
+else:
+    order = _order()
+    while True:
+        keys = list("ABCDE" * 12); rng.shuffle(keys)
+        if all(not (keys[i] == keys[i+1] == keys[i+2]) for i in range(58)) and sum(keys[i] == keys[i+1] for i in range(59)) <= 4: break
 for i, (q, k) in enumerate(zip(order, keys), 1):
     q["no"], q["key"], q["time"] = i, k, TIMES[q["diff"]]
+    q["why"] = {}
+    if FIXED:
+        q["options"] = dict(zip("ABCDE", FIXED)); wy = dict(q["wrong"])
+        for L, v in q["options"].items():
+            if L != k: q["why"][L] = wy[v]
+        continue
     w = q["wrong"][:]; rng.shuffle(w)
-    q["options"] = {k: q["correct"]}; q["why"] = {}
+    q["options"] = {k: q["correct"]}
     for L, (v, why) in zip([L for L in "ABCDE" if L != k], w): q["options"][L] = v; q["why"][L] = why
     q["options"] = dict(sorted(q["options"].items()))
 jn = f"{M.SHORT}_set.json"

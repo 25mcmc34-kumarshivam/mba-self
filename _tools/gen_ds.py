@@ -1,0 +1,173 @@
+from qengine import *
+from itertools import product
+NAME, SHORT = "DS", "ds"
+PATTERN = ("No pattern in this paper: the 2024 Slot 1 QA paper asked no data-sufficiency question. The set follows the syllabus: "
+           "a question with two statements, answered with the standard five codes, over equations, ages, numbers, divisibility, "
+           "averages, profit, interest, work, speed and geometry. Hidden traps: integers, signs, and statements that only look new.")
+FIXED = ["Statement I alone is sufficient, but Statement II alone is not",
+         "Statement II alone is sufficient, but Statement I alone is not",
+         "Each statement alone is sufficient",
+         "Both statements together are sufficient, but neither alone is",
+         "Both statements together are not sufficient"]
+A, B, Cc, D, E = FIXED
+WHY = {
+    A: {B: "swapped the roles of the statements", Cc: "thought Statement II alone also settles it", D: "did not see that Statement I alone settles it", E: "missed that Statement I fixes the answer"},
+    B: {A: "swapped the roles of the statements", Cc: "thought Statement I alone also settles it", D: "did not see that Statement II alone settles it", E: "missed that Statement II fixes the answer"},
+    Cc: {A: "did not test Statement II on its own", B: "did not test Statement I on its own", D: "combined the statements without testing each alone", E: "did not solve either statement"},
+    D: {A: "assumed an extra fact with Statement I", B: "assumed an extra fact with Statement II", Cc: "thought each statement alone was enough", E: "did not combine the statements"},
+    E: {A: "found one case for Statement I and stopped", B: "found one case for Statement II and stopped", Cc: "assumed each statement gives a single value", D: "combined the statements but missed a second case"},
+}
+# ---- independent check: enumerate every case allowed by the stem and test whether the answer is fixed ----
+CASES = {}
+def case(key, dom, q, s1, s2): CASES[key] = (dom, q, s1, s2)
+def R(a, b, step=1): return range(a, b + 1, step)
+def code_of(key):
+    dom, q, s1, s2 = CASES[key]; pts = list(dom())
+    def fixed(f): v = {q(*x) for x in pts if f(*x)}; return len(v) == 1
+    a, b, ab = fixed(s1), fixed(s2), fixed(lambda *x: s1(*x) and s2(*x))
+    return Cc if a and b else A if a else B if b else D if ab else E
+
+def build(add):
+    def ds(tid, concept, key, question, st1, st2, correct, method):
+        add(tid, concept, "text", f"{question} Statement I: {st1}. Statement II: {st2}.", correct,
+            [(o, WHY[correct][o]) for o in FIXED if o != correct], method, dict(key=key))
+    # ---------------- easy ----------------
+    ds("E1", "One linear, one square", "E1a", "x is an integer. What is the value of x?", "x + 3 = 8", "x² = 25", A, "I gives x = 5. II gives x = 5 or −5.")
+    ds("E1", "One linear, one square", "E1b", "x is an integer. What is x?", "x² = 36", "x − 2 = 4", B, "I gives ±6. II gives x = 6.")
+    ds("E2", "Age from a difference and a value", "E2a", "How old is Asha?", "Asha is 5 years older than Babu", "Babu is 20 years old", D, "Neither alone; together Asha = 25.")
+    ds("E2", "Age from a difference and a value", "E2b", "What is Kiran's age?", "Kiran is 3 years younger than Lata", "Lata is 30 years old", D, "Neither alone; together Kiran = 27.")
+    ds("E3", "Parity, two ways", "E3a", "n is an integer. Is n even?", "n is a multiple of 4", "n + 1 is odd", Cc, "I: every multiple of 4 is even. II: n + 1 odd → n even.")
+    ds("E3", "Parity, two ways", "E3b", "n is an integer. Is n odd?", "n + 5 is even", "3n is odd", Cc, "I: n + 5 even → n odd. II: 3n odd → n odd.")
+    ds("E4", "Price from a total", "E4a", "Pens and pencils cost whole rupees. What is the price of one pen?", "3 pens cost Rs 45", "A pen costs Rs 5 more than a pencil", A, "I gives Rs 15; II has two unknowns.")
+    ds("E4", "Price from a total", "E4b", "Pens and pencils cost whole rupees. What does one pen cost?", "A pen costs twice as much as a pencil", "4 pens cost Rs 60", B, "II gives Rs 15; I only gives a ratio.")
+    ds("E5", "Same equation twice", "E5a", "x and y are integers. What is x?", "x + y = 10", "2x + 2y = 20", E, "II is I multiplied by 2: one equation, two unknowns.")
+    ds("E5", "Same equation twice", "E5b", "x and y are integers. What is the value of x?", "x − y = 3", "3x − 3y = 9", E, "II repeats I; x is not fixed.")
+    # ---------------- medium ----------------
+    ds("M1", "Two linear equations", "M1a", "x and y are integers. What is x?", "x + y = 12", "x − y = 4", D, "Together x = 8; each alone has many solutions.")
+    ds("M1", "Two linear equations", "M1b", "x and y are integers. What is the value of x?", "x + y = 12", "x − y is even", E, "Pairs like (6, 6) and (8, 4) satisfy both.")
+    ds("M2", "Ratio and total", "M2a", "How many boys are in the class?", "Boys and girls are in the ratio 3 : 2", "There are 40 students in all", D, "Together boys = 24.")
+    ds("M2", "Ratio and total", "M2b", "How many boys are in the class?", "Boys and girls are in the ratio 3 : 2", "There are 16 girls among the 40 students", B, "II gives 24 boys; I gives only a ratio.")
+    ds("M3", "Average needs the sum", "M3a", "What is the average of five numbers?", "Their sum is 60", "The largest of them is 20", A, "I: 60/5 = 12. II says nothing about the sum.")
+    ds("M3", "Average needs the sum", "M3b", "What is the average of five given numbers?", "The largest of them is 20", "The five numbers add up to 60", B, "II: 60/5 = 12. I is not enough.")
+    ds("M4", "Comparison from a difference", "M4a", "x and y are integers. Is x greater than y?", "x − y = 3", "x + y = 10", A, "I: x − y > 0 → yes. II allows (6, 4) or (4, 6).")
+    ds("M4", "Comparison from a difference", "M4b", "x and y are integers. Is x > y?", "x + y = 10", "x − y = 3", B, "II: yes. I allows either order.")
+    ds("M5", "Train speed from two crossings", "M5a", "What is the speed of a train?", "It crosses a 200 m platform in 20 seconds", "It passes a pole in 10 seconds", D, "Together: L = 10v and L + 200 = 20v → v = 20 m/s.")
+    ds("M5", "Train speed from two crossings", "M5b", "How fast is the train running?", "It crosses a 300 m bridge in 25 seconds", "It passes a signal post in 15 seconds", D, "L = 15v, L + 300 = 25v → v = 30 m/s.")
+    ds("M6", "Remainders", "M6a", "n is a positive integer. What is the remainder when n is divided by 6?", "n leaves remainder 4 when divided by 12", "n leaves remainder 1 when divided by 3", A, "I: n = 12k + 4 → remainder 4. II: n = 4 or 7 gives 4 or 1.")
+    ds("M6", "Remainders", "M6b", "n is a positive integer. What remainder does n leave on division by 6?", "n leaves remainder 1 when divided by 3", "n leaves remainder 4 when divided by 12", B, "II fixes it at 4; I allows 1 or 4.")
+    ds("M7", "Divisibility by 6", "M7a", "n is a positive integer. Is n divisible by 6?", "n is divisible by 2", "n is divisible by 3", D, "Together divisible by 2 and 3 → by 6.")
+    ds("M7", "Divisibility by 6", "M7b", "n is a positive integer. Is n a multiple of 6?", "n is divisible by 12", "n is divisible by 18", Cc, "12 and 18 are both multiples of 6.")
+    ds("M8", "Profit percent", "M8a", "What is the profit percent on an article?", "Its cost price is Rs 400", "Its selling price is Rs 500", D, "Together profit = 25%.")
+    ds("M8", "Profit percent", "M8b", "What profit percent is made on an article?", "The profit is Rs 100", "The selling price is 5/4 of the cost price", B, "II: 25%. I needs the cost price.")
+    ds("M9", "Age from two relations", "M9a", "How old is Ravi?", "Ravi is twice as old as Mohan", "Their ages add up to 36", D, "Together Ravi = 24.")
+    ds("M9", "Age from two relations", "M9b", "What is Ravi's present age?", "Four years ago Ravi was 10", "In six years Ravi will be 20", Cc, "Each gives 14.")
+    ds("M10", "Two equations, same root", "M10a", "x is an integer. What is the value of x?", "2x + 3 = 11", "x² − 8x + 16 = 0", Cc, "I: x = 4. II: (x − 4)² = 0 → 4.")
+    ds("M10", "Two equations, same root", "M10b", "x is an integer. What is x?", "3x − 5 = 13", "x is positive and x² = 36", Cc, "Each gives 6.")
+    ds("M11", "Sign from powers", "M11a", "x is a non-zero integer. Is x positive?", "x³ > 0", "x² > 0", A, "Odd power keeps the sign; even power does not.")
+    ds("M11", "Sign from powers", "M11b", "x is a non-zero integer. Is x > 0?", "x² > 0", "x³ > 0", B, "II keeps the sign; I is true for all non-zero x.")
+    ds("M12", "Proportional equations", "M12a", "x and y are integers. What is x?", "x + y = 10", "3x + 3y = 30", E, "II is I times 3.")
+    ds("M12", "Proportional equations", "M12b", "An apple and a mango each cost a whole number of rupees. What does an apple cost?", "2 apples and 3 mangoes cost Rs 50", "4 apples and 6 mangoes cost Rs 100", E, "II is I doubled; e.g. (1, 16) and (4, 14).")
+    ds("M13", "Simple interest principal", "M13a", "Interest is simple and the rate is a whole-number percent. What is the principal?", "The interest for 2 years at 10% a year is Rs 400", "The amount after 2 years is Rs 2,400", A, "I: P × 20/100 = 400 → 2,000. II has two unknowns.")
+    ds("M13", "Simple interest principal", "M13b", "Interest is simple and the rate is a whole-number percent. What is the principal?", "The amount after 3 years is Rs 2,600", "The interest is the same every year", E, "II is true of all simple interest; P and r stay unknown.")
+    ds("M14", "Work: one person's time", "M14a", "A and B each take a whole number of days alone. How many days does A take alone?", "A and B together take 6 days", "A works faster than B", E, "(7, 42), (8, 24), (9, 18), (10, 15) all fit.")
+    ds("M14", "Work: one person's time", "M14b", "A and B each take a whole number of days alone. How long does A take alone?", "A does 1/12 of the job each day", "A and B together take 4 days", A, "I: 12 days. II leaves A open.")
+    ds("M15", "Angle of a triangle", "M15a", "In a triangle, what is the angle x?", "The other two angles are 50° and 60°", "x is the supplement of 110°", Cc, "I: 180 − 110 = 70. II: 70.")
+    ds("M15", "Angle of a triangle", "M15b", "In a triangle with angles in whole degrees, what is the angle x?", "The triangle is isosceles", "The other two angles are 55° and 65°", B, "II: x = 60. I allows many triangles.")
+    ds("M16", "Ranges that stay open", "M16a", "x is an integer. Is x greater than 10?", "x > 5", "x < 20", E, "6 to 19 includes both answers.")
+    ds("M16", "Ranges that stay open", "M16b", "x is a positive integer. Is x even?", "x is a prime number", "x < 10", E, "x could be 2 (even) or 3, 5, 7 (odd).")
+    ds("M17", "Ranks in a class", "M17a", "How many students are in the class?", "Rohan is 12th from the top", "Rohan is 20th from the bottom", D, "Together 12 + 20 − 1 = 31.")
+    ds("M17", "Ranks in a class", "M17b", "How many students are there in the class?", "Rohan is 12th from the top and 20th from the bottom", "There are exactly 30 students other than Rohan", Cc, "Each gives 31.")
+    ds("M18", "Mixture ratio", "M18a", "A can holds milk mixed with water (whole litres). What is the ratio of milk to water?", "The 40 litres of mixture contain 10 litres of water", "The can holds 40 litres of mixture", A, "I: 30 : 10 = 3 : 1. II gives only the total.")
+    ds("M18", "Mixture ratio", "M18b", "A can holds milk mixed with water (whole litres). What is the milk-to-water ratio?", "The can holds 40 litres of mixture", "Of the 40 litres, 10 litres are water", B, "II: 3 : 1. I gives only the total.")
+    ds("M19", "Average speed of a round trip", "M19a", "A car goes from P to Q and returns by the same road. What is its average speed for the round trip?", "It goes at 40 km/h and returns at 60 km/h", "P and Q are 120 km apart", A, "I: 2 × 40 × 60/100 = 48 km/h. II gives no speeds.")
+    ds("M19", "Average speed of a round trip", "M19b", "A car goes from P to Q and back by the same road. What is its average speed?", "The whole trip takes 5 hours", "It goes at 40 km/h", E, "The distance is unknown; 2d/5 varies.")
+    ds("M20", "Two independent routes", "M20a", "What is the value of x?", "x/4 = 3", "x − 7 = 5", Cc, "Each gives 12.")
+    ds("M20", "Two independent routes", "M20b", "The side of a square is a whole number of cm. What is its area?", "Its side is 6 cm", "The square of its diagonal is 72 cm²", Cc, "I: 36. II: side² = 72/2 = 36.")
+    # ---------------- difficult ----------------
+    ds("D1", "Square roots and a sign (trap)", "D1a", "x is an integer. What is x?", "x² = 49", "x < 0", D, "I: ±7; with II: −7.")
+    ds("D1", "Square roots and a sign (trap)", "D1b", "x is an integer. What is the value of x?", "x² = 49", "x is odd", E, "Both 7 and −7 are odd.")
+    ds("D2", "Whole-number purchase (trap)", "D2a", "A shopper buys pens at Rs 7 and pencils at Rs 5, at least one of each. How many pens are bought?", "The shopper spends exactly Rs 38", "The shopper buys 6 items in all", A, "I: 7p + 5c = 38 has only (4, 2). II: many splits.")
+    ds("D2", "Whole-number purchase (trap)", "D2b", "A shopper buys pens at Rs 7 and pencils at Rs 5, at least one of each. How many pens are bought?", "The shopper buys 6 items in all", "The shopper spends exactly Rs 38", B, "II alone: only (4, 2) works.")
+    ds("D3", "Two remainders, both enough (trap)", "D3a", "n is a positive integer. Is n odd?", "n² is odd", "n + 1 is even", Cc, "Each forces n odd.")
+    ds("D3", "Two remainders, both enough (trap)", "D3b", "n is a positive integer. What is the remainder when n is divided by 4?", "n leaves remainder 5 when divided by 8", "n leaves remainder 9 when divided by 12", Cc, "8 and 12 are multiples of 4: 5 → 1 and 9 → 1.")
+    ds("D4", "Squares and signs (trap)", "D4a", "x and y are integers. Is x > y?", "x² > y²", "x > 0", D, "Together x > |y| ≥ y. I alone: x = −3, y = 1 says no.")
+    ds("D4", "Squares and signs (trap)", "D4b", "x and y are integers. Is x greater than y?", "x² > y²", "y > 0", E, "x = 5 or x = −5 with y = 1.")
+    ds("D5", "Factorised identity (trap)", "D5a", "x and y are integers. What is x + y?", "x² − y² = 24 and x − y = 4", "xy = 5", A, "I: (x + y)(x − y) = 24 → x + y = 6. II: 6 or −6.")
+    ds("D5", "Factorised identity (trap)", "D5b", "x and y are integers. What is the value of x + y?", "xy = 5", "x² − y² = 24 and x − y = 4", B, "II gives 6; I allows 6 or −6.")
+
+I50 = lambda: ((x,) for x in R(-50, 50))
+II30 = lambda: product(R(-30, 30), R(-30, 30))
+case("E1a", I50, lambda x: x, lambda x: x + 3 == 8, lambda x: x * x == 25)
+case("E1b", I50, lambda x: x, lambda x: x * x == 36, lambda x: x - 2 == 4)
+case("E2a", lambda: product(R(0, 100), R(0, 100)), lambda a, b: a, lambda a, b: a == b + 5, lambda a, b: b == 20)
+case("E2b", lambda: product(R(0, 100), R(0, 100)), lambda k, l: k, lambda k, l: k == l - 3, lambda k, l: l == 30)
+case("E3a", lambda: ((n,) for n in R(-100, 100)), lambda n: n % 2 == 0, lambda n: n % 4 == 0, lambda n: (n + 1) % 2 == 1)
+case("E3b", lambda: ((n,) for n in R(-100, 100)), lambda n: n % 2 == 1, lambda n: (n + 5) % 2 == 0, lambda n: (3 * n) % 2 == 1)
+case("E4a", lambda: product(R(1, 100), R(1, 100)), lambda p, c: p, lambda p, c: 3 * p == 45, lambda p, c: p == c + 5)
+case("E4b", lambda: product(R(1, 100), R(1, 100)), lambda p, c: p, lambda p, c: p == 2 * c, lambda p, c: 4 * p == 60)
+case("E5a", II30, lambda x, y: x, lambda x, y: x + y == 10, lambda x, y: 2 * x + 2 * y == 20)
+case("E5b", II30, lambda x, y: x, lambda x, y: x - y == 3, lambda x, y: 3 * x - 3 * y == 9)
+case("M1a", II30, lambda x, y: x, lambda x, y: x + y == 12, lambda x, y: x - y == 4)
+case("M1b", II30, lambda x, y: x, lambda x, y: x + y == 12, lambda x, y: (x - y) % 2 == 0)
+case("M2a", lambda: product(R(0, 100), R(0, 100)), lambda b, g: b, lambda b, g: 2 * b == 3 * g, lambda b, g: b + g == 40)
+case("M2b", lambda: product(R(0, 100), R(0, 100)), lambda b, g: b, lambda b, g: 2 * b == 3 * g, lambda b, g: g == 16 and b + g == 40)
+five = lambda: ((S, L) for S in R(0, 200) for L in R(0, 200) if L <= S <= 5 * L)
+case("M3a", five, lambda S, L: F(S, 5), lambda S, L: S == 60, lambda S, L: L == 20)
+case("M3b", five, lambda S, L: F(S, 5), lambda S, L: L == 20, lambda S, L: S == 60)
+case("M4a", II30, lambda x, y: x > y, lambda x, y: x - y == 3, lambda x, y: x + y == 10)
+case("M4b", II30, lambda x, y: x > y, lambda x, y: x + y == 10, lambda x, y: x - y == 3)
+trn = lambda: product(R(1, 1000), R(1, 60))
+case("M5a", trn, lambda L, v: v, lambda L, v: L + 200 == 20 * v, lambda L, v: L == 10 * v)
+case("M5b", trn, lambda L, v: v, lambda L, v: L + 300 == 25 * v, lambda L, v: L == 15 * v)
+pos = lambda: ((n,) for n in R(1, 500))
+case("M6a", pos, lambda n: n % 6, lambda n: n % 12 == 4, lambda n: n % 3 == 1)
+case("M6b", pos, lambda n: n % 6, lambda n: n % 3 == 1, lambda n: n % 12 == 4)
+case("M7a", pos, lambda n: n % 6 == 0, lambda n: n % 2 == 0, lambda n: n % 3 == 0)
+case("M7b", pos, lambda n: n % 6 == 0, lambda n: n % 12 == 0, lambda n: n % 18 == 0)
+pl = lambda: product(R(10, 1000, 10), R(10, 1000, 10))
+case("M8a", pl, lambda c, s: F(s - c, c), lambda c, s: c == 400, lambda c, s: s == 500)
+case("M8b", pl, lambda c, s: F(s - c, c), lambda c, s: s - c == 100, lambda c, s: 4 * s == 5 * c)
+case("M9a", lambda: product(R(0, 100), R(0, 100)), lambda r, m: r, lambda r, m: r == 2 * m, lambda r, m: r + m == 36)
+case("M9b", lambda: ((r,) for r in R(0, 100)), lambda r: r, lambda r: r - 4 == 10, lambda r: r + 6 == 20)
+case("M10a", I50, lambda x: x, lambda x: 2 * x + 3 == 11, lambda x: x * x - 8 * x + 16 == 0)
+case("M10b", I50, lambda x: x, lambda x: 3 * x - 5 == 13, lambda x: x > 0 and x * x == 36)
+nz = lambda: ((x,) for x in R(-50, 50) if x)
+case("M11a", nz, lambda x: x > 0, lambda x: x ** 3 > 0, lambda x: x * x > 0)
+case("M11b", nz, lambda x: x > 0, lambda x: x * x > 0, lambda x: x ** 3 > 0)
+case("M12a", II30, lambda x, y: x, lambda x, y: x + y == 10, lambda x, y: 3 * x + 3 * y == 30)
+case("M12b", lambda: product(R(1, 50), R(1, 50)), lambda a, m: a, lambda a, m: 2 * a + 3 * m == 50, lambda a, m: 4 * a + 6 * m == 100)
+si = lambda: product(R(100, 10000), R(1, 30))
+case("M13a", si, lambda P, r: P, lambda P, r: P * 20 == 400 * 100, lambda P, r: P * (100 + 2 * r) == 2400 * 100)
+case("M13b", si, lambda P, r: P, lambda P, r: P * (100 + 3 * r) == 2600 * 100, lambda P, r: True)
+wk = lambda: product(R(1, 200), R(1, 200))
+case("M14a", wk, lambda a, b: a, lambda a, b: F(1, a) + F(1, b) == F(1, 6), lambda a, b: a < b)
+case("M14b", wk, lambda a, b: a, lambda a, b: F(1, a) == F(1, 12), lambda a, b: F(1, a) + F(1, b) == F(1, 4))
+tri = lambda: ((x, y) for x in R(1, 178) for y in R(1, 179 - x))
+case("M15a", tri, lambda x, y: x, lambda x, y: sorted((y, 180 - x - y)) == [50, 60], lambda x, y: x + 110 == 180)
+case("M15b", tri, lambda x, y: x, lambda x, y: len({x, y, 180 - x - y}) < 3, lambda x, y: sorted((y, 180 - x - y)) == [55, 65])
+case("M16a", I50, lambda x: x > 10, lambda x: x > 5, lambda x: x < 20)
+case("M16b", lambda: ((x,) for x in R(1, 100)), lambda x: x % 2 == 0, lambda x: x > 1 and all(x % d for d in range(2, x)), lambda x: x < 10)
+rk = lambda: product(R(1, 60), R(1, 60))
+case("M17a", rk, lambda t, b: t + b - 1, lambda t, b: t == 12, lambda t, b: b == 20)
+case("M17b", rk, lambda t, b: t + b - 1, lambda t, b: t == 12 and b == 20, lambda t, b: t + b - 1 - 1 == 30)
+mx = lambda: ((T, w) for T in R(2, 100) for w in R(1, T - 1))
+case("M18a", mx, lambda T, w: F(T - w, w), lambda T, w: T == 40 and w == 10, lambda T, w: T == 40)
+case("M18b", mx, lambda T, w: F(T - w, w), lambda T, w: T == 40, lambda T, w: T == 40 and w == 10)
+rt = lambda: product(R(10, 300, 10), R(10, 100, 10), R(10, 100, 10))
+case("M19a", rt, lambda d, u, v: F(2 * d) / (F(d, u) + F(d, v)), lambda d, u, v: u == 40 and v == 60, lambda d, u, v: d == 120)
+case("M19b", rt, lambda d, u, v: F(2 * d) / (F(d, u) + F(d, v)), lambda d, u, v: F(d, u) + F(d, v) == 5, lambda d, u, v: u == 40)
+case("M20a", I50, lambda x: x, lambda x: F(x, 4) == 3, lambda x: x - 7 == 5)
+case("M20b", lambda: ((s,) for s in R(1, 50)), lambda s: s * s, lambda s: s == 6, lambda s: 2 * s * s == 72)
+case("D1a", I50, lambda x: x, lambda x: x * x == 49, lambda x: x < 0)
+case("D1b", I50, lambda x: x, lambda x: x * x == 49, lambda x: x % 2 == 1)
+buy = lambda: product(R(1, 40), R(1, 40))
+case("D2a", buy, lambda p, c: p, lambda p, c: 7 * p + 5 * c == 38, lambda p, c: p + c == 6)
+case("D2b", buy, lambda p, c: p, lambda p, c: p + c == 6, lambda p, c: 7 * p + 5 * c == 38)
+case("D3a", pos, lambda n: n % 2 == 1, lambda n: (n * n) % 2 == 1, lambda n: (n + 1) % 2 == 0)
+case("D3b", pos, lambda n: n % 4, lambda n: n % 8 == 5, lambda n: n % 12 == 9)
+case("D4a", II30, lambda x, y: x > y, lambda x, y: x * x > y * y, lambda x, y: x > 0)
+case("D4b", II30, lambda x, y: x > y, lambda x, y: x * x > y * y, lambda x, y: y > 0)
+case("D5a", II30, lambda x, y: x + y, lambda x, y: x * x - y * y == 24 and x - y == 4, lambda x, y: x * y == 5)
+case("D5b", II30, lambda x, y: x + y, lambda x, y: x * y == 5, lambda x, y: x * x - y * y == 24 and x - y == 4)
+
+SOLVE = {t: (lambda p: code_of(p["key"])) for t in [f"E{i}" for i in range(1, 6)] + [f"M{i}" for i in range(1, 21)] + [f"D{i}" for i in range(1, 6)]}

@@ -35,18 +35,18 @@
   "no": 1,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "ignored the time",
+   "C": "paired each capital with the other's time",
+   "D": "ignored the capital",
+   "E": "reversed the ratio"
+  },
   "options": {
    "A": "2 : 3",
    "B": "3 : 4",
    "C": "27 : 32",
    "D": "8 : 9",
    "E": "3 : 2"
-  },
-  "why": {
-   "B": "ignored the time",
-   "C": "paired each capital with the other's time",
-   "D": "ignored the capital",
-   "E": "reversed the ratio"
   }
  },
  {
@@ -84,18 +84,18 @@
   "no": 2,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "gave the smaller share",
+   "B": "divided by the larger term",
+   "C": "gave one ratio part",
+   "D": "gave the larger share"
+  },
   "options": {
    "A": "Rs 24,000",
    "B": "Rs 28,285",
    "C": "Rs 6,000",
    "D": "Rs 42,000",
    "E": "Rs 18,000"
-  },
-  "why": {
-   "A": "gave the smaller share",
-   "B": "divided by the larger term",
-   "C": "gave one ratio part",
-   "D": "gave the larger share"
   }
  },
  {
@@ -131,18 +131,18 @@
   "no": 3,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "compared Q's time with its gap",
+   "B": "used the months Q missed",
+   "D": "reversed the ratio",
+   "E": "used the months Q missed, reversed"
+  },
   "options": {
    "A": "3 : 1",
    "B": "1 : 4",
    "C": "4 : 3",
    "D": "3 : 4",
    "E": "4 : 1"
-  },
-  "why": {
-   "A": "compared Q's time with its gap",
-   "B": "used the months Q missed",
-   "D": "reversed the ratio",
-   "E": "used the months Q missed, reversed"
   }
  },
  {
@@ -180,18 +180,18 @@
   "no": 4,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "gave the second partner's share",
+   "B": "divided by the wrong term",
+   "C": "doubled the share",
+   "E": "added one part too many"
+  },
   "options": {
    "A": "Rs 63,000",
    "B": "Rs 56,571",
    "C": "Rs 72,000",
    "D": "Rs 99,000",
    "E": "Rs 1,08,000"
-  },
-  "why": {
-   "A": "gave the second partner's share",
-   "B": "divided by the wrong term",
-   "C": "doubled the share",
-   "E": "added one part too many"
   }
  },
  {
@@ -230,18 +230,18 @@
   "no": 5,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "ignored the time",
+   "C": "paired each capital with the other's time",
+   "D": "ignored the capital",
+   "E": "reversed the ratio"
+  },
   "options": {
    "A": "3 : 2",
    "B": "5 : 2",
    "C": "25 : 6",
    "D": "3 : 5",
    "E": "2 : 3"
-  },
-  "why": {
-   "B": "ignored the time",
-   "C": "paired each capital with the other's time",
-   "D": "ignored the capital",
-   "E": "reversed the ratio"
   }
  },
  {
@@ -279,18 +279,18 @@
   "no": 6,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "gave the difference of the shares",
+   "B": "gave the other friend's share",
+   "C": "split the profit equally",
+   "E": "used a : b as a fraction of the profit"
+  },
   "options": {
    "A": "Rs 4,000",
    "B": "Rs 18,000",
    "C": "Rs 16,000",
    "D": "Rs 14,000",
    "E": "Rs 24,888"
-  },
-  "why": {
-   "A": "gave the difference of the shares",
-   "B": "gave the other friend's share",
-   "C": "split the profit equally",
-   "E": "used a : b as a fraction of the profit"
   }
  },
  {
@@ -328,18 +328,18 @@
   "no": 7,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "gave the second partner's share",
+   "B": "divided by the wrong term",
+   "C": "added one part too many",
+   "D": "doubled the share"
+  },
   "options": {
    "A": "Rs 45,000",
    "B": "Rs 43,200",
    "C": "Rs 81,000",
    "D": "Rs 54,000",
    "E": "Rs 72,000"
-  },
-  "why": {
-   "A": "gave the second partner's share",
-   "B": "divided by the wrong term",
-   "C": "added one part too many",
-   "D": "doubled the share"
   }
  },
  {
@@ -375,18 +375,18 @@
   "no": 8,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "reversed the ratio",
+   "B": "used the months Q missed",
+   "C": "used the months Q missed, reversed",
+   "E": "compared Q's time with its gap"
+  },
   "options": {
    "A": "2 : 3",
    "B": "1 : 3",
    "C": "3 : 1",
    "D": "3 : 2",
    "E": "2 : 1"
-  },
-  "why": {
-   "A": "reversed the ratio",
-   "B": "used the months Q missed",
-   "C": "used the months Q missed, reversed",
-   "E": "compared Q's time with its gap"
   }
  },
  {
@@ -424,18 +424,18 @@
   "no": 9,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "used a : b as a fraction of the profit",
+   "C": "gave the difference of the shares",
+   "D": "gave the other friend's share",
+   "E": "split the profit equally"
+  },
   "options": {
    "A": "Rs 10,000",
    "B": "Rs 16,666",
    "C": "Rs 5,000",
    "D": "Rs 15,000",
    "E": "Rs 12,500"
-  },
-  "why": {
-   "B": "used a : b as a fraction of the profit",
-   "C": "gave the difference of the shares",
-   "D": "gave the other friend's share",
-   "E": "split the profit equally"
   }
  },
  {
@@ -473,18 +473,18 @@
   "no": 10,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "gave the smaller share",
+   "B": "divided by the larger term",
+   "D": "gave the larger share",
+   "E": "gave one ratio part"
+  },
   "options": {
    "A": "Rs 18,000",
    "B": "Rs 19,200",
    "C": "Rs 12,000",
    "D": "Rs 30,000",
    "E": "Rs 6,000"
-  },
-  "why": {
-   "A": "gave the smaller share",
-   "B": "divided by the larger term",
-   "D": "gave the larger share",
-   "E": "gave one ratio part"
   }
  },
  {
@@ -524,18 +524,18 @@
   "no": 11,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave T's part of the loss",
+   "C": "split equally",
+   "D": "ignored the capital",
+   "E": "gave the difference"
+  },
   "options": {
    "A": "Rs 4,500",
    "B": "Rs 5,000",
    "C": "Rs 4,750",
    "D": "Rs 4,318",
    "E": "Rs 500"
-  },
-  "why": {
-   "A": "gave T's part of the loss",
-   "C": "split equally",
-   "D": "ignored the capital",
-   "E": "gave the difference"
   }
  },
  {
@@ -573,18 +573,18 @@
   "no": 12,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "used half for the whole year",
+   "B": "dropped E's later months",
+   "C": "reversed the ratio",
+   "D": "ignored the withdrawal"
+  },
   "options": {
    "A": "2 : 3",
    "B": "8 : 9",
    "C": "9 : 10",
    "D": "4 : 3",
    "E": "10 : 9"
-  },
-  "why": {
-   "A": "used half for the whole year",
-   "B": "dropped E's later months",
-   "C": "reversed the ratio",
-   "D": "ignored the withdrawal"
   }
  },
  {
@@ -629,18 +629,18 @@
   "no": 13,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "counted one extra month for each",
+   "C": "ignored the time",
+   "D": "ignored the capital",
+   "E": "multiplied by the months missed"
+  },
   "options": {
    "A": "39 : 40 : 45",
    "B": "9 : 9 : 10",
    "C": "3 : 4 : 5",
    "D": "12 : 9 : 8",
    "E": "9 : 3 : 5"
-  },
-  "why": {
-   "A": "counted one extra month for each",
-   "C": "ignored the time",
-   "D": "ignored the capital",
-   "E": "multiplied by the months missed"
   }
  },
  {
@@ -692,18 +692,18 @@
   "no": 14,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "gave Q's share",
+   "B": "used R's capital fraction only",
+   "C": "gave P and Q together",
+   "E": "gave P's share"
+  },
   "options": {
    "A": "Rs 4,000",
    "B": "Rs 8,000",
    "C": "Rs 6,000",
    "D": "Rs 10,000",
    "E": "Rs 2,000"
-  },
-  "why": {
-   "A": "gave Q's share",
-   "B": "used R's capital fraction only",
-   "C": "gave P and Q together",
-   "E": "gave P's share"
   }
  },
  {
@@ -741,18 +741,18 @@
   "no": 15,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "subtracted capital from profit",
+   "B": "used the total profit",
+   "D": "inverted the ratio",
+   "E": "gave Mona's profit"
+  },
   "options": {
    "A": "Rs 26,000",
    "B": "Rs 60,000",
    "C": "Rs 36,000",
    "D": "Rs 16,000",
    "E": "Rs 30,000"
-  },
-  "why": {
-   "A": "subtracted capital from profit",
-   "B": "used the total profit",
-   "D": "inverted the ratio",
-   "E": "gave Mona's profit"
   }
  },
  {
@@ -791,18 +791,18 @@
   "no": 16,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave the charity amount",
+   "C": "added 10% instead of dividing",
+   "D": "forgot the charity",
+   "E": "used Y's term"
+  },
   "options": {
    "A": "Rs 6,000",
    "B": "Rs 60,000",
    "C": "Rs 59,400",
    "D": "Rs 54,000",
    "E": "Rs 67,500"
-  },
-  "why": {
-   "A": "gave the charity amount",
-   "C": "added 10% instead of dividing",
-   "D": "forgot the charity",
-   "E": "used Y's term"
   }
  },
  {
@@ -841,18 +841,18 @@
   "no": 17,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave the commission only",
+   "C": "shared the full profit after paying commission",
+   "D": "gave B's share",
+   "E": "forgot the commission"
+  },
   "options": {
    "A": "Rs 5,000",
    "B": "Rs 32,000",
    "C": "Rs 35,000",
    "D": "Rs 18,000",
    "E": "Rs 30,000"
-  },
-  "why": {
-   "A": "gave the commission only",
-   "C": "shared the full profit after paying commission",
-   "D": "gave B's share",
-   "E": "forgot the commission"
   }
  },
  {
@@ -891,18 +891,18 @@
   "no": 18,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "scaled 12 by the profit ratio",
+   "B": "gave the months N stayed",
+   "C": "took the first ratio term as months",
+   "E": "counted one month too many"
+  },
   "options": {
    "A": "10 months",
    "B": "8 months",
    "C": "9 months",
    "D": "4 months",
    "E": "5 months"
-  },
-  "why": {
-   "A": "scaled 12 by the profit ratio",
-   "B": "gave the months N stayed",
-   "C": "took the first ratio term as months",
-   "E": "counted one month too many"
   }
  },
  {
@@ -941,18 +941,18 @@
   "no": 19,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave the time ratio",
+   "B": "took the profit ratio as the capital ratio",
+   "D": "reversed the ratio",
+   "E": "multiplied by the time instead of dividing"
+  },
   "options": {
    "A": "8 : 9",
    "B": "4 : 3",
    "C": "3 : 2",
    "D": "2 : 3",
    "E": "32 : 27"
-  },
-  "why": {
-   "A": "gave the time ratio",
-   "B": "took the profit ratio as the capital ratio",
-   "D": "reversed the ratio",
-   "E": "multiplied by the time instead of dividing"
   }
  },
  {
@@ -993,18 +993,18 @@
   "no": 20,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "multiplied the gap by the number of partners",
+   "C": "gave the third partner's share",
+   "D": "divided by the third term",
+   "E": "gave the second partner's share"
+  },
   "options": {
    "A": "Rs 30,000",
    "B": "Rs 27,000",
    "C": "Rs 15,000",
    "D": "Rs 18,000",
    "E": "Rs 9,000"
-  },
-  "why": {
-   "B": "multiplied the gap by the number of partners",
-   "C": "gave the third partner's share",
-   "D": "divided by the third term",
-   "E": "gave the second partner's share"
   }
  },
  {
@@ -1043,18 +1043,18 @@
   "no": 21,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "shared the full profit after paying commission",
+   "C": "gave B's share",
+   "D": "forgot the commission",
+   "E": "gave the commission only"
+  },
   "options": {
    "A": "Rs 45,000",
    "B": "Rs 39,000",
    "C": "Rs 36,000",
    "D": "Rs 30,000",
    "E": "Rs 15,000"
-  },
-  "why": {
-   "A": "shared the full profit after paying commission",
-   "C": "gave B's share",
-   "D": "forgot the commission",
-   "E": "gave the commission only"
   }
  },
  {
@@ -1100,18 +1100,18 @@
   "no": 22,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "used the time ratio only",
+   "B": "used the capital ratio only",
+   "C": "split equally",
+   "E": "gave the first partner's share"
+  },
   "options": {
    "A": "Rs 18,888",
    "B": "Rs 35,416",
    "C": "Rs 28,333",
    "D": "Rs 25,000",
    "E": "Rs 30,000"
-  },
-  "why": {
-   "A": "used the time ratio only",
-   "B": "used the capital ratio only",
-   "C": "split equally",
-   "E": "gave the first partner's share"
   }
  },
  {
@@ -1150,18 +1150,18 @@
   "no": 23,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "multiplied by the time instead of dividing",
+   "C": "gave the time ratio",
+   "D": "took the profit ratio as the capital ratio",
+   "E": "reversed the ratio"
+  },
   "options": {
    "A": "15 : 32",
    "B": "5 : 6",
    "C": "3 : 4",
    "D": "5 : 8",
    "E": "6 : 5"
-  },
-  "why": {
-   "A": "multiplied by the time instead of dividing",
-   "C": "gave the time ratio",
-   "D": "took the profit ratio as the capital ratio",
-   "E": "reversed the ratio"
   }
  },
  {
@@ -1200,18 +1200,18 @@
   "no": 24,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "used Y's term",
+   "B": "forgot the charity",
+   "C": "added 20% instead of dividing",
+   "D": "gave the charity amount"
+  },
   "options": {
    "A": "Rs 33,600",
    "B": "Rs 56,000",
    "C": "Rs 67,200",
    "D": "Rs 14,000",
    "E": "Rs 70,000"
-  },
-  "why": {
-   "A": "used Y's term",
-   "B": "forgot the charity",
-   "C": "added 20% instead of dividing",
-   "D": "gave the charity amount"
   }
  },
  {
@@ -1250,18 +1250,18 @@
   "no": 25,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave U only the first 4 months",
+   "B": "swapped V's and W's months",
+   "D": "kept V for the whole year",
+   "E": "ignored the time"
+  },
   "options": {
    "A": "3 : 2 : 5",
    "B": "18 : 8 : 5",
    "C": "9 : 2 : 5",
    "D": "9 : 6 : 5",
    "E": "6 : 4 : 5"
-  },
-  "why": {
-   "A": "gave U only the first 4 months",
-   "B": "swapped V's and W's months",
-   "D": "kept V for the whole year",
-   "E": "ignored the time"
   }
  },
  {
@@ -1299,18 +1299,18 @@
   "no": 26,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave Q's share",
+   "C": "split equally",
+   "D": "ignored the time",
+   "E": "ignored the capital"
+  },
   "options": {
    "A": "Rs 16,000",
    "B": "Rs 40,000",
    "C": "Rs 28,000",
    "D": "Rs 18,666",
    "E": "Rs 46,666"
-  },
-  "why": {
-   "A": "gave Q's share",
-   "C": "split equally",
-   "D": "ignored the time",
-   "E": "ignored the capital"
   }
  },
  {
@@ -1350,18 +1350,18 @@
   "no": 27,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "gave T's part of the loss",
+   "C": "ignored the capital",
+   "D": "split equally",
+   "E": "ignored the time"
+  },
   "options": {
    "A": "Rs 2,500",
    "B": "Rs 4,000",
    "C": "Rs 2,166",
    "D": "Rs 3,250",
    "E": "Rs 3,500"
-  },
-  "why": {
-   "B": "gave T's part of the loss",
-   "C": "ignored the capital",
-   "D": "split equally",
-   "E": "ignored the time"
   }
  },
  {
@@ -1400,18 +1400,18 @@
   "no": 28,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "took one month's salary",
+   "B": "left out the salary from A's total",
+   "D": "forgot the salary",
+   "E": "gave B's share"
+  },
   "options": {
    "A": "Rs 37,687",
    "B": "Rs 30,000",
    "C": "Rs 48,000",
    "D": "Rs 36,750",
    "E": "Rs 50,000"
-  },
-  "why": {
-   "A": "took one month's salary",
-   "B": "left out the salary from A's total",
-   "D": "forgot the salary",
-   "E": "gave B's share"
   }
  },
  {
@@ -1450,18 +1450,18 @@
   "no": 29,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "doubled the gap",
+   "B": "took the first ratio term as months",
+   "D": "counted one month too many",
+   "E": "subtracted the ratio term from 12"
+  },
   "options": {
    "A": "12 months",
    "B": "4 months",
    "C": "6 months",
    "D": "7 months",
    "E": "9 months"
-  },
-  "why": {
-   "A": "doubled the gap",
-   "B": "took the first ratio term as months",
-   "D": "counted one month too many",
-   "E": "subtracted the ratio term from 12"
   }
  },
  {
@@ -1511,18 +1511,18 @@
   "no": 30,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "split equally",
+   "B": "gave the second farmer's rent",
+   "C": "used the number of cows only",
+   "E": "gave the first farmer's rent"
+  },
   "options": {
    "A": "Rs 2,200",
    "B": "Rs 3,000",
    "C": "Rs 2,300",
    "D": "Rs 1,200",
    "E": "Rs 2,400"
-  },
-  "why": {
-   "A": "split equally",
-   "B": "gave the second farmer's rent",
-   "C": "used the number of cows only",
-   "E": "gave the first farmer's rent"
   }
  },
  {
@@ -1563,18 +1563,18 @@
   "no": 31,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "divided by the first term",
+   "B": "multiplied the gap by the number of partners",
+   "C": "gave the second partner's share",
+   "D": "divided by the third term"
+  },
   "options": {
    "A": "Rs 33,333",
    "B": "Rs 24,000",
    "C": "Rs 18,000",
    "D": "Rs 20,000",
    "E": "Rs 50,000"
-  },
-  "why": {
-   "A": "divided by the first term",
-   "B": "multiplied the gap by the number of partners",
-   "C": "gave the second partner's share",
-   "D": "divided by the third term"
   }
  },
  {
@@ -1615,18 +1615,18 @@
   "no": 32,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "used the final capitals",
+   "B": "ignored B's withdrawal",
+   "D": "swapped the before/after periods",
+   "E": "used the starting capitals"
+  },
   "options": {
    "A": "9 : 8",
    "B": "29 : 40",
    "C": "14 : 17",
    "D": "16 : 19",
    "E": "3 : 5"
-  },
-  "why": {
-   "A": "used the final capitals",
-   "B": "ignored B's withdrawal",
-   "D": "swapped the before/after periods",
-   "E": "used the starting capitals"
   }
  },
  {
@@ -1663,18 +1663,18 @@
   "no": 33,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "divided by the months missed",
+   "B": "added a part for the gap",
+   "C": "scaled the wrong way",
+   "D": "ignored the late start"
+  },
   "options": {
    "A": "Rs 1,00,800",
    "B": "Rs 59,500",
    "C": "Rs 24,500",
    "D": "Rs 42,000",
    "E": "Rs 72,000"
-  },
-  "why": {
-   "A": "divided by the months missed",
-   "B": "added a part for the gap",
-   "C": "scaled the wrong way",
-   "D": "ignored the late start"
   }
  },
  {
@@ -1713,18 +1713,18 @@
   "no": 34,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "gave U only the first 8 months",
+   "C": "kept V for the whole year",
+   "D": "ignored the time",
+   "E": "swapped V's and W's months"
+  },
   "options": {
    "A": "3 : 3 : 2",
    "B": "2 : 3 : 2",
    "C": "6 : 9 : 4",
    "D": "2 : 3 : 4",
    "E": "6 : 3 : 8"
-  },
-  "why": {
-   "B": "gave U only the first 8 months",
-   "C": "kept V for the whole year",
-   "D": "ignored the time",
-   "E": "swapped V's and W's months"
   }
  },
  {
@@ -1776,18 +1776,18 @@
   "no": 35,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave Q's share",
+   "B": "split equally",
+   "D": "gave P's share",
+   "E": "used R's capital fraction only"
+  },
   "options": {
    "A": "Rs 1,500",
    "B": "Rs 2,500",
    "C": "Rs 5,000",
    "D": "Rs 1,000",
    "E": "Rs 3,125"
-  },
-  "why": {
-   "A": "gave Q's share",
-   "B": "split equally",
-   "D": "gave P's share",
-   "E": "used R's capital fraction only"
   }
  },
  {
@@ -1829,18 +1829,18 @@
   "no": 36,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "ignored the withdrawal",
+   "C": "gave B's share",
+   "D": "used half capital for the whole year",
+   "E": "gave C's share"
+  },
   "options": {
    "A": "Rs 10,000",
    "B": "Rs 13,750",
    "C": "Rs 20,000",
    "D": "Rs 7,857",
    "E": "Rs 25,000"
-  },
-  "why": {
-   "B": "ignored the withdrawal",
-   "C": "gave B's share",
-   "D": "used half capital for the whole year",
-   "E": "gave C's share"
   }
  },
  {
@@ -1877,18 +1877,18 @@
   "no": 37,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "divided by the months missed",
+   "B": "scaled the wrong way",
+   "C": "ignored the late start",
+   "D": "added a part for the gap"
+  },
   "options": {
    "A": "Rs 90,000",
    "B": "Rs 20,000",
    "C": "Rs 30,000",
    "D": "Rs 40,000",
    "E": "Rs 45,000"
-  },
-  "why": {
-   "A": "divided by the months missed",
-   "B": "scaled the wrong way",
-   "C": "ignored the late start",
-   "D": "added a part for the gap"
   }
  },
  {
@@ -1930,18 +1930,18 @@
   "no": 38,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave B's share",
+   "B": "ignored the withdrawal",
+   "D": "gave C's share",
+   "E": "used half capital for the whole year"
+  },
   "options": {
    "A": "Rs 25,000",
    "B": "Rs 18,666",
    "C": "Rs 15,000",
    "D": "Rs 30,000",
    "E": "Rs 10,769"
-  },
-  "why": {
-   "A": "gave B's share",
-   "B": "ignored the withdrawal",
-   "D": "gave C's share",
-   "E": "used half capital for the whole year"
   }
  },
  {
@@ -1979,18 +1979,18 @@
   "no": 39,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "ignored the time",
+   "C": "split equally",
+   "D": "gave Q's share",
+   "E": "ignored the capital"
+  },
   "options": {
    "A": "Rs 20,000",
    "B": "Rs 12,500",
    "C": "Rs 25,000",
    "D": "Rs 30,000",
    "E": "Rs 33,333"
-  },
-  "why": {
-   "B": "ignored the time",
-   "C": "split equally",
-   "D": "gave Q's share",
-   "E": "ignored the capital"
   }
  },
  {
@@ -2040,18 +2040,18 @@
   "no": 40,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "gave the second farmer's rent",
+   "B": "used the number of cows only",
+   "C": "divided by the other two only",
+   "E": "gave the first farmer's rent"
+  },
   "options": {
    "A": "Rs 3,600",
    "B": "Rs 2,800",
    "C": "Rs 4,050",
    "D": "Rs 2,700",
    "E": "Rs 1,800"
-  },
-  "why": {
-   "A": "gave the second farmer's rent",
-   "B": "used the number of cows only",
-   "C": "divided by the other two only",
-   "E": "gave the first farmer's rent"
   }
  },
  {
@@ -2089,18 +2089,18 @@
   "no": 41,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "split the capital equally",
+   "B": "doubled the gap",
+   "C": "scaled the total by K's time over J's",
+   "E": "gave K's capital"
+  },
   "options": {
    "A": "Rs 50,000",
    "B": "Rs 20,000",
    "C": "Rs 1,50,000",
    "D": "Rs 60,000",
    "E": "Rs 40,000"
-  },
-  "why": {
-   "A": "split the capital equally",
-   "B": "doubled the gap",
-   "C": "scaled the total by K's time over J's",
-   "E": "gave K's capital"
   }
  },
  {
@@ -2146,18 +2146,18 @@
   "no": 42,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave the second partner's share",
+   "C": "used the time ratio only",
+   "D": "used the capital ratio only",
+   "E": "split equally"
+  },
   "options": {
    "A": "Rs 25,000",
    "B": "Rs 20,000",
    "C": "Rs 13,928",
    "D": "Rs 28,888",
    "E": "Rs 21,666"
-  },
-  "why": {
-   "A": "gave the second partner's share",
-   "C": "used the time ratio only",
-   "D": "used the capital ratio only",
-   "E": "split equally"
   }
  },
  {
@@ -2202,18 +2202,18 @@
   "no": 43,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "multiplied by the months missed",
+   "C": "ignored the time",
+   "D": "ignored the capital",
+   "E": "counted one extra month for each"
+  },
   "options": {
    "A": "4 : 5 : 4",
    "B": "4 : 1 : 4",
    "C": "2 : 3 : 4",
    "D": "6 : 5 : 3",
    "E": "26 : 33 : 28"
-  },
-  "why": {
-   "B": "multiplied by the months missed",
-   "C": "ignored the time",
-   "D": "ignored the capital",
-   "E": "counted one extra month for each"
   }
  },
  {
@@ -2251,18 +2251,18 @@
   "no": 44,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "split equally",
+   "B": "ignored the time",
+   "C": "gave L's percentage",
+   "D": "compared K with L instead of the total"
+  },
   "options": {
    "A": "50%",
    "B": "30.77%",
    "C": "60%",
    "D": "66.67%",
    "E": "40%"
-  },
-  "why": {
-   "A": "split equally",
-   "B": "ignored the time",
-   "C": "gave L's percentage",
-   "D": "compared K with L instead of the total"
   }
  },
  {
@@ -2303,18 +2303,18 @@
   "no": 45,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "ignored B's withdrawal",
+   "C": "swapped the before/after periods",
+   "D": "used the starting capitals",
+   "E": "used the final capitals"
+  },
   "options": {
    "A": "8 : 9",
    "B": "11 : 14",
    "C": "7 : 9",
    "D": "4 : 7",
    "E": "6 : 5"
-  },
-  "why": {
-   "B": "ignored B's withdrawal",
-   "C": "swapped the before/after periods",
-   "D": "used the starting capitals",
-   "E": "used the final capitals"
   }
  },
  {
@@ -2352,18 +2352,18 @@
   "no": 46,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "compared K with L instead of the total",
+   "B": "ignored the time",
+   "C": "split equally",
+   "E": "gave L's percentage"
+  },
   "options": {
    "A": "150%",
    "B": "42.86%",
    "C": "50%",
    "D": "60%",
    "E": "40%"
-  },
-  "why": {
-   "A": "compared K with L instead of the total",
-   "B": "ignored the time",
-   "C": "split equally",
-   "E": "gave L's percentage"
   }
  },
  {
@@ -2401,18 +2401,18 @@
   "no": 47,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "ignored the withdrawal",
+   "B": "gave F only the later months",
+   "D": "used half for the whole year",
+   "E": "reversed the ratio"
+  },
   "options": {
    "A": "8 : 5",
    "B": "12 : 5",
    "C": "6 : 5",
    "D": "4 : 5",
    "E": "5 : 6"
-  },
-  "why": {
-   "A": "ignored the withdrawal",
-   "B": "gave F only the later months",
-   "D": "used half for the whole year",
-   "E": "reversed the ratio"
   }
  },
  {
@@ -2450,18 +2450,18 @@
   "no": 48,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave the difference of the capitals",
+   "C": "split the capital equally",
+   "D": "gave K's capital",
+   "E": "doubled the gap"
+  },
   "options": {
    "A": "Rs 10,000",
    "B": "Rs 40,000",
    "C": "Rs 45,000",
    "D": "Rs 50,000",
    "E": "Rs 80,000"
-  },
-  "why": {
-   "A": "gave the difference of the capitals",
-   "C": "split the capital equally",
-   "D": "gave K's capital",
-   "E": "doubled the gap"
   }
  },
  {
@@ -2499,18 +2499,18 @@
   "no": 49,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "subtracted capital from profit",
+   "B": "inverted the ratio",
+   "C": "gave Mona's profit",
+   "D": "used the total profit"
+  },
   "options": {
    "A": "Rs 19,000",
    "B": "Rs 27,000",
    "C": "Rs 40,000",
    "D": "Rs 1,20,000",
    "E": "Rs 75,000"
-  },
-  "why": {
-   "A": "subtracted capital from profit",
-   "B": "inverted the ratio",
-   "C": "gave Mona's profit",
-   "D": "used the total profit"
   }
  },
  {
@@ -2549,18 +2549,18 @@
   "no": 50,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "gave B's share",
+   "B": "took one month's salary",
+   "C": "forgot the salary",
+   "E": "left out the salary from A's total"
+  },
   "options": {
    "A": "Rs 20,000",
    "B": "Rs 56,666",
    "C": "Rs 56,000",
    "D": "Rs 64,000",
    "E": "Rs 40,000"
-  },
-  "why": {
-   "A": "gave B's share",
-   "B": "took one month's salary",
-   "C": "forgot the salary",
-   "E": "left out the salary from A's total"
   }
  },
  {
@@ -2605,18 +2605,18 @@
   "no": 51,
   "key": "D",
   "time": 80,
+  "why": {
+   "A": "gave the profit ratio",
+   "B": "divided the wrong way",
+   "C": "gave the investment ratio",
+   "E": "multiplied instead of dividing"
+  },
   "options": {
    "A": "4 : 9 : 15",
    "B": "3 : 2 : 2",
    "C": "2 : 3 : 5",
    "D": "2 : 3 : 3",
    "E": "8 : 27 : 75"
-  },
-  "why": {
-   "A": "gave the profit ratio",
-   "B": "divided the wrong way",
-   "C": "gave the investment ratio",
-   "E": "multiplied instead of dividing"
   }
  },
  {
@@ -2658,18 +2658,18 @@
   "no": 52,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "used starting capitals",
+   "C": "ignored the mid-year changes",
+   "D": "gave B's share",
+   "E": "gave C's share"
+  },
   "options": {
    "A": "Rs 8,533",
    "B": "Rs 8,000",
    "C": "Rs 5,333",
    "D": "Rs 24,000",
    "E": "Rs 16,000"
-  },
-  "why": {
-   "A": "used starting capitals",
-   "C": "ignored the mid-year changes",
-   "D": "gave B's share",
-   "E": "gave C's share"
   }
  },
  {
@@ -2709,18 +2709,18 @@
   "no": 53,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "counted one month too few",
+   "B": "doubled the months",
+   "C": "counted one month too many",
+   "D": "ignored the charity"
+  },
   "options": {
    "A": "5 months",
    "B": "12 months",
    "C": "7 months",
    "D": "8 months",
    "E": "6 months"
-  },
-  "why": {
-   "A": "counted one month too few",
-   "B": "doubled the months",
-   "C": "counted one month too many",
-   "D": "ignored the charity"
   }
  },
  {
@@ -2765,18 +2765,18 @@
   "no": 54,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "gave the profit ratio",
+   "C": "multiplied instead of dividing",
+   "D": "divided the wrong way",
+   "E": "gave the investment ratio"
+  },
   "options": {
    "A": "1 : 2 : 2",
    "B": "2 : 3 : 2",
    "C": "8 : 9 : 4",
    "D": "2 : 1 : 1",
    "E": "4 : 3 : 2"
-  },
-  "why": {
-   "B": "gave the profit ratio",
-   "C": "multiplied instead of dividing",
-   "D": "divided the wrong way",
-   "E": "gave the investment ratio"
   }
  },
  {
@@ -2827,18 +2827,18 @@
   "no": 55,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "gave the amount left after commission",
+   "B": "gave the commission",
+   "C": "used starting capitals only",
+   "D": "gave X's share without commission"
+  },
   "options": {
    "A": "Rs 56,000",
    "B": "Rs 8,000",
    "C": "Rs 22,400",
    "D": "Rs 20,000",
    "E": "Rs 18,000"
-  },
-  "why": {
-   "A": "gave the amount left after commission",
-   "B": "gave the commission",
-   "C": "used starting capitals only",
-   "D": "gave X's share without commission"
   }
  },
  {
@@ -2886,18 +2886,18 @@
   "no": 56,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "doubled the herd",
+   "C": "halved the herd",
+   "D": "added the months",
+   "E": "gave the cow-months, not the cows"
+  },
   "options": {
    "A": "24",
    "B": "12",
    "C": "6",
    "D": "16",
    "E": "48"
-  },
-  "why": {
-   "A": "doubled the herd",
-   "C": "halved the herd",
-   "D": "added the months",
-   "E": "gave the cow-months, not the cows"
   }
  },
  {
@@ -2948,18 +2948,18 @@
   "no": 57,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "gave X's share without commission",
+   "B": "gave the commission",
+   "C": "gave the amount left after commission",
+   "D": "gave Y's share"
+  },
   "options": {
    "A": "Rs 15,000",
    "B": "Rs 7,000",
    "C": "Rs 43,000",
    "D": "Rs 16,000",
    "E": "Rs 12,000"
-  },
-  "why": {
-   "A": "gave X's share without commission",
-   "B": "gave the commission",
-   "C": "gave the amount left after commission",
-   "D": "gave Y's share"
   }
  },
  {
@@ -2976,7 +2976,7 @@
     "gave the months N stayed"
    ],
    [
-    "1 months",
+    "1 month",
     "ignored the charity"
    ],
    [
@@ -2999,18 +2999,18 @@
   "no": 58,
   "key": "C",
   "time": 80,
-  "options": {
-   "A": "1 months",
-   "B": "9 months",
-   "C": "3 months",
-   "D": "4 months",
-   "E": "2 months"
-  },
   "why": {
    "A": "ignored the charity",
    "B": "gave the months N stayed",
    "D": "counted one month too many",
    "E": "counted one month too few"
+  },
+  "options": {
+   "A": "1 month",
+   "B": "9 months",
+   "C": "3 months",
+   "D": "4 months",
+   "E": "2 months"
   }
  },
  {
@@ -3058,18 +3058,18 @@
   "no": 59,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "halved the herd",
+   "C": "gave the cow-months, not the cows",
+   "D": "added the months",
+   "E": "doubled the herd"
+  },
   "options": {
    "A": "10",
    "B": "20",
    "C": "60",
    "D": "23",
    "E": "40"
-  },
-  "why": {
-   "A": "halved the herd",
-   "C": "gave the cow-months, not the cows",
-   "D": "added the months",
-   "E": "doubled the herd"
   }
  },
  {
@@ -3111,18 +3111,18 @@
   "no": 60,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "gave C's share",
+   "C": "used starting capitals",
+   "D": "gave B's share",
+   "E": "doubled the gap"
+  },
   "options": {
    "A": "Rs 3,000",
    "B": "Rs 30,000",
    "C": "Rs 15,500",
    "D": "Rs 33,000",
    "E": "Rs 6,000"
-  },
-  "why": {
-   "B": "gave C's share",
-   "C": "used starting capitals",
-   "D": "gave B's share",
-   "E": "doubled the gap"
   }
  }
 ]

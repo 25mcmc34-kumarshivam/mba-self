@@ -1,0 +1,8 @@
+{
+ "pattern": "PYQ Q22 and Q39 (1–2 marks): a number put through operations (double, add, treble) equal to a value, and a two-item purchase ax + by = total with whole-number counts. Medium questions use linear equations in one and two variables, positive-integer solutions, consecutive numbers, digit problems, simple quadratics and sum/product of roots.",
+ "times": {
+  "easy": 30,
+  "medium": 50,
+  "difficult": 80
+ }
+}

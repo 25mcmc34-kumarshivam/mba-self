@@ -33,18 +33,18 @@
   "no": 1,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "added the rates",
+   "C": "multiplied the rates",
+   "D": "added the product term",
+   "E": "averaged"
+  },
   "options": {
    "A": "28%",
    "B": "30%",
    "C": "20%",
    "D": "32%",
    "E": "15%"
-  },
-  "why": {
-   "B": "added the rates",
-   "C": "multiplied the rates",
-   "D": "added the product term",
-   "E": "averaged"
   }
  },
  {
@@ -81,18 +81,18 @@
   "no": 2,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "slipped by 100",
+   "B": "slipped by 200",
+   "C": "slipped by 100",
+   "D": "added the rate as rupees"
+  },
   "options": {
    "A": "Rs 1,900",
    "B": "Rs 2,000",
    "C": "Rs 1,700",
    "D": "Rs 1,545",
    "E": "Rs 1,800"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "B": "slipped by 200",
-   "C": "slipped by 100",
-   "D": "added the rate as rupees"
   }
  },
  {
@@ -129,18 +129,18 @@
   "no": 3,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "slipped by 5",
+   "B": "divided the discount by 10",
+   "D": "gave the SP as % of MP",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "11%",
    "B": "24%",
    "C": "16%",
    "D": "84%",
    "E": "21%"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "B": "divided the discount by 10",
-   "D": "gave the SP as % of MP",
-   "E": "slipped by 5"
   }
  },
  {
@@ -177,18 +177,18 @@
   "no": 4,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "divided by the items paid for",
+   "B": "took 10% per free item",
+   "C": "gave the paid share",
+   "E": "doubled"
+  },
   "options": {
    "A": "25%",
    "B": "10%",
    "C": "80%",
    "D": "20%",
    "E": "40%"
-  },
-  "why": {
-   "A": "divided by the items paid for",
-   "B": "took 10% per free item",
-   "C": "gave the paid share",
-   "E": "doubled"
   }
  },
  {
@@ -225,18 +225,18 @@
   "no": 5,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "added the rates",
+   "C": "averaged",
+   "D": "added the product term",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "40%",
    "B": "45%",
    "C": "22.5%",
    "D": "50%",
    "E": "39%"
-  },
-  "why": {
-   "B": "added the rates",
-   "C": "averaged",
-   "D": "added the product term",
-   "E": "slipped by 1"
   }
  },
  {
@@ -273,18 +273,18 @@
   "no": 6,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "slipped by 50",
+   "B": "subtracted the rate as rupees",
+   "C": "gave the discount",
+   "E": "added instead"
+  },
   "options": {
    "A": "Rs 2,090",
    "B": "Rs 2,385",
    "C": "Rs 360",
    "D": "Rs 2,040",
    "E": "Rs 2,760"
-  },
-  "why": {
-   "A": "slipped by 50",
-   "B": "subtracted the rate as rupees",
-   "C": "gave the discount",
-   "E": "added instead"
   }
  },
  {
@@ -321,18 +321,18 @@
   "no": 7,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "took 10% per free item",
+   "B": "gave the paid share",
+   "C": "doubled",
+   "D": "slipped by 5"
+  },
   "options": {
    "A": "10%",
    "B": "75%",
    "C": "50%",
    "D": "30%",
    "E": "25%"
-  },
-  "why": {
-   "A": "took 10% per free item",
-   "B": "gave the paid share",
-   "C": "doubled",
-   "D": "slipped by 5"
   }
  },
  {
@@ -369,18 +369,18 @@
   "no": 8,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "gave the SP as % of MP",
+   "B": "divided the discount by 10",
+   "C": "slipped by 5",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "85%",
    "B": "12%",
    "C": "20%",
    "D": "15%",
    "E": "10%"
-  },
-  "why": {
-   "A": "gave the SP as % of MP",
-   "B": "divided the discount by 10",
-   "C": "slipped by 5",
-   "E": "slipped by 5"
   }
  },
  {
@@ -417,18 +417,18 @@
   "no": 9,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "added instead",
+   "C": "slipped by 50",
+   "D": "subtracted the rate as rupees",
+   "E": "gave the discount"
+  },
   "options": {
    "A": "Rs 1,100",
    "B": "Rs 1,400",
    "C": "Rs 1,150",
    "D": "Rs 1,238",
    "E": "Rs 150"
-  },
-  "why": {
-   "B": "added instead",
-   "C": "slipped by 50",
-   "D": "subtracted the rate as rupees",
-   "E": "gave the discount"
   }
  },
  {
@@ -465,18 +465,18 @@
   "no": 10,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "added the rate as rupees",
+   "B": "slipped by 100",
+   "D": "added 10% to the SP",
+   "E": "took 10% off again"
+  },
   "options": {
    "A": "Rs 730",
    "B": "Rs 900",
    "C": "Rs 800",
    "D": "Rs 792",
    "E": "Rs 648"
-  },
-  "why": {
-   "A": "added the rate as rupees",
-   "B": "slipped by 100",
-   "D": "added 10% to the SP",
-   "E": "took 10% off again"
   }
  },
  {
@@ -514,18 +514,18 @@
   "no": 11,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used the MP as base",
+   "C": "used the new price as base",
+   "D": "gave the total discount",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "10%",
    "B": "12.5%",
    "C": "14.29%",
    "D": "30%",
    "E": "14.5%"
-  },
-  "why": {
-   "A": "used the MP as base",
-   "C": "used the new price as base",
-   "D": "gave the total discount",
-   "E": "slipped by 2"
   }
  },
  {
@@ -563,18 +563,18 @@
   "no": 12,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "divided by the free shirts",
+   "B": "slipped by 10",
+   "C": "gave the bill",
+   "D": "divided by the shirts paid for"
+  },
   "options": {
    "A": "Rs 600",
    "B": "Rs 250",
    "C": "Rs 1,200",
    "D": "Rs 400",
    "E": "Rs 240"
-  },
-  "why": {
-   "A": "divided by the free shirts",
-   "B": "slipped by 10",
-   "C": "gave the bill",
-   "D": "divided by the shirts paid for"
   }
  },
  {
@@ -612,18 +612,18 @@
   "no": 13,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "C": "subtracted the rates",
+   "D": "added the product term",
+   "E": "halved the discount"
+  },
   "options": {
    "A": "25%",
    "B": "12.5%",
    "C": "15%",
    "D": "17.5%",
    "E": "20%"
-  },
-  "why": {
-   "A": "doubled",
-   "C": "subtracted the rates",
-   "D": "added the product term",
-   "E": "halved the discount"
   }
  },
  {
@@ -662,18 +662,18 @@
   "no": 14,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 100",
+   "B": "added all the discounts",
+   "C": "gave the total discount",
+   "E": "forgot the cash discount"
+  },
   "options": {
    "A": "Rs 3,556",
    "B": "Rs 3,300",
    "C": "Rs 1,544",
    "D": "Rs 3,456",
    "E": "Rs 3,600"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "B": "added all the discounts",
-   "C": "gave the total discount",
-   "E": "forgot the cash discount"
   }
  },
  {
@@ -710,18 +710,18 @@
   "no": 15,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "slipped by 2",
+   "D": "gave the total discount",
+   "E": "subtracted the first from the total"
+  },
   "options": {
    "A": "40%",
    "B": "22%",
    "C": "20%",
    "D": "28%",
    "E": "18%"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "slipped by 2",
-   "D": "gave the total discount",
-   "E": "subtracted the first from the total"
   }
  },
  {
@@ -758,18 +758,18 @@
   "no": 16,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 5",
+   "C": "removed only the mark-up",
+   "D": "added the rates",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "35%",
    "B": "40%",
    "C": "50%",
    "D": "60%",
    "E": "45%"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "C": "removed only the mark-up",
-   "D": "added the rates",
-   "E": "slipped by 5"
   }
  },
  {
@@ -807,18 +807,18 @@
   "no": 17,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "forgot one factor of 100",
+   "C": "assumed they are equal",
+   "D": "doubled",
+   "E": "gave the single discount"
+  },
   "options": {
    "A": "Rs 3,000",
    "B": "Rs 30",
    "C": "Rs 0",
    "D": "Rs 60",
    "E": "Rs 500"
-  },
-  "why": {
-   "A": "forgot one factor of 100",
-   "C": "assumed they are equal",
-   "D": "doubled",
-   "E": "gave the single discount"
   }
  },
  {
@@ -856,18 +856,18 @@
   "no": 18,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 50",
+   "B": "added the rates",
+   "C": "added 10% on top",
+   "E": "ignored the discount"
+  },
   "options": {
    "A": "Rs 650",
    "B": "Rs 585",
    "C": "Rs 594",
    "D": "Rs 600",
    "E": "Rs 540"
-  },
-  "why": {
-   "A": "slipped by 50",
-   "B": "added the rates",
-   "C": "added 10% on top",
-   "E": "ignored the discount"
   }
  },
  {
@@ -906,18 +906,18 @@
   "no": 19,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 100",
+   "B": "missed the last discount",
+   "D": "gave the total discount",
+   "E": "added the discounts"
+  },
   "options": {
    "A": "Rs 3,520",
    "B": "Rs 3,600",
    "C": "Rs 3,420",
    "D": "Rs 1,580",
    "E": "Rs 3,250"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "B": "missed the last discount",
-   "D": "gave the total discount",
-   "E": "added the discounts"
   }
  },
  {
@@ -955,18 +955,18 @@
   "no": 20,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "took both rates off the MP",
+   "C": "gave the SP",
+   "D": "took 20% off the SP",
+   "E": "slipped by 50"
+  },
   "options": {
    "A": "Rs 900",
    "B": "Rs 810",
    "C": "Rs 1,080",
    "D": "Rs 864",
    "E": "Rs 950"
-  },
-  "why": {
-   "B": "took both rates off the MP",
-   "C": "gave the SP",
-   "D": "took 20% off the SP",
-   "E": "slipped by 50"
   }
  },
  {
@@ -1004,18 +1004,18 @@
   "no": 21,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "assumed they are equal",
+   "C": "doubled",
+   "D": "gave the single discount",
+   "E": "forgot one factor of 100"
+  },
   "options": {
    "A": "Rs 0",
    "B": "Rs 120",
    "C": "Rs 240",
    "D": "Rs 1,800",
    "E": "Rs 12,000"
-  },
-  "why": {
-   "A": "assumed they are equal",
-   "C": "doubled",
-   "D": "gave the single discount",
-   "E": "forgot one factor of 100"
   }
  },
  {
@@ -1053,18 +1053,18 @@
   "no": 22,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 5",
+   "B": "slipped by 5",
+   "C": "used SP as the base",
+   "E": "used cost as the base"
+  },
   "options": {
    "A": "10%",
    "B": "20%",
    "C": "17.65%",
    "D": "15%",
    "E": "22.5%"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "B": "slipped by 5",
-   "C": "used SP as the base",
-   "E": "used cost as the base"
   }
  },
  {
@@ -1103,18 +1103,18 @@
   "no": 23,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "added the discounts",
+   "C": "slipped by 100",
+   "D": "missed the last discount",
+   "E": "gave the total discount"
+  },
   "options": {
    "A": "Rs 3,600",
    "B": "Rs 4,320",
    "C": "Rs 4,420",
    "D": "Rs 4,800",
    "E": "Rs 3,680"
-  },
-  "why": {
-   "A": "added the discounts",
-   "C": "slipped by 100",
-   "D": "missed the last discount",
-   "E": "gave the total discount"
   }
  },
  {
@@ -1151,18 +1151,18 @@
   "no": 24,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 5",
+   "B": "added the rates",
+   "C": "slipped by 5",
+   "D": "used (100 + l) as base"
+  },
   "options": {
    "A": "35%",
    "B": "56%",
    "C": "45%",
    "D": "48.28%",
    "E": "40%"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "B": "added the rates",
-   "C": "slipped by 5",
-   "D": "used (100 + l) as base"
   }
  },
  {
@@ -1199,18 +1199,18 @@
   "no": 25,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "kept only the product term",
+   "D": "got the direction wrong",
+   "E": "subtracted the rates"
+  },
   "options": {
    "A": "4% profit",
    "B": "3% loss",
    "C": "2% profit",
    "D": "2% loss",
    "E": "5% profit"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "kept only the product term",
-   "D": "got the direction wrong",
-   "E": "subtracted the rates"
   }
  },
  {
@@ -1247,18 +1247,18 @@
   "no": 26,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "added the rates",
+   "C": "slipped by 10",
+   "D": "gave the gain",
+   "E": "averaged"
+  },
   "options": {
    "A": "36%",
    "B": "40%",
    "C": "30%",
    "D": "26%",
    "E": "18%"
-  },
-  "why": {
-   "A": "added the rates",
-   "C": "slipped by 10",
-   "D": "gave the gain",
-   "E": "averaged"
   }
  },
  {
@@ -1296,18 +1296,18 @@
   "no": 27,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "used the MP as base",
+   "C": "slipped by 2",
+   "D": "gave the total discount",
+   "E": "used the new price as base"
+  },
   "options": {
    "A": "6.25%",
    "B": "5%",
    "C": "8.25%",
    "D": "25%",
    "E": "6.67%"
-  },
-  "why": {
-   "B": "used the MP as base",
-   "C": "slipped by 2",
-   "D": "gave the total discount",
-   "E": "used the new price as base"
   }
  },
  {
@@ -1346,18 +1346,18 @@
   "no": 28,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave the better price",
+   "B": "compared the discounts",
+   "D": "compared marked prices",
+   "E": "slipped by 20"
+  },
   "options": {
    "A": "Rs 1,750",
    "B": "Rs 510",
    "C": "Rs 10",
    "D": "Rs 500",
    "E": "Rs 30"
-  },
-  "why": {
-   "A": "gave the better price",
-   "B": "compared the discounts",
-   "D": "compared marked prices",
-   "E": "slipped by 20"
   }
  },
  {
@@ -1395,18 +1395,18 @@
   "no": 29,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "added 25% on top",
+   "B": "slipped by 50",
+   "D": "added the rates",
+   "E": "ignored the discount"
+  },
   "options": {
    "A": "Rs 900",
    "B": "Rs 1,010",
    "C": "Rs 960",
    "D": "Rs 870",
    "E": "Rs 720"
-  },
-  "why": {
-   "A": "added 25% on top",
-   "B": "slipped by 50",
-   "D": "added the rates",
-   "E": "ignored the discount"
   }
  },
  {
@@ -1444,18 +1444,18 @@
   "no": 30,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "used the paid items as the base",
+   "B": "slipped by 4",
+   "C": "subtracted the discount from the mark-up",
+   "E": "ignored the free item"
+  },
   "options": {
    "A": "15%",
    "B": "16%",
    "C": "20%",
    "D": "12%",
    "E": "40%"
-  },
-  "why": {
-   "A": "used the paid items as the base",
-   "B": "slipped by 4",
-   "C": "subtracted the discount from the mark-up",
-   "E": "ignored the free item"
   }
  },
  {
@@ -1493,18 +1493,18 @@
   "no": 31,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 50",
+   "B": "took both rates off the MP",
+   "C": "gave the SP",
+   "D": "took 20% off the SP"
+  },
   "options": {
    "A": "Rs 1,050",
    "B": "Rs 880",
    "C": "Rs 1,200",
    "D": "Rs 960",
    "E": "Rs 1,000"
-  },
-  "why": {
-   "A": "slipped by 50",
-   "B": "took both rates off the MP",
-   "C": "gave the SP",
-   "D": "took 20% off the SP"
   }
  },
  {
@@ -1541,18 +1541,18 @@
   "no": 32,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "added the product term",
+   "B": "divided by (100 + d)",
+   "D": "slipped by 5",
+   "E": "added the rates"
+  },
   "options": {
    "A": "44%",
    "B": "0%",
    "C": "50%",
    "D": "55%",
    "E": "40%"
-  },
-  "why": {
-   "A": "added the product term",
-   "B": "divided by (100 + d)",
-   "D": "slipped by 5",
-   "E": "added the rates"
   }
  },
  {
@@ -1589,18 +1589,18 @@
   "no": 33,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "used the new price as base",
+   "C": "used the new discount as base",
+   "D": "subtracted the rates"
+  },
   "options": {
    "A": "27%",
    "B": "33.33%",
    "C": "50%",
    "D": "20%",
    "E": "25%"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "used the new price as base",
-   "C": "used the new discount as base",
-   "D": "subtracted the rates"
   }
  },
  {
@@ -1637,18 +1637,18 @@
   "no": 34,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "doubled",
+   "C": "got the direction wrong",
+   "D": "subtracted the rates",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "10% loss",
    "B": "20% loss",
    "C": "10% profit",
    "D": "5% loss",
    "E": "12% loss"
-  },
-  "why": {
-   "B": "doubled",
-   "C": "got the direction wrong",
-   "D": "subtracted the rates",
-   "E": "slipped by 2"
   }
  },
  {
@@ -1687,18 +1687,18 @@
   "no": 35,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 100",
+   "B": "gave the total discount",
+   "D": "forgot the cash discount",
+   "E": "added all the discounts"
+  },
   "options": {
    "A": "Rs 2,836",
    "B": "Rs 1,264",
    "C": "Rs 2,736",
    "D": "Rs 2,880",
    "E": "Rs 2,600"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "B": "gave the total discount",
-   "D": "forgot the cash discount",
-   "E": "added all the discounts"
   }
  },
  {
@@ -1737,18 +1737,18 @@
   "no": 36,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "added the rates",
+   "C": "gave the price left",
+   "D": "added the product term",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "40%",
    "B": "45%",
    "C": "60%",
    "D": "50%",
    "E": "38%"
-  },
-  "why": {
-   "B": "added the rates",
-   "C": "gave the price left",
-   "D": "added the product term",
-   "E": "slipped by 2"
   }
  },
  {
@@ -1785,18 +1785,18 @@
   "no": 37,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "used the new price as base",
+   "B": "used the new discount as base",
+   "C": "subtracted the rates",
+   "D": "slipped by 2"
+  },
   "options": {
    "A": "6.67%",
    "B": "20%",
    "C": "5%",
    "D": "8.25%",
    "E": "6.25%"
-  },
-  "why": {
-   "A": "used the new price as base",
-   "B": "used the new discount as base",
-   "C": "subtracted the rates",
-   "D": "slipped by 2"
   }
  },
  {
@@ -1835,18 +1835,18 @@
   "no": 38,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave the price left",
+   "B": "added the rates",
+   "D": "slipped by 2",
+   "E": "added the product term"
+  },
   "options": {
    "A": "72%",
    "B": "30%",
    "C": "28%",
    "D": "26%",
    "E": "32%"
-  },
-  "why": {
-   "A": "gave the price left",
-   "B": "added the rates",
-   "D": "slipped by 2",
-   "E": "added the product term"
   }
  },
  {
@@ -1883,18 +1883,18 @@
   "no": 39,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "gave the gain",
+   "C": "slipped by 10",
+   "D": "added the rates",
+   "E": "averaged"
+  },
   "options": {
    "A": "60%",
    "B": "28%",
    "C": "50%",
    "D": "48%",
    "E": "24%"
-  },
-  "why": {
-   "B": "gave the gain",
-   "C": "slipped by 10",
-   "D": "added the rates",
-   "E": "averaged"
   }
  },
  {
@@ -1932,18 +1932,18 @@
   "no": 40,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 4",
+   "B": "subtracted the discount from the mark-up",
+   "C": "slipped by 4",
+   "E": "ignored the free item"
+  },
   "options": {
    "A": "24%",
    "B": "35%",
    "C": "16%",
    "D": "20%",
    "E": "60%"
-  },
-  "why": {
-   "A": "slipped by 4",
-   "B": "subtracted the discount from the mark-up",
-   "C": "slipped by 4",
-   "E": "ignored the free item"
   }
  },
  {
@@ -1981,18 +1981,18 @@
   "no": 41,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "ignored the discount",
+   "B": "gave the SP",
+   "C": "gave the discount",
+   "E": "subtracted the rates"
+  },
   "options": {
    "A": "Rs 180",
    "B": "Rs 918",
    "C": "Rs 162",
    "D": "Rs 18",
    "E": "Rs 45"
-  },
-  "why": {
-   "A": "ignored the discount",
-   "B": "gave the SP",
-   "C": "gave the discount",
-   "E": "subtracted the rates"
   }
  },
  {
@@ -2030,18 +2030,18 @@
   "no": 42,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used SP as the base",
+   "C": "slipped by 5",
+   "D": "used cost as the base",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "11.11%",
    "B": "10%",
    "C": "15%",
    "D": "14%",
    "E": "5%"
-  },
-  "why": {
-   "A": "used SP as the base",
-   "C": "slipped by 5",
-   "D": "used cost as the base",
-   "E": "slipped by 5"
   }
  },
  {
@@ -2079,18 +2079,18 @@
   "no": 43,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "halved the discount",
+   "C": "subtracted the rates",
+   "D": "added the product term",
+   "E": "doubled"
+  },
   "options": {
    "A": "12%",
    "B": "30%",
    "C": "20%",
    "D": "28%",
    "E": "24%"
-  },
-  "why": {
-   "B": "halved the discount",
-   "C": "subtracted the rates",
-   "D": "added the product term",
-   "E": "doubled"
   }
  },
  {
@@ -2126,18 +2126,18 @@
   "no": 44,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 4",
+   "B": "gave the SP as % of MP",
+   "C": "used the same rate",
+   "D": "used (100 − g) as base"
+  },
   "options": {
    "A": "24%",
    "B": "80%",
    "C": "25%",
    "D": "33.33%",
    "E": "20%"
-  },
-  "why": {
-   "A": "slipped by 4",
-   "B": "gave the SP as % of MP",
-   "C": "used the same rate",
-   "D": "used (100 − g) as base"
   }
  },
  {
@@ -2174,18 +2174,18 @@
   "no": 45,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "used the profit only",
+   "C": "added the product term",
+   "D": "added the rates",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "30%",
    "B": "17%",
    "C": "28.7%",
    "D": "27%",
    "E": "35%"
-  },
-  "why": {
-   "B": "used the profit only",
-   "C": "added the product term",
-   "D": "added the rates",
-   "E": "slipped by 5"
   }
  },
  {
@@ -2221,18 +2221,18 @@
   "no": 46,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "halved",
+   "B": "slipped by 4",
+   "C": "used (100 − g) as base",
+   "E": "used the same rate"
+  },
   "options": {
    "A": "10%",
    "B": "20.67%",
    "C": "25%",
    "D": "16.67%",
    "E": "20%"
-  },
-  "why": {
-   "A": "halved",
-   "B": "slipped by 4",
-   "C": "used (100 − g) as base",
-   "E": "used the same rate"
   }
  },
  {
@@ -2270,18 +2270,18 @@
   "no": 47,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "divided by the shirts paid for",
+   "B": "slipped by 10",
+   "D": "divided by the free shirts",
+   "E": "slipped by 10"
+  },
   "options": {
    "A": "Rs 150",
    "B": "Rs 115",
    "C": "Rs 125",
    "D": "Rs 750",
    "E": "Rs 135"
-  },
-  "why": {
-   "A": "divided by the shirts paid for",
-   "B": "slipped by 10",
-   "D": "divided by the free shirts",
-   "E": "slipped by 10"
   }
  },
  {
@@ -2319,18 +2319,18 @@
   "no": 48,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 10",
+   "C": "gave the SP",
+   "D": "ignored the discount",
+   "E": "gave the discount"
+  },
   "options": {
    "A": "Rs 74",
    "B": "Rs 64",
    "C": "Rs 704",
    "D": "Rs 160",
    "E": "Rs 96"
-  },
-  "why": {
-   "A": "slipped by 10",
-   "C": "gave the SP",
-   "D": "ignored the discount",
-   "E": "gave the discount"
   }
  },
  {
@@ -2367,18 +2367,18 @@
   "no": 49,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "gave the total discount",
+   "C": "subtracted the first from the total",
+   "D": "slipped by 2"
+  },
   "options": {
    "A": "40%",
    "B": "28%",
    "C": "18%",
    "D": "22%",
    "E": "20%"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "gave the total discount",
-   "C": "subtracted the first from the total",
-   "D": "slipped by 2"
   }
  },
  {
@@ -2417,18 +2417,18 @@
   "no": 50,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 20",
+   "B": "gave the better price",
+   "C": "compared marked prices",
+   "E": "compared the discounts"
+  },
   "options": {
    "A": "Rs 40",
    "B": "Rs 900",
    "C": "Rs 200",
    "D": "Rs 20",
    "E": "Rs 220"
-  },
-  "why": {
-   "A": "slipped by 20",
-   "B": "gave the better price",
-   "C": "compared marked prices",
-   "E": "compared the discounts"
   }
  },
  {
@@ -2467,18 +2467,18 @@
   "no": 51,
   "key": "D",
   "time": 80,
+  "why": {
+   "A": "gave the old profit",
+   "B": "slipped by 1",
+   "C": "gave the new profit",
+   "E": "assumed a point-for-point drop"
+  },
   "options": {
    "A": "17",
    "B": "7.5",
    "C": "10.5",
    "D": "6.5",
    "E": "5"
-  },
-  "why": {
-   "A": "gave the old profit",
-   "B": "slipped by 1",
-   "C": "gave the new profit",
-   "E": "assumed a point-for-point drop"
   }
  },
  {
@@ -2516,18 +2516,18 @@
   "no": 52,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "used MP as the base",
+   "C": "slipped by 5",
+   "D": "added the rates",
+   "E": "compared MP with SP"
+  },
   "options": {
    "A": "36%",
    "B": "56.25%",
    "C": "61.25%",
    "D": "45%",
    "E": "25%"
-  },
-  "why": {
-   "A": "used MP as the base",
-   "C": "slipped by 5",
-   "D": "added the rates",
-   "E": "compared MP with SP"
   }
  },
  {
@@ -2565,18 +2565,18 @@
   "no": 53,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "ignored the extra 5%",
+   "B": "slipped by 3",
+   "C": "used the paid items as base",
+   "D": "added the discounts"
+  },
   "options": {
    "A": "20%",
    "B": "27%",
    "C": "30%",
    "D": "25%",
    "E": "24%"
-  },
-  "why": {
-   "A": "ignored the extra 5%",
-   "B": "slipped by 3",
-   "C": "used the paid items as base",
-   "D": "added the discounts"
   }
  },
  {
@@ -2615,18 +2615,18 @@
   "no": 54,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "gave the old profit",
+   "C": "assumed a point-for-point drop",
+   "D": "slipped by 1",
+   "E": "gave the new profit"
+  },
   "options": {
    "A": "7.5",
    "B": "20",
    "C": "5",
    "D": "8.5",
    "E": "12.5"
-  },
-  "why": {
-   "B": "gave the old profit",
-   "C": "assumed a point-for-point drop",
-   "D": "slipped by 1",
-   "E": "gave the new profit"
   }
  },
  {
@@ -2664,18 +2664,18 @@
   "no": 55,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "slipped by 100",
+   "B": "doubled",
+   "C": "added the rates",
+   "D": "gave the first SP"
+  },
   "options": {
    "A": "Rs 1,600",
    "B": "Rs 3,000",
    "C": "Rs 500",
    "D": "Rs 1,350",
    "E": "Rs 1,500"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "B": "doubled",
-   "C": "added the rates",
-   "D": "gave the first SP"
   }
  },
  {
@@ -2714,18 +2714,18 @@
   "no": 56,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "added the square term",
+   "C": "gave the price left",
+   "D": "assumed the second cut changes nothing",
+   "E": "added the rates"
+  },
   "options": {
    "A": "44%",
    "B": "36%",
    "C": "64%",
    "D": "20%",
    "E": "40%"
-  },
-  "why": {
-   "A": "added the square term",
-   "C": "gave the price left",
-   "D": "assumed the second cut changes nothing",
-   "E": "added the rates"
   }
  },
  {
@@ -2763,18 +2763,18 @@
   "no": 57,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "added the rates",
+   "B": "slipped by 100",
+   "C": "gave the first SP",
+   "D": "used one rate"
+  },
   "options": {
    "A": "Rs 600",
    "B": "Rs 2,500",
    "C": "Rs 2,040",
    "D": "Rs 1,600",
    "E": "Rs 2,400"
-  },
-  "why": {
-   "A": "added the rates",
-   "B": "slipped by 100",
-   "C": "gave the first SP",
-   "D": "used one rate"
   }
  },
  {
@@ -2812,18 +2812,18 @@
   "no": 58,
   "key": "C",
   "time": 80,
+  "why": {
+   "A": "used the paid items as base",
+   "B": "added the discounts",
+   "D": "ignored the extra 10%",
+   "E": "slipped by 3"
+  },
   "options": {
    "A": "43.33%",
    "B": "35%",
    "C": "32.5%",
    "D": "25%",
    "E": "35.5%"
-  },
-  "why": {
-   "A": "used the paid items as base",
-   "B": "added the discounts",
-   "D": "ignored the extra 10%",
-   "E": "slipped by 3"
   }
  },
  {
@@ -2862,18 +2862,18 @@
   "no": 59,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "gave the price left",
+   "C": "added the rates",
+   "D": "assumed the second cut changes nothing",
+   "E": "added the square term"
+  },
   "options": {
    "A": "81%",
    "B": "19%",
    "C": "20%",
    "D": "10%",
    "E": "21%"
-  },
-  "why": {
-   "A": "gave the price left",
-   "C": "added the rates",
-   "D": "assumed the second cut changes nothing",
-   "E": "added the square term"
   }
  },
  {
@@ -2911,18 +2911,18 @@
   "no": 60,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "compared MP with SP",
+   "C": "gave the profit",
+   "D": "added the rates",
+   "E": "used MP as the base"
+  },
   "options": {
    "A": "33.33%",
    "B": "11.11%",
    "C": "20%",
    "D": "30%",
    "E": "25%"
-  },
-  "why": {
-   "B": "compared MP with SP",
-   "C": "gave the profit",
-   "D": "added the rates",
-   "E": "used MP as the base"
   }
  }
 ]

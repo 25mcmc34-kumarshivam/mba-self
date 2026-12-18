@@ -28,5 +28,6 @@
   "difficult": 10
  },
  "max_run": 2,
- "pattern": "PYQ Q6 and Q32 (2 marks): a chained relation (operations on one age give another) and a constant-difference 'n years ago k times' problem; options in years. Medium questions use these two ideas in new structures, plus ratio-shift, sum/product and average-of-family questions that CET asks in other slots."
+ "pattern": "PYQ Q6 and Q32 (2 marks): a chained relation (operations on one age give another) and a constant-difference 'n years ago k times' problem; options in years. Medium questions use these two ideas in new structures, plus ratio-shift, sum/product and average-of-family questions that CET asks in other slots.",
+ "skel_by_rule": false
 }

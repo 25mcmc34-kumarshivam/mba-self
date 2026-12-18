@@ -34,18 +34,18 @@
   "no": 1,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "forgot the rate",
+   "C": "doubled",
+   "D": "slipped by 1",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "5 years",
    "B": "25 years",
    "C": "10 years",
    "D": "6 years",
    "E": "4 years"
-  },
-  "why": {
-   "B": "forgot the rate",
-   "C": "doubled",
-   "D": "slipped by 1",
-   "E": "slipped by 1"
   }
  },
  {
@@ -83,18 +83,18 @@
   "no": 2,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "divided by 10",
+   "B": "slipped by 1",
+   "C": "slipped by 1",
+   "D": "forgot the time"
+  },
   "options": {
    "A": "45%",
    "B": "5%",
    "C": "7%",
    "D": "30%",
    "E": "6%"
-  },
-  "why": {
-   "A": "divided by 10",
-   "B": "slipped by 1",
-   "C": "slipped by 1",
-   "D": "forgot the time"
   }
  },
  {
@@ -132,18 +132,18 @@
   "no": 3,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "slipped by 100",
+   "B": "used one year",
+   "D": "gave only the interest",
+   "E": "slipped by 100"
+  },
   "options": {
    "A": "Rs 9,930",
    "B": "Rs 9,010",
    "C": "Rs 10,030",
    "D": "Rs 1,530",
    "E": "Rs 10,130"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "B": "used one year",
-   "D": "gave only the interest",
-   "E": "slipped by 100"
   }
  },
  {
@@ -181,18 +181,18 @@
   "no": 4,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "forgot the time",
+   "B": "forgot the rate",
+   "C": "gave the amount",
+   "E": "slipped by 500"
+  },
   "options": {
    "A": "Rs 24,000",
    "B": "Rs 42,000",
    "C": "Rs 7,680",
    "D": "Rs 6,000",
    "E": "Rs 6,500"
-  },
-  "why": {
-   "A": "forgot the time",
-   "B": "forgot the rate",
-   "C": "gave the amount",
-   "E": "slipped by 500"
   }
  },
  {
@@ -230,18 +230,18 @@
   "no": 5,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "forgot the rate",
+   "C": "doubled",
+   "D": "slipped by 1",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "4 years",
    "B": "32 years",
    "C": "8 years",
    "D": "5 years",
    "E": "3 years"
-  },
-  "why": {
-   "B": "forgot the rate",
-   "C": "doubled",
-   "D": "slipped by 1",
-   "E": "slipped by 1"
   }
  },
  {
@@ -279,18 +279,18 @@
   "no": 6,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "used 8%",
+   "B": "gave the amount",
+   "C": "used one year",
+   "E": "used one year too many"
+  },
   "options": {
    "A": "Rs 4,800",
    "B": "Rs 16,200",
    "C": "Rs 840",
    "D": "Rs 4,200",
    "E": "Rs 5,040"
-  },
-  "why": {
-   "A": "used 8%",
-   "B": "gave the amount",
-   "C": "used one year",
-   "E": "used one year too many"
   }
  },
  {
@@ -328,18 +328,18 @@
   "no": 7,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "forgot the time",
+   "B": "forgot the rate",
+   "C": "slipped by 500",
+   "D": "gave the amount"
+  },
   "options": {
    "A": "Rs 15,000",
    "B": "Rs 30,000",
    "C": "Rs 5,500",
    "D": "Rs 5,900",
    "E": "Rs 5,000"
-  },
-  "why": {
-   "A": "forgot the time",
-   "B": "forgot the rate",
-   "C": "slipped by 500",
-   "D": "gave the amount"
   }
  },
  {
@@ -377,18 +377,18 @@
   "no": 8,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "gave only the interest",
+   "B": "used one year",
+   "C": "slipped by 100",
+   "E": "slipped by 100"
+  },
   "options": {
    "A": "Rs 2,160",
    "B": "Rs 6,540",
    "C": "Rs 8,260",
    "D": "Rs 8,160",
    "E": "Rs 8,060"
-  },
-  "why": {
-   "A": "gave only the interest",
-   "B": "used one year",
-   "C": "slipped by 100",
-   "E": "slipped by 100"
   }
  },
  {
@@ -426,18 +426,18 @@
   "no": 9,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "used one year too many",
+   "C": "used 9%",
+   "D": "gave the amount",
+   "E": "used one year"
+  },
   "options": {
    "A": "Rs 1,080",
    "B": "Rs 1,440",
    "C": "Rs 1,215",
    "D": "Rs 5,580",
    "E": "Rs 360"
-  },
-  "why": {
-   "B": "used one year too many",
-   "C": "used 9%",
-   "D": "gave the amount",
-   "E": "used one year"
   }
  },
  {
@@ -475,18 +475,18 @@
   "no": 10,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "divided by 10",
+   "B": "slipped by 1",
+   "D": "forgot the time",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "40%",
    "B": "7%",
    "C": "8%",
    "D": "24%",
    "E": "9%"
-  },
-  "why": {
-   "A": "divided by 10",
-   "B": "slipped by 1",
-   "D": "forgot the time",
-   "E": "slipped by 1"
   }
  },
  {
@@ -523,18 +523,18 @@
   "no": 11,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "ignored interest",
+   "C": "slipped by 20",
+   "D": "slipped by 20",
+   "E": "slipped by 50"
+  },
   "options": {
    "A": "Rs 1,025",
    "B": "Rs 1,100",
    "C": "Rs 1,120",
    "D": "Rs 1,080",
    "E": "Rs 1,150"
-  },
-  "why": {
-   "A": "ignored interest",
-   "C": "slipped by 20",
-   "D": "slipped by 20",
-   "E": "slipped by 50"
   }
  },
  {
@@ -573,18 +573,18 @@
   "no": 12,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "split equally",
+   "B": "used one rate only",
+   "C": "slipped by 1000",
+   "D": "gave the other part"
+  },
   "options": {
    "A": "Rs 10,000",
    "B": "Rs 24,000",
    "C": "Rs 13,000",
    "D": "Rs 8,000",
    "E": "Rs 12,000"
-  },
-  "why": {
-   "A": "split equally",
-   "B": "used one rate only",
-   "C": "slipped by 1000",
-   "D": "gave the other part"
   }
  },
  {
@@ -622,18 +622,18 @@
   "no": 13,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 20",
+   "C": "took interest on the debt itself",
+   "D": "gave the discount",
+   "E": "slipped by 20"
+  },
   "options": {
    "A": "Rs 1,120",
    "B": "Rs 1,100",
    "C": "Rs 1,089",
    "D": "Rs 110",
    "E": "Rs 1,080"
-  },
-  "why": {
-   "A": "slipped by 20",
-   "C": "took interest on the debt itself",
-   "D": "gave the discount",
-   "E": "slipped by 20"
   }
  },
  {
@@ -673,18 +673,18 @@
   "no": 14,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "forgot the time",
+   "C": "multiplied by the time",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "20%",
    "B": "40%",
    "C": "1.6%",
    "D": "10%",
    "E": "12%"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "forgot the time",
-   "C": "multiplied by the time",
-   "E": "slipped by 2"
   }
  },
  {
@@ -723,18 +723,18 @@
   "no": 15,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 60",
+   "B": "added the rates",
+   "D": "gave the higher interest",
+   "E": "used one year"
+  },
   "options": {
    "A": "Rs 540",
    "B": "Rs 3,360",
    "C": "Rs 480",
    "D": "Rs 1,920",
    "E": "Rs 160"
-  },
-  "why": {
-   "A": "slipped by 60",
-   "B": "added the rates",
-   "D": "gave the higher interest",
-   "E": "used one year"
   }
  },
  {
@@ -774,18 +774,18 @@
   "no": 16,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 100",
+   "C": "averaged the rates",
+   "D": "used one rate for both",
+   "E": "counted one loan"
+  },
   "options": {
    "A": "Rs 1,960",
    "B": "Rs 1,860",
    "C": "Rs 1,890",
    "D": "Rs 2,160",
    "E": "Rs 960"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "C": "averaged the rates",
-   "D": "used one rate for both",
-   "E": "counted one loan"
   }
  },
  {
@@ -822,18 +822,18 @@
   "no": 17,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "halved",
+   "C": "slipped by 5",
+   "D": "multiplied",
+   "E": "used k instead of k − 1"
+  },
   "options": {
    "A": "6.25%",
    "B": "12.5%",
    "C": "17.5%",
    "D": "16%",
    "E": "25%"
-  },
-  "why": {
-   "A": "halved",
-   "C": "slipped by 5",
-   "D": "multiplied",
-   "E": "used k instead of k − 1"
   }
  },
  {
@@ -872,18 +872,18 @@
   "no": 18,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "used the amount as the base",
+   "B": "slipped by 1",
+   "C": "took the gap over the first amount",
+   "E": "doubled"
+  },
   "options": {
    "A": "6.14%",
    "B": "8%",
    "C": "12.28%",
    "D": "7%",
    "E": "14%"
-  },
-  "why": {
-   "A": "used the amount as the base",
-   "B": "slipped by 1",
-   "C": "took the gap over the first amount",
-   "E": "doubled"
   }
  },
  {
@@ -922,18 +922,18 @@
   "no": 19,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "used the later time",
+   "B": "subtracted one year's interest",
+   "D": "scaled one year's interest",
+   "E": "took the whole gap as one year"
+  },
   "options": {
    "A": "Rs 6,240",
    "B": "Rs 8,160",
    "C": "Rs 7,200",
    "D": "Rs 4,800",
    "E": "Rs 7,680"
-  },
-  "why": {
-   "A": "used the later time",
-   "B": "subtracted one year's interest",
-   "D": "scaled one year's interest",
-   "E": "took the whole gap as one year"
   }
  },
  {
@@ -971,18 +971,18 @@
   "no": 20,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "slipped by 200",
+   "C": "gave the interest",
+   "D": "took interest on the amount",
+   "E": "slipped by 200"
+  },
   "options": {
    "A": "Rs 8,100",
    "B": "Rs 8,300",
    "C": "Rs 1,620",
    "D": "Rs 7,776",
    "E": "Rs 7,900"
-  },
-  "why": {
-   "B": "slipped by 200",
-   "C": "gave the interest",
-   "D": "took interest on the amount",
-   "E": "slipped by 200"
   }
  },
  {
@@ -1019,18 +1019,18 @@
   "no": 21,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used 1 instead of k − 1",
+   "C": "used k + 1",
+   "D": "used k instead of k − 1",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "10%",
    "B": "20%",
    "C": "40%",
    "D": "30%",
    "E": "25%"
-  },
-  "why": {
-   "A": "used 1 instead of k − 1",
-   "C": "used k + 1",
-   "D": "used k instead of k − 1",
-   "E": "slipped by 5"
   }
  },
  {
@@ -1069,18 +1069,18 @@
   "no": 22,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "added interest to the principal",
+   "B": "counted the first period only",
+   "C": "slipped by 100",
+   "E": "multiplied the periods"
+  },
   "options": {
    "A": "Rs 2,120",
    "B": "Rs 1,200",
    "C": "Rs 2,100",
    "D": "Rs 2,000",
    "E": "Rs 2,400"
-  },
-  "why": {
-   "A": "added interest to the principal",
-   "B": "counted the first period only",
-   "C": "slipped by 100",
-   "E": "multiplied the periods"
   }
  },
  {
@@ -1119,18 +1119,18 @@
   "no": 23,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "took the whole gap as one year",
+   "C": "scaled one year's interest",
+   "D": "subtracted one year's interest",
+   "E": "used the wrong amount"
+  },
   "options": {
    "A": "Rs 4,440",
    "B": "Rs 4,800",
    "C": "Rs 3,600",
    "D": "Rs 5,160",
    "E": "Rs 5,880"
-  },
-  "why": {
-   "A": "took the whole gap as one year",
-   "C": "scaled one year's interest",
-   "D": "subtracted one year's interest",
-   "E": "used the wrong amount"
   }
  },
  {
@@ -1170,18 +1170,18 @@
   "no": 24,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "counted one loan",
+   "B": "used one rate for both",
+   "C": "averaged the rates",
+   "D": "slipped by 100"
+  },
   "options": {
    "A": "Rs 600",
    "B": "Rs 1,050",
    "C": "Rs 1,365",
    "D": "Rs 1,420",
    "E": "Rs 1,320"
-  },
-  "why": {
-   "A": "counted one loan",
-   "B": "used one rate for both",
-   "C": "averaged the rates",
-   "D": "slipped by 100"
   }
  },
  {
@@ -1219,18 +1219,18 @@
   "no": 25,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 100",
+   "B": "doubled",
+   "D": "added the principal",
+   "E": "counted one year"
+  },
   "options": {
    "A": "Rs 1,300",
    "B": "Rs 2,400",
    "C": "Rs 1,200",
    "D": "Rs 6,200",
    "E": "Rs 400"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "B": "doubled",
-   "D": "added the principal",
-   "E": "counted one year"
   }
  },
  {
@@ -1268,18 +1268,18 @@
   "no": 26,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave the extra time",
+   "C": "slipped by 2",
+   "D": "multiplied by the new multiple",
+   "E": "slipped by 4"
+  },
   "options": {
    "A": "5 years",
    "B": "10 years",
    "C": "12 years",
    "D": "25 years",
    "E": "14 years"
-  },
-  "why": {
-   "A": "gave the extra time",
-   "C": "slipped by 2",
-   "D": "multiplied by the new multiple",
-   "E": "slipped by 4"
   }
  },
  {
@@ -1316,18 +1316,18 @@
   "no": 27,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "ignored interest",
+   "C": "slipped by 20",
+   "D": "slipped by 20",
+   "E": "split the amount at 2 years equally"
+  },
   "options": {
    "A": "Rs 1,000",
    "B": "Rs 875",
    "C": "Rs 980",
    "D": "Rs 1,020",
    "E": "Rs 1,050"
-  },
-  "why": {
-   "B": "ignored interest",
-   "C": "slipped by 20",
-   "D": "slipped by 20",
-   "E": "split the amount at 2 years equally"
   }
  },
  {
@@ -1368,18 +1368,18 @@
   "no": 28,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "used the wrong year length",
+   "B": "used the count as years",
+   "D": "used a full year",
+   "E": "doubled"
+  },
   "options": {
    "A": "Rs 864",
    "B": "Rs 8,640",
    "C": "Rs 720",
    "D": "Rs 1,080",
    "E": "Rs 1,440"
-  },
-  "why": {
-   "A": "used the wrong year length",
-   "B": "used the count as years",
-   "D": "used a full year",
-   "E": "doubled"
   }
  },
  {
@@ -1418,18 +1418,18 @@
   "no": 29,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "used the whole gap",
+   "B": "took the gap over the first amount",
+   "D": "slipped by 1",
+   "E": "doubled"
+  },
   "options": {
    "A": "24%",
    "B": "19.35%",
    "C": "8%",
    "D": "9%",
    "E": "16%"
-  },
-  "why": {
-   "A": "used the whole gap",
-   "B": "took the gap over the first amount",
-   "D": "slipped by 1",
-   "E": "doubled"
   }
  },
  {
@@ -1468,18 +1468,18 @@
   "no": 30,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "ignored the sums",
+   "B": "added",
+   "C": "ignored the times",
+   "E": "crossed the times"
+  },
   "options": {
    "A": "4 : 5",
    "B": "556 : 445",
    "C": "5 : 4",
    "D": "1 : 1",
    "E": "25 : 16"
-  },
-  "why": {
-   "A": "ignored the sums",
-   "B": "added",
-   "C": "ignored the times",
-   "E": "crossed the times"
   }
  },
  {
@@ -1517,18 +1517,18 @@
   "no": 31,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 200",
+   "B": "slipped by 200",
+   "C": "gave the interest",
+   "D": "took interest on the amount"
+  },
   "options": {
    "A": "Rs 5,400",
    "B": "Rs 5,800",
    "C": "Rs 840",
    "D": "Rs 5,474",
    "E": "Rs 5,600"
-  },
-  "why": {
-   "A": "slipped by 200",
-   "B": "slipped by 200",
-   "C": "gave the interest",
-   "D": "took interest on the amount"
   }
  },
  {
@@ -1566,18 +1566,18 @@
   "no": 32,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave the present worth",
+   "B": "used one year",
+   "D": "doubled",
+   "E": "took interest on the bill"
+  },
   "options": {
    "A": "Rs 2,500",
    "B": "Rs 177",
    "C": "Rs 450",
    "D": "Rs 900",
    "E": "Rs 531"
-  },
-  "why": {
-   "A": "gave the present worth",
-   "B": "used one year",
-   "D": "doubled",
-   "E": "took interest on the bill"
   }
  },
  {
@@ -1623,18 +1623,18 @@
   "no": 33,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "averaged the rates",
+   "B": "slipped by 200",
+   "C": "used the second rate throughout",
+   "D": "used the first rate throughout"
+  },
   "options": {
    "A": "Rs 2,100",
    "B": "Rs 2,180",
    "C": "Rs 2,700",
    "D": "Rs 1,500",
    "E": "Rs 1,980"
-  },
-  "why": {
-   "A": "averaged the rates",
-   "B": "slipped by 200",
-   "C": "used the second rate throughout",
-   "D": "used the first rate throughout"
   }
  },
  {
@@ -1672,18 +1672,18 @@
   "no": 34,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "slipped by 100",
+   "C": "added the principal",
+   "D": "counted one year",
+   "E": "doubled"
+  },
   "options": {
    "A": "Rs 1,080",
    "B": "Rs 1,180",
    "C": "Rs 10,080",
    "D": "Rs 540",
    "E": "Rs 2,160"
-  },
-  "why": {
-   "B": "slipped by 100",
-   "C": "added the principal",
-   "D": "counted one year",
-   "E": "doubled"
   }
  },
  {
@@ -1723,18 +1723,18 @@
   "no": 35,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "doubled",
+   "D": "multiplied by the time",
+   "E": "forgot the time"
+  },
   "options": {
    "A": "14%",
    "B": "24%",
    "C": "12%",
    "D": "3%",
    "E": "60%"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "doubled",
-   "D": "multiplied by the time",
-   "E": "forgot the time"
   }
  },
  {
@@ -1770,18 +1770,18 @@
   "no": 36,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "gave the rate",
+   "C": "slipped by 2",
+   "D": "used twice the sum",
+   "E": "used half the sum"
+  },
   "options": {
    "A": "8.33 years",
    "B": "12 years",
    "C": "10.33 years",
    "D": "16.67 years",
    "E": "4.17 years"
-  },
-  "why": {
-   "B": "gave the rate",
-   "C": "slipped by 2",
-   "D": "used twice the sum",
-   "E": "used half the sum"
   }
  },
  {
@@ -1827,18 +1827,18 @@
   "no": 37,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "averaged the rates",
+   "B": "used the second rate throughout",
+   "C": "used the first rate throughout",
+   "D": "slipped by 200"
+  },
   "options": {
    "A": "Rs 3,500",
    "B": "Rs 4,000",
    "C": "Rs 3,000",
    "D": "Rs 3,800",
    "E": "Rs 3,600"
-  },
-  "why": {
-   "A": "averaged the rates",
-   "B": "used the second rate throughout",
-   "C": "used the first rate throughout",
-   "D": "slipped by 200"
   }
  },
  {
@@ -1874,18 +1874,18 @@
   "no": 38,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "gave the rate",
+   "D": "used half the sum",
+   "E": "used twice the sum"
+  },
   "options": {
    "A": "14.5 years",
    "B": "8 years",
    "C": "12.5 years",
    "D": "6.25 years",
    "E": "25 years"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "gave the rate",
-   "D": "used half the sum",
-   "E": "used twice the sum"
   }
  },
  {
@@ -1923,18 +1923,18 @@
   "no": 39,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "mixed the multiples",
+   "C": "slipped by 2",
+   "D": "scaled by the multiples",
+   "E": "multiplied by the new multiple"
+  },
   "options": {
    "A": "18 years",
    "B": "9 years",
    "C": "20 years",
    "D": "12 years",
    "E": "24 years"
-  },
-  "why": {
-   "B": "mixed the multiples",
-   "C": "slipped by 2",
-   "D": "scaled by the multiples",
-   "E": "multiplied by the new multiple"
   }
  },
  {
@@ -1973,18 +1973,18 @@
   "no": 40,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "crossed the times",
+   "B": "ignored the times",
+   "C": "inverted",
+   "E": "ignored the sums"
+  },
   "options": {
    "A": "2 : 9",
    "B": "2 : 3",
    "C": "1 : 2",
    "D": "2 : 1",
    "E": "3 : 1"
-  },
-  "why": {
-   "A": "crossed the times",
-   "B": "ignored the times",
-   "C": "inverted",
-   "E": "ignored the sums"
   }
  },
  {
@@ -2022,18 +2022,18 @@
   "no": 41,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 1",
+   "B": "divided by 100",
+   "C": "doubled",
+   "E": "forgot the time"
+  },
   "options": {
    "A": "2.5%",
    "B": "3.6%",
    "C": "3%",
    "D": "1.5%",
    "E": "4.5%"
-  },
-  "why": {
-   "A": "slipped by 1",
-   "B": "divided by 100",
-   "C": "doubled",
-   "E": "forgot the time"
   }
  },
  {
@@ -2072,18 +2072,18 @@
   "no": 42,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 100",
+   "C": "added interest to the principal",
+   "D": "counted the first period only",
+   "E": "multiplied the periods"
+  },
   "options": {
    "A": "Rs 1,600",
    "B": "Rs 1,500",
    "C": "Rs 1,608",
    "D": "Rs 600",
    "E": "Rs 1,800"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "C": "added interest to the principal",
-   "D": "counted the first period only",
-   "E": "multiplied the periods"
   }
  },
  {
@@ -2121,18 +2121,18 @@
   "no": 43,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "slipped by 50",
+   "C": "gave the discount",
+   "D": "slipped by 20",
+   "E": "slipped by 20"
+  },
   "options": {
    "A": "Rs 2,200",
    "B": "Rs 2,250",
    "C": "Rs 308",
    "D": "Rs 2,220",
    "E": "Rs 2,180"
-  },
-  "why": {
-   "B": "slipped by 50",
-   "C": "gave the discount",
-   "D": "slipped by 20",
-   "E": "slipped by 20"
   }
  },
  {
@@ -2170,18 +2170,18 @@
   "no": 44,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "halved the sum",
+   "B": "doubled twice",
+   "C": "doubled the sum",
+   "D": "gave the amount"
+  },
   "options": {
    "A": "Rs 1,200",
    "B": "Rs 9,600",
    "C": "Rs 4,800",
    "D": "Rs 3,120",
    "E": "Rs 2,400"
-  },
-  "why": {
-   "A": "halved the sum",
-   "B": "doubled twice",
-   "C": "doubled the sum",
-   "D": "gave the amount"
   }
  },
  {
@@ -2219,18 +2219,18 @@
   "no": 45,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "used one year",
+   "C": "doubled",
+   "D": "took interest on the bill",
+   "E": "gave the present worth"
+  },
   "options": {
    "A": "Rs 120",
    "B": "Rs 66",
    "C": "Rs 240",
    "D": "Rs 132",
    "E": "Rs 1,200"
-  },
-  "why": {
-   "B": "used one year",
-   "C": "doubled",
-   "D": "took interest on the bill",
-   "E": "gave the present worth"
   }
  },
  {
@@ -2268,18 +2268,18 @@
   "no": 46,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "doubled twice",
+   "B": "gave the amount",
+   "C": "halved the sum",
+   "E": "doubled the sum"
+  },
   "options": {
    "A": "Rs 6,000",
    "B": "Rs 1,800",
    "C": "Rs 750",
    "D": "Rs 1,500",
    "E": "Rs 3,000"
-  },
-  "why": {
-   "A": "doubled twice",
-   "B": "gave the amount",
-   "C": "halved the sum",
-   "E": "doubled the sum"
   }
  },
  {
@@ -2318,18 +2318,18 @@
   "no": 47,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave the other part",
+   "B": "slipped by 1000",
+   "D": "split equally",
+   "E": "used one rate only"
+  },
   "options": {
    "A": "Rs 7,000",
    "B": "Rs 4,000",
    "C": "Rs 5,000",
    "D": "Rs 6,000",
    "E": "Rs 13,750"
-  },
-  "why": {
-   "A": "gave the other part",
-   "B": "slipped by 1000",
-   "D": "split equally",
-   "E": "used one rate only"
   }
  },
  {
@@ -2367,18 +2367,18 @@
   "no": 48,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 3",
+   "C": "slipped by 1",
+   "D": "forgot the time",
+   "E": "divided by 100"
+  },
   "options": {
    "A": "5%",
    "B": "2%",
    "C": "3%",
    "D": "8%",
    "E": "4%"
-  },
-  "why": {
-   "A": "slipped by 3",
-   "C": "slipped by 1",
-   "D": "forgot the time",
-   "E": "divided by 100"
   }
  },
  {
@@ -2417,18 +2417,18 @@
   "no": 49,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 60",
+   "B": "gave the higher interest",
+   "C": "used one year",
+   "D": "added the rates"
+  },
   "options": {
    "A": "Rs 1,260",
    "B": "Rs 4,200",
    "C": "Rs 300",
    "D": "Rs 7,200",
    "E": "Rs 1,200"
-  },
-  "why": {
-   "A": "slipped by 60",
-   "B": "gave the higher interest",
-   "C": "used one year",
-   "D": "added the rates"
   }
  },
  {
@@ -2469,18 +2469,18 @@
   "no": 50,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 10",
+   "B": "doubled",
+   "C": "used a full year",
+   "E": "used the count as years"
+  },
   "options": {
    "A": "Rs 83",
    "B": "Rs 146",
    "C": "Rs 365",
    "D": "Rs 73",
    "E": "Rs 26,645"
-  },
-  "why": {
-   "A": "slipped by 10",
-   "B": "doubled",
-   "C": "used a full year",
-   "E": "used the count as years"
   }
  },
  {
@@ -2517,18 +2517,18 @@
   "no": 51,
   "key": "D",
   "time": 80,
+  "why": {
+   "A": "used the difference",
+   "B": "added",
+   "C": "doubled",
+   "E": "kept the rate order"
+  },
   "options": {
    "A": "1 : 4",
    "B": "9 : 5",
    "C": "5 : 2",
    "D": "5 : 4",
    "E": "4 : 5"
-  },
-  "why": {
-   "A": "used the difference",
-   "B": "added",
-   "C": "doubled",
-   "E": "kept the rate order"
   }
  },
  {
@@ -2566,18 +2566,18 @@
   "no": 52,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "assumed they are equal",
+   "C": "doubled",
+   "D": "gave the true discount",
+   "E": "gave the banker's discount"
+  },
   "options": {
    "A": "Rs 0",
    "B": "Rs 20",
    "C": "Rs 40",
    "D": "Rs 200",
    "E": "Rs 220"
-  },
-  "why": {
-   "A": "assumed they are equal",
-   "C": "doubled",
-   "D": "gave the true discount",
-   "E": "gave the banker's discount"
   }
  },
  {
@@ -2615,18 +2615,18 @@
   "no": 53,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "slipped by 600",
+   "B": "slipped by 600",
+   "C": "split equally",
+   "D": "used the times as the ratio"
+  },
   "options": {
    "A": "Rs 6,600",
    "B": "Rs 5,400",
    "C": "Rs 5,500",
    "D": "Rs 5,000",
    "E": "Rs 6,000"
-  },
-  "why": {
-   "A": "slipped by 600",
-   "B": "slipped by 600",
-   "C": "split equally",
-   "D": "used the times as the ratio"
   }
  },
  {
@@ -2663,18 +2663,18 @@
   "no": 54,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "used the difference",
+   "C": "kept the rate order",
+   "D": "added",
+   "E": "doubled"
+  },
   "options": {
    "A": "3 : 2",
    "B": "1 : 2",
    "C": "2 : 3",
    "D": "5 : 3",
    "E": "3 : 1"
-  },
-  "why": {
-   "B": "used the difference",
-   "C": "kept the rate order",
-   "D": "added",
-   "E": "doubled"
   }
  },
  {
@@ -2714,18 +2714,18 @@
   "no": 55,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "slipped by 100",
+   "B": "gave the amount",
+   "C": "used the first sum's yearly interest",
+   "D": "used one year"
+  },
   "options": {
    "A": "Rs 400",
    "B": "Rs 2,300",
    "C": "Rs 180",
    "D": "Rs 100",
    "E": "Rs 300"
-  },
-  "why": {
-   "A": "slipped by 100",
-   "B": "gave the amount",
-   "C": "used the first sum's yearly interest",
-   "D": "used one year"
   }
  },
  {
@@ -2762,18 +2762,18 @@
   "no": 56,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "kept the time",
+   "C": "slipped by 2",
+   "D": "tripled the time",
+   "E": "scaled by 3/2"
+  },
   "options": {
    "A": "10 years",
    "B": "20 years",
    "C": "22 years",
    "D": "30 years",
    "E": "15 years"
-  },
-  "why": {
-   "A": "kept the time",
-   "C": "slipped by 2",
-   "D": "tripled the time",
-   "E": "scaled by 3/2"
   }
  },
  {
@@ -2813,18 +2813,18 @@
   "no": 57,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "used the first sum's yearly interest",
+   "B": "gave the amount",
+   "C": "slipped by 100",
+   "D": "used one year"
+  },
   "options": {
    "A": "Rs 450",
    "B": "Rs 5,900",
    "C": "Rs 1,000",
    "D": "Rs 300",
    "E": "Rs 900"
-  },
-  "why": {
-   "A": "used the first sum's yearly interest",
-   "B": "gave the amount",
-   "C": "slipped by 100",
-   "D": "used one year"
   }
  },
  {
@@ -2862,18 +2862,18 @@
   "no": 58,
   "key": "C",
   "time": 80,
+  "why": {
+   "A": "split equally",
+   "B": "used the times as the ratio",
+   "D": "slipped by 600",
+   "E": "slipped by 600"
+  },
   "options": {
    "A": "Rs 3,900",
    "B": "Rs 4,680",
    "C": "Rs 3,120",
    "D": "Rs 3,720",
    "E": "Rs 2,520"
-  },
-  "why": {
-   "A": "split equally",
-   "B": "used the times as the ratio",
-   "D": "slipped by 600",
-   "E": "slipped by 600"
   }
  },
  {
@@ -2910,18 +2910,18 @@
   "no": 59,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "slipped by 2",
+   "C": "scaled by 3/2",
+   "D": "tripled the time",
+   "E": "kept the time"
+  },
   "options": {
    "A": "18 years",
    "B": "16 years",
    "C": "12 years",
    "D": "24 years",
    "E": "8 years"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "C": "scaled by 3/2",
-   "D": "tripled the time",
-   "E": "kept the time"
   }
  },
  {
@@ -2959,18 +2959,18 @@
   "no": 60,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "gave the banker's discount",
+   "C": "assumed they are equal",
+   "D": "gave the true discount",
+   "E": "doubled"
+  },
   "options": {
    "A": "Rs 384",
    "B": "Rs 1,344",
    "C": "Rs 0",
    "D": "Rs 960",
    "E": "Rs 768"
-  },
-  "why": {
-   "B": "gave the banker's discount",
-   "C": "assumed they are equal",
-   "D": "gave the true discount",
-   "E": "doubled"
   }
  }
 ]

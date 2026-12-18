@@ -1,0 +1,33 @@
+{
+ "topic": "Permutation & Combination",
+ "slug": "Topic28_Permutation_and_Combination",
+ "pdf": "Permutation_and_Combination_60_Practice.pdf",
+ "pages": 15,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  23,
+  0.523,
+  2
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "decimal_giveaway": [],
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "pattern": "PYQ Q31 (2 marks): choose a committee from two groups with an 'at least' condition, adding the cases case by case (nCr × nCr). Medium questions use selection with conditions, arrangements of letters and people, digits, together/apart rules and the factorial basics.",
+ "skel_by_rule": false
+}

@@ -35,18 +35,18 @@
   "no": 1,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "averaged the two averages",
+   "C": "added the averages",
+   "D": "gave the total",
+   "E": "swapped the group sizes"
+  },
   "options": {
    "A": "28",
    "B": "29",
    "C": "58",
    "D": "140",
    "E": "30"
-  },
-  "why": {
-   "B": "averaged the two averages",
-   "C": "added the averages",
-   "D": "gave the total",
-   "E": "swapped the group sizes"
   }
  },
  {
@@ -89,18 +89,18 @@
   "no": 2,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "used 5 in the total",
+   "B": "added half the average",
+   "C": "subtracted the wrong way",
+   "D": "took the average as the missing number"
+  },
   "options": {
    "A": "3",
    "B": "90",
    "C": "55",
    "D": "58",
    "E": "61"
-  },
-  "why": {
-   "A": "used 5 in the total",
-   "B": "added half the average",
-   "C": "subtracted the wrong way",
-   "D": "took the average as the missing number"
   }
  },
  {
@@ -137,18 +137,18 @@
   "no": 3,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "divided instead of multiplying",
+   "B": "used one player fewer",
+   "D": "added instead of multiplying",
+   "E": "used one player more"
+  },
   "options": {
    "A": "37",
    "B": "54",
    "C": "540",
    "D": "57",
    "E": "585"
-  },
-  "why": {
-   "A": "divided instead of multiplying",
-   "B": "used one player fewer",
-   "D": "added instead of multiplying",
-   "E": "used one player more"
   }
  },
  {
@@ -185,18 +185,18 @@
   "no": 4,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "added the count to the first number",
+   "B": "gave the last number",
+   "C": "went one step too far",
+   "E": "added twice the count"
+  },
   "options": {
    "A": "33",
    "B": "40",
    "C": "34",
    "D": "32",
    "E": "42"
-  },
-  "why": {
-   "A": "added the count to the first number",
-   "B": "gave the last number",
-   "C": "went one step too far",
-   "E": "added twice the count"
   }
  },
  {
@@ -235,18 +235,18 @@
   "no": 5,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "averaged the two averages",
+   "C": "added the averages",
+   "D": "gave the total",
+   "E": "swapped the group sizes"
+  },
   "options": {
    "A": "21",
    "B": "20",
    "C": "40",
    "D": "210",
    "E": "19"
-  },
-  "why": {
-   "B": "averaged the two averages",
-   "C": "added the averages",
-   "D": "gave the total",
-   "E": "swapped the group sizes"
   }
  },
  {
@@ -289,18 +289,18 @@
   "no": 6,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "took the largest value",
+   "B": "gave the total",
+   "C": "took the middle value of the list",
+   "E": "took the first value"
+  },
   "options": {
    "A": "141",
    "B": "786",
    "C": "133",
    "D": "131",
    "E": "125"
-  },
-  "why": {
-   "A": "took the largest value",
-   "B": "gave the total",
-   "C": "took the middle value of the list",
-   "E": "took the first value"
   }
  },
  {
@@ -337,18 +337,18 @@
   "no": 7,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "added the count to the first number",
+   "B": "gave the last number",
+   "C": "added twice the count",
+   "D": "went one step too far"
+  },
   "options": {
    "A": "20",
    "B": "25",
    "C": "27",
    "D": "21",
    "E": "19"
-  },
-  "why": {
-   "A": "added the count to the first number",
-   "B": "gave the last number",
-   "C": "added twice the count",
-   "D": "went one step too far"
   }
  },
  {
@@ -385,18 +385,18 @@
   "no": 8,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "added instead of multiplying",
+   "B": "used one player fewer",
+   "C": "used one player more",
+   "E": "divided instead of multiplying"
+  },
   "options": {
    "A": "41",
    "B": "256",
    "C": "320",
    "D": "288",
    "E": "35"
-  },
-  "why": {
-   "A": "added instead of multiplying",
-   "B": "used one player fewer",
-   "C": "used one player more",
-   "E": "divided instead of multiplying"
   }
  },
  {
@@ -438,18 +438,18 @@
   "no": 9,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "took the first value",
+   "C": "took the largest value",
+   "D": "gave the total",
+   "E": "took the middle value of the list"
+  },
   "options": {
    "A": "49",
    "B": "42",
    "C": "61",
    "D": "245",
    "E": "38"
-  },
-  "why": {
-   "B": "took the first value",
-   "C": "took the largest value",
-   "D": "gave the total",
-   "E": "took the middle value of the list"
   }
  },
  {
@@ -491,18 +491,18 @@
   "no": 10,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "used 4 in the total",
+   "B": "added half the average",
+   "D": "took the average as the missing number",
+   "E": "subtracted the wrong way"
+  },
   "options": {
    "A": "11",
    "B": "26",
    "C": "17",
    "D": "18",
    "E": "19"
-  },
-  "why": {
-   "A": "used 4 in the total",
-   "B": "added half the average",
-   "D": "took the average as the missing number",
-   "E": "subtracted the wrong way"
   }
  },
  {
@@ -540,18 +540,18 @@
   "no": 11,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "removed only one number",
+   "C": "doubled the change",
+   "D": "added the averages",
+   "E": "gave their average"
+  },
   "options": {
    "A": "58",
    "B": "96",
    "C": "4",
    "D": "78",
    "E": "48"
-  },
-  "why": {
-   "A": "removed only one number",
-   "C": "doubled the change",
-   "D": "added the averages",
-   "E": "gave their average"
   }
  },
  {
@@ -589,18 +589,18 @@
   "no": 12,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "took the overall average",
+   "B": "gave the sum of the last three",
+   "C": "subtracted the wrong group",
+   "D": "used 8 numbers in the total"
+  },
   "options": {
    "A": "60",
    "B": "200",
    "C": "77",
    "D": "12",
    "E": "72"
-  },
-  "why": {
-   "A": "took the overall average",
-   "B": "gave the sum of the last three",
-   "C": "subtracted the wrong group",
-   "D": "used 8 numbers in the total"
   }
  },
  {
@@ -639,18 +639,18 @@
   "no": 13,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "added 5 for safety",
+   "C": "kept the target average",
+   "D": "balanced the averages without weights",
+   "E": "added the gap again"
+  },
   "options": {
    "A": "57",
    "B": "52",
    "C": "44",
    "D": "56",
    "E": "64"
-  },
-  "why": {
-   "A": "added 5 for safety",
-   "C": "kept the target average",
-   "D": "balanced the averages without weights",
-   "E": "added the gap again"
   }
  },
  {
@@ -689,18 +689,18 @@
   "no": 14,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "added the fall",
+   "B": "lowered the leavers' average by 3",
+   "C": "kept the leavers' average",
+   "E": "gave their total age"
+  },
   "options": {
    "A": "60 years",
    "B": "45 years",
    "C": "48 years",
    "D": "36 years",
    "E": "72 years"
-  },
-  "why": {
-   "A": "added the fall",
-   "B": "lowered the leavers' average by 3",
-   "C": "kept the leavers' average",
-   "E": "gave their total age"
   }
  },
  {
@@ -739,18 +739,18 @@
   "no": 15,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "took section Q's average",
+   "B": "took one less than the higher average",
+   "D": "swapped the sizes",
+   "E": "averaged the averages"
+  },
   "options": {
    "A": "74",
    "B": "73",
    "C": "68",
    "D": "70",
    "E": "69"
-  },
-  "why": {
-   "A": "took section Q's average",
-   "B": "took one less than the higher average",
-   "D": "swapped the sizes",
-   "E": "averaged the averages"
   }
  },
  {
@@ -788,18 +788,18 @@
   "no": 16,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave the total",
+   "C": "used one multiple beyond the last",
+   "D": "averaged the end points",
+   "E": "gave the number of multiples"
+  },
   "options": {
    "A": "735",
    "B": "52.5",
    "C": "56",
    "D": "50.5",
    "E": "14"
-  },
-  "why": {
-   "A": "gave the total",
-   "C": "used one multiple beyond the last",
-   "D": "averaged the end points",
-   "E": "gave the number of multiples"
   }
  },
  {
@@ -836,18 +836,18 @@
   "no": 17,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "stepped by 1 instead of 2",
+   "C": "added the count",
+   "D": "went one step too far",
+   "E": "gave the smallest"
+  },
   "options": {
    "A": "36",
    "B": "39",
    "C": "40",
    "D": "41",
    "E": "27"
-  },
-  "why": {
-   "A": "stepped by 1 instead of 2",
-   "C": "added the count",
-   "D": "went one step too far",
-   "E": "gave the smallest"
   }
  },
  {
@@ -885,18 +885,18 @@
   "no": 18,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "multiplied the rise by 18",
+   "B": "gave the average before the innings",
+   "C": "added the rise again",
+   "E": "subtracted the rise once"
+  },
   "options": {
    "A": "33",
    "B": "36",
    "C": "42",
    "D": "39",
    "E": "84"
-  },
-  "why": {
-   "A": "multiplied the rise by 18",
-   "B": "gave the average before the innings",
-   "C": "added the rise again",
-   "E": "subtracted the rise once"
   }
  },
  {
@@ -934,18 +934,18 @@
   "no": 19,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "doubled the total rise",
+   "B": "gave the total rise only",
+   "D": "added one kg per member",
+   "E": "subtracted the total rise"
+  },
   "options": {
    "A": "95 kg",
    "B": "20 kg",
    "C": "75 kg",
    "D": "63 kg",
    "E": "35 kg"
-  },
-  "why": {
-   "A": "doubled the total rise",
-   "B": "gave the total rise only",
-   "D": "added one kg per member",
-   "E": "subtracted the total rise"
   }
  },
  {
@@ -983,18 +983,18 @@
   "no": 20,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "gave the third number",
+   "C": "gave the total",
+   "D": "gave the second number",
+   "E": "added the average to the second"
+  },
   "options": {
    "A": "72",
    "B": "18",
    "C": "114",
    "D": "24",
    "E": "62"
-  },
-  "why": {
-   "B": "gave the third number",
-   "C": "gave the total",
-   "D": "gave the second number",
-   "E": "added the average to the second"
   }
  },
  {
@@ -1031,18 +1031,18 @@
   "no": 21,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "added the count",
+   "C": "went one step too far",
+   "D": "gave the smallest",
+   "E": "stepped by 1 instead of 2"
+  },
   "options": {
    "A": "60",
    "B": "59",
    "C": "61",
    "D": "43",
    "E": "55"
-  },
-  "why": {
-   "A": "added the count",
-   "C": "went one step too far",
-   "D": "gave the smallest",
-   "E": "stepped by 1 instead of 2"
   }
  },
  {
@@ -1080,18 +1080,18 @@
   "no": 22,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "took the overall average",
+   "B": "used 12 results in the total",
+   "C": "miscounted the overlap",
+   "E": "gave the last five"
+  },
   "options": {
    "A": "36",
    "B": "6",
    "C": "40",
    "D": "42",
    "E": "204"
-  },
-  "why": {
-   "A": "took the overall average",
-   "B": "used 12 results in the total",
-   "C": "miscounted the overlap",
-   "E": "gave the last five"
   }
  },
  {
@@ -1129,18 +1129,18 @@
   "no": 23,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "subtracted the total rise",
+   "C": "doubled the total rise",
+   "D": "gave the total rise only",
+   "E": "added one kg per member"
+  },
   "options": {
    "A": "30 kg",
    "B": "66 kg",
    "C": "84 kg",
    "D": "18 kg",
    "E": "60 kg"
-  },
-  "why": {
-   "A": "subtracted the total rise",
-   "C": "doubled the total rise",
-   "D": "gave the total rise only",
-   "E": "added one kg per member"
   }
  },
  {
@@ -1178,18 +1178,18 @@
   "no": 24,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "gave the number of multiples",
+   "B": "averaged the end points",
+   "C": "used one multiple beyond the last",
+   "D": "gave the total"
+  },
   "options": {
    "A": "17",
    "B": "100",
    "C": "105",
    "D": "1734",
    "E": "102"
-  },
-  "why": {
-   "A": "gave the number of multiples",
-   "B": "averaged the end points",
-   "C": "used one multiple beyond the last",
-   "D": "gave the total"
   }
  },
  {
@@ -1227,18 +1227,18 @@
   "no": 25,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "multiplied the rise by 6",
+   "B": "gave the new total",
+   "D": "multiplied the rise by 4",
+   "E": "gave the new average"
+  },
   "options": {
    "A": "66",
    "B": "205",
    "C": "61",
    "D": "56",
    "E": "41"
-  },
-  "why": {
-   "A": "multiplied the rise by 6",
-   "B": "gave the new total",
-   "D": "multiplied the rise by 4",
-   "E": "gave the new average"
   }
  },
  {
@@ -1277,18 +1277,18 @@
   "no": 26,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "corrected in the wrong direction",
+   "C": "changed the average by the full error",
+   "D": "divided by one less",
+   "E": "kept the old average"
+  },
   "options": {
    "A": "71.55",
    "B": "72.45",
    "C": "90",
    "D": "74.31",
    "E": "72"
-  },
-  "why": {
-   "A": "corrected in the wrong direction",
-   "C": "changed the average by the full error",
-   "D": "divided by one less",
-   "E": "kept the old average"
   }
  },
  {
@@ -1326,18 +1326,18 @@
   "no": 27,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "removed only one number",
+   "C": "gave their average",
+   "D": "added the averages",
+   "E": "doubled the change"
+  },
   "options": {
    "A": "120",
    "B": "66",
    "C": "60",
    "D": "109",
    "E": "2"
-  },
-  "why": {
-   "B": "removed only one number",
-   "C": "gave their average",
-   "D": "added the averages",
-   "E": "doubled the change"
   }
  },
  {
@@ -1374,18 +1374,18 @@
   "no": 28,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "stepped by 1",
+   "B": "moved one step only",
+   "D": "added the count",
+   "E": "doubled the average"
+  },
   "options": {
    "A": "53",
    "B": "49",
    "C": "61",
    "D": "54",
    "E": "94"
-  },
-  "why": {
-   "A": "stepped by 1",
-   "B": "moved one step only",
-   "D": "added the count",
-   "E": "doubled the average"
   }
  },
  {
@@ -1423,18 +1423,18 @@
   "no": 29,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "added the rise again",
+   "B": "multiplied the rise by 22",
+   "D": "gave the average before the innings",
+   "E": "subtracted the rise once"
+  },
   "options": {
    "A": "20",
    "B": "8",
    "C": "16",
    "D": "12",
    "E": "92"
-  },
-  "why": {
-   "A": "added the rise again",
-   "B": "multiplied the rise by 22",
-   "D": "gave the average before the innings",
-   "E": "subtracted the rise once"
   }
  },
  {
@@ -1472,18 +1472,18 @@
   "no": 30,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "used the averages as the ratio",
+   "B": "assumed equal numbers",
+   "C": "reversed the alligation",
+   "E": "compared the girls' average with the class"
+  },
   "options": {
    "A": "31 : 35",
    "B": "1 : 1",
    "C": "3 : 5",
    "D": "5 : 3",
    "E": "14 : 13"
-  },
-  "why": {
-   "A": "used the averages as the ratio",
-   "B": "assumed equal numbers",
-   "C": "reversed the alligation",
-   "E": "compared the girls' average with the class"
   }
  },
  {
@@ -1521,18 +1521,18 @@
   "no": 31,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "multiplied the average by 2",
+   "B": "gave the third number",
+   "C": "gave the total",
+   "D": "gave the second number"
+  },
   "options": {
    "A": "66",
    "B": "18",
    "C": "99",
    "D": "27",
    "E": "54"
-  },
-  "why": {
-   "A": "multiplied the average by 2",
-   "B": "gave the third number",
-   "C": "gave the total",
-   "D": "gave the second number"
   }
  },
  {
@@ -1570,18 +1570,18 @@
   "no": 32,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "multiplied the rise by 20 only",
+   "B": "read 500 g as 500 kg",
+   "D": "read 500 g as 5 kg",
+   "E": "took the new average as the weight"
+  },
   "options": {
    "A": "62 kg",
    "B": "552 kg",
    "C": "62.5 kg",
    "D": "57 kg",
    "E": "52.5 kg"
-  },
-  "why": {
-   "A": "multiplied the rise by 20 only",
-   "B": "read 500 g as 500 kg",
-   "D": "read 500 g as 5 kg",
-   "E": "took the new average as the weight"
   }
  },
  {
@@ -1620,18 +1620,18 @@
   "no": 33,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "averaged the two averages",
+   "B": "took the excluded group's average",
+   "C": "kept the same average",
+   "D": "reflected the gap without weights"
+  },
   "options": {
    "A": "68",
    "B": "78",
    "C": "58",
    "D": "38",
    "E": "53"
-  },
-  "why": {
-   "A": "averaged the two averages",
-   "B": "took the excluded group's average",
-   "C": "kept the same average",
-   "D": "reflected the gap without weights"
   }
  },
  {
@@ -1669,18 +1669,18 @@
   "no": 34,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "multiplied the rise by 8",
+   "C": "multiplied the rise by 6",
+   "D": "gave the new average",
+   "E": "gave the new total"
+  },
   "options": {
    "A": "70",
    "B": "74",
    "C": "66",
    "D": "46",
    "E": "322"
-  },
-  "why": {
-   "B": "multiplied the rise by 8",
-   "C": "multiplied the rise by 6",
-   "D": "gave the new average",
-   "E": "gave the new total"
   }
  },
  {
@@ -1719,18 +1719,18 @@
   "no": 35,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "added the fall",
+   "B": "kept the leavers' average",
+   "D": "gave their total age",
+   "E": "lowered the leavers' average by 2"
+  },
   "options": {
    "A": "44 years",
    "B": "34 years",
    "C": "24 years",
    "D": "48 years",
    "E": "32 years"
-  },
-  "why": {
-   "A": "added the fall",
-   "B": "kept the leavers' average",
-   "D": "gave their total age",
-   "E": "lowered the leavers' average by 2"
   }
  },
  {
@@ -1769,18 +1769,18 @@
   "no": 36,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "averaged the two spending rates",
+   "C": "divided by the later months",
+   "D": "left out the saving",
+   "E": "used the later rate for all months"
+  },
   "options": {
    "A": "Rs 30,000",
    "B": "Rs 29,500",
    "C": "Rs 45,000",
    "D": "Rs 26,000",
    "E": "Rs 31,000"
-  },
-  "why": {
-   "B": "averaged the two spending rates",
-   "C": "divided by the later months",
-   "D": "left out the saving",
-   "E": "used the later rate for all months"
   }
  },
  {
@@ -1819,18 +1819,18 @@
   "no": 37,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "averaged the two averages",
+   "B": "kept the same average",
+   "C": "reflected the gap without weights",
+   "D": "added the number left out"
+  },
   "options": {
    "A": "52",
    "B": "62",
    "C": "82",
    "D": "70",
    "E": "67"
-  },
-  "why": {
-   "A": "averaged the two averages",
-   "B": "kept the same average",
-   "C": "reflected the gap without weights",
-   "D": "added the number left out"
   }
  },
  {
@@ -1869,18 +1869,18 @@
   "no": 38,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "used the later rate for all months",
+   "B": "averaged the two spending rates",
+   "D": "added the saving twice",
+   "E": "left out the saving"
+  },
   "options": {
    "A": "Rs 23,750",
    "B": "Rs 22,250",
    "C": "Rs 22,500",
    "D": "Rs 25,250",
    "E": "Rs 19,750"
-  },
-  "why": {
-   "A": "used the later rate for all months",
-   "B": "averaged the two spending rates",
-   "D": "added the saving twice",
-   "E": "left out the saving"
   }
  },
  {
@@ -1919,18 +1919,18 @@
   "no": 39,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "divided by one less",
+   "C": "changed the average by the full error",
+   "D": "corrected in the wrong direction",
+   "E": "kept the old average"
+  },
   "options": {
    "A": "38.2",
    "B": "39.79",
    "C": "−5",
    "D": "41.8",
    "E": "40"
-  },
-  "why": {
-   "B": "divided by one less",
-   "C": "changed the average by the full error",
-   "D": "corrected in the wrong direction",
-   "E": "kept the old average"
   }
  },
  {
@@ -1968,18 +1968,18 @@
   "no": 40,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "compared the girls' average with the class",
+   "B": "reversed the alligation",
+   "C": "assumed equal numbers",
+   "E": "used the averages as the ratio"
+  },
   "options": {
    "A": "15 : 13",
    "B": "1 : 2",
    "C": "1 : 1",
    "D": "2 : 1",
    "E": "4 : 5"
-  },
-  "why": {
-   "A": "compared the girls' average with the class",
-   "B": "reversed the alligation",
-   "C": "assumed equal numbers",
-   "E": "used the averages as the ratio"
   }
  },
  {
@@ -2016,18 +2016,18 @@
   "no": 41,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "used Y as a total",
+   "B": "used two numbers for the first average",
+   "C": "miscounted by 2",
+   "E": "subtracted the averages"
+  },
   "options": {
    "A": "100",
    "B": "53",
    "C": "61",
    "D": "59",
    "E": "6"
-  },
-  "why": {
-   "A": "used Y as a total",
-   "B": "used two numbers for the first average",
-   "C": "miscounted by 2",
-   "E": "subtracted the averages"
   }
  },
  {
@@ -2065,18 +2065,18 @@
   "no": 42,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "miscounted the overlap",
+   "C": "took the overall average",
+   "D": "used 12 results in the total",
+   "E": "gave the last five"
+  },
   "options": {
    "A": "54",
    "B": "56",
    "C": "50",
    "D": "6",
    "E": "256"
-  },
-  "why": {
-   "A": "miscounted the overlap",
-   "C": "took the overall average",
-   "D": "used 12 results in the total",
-   "E": "gave the last five"
   }
  },
  {
@@ -2115,18 +2115,18 @@
   "no": 43,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "added 5 for safety",
+   "C": "kept the target average",
+   "D": "balanced the averages without weights",
+   "E": "divided by all the innings"
+  },
   "options": {
    "A": "61.67",
    "B": "66.67",
    "C": "55",
    "D": "65",
    "E": "37"
-  },
-  "why": {
-   "B": "added 5 for safety",
-   "C": "kept the target average",
-   "D": "balanced the averages without weights",
-   "E": "divided by all the innings"
   }
  },
  {
@@ -2162,18 +2162,18 @@
   "no": 44,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "gave the total",
+   "B": "gave the sum of the numbers",
+   "C": "squared the average",
+   "D": "squared the count"
+  },
   "options": {
    "A": "506",
    "B": "66",
    "C": "36",
    "D": "121",
    "E": "46"
-  },
-  "why": {
-   "A": "gave the total",
-   "B": "gave the sum of the numbers",
-   "C": "squared the average",
-   "D": "squared the count"
   }
  },
  {
@@ -2211,18 +2211,18 @@
   "no": 45,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "multiplied the fall by 30",
+   "C": "used Rs 100 per person",
+   "D": "took the new average as the salary",
+   "E": "multiplied the fall by 30 and added"
+  },
   "options": {
    "A": "Rs 8,800",
    "B": "Rs 9,000",
    "C": "Rs 11,900",
    "D": "Rs 14,800",
    "E": "Rs 21,000"
-  },
-  "why": {
-   "B": "multiplied the fall by 30",
-   "C": "used Rs 100 per person",
-   "D": "took the new average as the salary",
-   "E": "multiplied the fall by 30 and added"
   }
  },
  {
@@ -2258,18 +2258,18 @@
   "no": 46,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "gave the sum of the numbers",
+   "B": "squared the count",
+   "C": "gave the total",
+   "E": "squared the average"
+  },
   "options": {
    "A": "15",
    "B": "25",
    "C": "55",
    "D": "11",
    "E": "9"
-  },
-  "why": {
-   "A": "gave the sum of the numbers",
-   "B": "squared the count",
-   "C": "gave the total",
-   "E": "squared the average"
   }
  },
  {
@@ -2307,18 +2307,18 @@
   "no": 47,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "used 8 numbers in the total",
+   "B": "gave the sum of the last three",
+   "D": "averaged the two group averages",
+   "E": "took the overall average"
+  },
   "options": {
    "A": "8",
    "B": "138",
    "C": "50",
    "D": "43",
    "E": "42"
-  },
-  "why": {
-   "A": "used 8 numbers in the total",
-   "B": "gave the sum of the last three",
-   "D": "averaged the two group averages",
-   "E": "took the overall average"
   }
  },
  {
@@ -2355,18 +2355,18 @@
   "no": 48,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "miscounted by 2",
+   "C": "used Y as a total",
+   "D": "subtracted the averages",
+   "E": "used two numbers for the first average"
+  },
   "options": {
    "A": "36",
    "B": "34",
    "C": "59",
    "D": "3",
    "E": "31"
-  },
-  "why": {
-   "A": "miscounted by 2",
-   "C": "used Y as a total",
-   "D": "subtracted the averages",
-   "E": "used two numbers for the first average"
   }
  },
  {
@@ -2405,18 +2405,18 @@
   "no": 49,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "took one less than the higher average",
+   "B": "swapped the sizes",
+   "C": "averaged the averages",
+   "D": "divided by the larger section"
+  },
   "options": {
    "A": "59",
    "B": "56.5",
    "C": "56",
    "D": "98.67",
    "E": "55.5"
-  },
-  "why": {
-   "A": "took one less than the higher average",
-   "B": "swapped the sizes",
-   "C": "averaged the averages",
-   "D": "divided by the larger section"
   }
  },
  {
@@ -2453,18 +2453,18 @@
   "no": 50,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "doubled the average",
+   "B": "stepped by 1",
+   "C": "added the count",
+   "E": "moved one step only"
+  },
   "options": {
    "A": "60",
    "B": "34",
    "C": "35",
    "D": "40",
    "E": "32"
-  },
-  "why": {
-   "A": "doubled the average",
-   "B": "stepped by 1",
-   "C": "added the count",
-   "E": "moved one step only"
   }
  },
  {
@@ -2511,18 +2511,18 @@
   "no": 51,
   "key": "D",
   "time": 80,
+  "why": {
+   "A": "corrected only the second error",
+   "B": "corrected only the first error",
+   "C": "kept the average",
+   "E": "corrected in the wrong direction"
+  },
   "options": {
    "A": "47.1",
    "B": "43.8",
    "C": "45",
    "D": "45.9",
    "E": "44.1"
-  },
-  "why": {
-   "A": "corrected only the second error",
-   "B": "corrected only the first error",
-   "C": "kept the average",
-   "E": "corrected in the wrong direction"
   }
  },
  {
@@ -2561,18 +2561,18 @@
   "no": 52,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "added the gap to the first average",
+   "C": "gave the fall in the total",
+   "D": "gave D's weight",
+   "E": "gave E's weight"
+  },
   "options": {
    "A": "53 kg",
    "B": "49 kg",
    "C": "4 kg",
    "D": "42 kg",
    "E": "45 kg"
-  },
-  "why": {
-   "A": "added the gap to the first average",
-   "C": "gave the fall in the total",
-   "D": "gave D's weight",
-   "E": "gave E's weight"
   }
  },
  {
@@ -2611,18 +2611,18 @@
   "no": 53,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "doubled the count",
+   "B": "divided by the gap to the newcomers' average",
+   "C": "halved the count",
+   "D": "gave the new total membership"
+  },
   "options": {
    "A": "48",
    "B": "8",
    "C": "12",
    "D": "36",
    "E": "24"
-  },
-  "why": {
-   "A": "doubled the count",
-   "B": "divided by the gap to the newcomers' average",
-   "C": "halved the count",
-   "D": "gave the new total membership"
   }
  },
  {
@@ -2669,18 +2669,18 @@
   "no": 54,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "corrected only the second error",
+   "C": "corrected in the wrong direction",
+   "D": "corrected only the first error",
+   "E": "kept the average"
+  },
   "options": {
    "A": "59.64",
    "B": "58.56",
    "C": "60.36",
    "D": "61.08",
    "E": "60"
-  },
-  "why": {
-   "B": "corrected only the second error",
-   "C": "corrected in the wrong direction",
-   "D": "corrected only the first error",
-   "E": "kept the average"
   }
  },
  {
@@ -2718,18 +2718,18 @@
   "no": 55,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "used averages as values",
+   "B": "subtracted Thursday from the first total",
+   "C": "used the gap of the averages, not of the totals",
+   "D": "added the difference"
+  },
   "options": {
    "A": "30 °C",
    "B": "62 °C",
    "C": "38 °C",
    "D": "46 °C",
    "E": "34 °C"
-  },
-  "why": {
-   "A": "used averages as values",
-   "B": "subtracted Thursday from the first total",
-   "C": "used the gap of the averages, not of the totals",
-   "D": "added the difference"
   }
  },
  {
@@ -2765,18 +2765,18 @@
   "no": 56,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "assumed a bare majority",
+   "C": "assumed all must be zero",
+   "D": "assumed half must be negative",
+   "E": "forgot that one number must balance the rest"
+  },
   "options": {
    "A": "11",
    "B": "19",
    "C": "0",
    "D": "10",
    "E": "20"
-  },
-  "why": {
-   "A": "assumed a bare majority",
-   "C": "assumed all must be zero",
-   "D": "assumed half must be negative",
-   "E": "forgot that one number must balance the rest"
   }
  },
  {
@@ -2814,18 +2814,18 @@
   "no": 57,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "used the gap of the averages, not of the totals",
+   "B": "subtracted Thursday from the first total",
+   "C": "used averages as values",
+   "D": "added the difference"
+  },
   "options": {
    "A": "30 °C",
    "B": "51 °C",
    "C": "26 °C",
    "D": "42 °C",
    "E": "24 °C"
-  },
-  "why": {
-   "A": "used the gap of the averages, not of the totals",
-   "B": "subtracted Thursday from the first total",
-   "C": "used averages as values",
-   "D": "added the difference"
   }
  },
  {
@@ -2864,18 +2864,18 @@
   "no": 58,
   "key": "C",
   "time": 80,
+  "why": {
+   "A": "multiplied instead of dividing",
+   "B": "gave the new total membership",
+   "D": "halved the count",
+   "E": "subtracted the newcomers"
+  },
   "options": {
    "A": "20",
    "B": "25",
    "C": "15",
    "D": "7",
    "E": "5"
-  },
-  "why": {
-   "A": "multiplied instead of dividing",
-   "B": "gave the new total membership",
-   "D": "halved the count",
-   "E": "subtracted the newcomers"
   }
  },
  {
@@ -2911,18 +2911,18 @@
   "no": 59,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "assumed all must be zero",
+   "C": "forgot that one number must balance the rest",
+   "D": "assumed half must be negative",
+   "E": "assumed a bare majority"
+  },
   "options": {
    "A": "0",
    "B": "14",
    "C": "15",
    "D": "7",
    "E": "8"
-  },
-  "why": {
-   "A": "assumed all must be zero",
-   "C": "forgot that one number must balance the rest",
-   "D": "assumed half must be negative",
-   "E": "assumed a bare majority"
   }
  },
  {
@@ -2961,18 +2961,18 @@
   "no": 60,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "gave E's weight",
+   "C": "added the gap to the first average",
+   "D": "gave D's weight",
+   "E": "gave the fall in the total"
+  },
   "options": {
    "A": "60 kg",
    "B": "56 kg",
    "C": "64 kg",
    "D": "52 kg",
    "E": "4 kg"
-  },
-  "why": {
-   "B": "gave E's weight",
-   "C": "added the gap to the first average",
-   "D": "gave D's weight",
-   "E": "gave the fall in the total"
   }
  }
 ]

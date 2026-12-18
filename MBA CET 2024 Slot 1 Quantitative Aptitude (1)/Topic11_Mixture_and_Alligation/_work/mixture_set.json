@@ -34,18 +34,18 @@
   "no": 1,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "inverted",
+   "C": "compared the strong one with the mix",
+   "D": "used the strengths",
+   "E": "mixed the terms"
+  },
   "options": {
    "A": "2 : 1",
    "B": "1 : 2",
    "C": "5 : 3",
    "D": "2 : 5",
    "E": "1 : 1"
-  },
-  "why": {
-   "B": "inverted",
-   "C": "compared the strong one with the mix",
-   "D": "used the strengths",
-   "E": "mixed the terms"
   }
  },
  {
@@ -83,18 +83,18 @@
   "no": 2,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "slipped by 5",
+   "B": "slipped by 3",
+   "C": "doubled",
+   "D": "gave the milk"
+  },
   "options": {
    "A": "14 litres",
    "B": "6 litres",
    "C": "18 litres",
    "D": "36 litres",
    "E": "9 litres"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "B": "slipped by 3",
-   "C": "doubled",
-   "D": "gave the milk"
   }
  },
  {
@@ -135,18 +135,18 @@
   "no": 3,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "slipped by 2",
+   "B": "swapped the weights",
+   "D": "took the simple average",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "Rs 94",
    "B": "Rs 84",
    "C": "Rs 96",
    "D": "Rs 90",
    "E": "Rs 98"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "swapped the weights",
-   "D": "took the simple average",
-   "E": "slipped by 2"
   }
  },
  {
@@ -185,18 +185,18 @@
   "no": 4,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "took the simple average",
+   "B": "swapped the weights",
+   "C": "slipped by 2",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "70",
    "B": "67.5",
    "C": "74.5",
    "D": "72.5",
    "E": "70.5"
-  },
-  "why": {
-   "A": "took the simple average",
-   "B": "swapped the weights",
-   "C": "slipped by 2",
-   "E": "slipped by 2"
   }
  },
  {
@@ -234,18 +234,18 @@
   "no": 5,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "used the strengths",
+   "C": "compared the mix with the weak one",
+   "D": "mixed the terms",
+   "E": "compared the strong one with the mix"
+  },
   "options": {
    "A": "1 : 1",
    "B": "1 : 4",
    "C": "5 : 2",
    "D": "6 : 5",
    "E": "8 : 5"
-  },
-  "why": {
-   "B": "used the strengths",
-   "C": "compared the mix with the weak one",
-   "D": "mixed the terms",
-   "E": "compared the strong one with the mix"
   }
  },
  {
@@ -283,18 +283,18 @@
   "no": 6,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "mixed the terms",
+   "B": "inverted the ratio",
+   "C": "used the prices",
+   "E": "inverted the prices"
+  },
   "options": {
    "A": "15 : 4",
    "B": "3 : 1",
    "C": "3 : 4",
    "D": "1 : 3",
    "E": "4 : 3"
-  },
-  "why": {
-   "A": "mixed the terms",
-   "B": "inverted the ratio",
-   "C": "used the prices",
-   "E": "inverted the prices"
   }
  },
  {
@@ -333,18 +333,18 @@
   "no": 7,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "took the simple average",
+   "B": "swapped the weights",
+   "C": "forgot to divide",
+   "D": "slipped by 2"
+  },
   "options": {
    "A": "35",
    "B": "34",
    "C": "1800",
    "D": "38",
    "E": "36"
-  },
-  "why": {
-   "A": "took the simple average",
-   "B": "swapped the weights",
-   "C": "forgot to divide",
-   "D": "slipped by 2"
   }
  },
  {
@@ -385,18 +385,18 @@
   "no": 8,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "took the simple average",
+   "B": "swapped the weights",
+   "C": "slipped by 2",
+   "E": "forgot to divide"
+  },
   "options": {
    "A": "Rs 40",
    "B": "Rs 42",
    "C": "Rs 36",
    "D": "Rs 38",
    "E": "Rs 190"
-  },
-  "why": {
-   "A": "took the simple average",
-   "B": "swapped the weights",
-   "C": "slipped by 2",
-   "E": "forgot to divide"
   }
  },
  {
@@ -434,18 +434,18 @@
   "no": 9,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "inverted the prices",
+   "C": "used the full gap",
+   "D": "inverted the ratio",
+   "E": "used the prices"
+  },
   "options": {
    "A": "2 : 1",
    "B": "11 : 8",
    "C": "3 : 1",
    "D": "1 : 2",
    "E": "8 : 11"
-  },
-  "why": {
-   "B": "inverted the prices",
-   "C": "used the full gap",
-   "D": "inverted the ratio",
-   "E": "used the prices"
   }
  },
  {
@@ -483,18 +483,18 @@
   "no": 10,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "divided by the milk term",
+   "B": "slipped by 5",
+   "D": "gave the milk",
+   "E": "split equally"
+  },
   "options": {
    "A": "40 litres",
    "B": "29 litres",
    "C": "24 litres",
    "D": "36 litres",
    "E": "30 litres"
-  },
-  "why": {
-   "A": "divided by the milk term",
-   "B": "slipped by 5",
-   "D": "gave the milk",
-   "E": "split equally"
   }
  },
  {
@@ -532,18 +532,18 @@
   "no": 11,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used the gain as the water share",
+   "C": "used the price gap",
+   "D": "inverted",
+   "E": "doubled"
+  },
   "options": {
    "A": "1 : 5",
    "B": "1 : 3",
    "C": "-1 : 10",
    "D": "3 : 1",
    "E": "2 : 3"
-  },
-  "why": {
-   "A": "used the gain as the water share",
-   "C": "used the price gap",
-   "D": "inverted",
-   "E": "doubled"
   }
  },
  {
@@ -581,18 +581,18 @@
   "no": 12,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "used the old strength",
+   "B": "doubled",
+   "C": "slipped by 1",
+   "D": "took the percentage gap of the volume"
+  },
   "options": {
    "A": "10 litres",
    "B": "24 litres",
    "C": "13 litres",
    "D": "9 litres",
    "E": "12 litres"
-  },
-  "why": {
-   "A": "used the old strength",
-   "B": "doubled",
-   "C": "slipped by 1",
-   "D": "took the percentage gap of the volume"
   }
  },
  {
@@ -631,18 +631,18 @@
   "no": 13,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "took 10% off the SP",
+   "C": "did not remove the profit",
+   "D": "inverted",
+   "E": "used the prices"
+  },
   "options": {
    "A": "149 : 51",
    "B": "7 : 3",
    "C": "1 : 3",
    "D": "3 : 7",
    "E": "21 : 26"
-  },
-  "why": {
-   "A": "took 10% off the SP",
-   "C": "did not remove the profit",
-   "D": "inverted",
-   "E": "used the prices"
   }
  },
  {
@@ -683,18 +683,18 @@
   "no": 14,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 5",
+   "B": "took the simple average",
+   "C": "subtracted",
+   "E": "swapped the weights"
+  },
   "options": {
    "A": "45%",
    "B": "55%",
    "C": "10%",
    "D": "50%",
    "E": "60%"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "B": "took the simple average",
-   "C": "subtracted",
-   "E": "swapped the weights"
   }
  },
  {
@@ -733,18 +733,18 @@
   "no": 15,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 4",
+   "B": "slipped by 4",
+   "D": "split equally",
+   "E": "gave the men"
+  },
   "options": {
    "A": "32",
    "B": "40",
    "C": "36",
    "D": "30",
    "E": "24"
-  },
-  "why": {
-   "A": "slipped by 4",
-   "B": "slipped by 4",
-   "D": "split equally",
-   "E": "gave the men"
   }
  },
  {
@@ -783,18 +783,18 @@
   "no": 16,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 500",
+   "C": "split equally",
+   "D": "gave the other part",
+   "E": "used one rate"
+  },
   "options": {
    "A": "Rs 3,500",
    "B": "Rs 3,000",
    "C": "Rs 2,500",
    "D": "Rs 2,000",
    "E": "Rs 6,000"
-  },
-  "why": {
-   "A": "slipped by 500",
-   "C": "split equally",
-   "D": "gave the other part",
-   "E": "used one rate"
   }
  },
  {
@@ -831,18 +831,18 @@
   "no": 17,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "C": "slipped by 5",
+   "D": "halved",
+   "E": "took the water share of the whole"
+  },
   "options": {
    "A": "20%",
    "B": "11.11%",
    "C": "16.11%",
    "D": "5%",
    "E": "10%"
-  },
-  "why": {
-   "A": "doubled",
-   "C": "slipped by 5",
-   "D": "halved",
-   "E": "took the water share of the whole"
   }
  },
  {
@@ -889,18 +889,18 @@
   "no": 18,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "used the total",
+   "B": "added the ratio terms",
+   "C": "multiplied",
+   "E": "inverted"
+  },
   "options": {
    "A": "20 : 13",
    "B": "1 : 2",
    "C": "2 : 7",
    "D": "7 : 13",
    "E": "13 : 7"
-  },
-  "why": {
-   "A": "used the total",
-   "B": "added the ratio terms",
-   "C": "multiplied",
-   "E": "inverted"
   }
  },
  {
@@ -944,18 +944,18 @@
   "no": 19,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 6",
+   "B": "doubled",
+   "D": "slipped by 3",
+   "E": "gave the total water"
+  },
   "options": {
    "A": "11 litres",
    "B": "10 litres",
    "C": "5 litres",
    "D": "8 litres",
    "E": "15 litres"
-  },
-  "why": {
-   "A": "slipped by 6",
-   "B": "doubled",
-   "D": "slipped by 3",
-   "E": "gave the total water"
   }
  },
  {
@@ -994,18 +994,18 @@
   "no": 20,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "swapped the volumes",
+   "C": "slipped by 2",
+   "D": "took the simple average",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "30%",
    "B": "50%",
    "C": "32%",
    "D": "40%",
    "E": "28%"
-  },
-  "why": {
-   "B": "swapped the volumes",
-   "C": "slipped by 2",
-   "D": "took the simple average",
-   "E": "slipped by 2"
   }
  },
  {
@@ -1042,18 +1042,18 @@
   "no": 21,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped by 5",
+   "C": "halved",
+   "D": "took the water share of the whole",
+   "E": "doubled"
+  },
   "options": {
    "A": "30%",
    "B": "25%",
    "C": "10%",
    "D": "20%",
    "E": "40%"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "C": "halved",
-   "D": "took the water share of the whole",
-   "E": "doubled"
   }
  },
  {
@@ -1091,18 +1091,18 @@
   "no": 22,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "took the percentage gap of the volume",
+   "B": "used the old strength",
+   "C": "slipped by 5",
+   "E": "doubled"
+  },
   "options": {
    "A": "6 litres",
    "B": "24 litres",
    "C": "45 litres",
    "D": "40 litres",
    "E": "80 litres"
-  },
-  "why": {
-   "A": "took the percentage gap of the volume",
-   "B": "used the old strength",
-   "C": "slipped by 5",
-   "E": "doubled"
   }
  },
  {
@@ -1146,18 +1146,18 @@
   "no": 23,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave the total water",
+   "C": "gave milk minus water",
+   "D": "slipped by 3",
+   "E": "slipped by 6"
+  },
   "options": {
    "A": "20 litres",
    "B": "10 litres",
    "C": "40 litres",
    "D": "13 litres",
    "E": "16 litres"
-  },
-  "why": {
-   "A": "gave the total water",
-   "C": "gave milk minus water",
-   "D": "slipped by 3",
-   "E": "slipped by 6"
   }
  },
  {
@@ -1196,18 +1196,18 @@
   "no": 24,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "used one rate",
+   "B": "gave the other part",
+   "C": "split equally",
+   "D": "slipped by 500"
+  },
   "options": {
    "A": "Rs 16,800",
    "B": "Rs 4,800",
    "C": "Rs 6,000",
    "D": "Rs 7,700",
    "E": "Rs 7,200"
-  },
-  "why": {
-   "A": "used one rate",
-   "B": "gave the other part",
-   "C": "split equally",
-   "D": "slipped by 500"
   }
  },
  {
@@ -1245,18 +1245,18 @@
   "no": 25,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "slipped by 2",
+   "D": "swapped the weights",
+   "E": "took the simple average"
+  },
   "options": {
    "A": "Rs 26.75",
    "B": "Rs 30.75",
    "C": "Rs 28.75",
    "D": "Rs 36.25",
    "E": "Rs 32.5"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "slipped by 2",
-   "D": "swapped the weights",
-   "E": "took the simple average"
   }
  },
  {
@@ -1295,18 +1295,18 @@
   "no": 26,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave the dearer grade",
+   "C": "split equally",
+   "D": "slipped by 5",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "60 kg",
    "B": "20 kg",
    "C": "40 kg",
    "D": "25 kg",
    "E": "15 kg"
-  },
-  "why": {
-   "A": "gave the dearer grade",
-   "C": "split equally",
-   "D": "slipped by 5",
-   "E": "slipped by 5"
   }
  },
  {
@@ -1344,18 +1344,18 @@
   "no": 27,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "used the gain as the water share",
+   "C": "doubled",
+   "D": "inverted",
+   "E": "used the price gap"
+  },
   "options": {
    "A": "1 : 4",
    "B": "1 : 5",
    "C": "1 : 2",
    "D": "4 : 1",
    "E": "-1 : 25"
-  },
-  "why": {
-   "B": "used the gain as the water share",
-   "C": "doubled",
-   "D": "inverted",
-   "E": "used the price gap"
   }
  },
  {
@@ -1392,18 +1392,18 @@
   "no": 28,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "counted one draw",
+   "B": "gave the wine",
+   "D": "added the draws",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "8 litres",
    "B": "25.6 litres",
    "C": "14.4 litres",
    "D": "16 litres",
    "E": "16.4 litres"
-  },
-  "why": {
-   "A": "counted one draw",
-   "B": "gave the wine",
-   "D": "added the draws",
-   "E": "slipped by 2"
   }
  },
  {
@@ -1450,18 +1450,18 @@
   "no": 29,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "weighted the terms without fractions",
+   "B": "multiplied",
+   "D": "added the ratio terms",
+   "E": "inverted"
+  },
   "options": {
    "A": "11 : 5",
    "B": "4 : 1",
    "C": "31 : 19",
    "D": "5 : 2",
    "E": "19 : 31"
-  },
-  "why": {
-   "A": "weighted the terms without fractions",
-   "B": "multiplied",
-   "D": "added the ratio terms",
-   "E": "inverted"
   }
  },
  {
@@ -1500,18 +1500,18 @@
   "no": 30,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "split equally",
+   "B": "gave the girls who passed",
+   "C": "gave the boys",
+   "E": "slipped by 20"
+  },
   "options": {
    "A": "300",
    "B": "120",
    "C": "400",
    "D": "200",
    "E": "220"
-  },
-  "why": {
-   "A": "split equally",
-   "B": "gave the girls who passed",
-   "C": "gave the boys",
-   "E": "slipped by 20"
   }
  },
  {
@@ -1550,18 +1550,18 @@
   "no": 31,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "added the strengths",
+   "B": "slipped by 2",
+   "C": "slipped by 2",
+   "D": "swapped the volumes"
+  },
   "options": {
    "A": "55%",
    "B": "32%",
    "C": "28%",
    "D": "25%",
    "E": "30%"
-  },
-  "why": {
-   "A": "added the strengths",
-   "B": "slipped by 2",
-   "C": "slipped by 2",
-   "D": "swapped the volumes"
   }
  },
  {
@@ -1599,18 +1599,18 @@
   "no": 32,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "did it once",
+   "B": "gave the water",
+   "D": "slipped by 2",
+   "E": "subtracted the draws"
+  },
   "options": {
    "A": "56 litres",
    "B": "15 litres",
    "C": "49 litres",
    "D": "51 litres",
    "E": "48 litres"
-  },
-  "why": {
-   "A": "did it once",
-   "B": "gave the water",
-   "D": "slipped by 2",
-   "E": "subtracted the draws"
   }
  },
  {
@@ -1649,18 +1649,18 @@
   "no": 33,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 1",
+   "B": "slipped by 2",
+   "C": "split the time equally",
+   "D": "gave the cycling time"
+  },
   "options": {
    "A": "8 hours",
    "B": "9 hours",
    "C": "6 hours",
    "D": "5 hours",
    "E": "7 hours"
-  },
-  "why": {
-   "A": "slipped by 1",
-   "B": "slipped by 2",
-   "C": "split the time equally",
-   "D": "gave the cycling time"
   }
  },
  {
@@ -1698,18 +1698,18 @@
   "no": 34,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "slipped by 2",
+   "C": "swapped the weights",
+   "D": "took the simple average",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "Rs 70",
    "B": "Rs 68",
    "C": "Rs 80",
    "D": "Rs 75",
    "E": "Rs 72"
-  },
-  "why": {
-   "B": "slipped by 2",
-   "C": "swapped the weights",
-   "D": "took the simple average",
-   "E": "slipped by 2"
   }
  },
  {
@@ -1750,18 +1750,18 @@
   "no": 35,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "slipped by 5",
+   "B": "subtracted",
+   "D": "swapped the weights",
+   "E": "took the simple average"
+  },
   "options": {
    "A": "85%",
    "B": "50%",
    "C": "80%",
    "D": "70%",
    "E": "75%"
-  },
-  "why": {
-   "A": "slipped by 5",
-   "B": "subtracted",
-   "D": "swapped the weights",
-   "E": "took the simple average"
   }
  },
  {
@@ -1799,18 +1799,18 @@
   "no": 36,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "drew off only milk",
+   "C": "forgot to add the water",
+   "D": "did not draw off any milk",
+   "E": "inverted"
+  },
   "options": {
    "A": "9 : 11",
    "B": "7 : 13",
    "C": "3 : 2",
    "D": "12 : 13",
    "E": "11 : 9"
-  },
-  "why": {
-   "B": "drew off only milk",
-   "C": "forgot to add the water",
-   "D": "did not draw off any milk",
-   "E": "inverted"
   }
  },
  {
@@ -1849,18 +1849,18 @@
   "no": 37,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 1",
+   "B": "split the time equally",
+   "C": "gave the cycling time",
+   "D": "slipped by 2"
+  },
   "options": {
    "A": "7 hours",
    "B": "5 hours",
    "C": "4 hours",
    "D": "8 hours",
    "E": "6 hours"
-  },
-  "why": {
-   "A": "slipped by 1",
-   "B": "split the time equally",
-   "C": "gave the cycling time",
-   "D": "slipped by 2"
   }
  },
  {
@@ -1898,18 +1898,18 @@
   "no": 38,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "forgot to add the water",
+   "B": "drew off only milk",
+   "D": "inverted",
+   "E": "did not draw off any milk"
+  },
   "options": {
    "A": "3 : 1",
    "B": "11 : 9",
    "C": "3 : 2",
    "D": "2 : 3",
    "E": "5 : 3"
-  },
-  "why": {
-   "A": "forgot to add the water",
-   "B": "drew off only milk",
-   "D": "inverted",
-   "E": "did not draw off any milk"
   }
  },
  {
@@ -1948,18 +1948,18 @@
   "no": 39,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "slipped by 5",
+   "C": "split equally",
+   "D": "gave the dearer grade",
+   "E": "slipped by 10"
+  },
   "options": {
    "A": "30 kg",
    "B": "35 kg",
    "C": "25 kg",
    "D": "20 kg",
    "E": "40 kg"
-  },
-  "why": {
-   "B": "slipped by 5",
-   "C": "split equally",
-   "D": "gave the dearer grade",
-   "E": "slipped by 10"
   }
  },
  {
@@ -1998,18 +1998,18 @@
   "no": 40,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 20",
+   "B": "gave the boys",
+   "C": "gave the girls who passed",
+   "E": "split equally"
+  },
   "options": {
    "A": "220",
    "B": "600",
    "C": "100",
    "D": "200",
    "E": "400"
-  },
-  "why": {
-   "A": "slipped by 20",
-   "B": "gave the boys",
-   "C": "gave the girls who passed",
-   "E": "split equally"
   }
  },
  {
@@ -2047,18 +2047,18 @@
   "no": 41,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "mixed the terms",
+   "B": "used the full gap",
+   "C": "compared with the blend",
+   "E": "inverted"
+  },
   "options": {
    "A": "8 : 15",
    "B": "5 : 8",
    "C": "1 : 5",
    "D": "5 : 3",
    "E": "3 : 5"
-  },
-  "why": {
-   "A": "mixed the terms",
-   "B": "used the full gap",
-   "C": "compared with the blend",
-   "E": "inverted"
   }
  },
  {
@@ -2096,18 +2096,18 @@
   "no": 42,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "gave the new volume",
+   "C": "doubled",
+   "D": "took the percentage gap of the volume",
+   "E": "slipped by 5"
+  },
   "options": {
    "A": "60 litres",
    "B": "20 litres",
    "C": "40 litres",
    "D": "4 litres",
    "E": "25 litres"
-  },
-  "why": {
-   "A": "gave the new volume",
-   "C": "doubled",
-   "D": "took the percentage gap of the volume",
-   "E": "slipped by 5"
   }
  },
  {
@@ -2146,18 +2146,18 @@
   "no": 43,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "used the prices",
+   "C": "did not remove the profit",
+   "D": "inverted",
+   "E": "took 20% off the SP"
+  },
   "options": {
    "A": "2 : 1",
    "B": "5 : 6",
    "C": "-2 : 7",
    "D": "1 : 2",
    "E": "22 : 3"
-  },
-  "why": {
-   "B": "used the prices",
-   "C": "did not remove the profit",
-   "D": "inverted",
-   "E": "took 20% off the SP"
   }
  },
  {
@@ -2204,18 +2204,18 @@
   "no": 44,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "used the milk terms",
+   "B": "used the totals",
+   "C": "inverted",
+   "D": "assumed equal parts"
+  },
   "options": {
    "A": "2 : 7",
    "B": "1 : 3",
    "C": "2 : 1",
    "D": "1 : 1",
    "E": "1 : 2"
-  },
-  "why": {
-   "A": "used the milk terms",
-   "B": "used the totals",
-   "C": "inverted",
-   "D": "assumed equal parts"
   }
  },
  {
@@ -2253,18 +2253,18 @@
   "no": 45,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "gave the water",
+   "C": "slipped by 2",
+   "D": "subtracted the draws",
+   "E": "did it once"
+  },
   "options": {
    "A": "61.25 litres",
    "B": "18.75 litres",
    "C": "63.25 litres",
    "D": "60 litres",
    "E": "70 litres"
-  },
-  "why": {
-   "B": "gave the water",
-   "C": "slipped by 2",
-   "D": "subtracted the draws",
-   "E": "did it once"
   }
  },
  {
@@ -2311,18 +2311,18 @@
   "no": 46,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "assumed equal parts",
+   "B": "compared the strengths",
+   "C": "used the milk terms",
+   "E": "inverted"
+  },
   "options": {
    "A": "1 : 1",
    "B": "6 : 5",
    "C": "5 : 3",
    "D": "1 : 2",
    "E": "2 : 1"
-  },
-  "why": {
-   "A": "assumed equal parts",
-   "B": "compared the strengths",
-   "C": "used the milk terms",
-   "E": "inverted"
   }
  },
  {
@@ -2360,18 +2360,18 @@
   "no": 47,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "took the percentage gap of the volume",
+   "B": "gave the alcohol in a 20% solution",
+   "D": "doubled",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "4 litres",
    "B": "8 litres",
    "C": "5 litres",
    "D": "10 litres",
    "E": "6 litres"
-  },
-  "why": {
-   "A": "took the percentage gap of the volume",
-   "B": "gave the alcohol in a 20% solution",
-   "D": "doubled",
-   "E": "slipped by 1"
   }
  },
  {
@@ -2409,18 +2409,18 @@
   "no": 48,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used the full gap",
+   "C": "used the prices",
+   "D": "inverted",
+   "E": "mixed the terms"
+  },
   "options": {
    "A": "1 : 3",
    "B": "1 : 2",
    "C": "3 : 4",
    "D": "2 : 1",
    "E": "3 : 11"
-  },
-  "why": {
-   "A": "used the full gap",
-   "C": "used the prices",
-   "D": "inverted",
-   "E": "mixed the terms"
   }
  },
  {
@@ -2459,18 +2459,18 @@
   "no": 49,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "slipped by 4",
+   "B": "split equally",
+   "C": "gave the men",
+   "D": "slipped by 4"
+  },
   "options": {
    "A": "6",
    "B": "20",
    "C": "30",
    "D": "14",
    "E": "10"
-  },
-  "why": {
-   "A": "slipped by 4",
-   "B": "split equally",
-   "C": "gave the men",
-   "D": "slipped by 4"
   }
  },
  {
@@ -2507,18 +2507,18 @@
   "no": 50,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped by 2",
+   "B": "counted one draw",
+   "C": "added the draws",
+   "E": "gave the wine"
+  },
   "options": {
    "A": "16 litres",
    "B": "10 litres",
    "C": "20 litres",
    "D": "18 litres",
    "E": "32 litres"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "B": "counted one draw",
-   "C": "added the draws",
-   "E": "gave the wine"
   }
  },
  {
@@ -2555,18 +2555,18 @@
   "no": 51,
   "key": "D",
   "time": 80,
+  "why": {
+   "A": "inverted",
+   "B": "did it twice",
+   "C": "did it once",
+   "E": "subtracted the draws"
+  },
   "options": {
    "A": "61 : 64",
    "B": "16 : 9",
    "C": "4 : 1",
    "D": "64 : 61",
    "E": "2 : 3"
-  },
-  "why": {
-   "A": "inverted",
-   "B": "did it twice",
-   "C": "did it once",
-   "E": "subtracted the draws"
   }
  },
  {
@@ -2610,18 +2610,18 @@
   "no": 52,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "gave the volume kept",
+   "C": "slipped by 3",
+   "D": "doubled",
+   "E": "slipped by 3"
+  },
   "options": {
    "A": "45 litres",
    "B": "15 litres",
    "C": "12 litres",
    "D": "30 litres",
    "E": "18 litres"
-  },
-  "why": {
-   "A": "gave the volume kept",
-   "C": "slipped by 3",
-   "D": "doubled",
-   "E": "slipped by 3"
   }
  },
  {
@@ -2660,18 +2660,18 @@
   "no": 53,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "took 10% off the SP",
+   "B": "used the prices",
+   "C": "inverted",
+   "D": "did not remove the profit"
+  },
   "options": {
    "A": "19 : 31",
    "B": "4 : 5",
    "C": "2 : 1",
    "D": "17 : 2",
    "E": "1 : 2"
-  },
-  "why": {
-   "A": "took 10% off the SP",
-   "B": "used the prices",
-   "C": "inverted",
-   "D": "did not remove the profit"
   }
  },
  {
@@ -2708,18 +2708,18 @@
   "no": 54,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "inverted",
+   "C": "subtracted the draws",
+   "D": "did it twice",
+   "E": "did it once"
+  },
   "options": {
    "A": "64 : 61",
    "B": "61 : 64",
    "C": "2 : 3",
    "D": "16 : 9",
    "E": "4 : 1"
-  },
-  "why": {
-   "B": "inverted",
-   "C": "subtracted the draws",
-   "D": "did it twice",
-   "E": "did it once"
   }
  },
  {
@@ -2758,18 +2758,18 @@
   "no": 55,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "used only the second grade",
+   "B": "assumed two parts to one",
+   "C": "inverted",
+   "D": "used only the first grade"
+  },
   "options": {
    "A": "3 : 1",
    "B": "2 : 1",
    "C": "2 : 3",
    "D": "1 : 1",
    "E": "3 : 2"
-  },
-  "why": {
-   "A": "used only the second grade",
-   "B": "assumed two parts to one",
-   "C": "inverted",
-   "D": "used only the first grade"
   }
  },
  {
@@ -2806,18 +2806,18 @@
   "no": 56,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "gave the gap",
+   "C": "forgot the 2",
+   "D": "averaged and slipped",
+   "E": "assumed equal weights"
+  },
   "options": {
    "A": "Rs 10",
    "B": "Rs 24",
    "C": "Rs 12",
    "D": "Rs 26",
    "E": "Rs 25"
-  },
-  "why": {
-   "A": "gave the gap",
-   "C": "forgot the 2",
-   "D": "averaged and slipped",
-   "E": "assumed equal weights"
   }
  },
  {
@@ -2856,18 +2856,18 @@
   "no": 57,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "inverted",
+   "B": "used the prices",
+   "C": "used only the second grade",
+   "D": "used only the first grade"
+  },
   "options": {
    "A": "5 : 4",
    "B": "10 : 11",
    "C": "2 : 1",
    "D": "1 : 2",
    "E": "4 : 5"
-  },
-  "why": {
-   "A": "inverted",
-   "B": "used the prices",
-   "C": "used only the second grade",
-   "D": "used only the first grade"
   }
  },
  {
@@ -2906,18 +2906,18 @@
   "no": 58,
   "key": "C",
   "time": 80,
+  "why": {
+   "A": "inverted",
+   "B": "did not remove the profit",
+   "D": "used the prices",
+   "E": "assumed equal parts"
+  },
   "options": {
    "A": "1 : 2",
    "B": "7 : 1",
    "C": "2 : 1",
    "D": "3 : 4",
    "E": "1 : 1"
-  },
-  "why": {
-   "A": "inverted",
-   "B": "did not remove the profit",
-   "D": "used the prices",
-   "E": "assumed equal parts"
   }
  },
  {
@@ -2954,18 +2954,18 @@
   "no": 59,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "slipped by 2",
+   "C": "assumed equal weights",
+   "D": "averaged and slipped",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "Rs 17",
    "B": "Rs 15",
    "C": "Rs 20",
    "D": "Rs 21",
    "E": "Rs 13"
-  },
-  "why": {
-   "A": "slipped by 2",
-   "C": "assumed equal weights",
-   "D": "averaged and slipped",
-   "E": "slipped by 2"
   }
  },
  {
@@ -3009,18 +3009,18 @@
   "no": 60,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "doubled",
+   "C": "slipped by 3",
+   "D": "compared milk shares of the old volume",
+   "E": "halved"
+  },
   "options": {
    "A": "16 litres",
    "B": "32 litres",
    "C": "19 litres",
    "D": "12 litres",
    "E": "8 litres"
-  },
-  "why": {
-   "B": "doubled",
-   "C": "slipped by 3",
-   "D": "compared milk shares of the old volume",
-   "E": "halved"
   }
  }
 ]

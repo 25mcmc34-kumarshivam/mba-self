@@ -8,7 +8,7 @@ Syllabus used: `MAH_MBA_CET_Syllabus.pdf` (this folder). Maths has 24 topics; 'M
 
 | # | PDF | Status | Output folder |
 |---|---|---|---|
-| 1 | MBA CET 2024 Slot 1 Quantitative Aptitude (1).pdf | in progress (Steps 1-3 done, trial topic built; waiting for approval) | MBA CET 2024 Slot 1 Quantitative Aptitude (1)/ |
+| 1 | MBA CET 2024 Slot 1 Quantitative Aptitude (1).pdf | done (28 of 28 topic sets, QA passed; see QA_Report.md) | MBA CET 2024 Slot 1 Quantitative Aptitude (1)/ |
 | 2 | MBA CET 2024 Slot 1 Logical Reasoning (1).pdf | todo |  |
 | 3 | MBA CET 2024 Slot 1 Abstract Reasoning.pdf | todo |  |
 | 4 | MBA CET 2024 Slot 1 Verbal Ability.pdf | todo |  |
@@ -96,18 +96,18 @@ Syllabus used: `MAH_MBA_CET_Syllabus.pdf` (this folder). Maths has 24 topics; 'M
 | Topic15_Problem_on_Trains | 1 | done, QA passed | 60 (10/40/10) | Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf |
 | Topic16_Boat_and_Stream | 1 | done, QA passed | 60 (10/40/10) | Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf |
 | Topic17_DI | 10 | done, QA passed | 60 (10/40/10) | Topic17_DI/DI_60_Practice.pdf |
-| Topic18_DS | 0 | todo (no pattern in this paper) | 0 |  |
+| Topic18_DS | 0 | done, QA passed | 60 (10/40/10) | Topic18_DS/DS_60_Practice.pdf |
 | Topic19_Number_System | 6 | done (trial approved), QA passed | 60 (10/40/10) | Topic19_Number_System/Number_System_60_Practice.pdf |
-| Topic20_Algebra | 2 | todo | 0 |  |
-| Topic21_Geometry | 0 | todo (no pattern in this paper) | 0 |  |
-| Topic22_Mensuration | 0 | todo (no pattern in this paper) | 0 |  |
-| Topic23_Trigonometry | 0 | todo (no pattern in this paper) | 0 |  |
+| Topic20_Algebra | 2 | done, QA passed | 60 (10/40/10) | Topic20_Algebra/Algebra_60_Practice.pdf |
+| Topic21_Geometry | 0 | done, QA passed | 60 (10/40/10) | Topic21_Geometry/Geometry_60_Practice.pdf |
+| Topic22_Mensuration | 0 | done, QA passed | 60 (10/40/10) | Topic22_Mensuration/Mensuration_60_Practice.pdf |
+| Topic23_Trigonometry | 0 | done, QA passed | 60 (10/40/10) | Topic23_Trigonometry/Trigonometry_60_Practice.pdf |
 | Topic24_Number_Series | 3 | done, QA passed | 60 (10/40/10) | Topic24_Number_Series/Number_Series_60_Practice.pdf |
 | Topic25_Clock | 2 | done, QA passed | 60 (10/40/10) | Topic25_Clock/Clock_60_Practice.pdf |
-| Topic26_Calendar | 0 | todo (no pattern in this paper) | 0 |  |
-| Topic27_Probability | 2 | todo | 0 |  |
-| Topic28_Permutation_and_Combination | 1 | todo | 0 |  |
+| Topic26_Calendar | 0 | done, QA passed | 60 (10/40/10) | Topic26_Calendar/Calendar_60_Practice.pdf |
+| Topic27_Probability | 2 | done, QA passed | 60 (10/40/10) | Topic27_Probability/Probability_60_Practice.pdf |
+| Topic28_Permutation_and_Combination | 1 | done, QA passed | 60 (10/40/10) | Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf |
 
 ## Resume point
 
-PDF #1 (paused 2026-12-18, user asked to stop): 20 of 28 topics done and QA passed: Topic01–17, 19, 24, 25. Remaining: Topic20_Algebra (next; PYQ Q22, Q39), Topic27_Probability, Topic28_Permutation_and_Combination, Topic26_Calendar (no pattern), then Topic18_DS, Topic21_Geometry, Topic22_Mensuration, Topic23_Trigonometry (all no pattern). Workflow: write _tools/gen_<x>.py (use `add = with_slips(add)`, clean numbers), run `bash _tools/go.sh gen_<x> TopicNN_Slug` (marks only on fresh PASS), check `python _tools/scan_dec.py TopicNN`. After all topics: rebuild every topic once (qengine.unit now prints '1 hour' not '1 hours'), append QA_Report.md sections (note: Simplification re-solve uses exact fractions; Number Series skeleton is by rule; DI limitation), then move to PDF #2.
+PDF #1 done 2026-12-18: all 28 topic sets built, rebuilt once with the final helpers, and QA passed (QA_Report.md has a section per topic). Next: PDF #2, MBA CET 2024 Slot 1 Logical Reasoning (1).pdf, starting with Steps 1-3 (transcription, analysis, topic list). Tools: _tools/go.sh builds and marks one topic; _tools/write_qa_report.py writes the report sections; run_topic.py supports FIXED option lists (used by DS).

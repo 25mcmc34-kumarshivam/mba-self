@@ -151,7 +151,7 @@ def build(add):
     # ---------------- difficult ----------------
     for set_, rate, shown_el, in [(5 * 60, -16, 89 * 60), (8 * 60, 12, 121 * 60)]:
         true_el = F(shown_el) * 1440 / (1440 + rate); tt = set_ + true_el
-        add("D1", "True time over several days", "time", f"A clock is set right at {tstr(set_)}. It {'loses' if rate < 0 else 'gains'} {abs(rate)} minutes in 24 hours. What is the true time when the clock shows {tstr(set_ + shown_el)}, {shown_el // 1440} days and {shown_el % 1440 // 60} hours later?",
+        add("D1", "True time over several days", "time", f"A clock is set right at {tstr(set_)}. It {'loses' if rate < 0 else 'gains'} {abs(rate)} minutes in 24 hours. What is the true time when the clock shows {tstr(set_ + shown_el)}, {shown_el // 1440} days and {shown_el % 1440 // 60} hour{'s' if shown_el % 1440 // 60 != 1 else ''} later?",
             tstr(tt), [(tstr(set_ + shown_el), "ignored the error"), (tstr(set_ + shown_el + rate * F(shown_el, 1440)), "corrected in the wrong direction"), (tstr(set_ + shown_el - rate * F(shown_el, 1440)), "scaled by clock days instead of true days"),
                        (tstr(tt + 60), "added an hour"), (tstr(set_ + shown_el - rate * 4), "used 4 days of error")] if False else
             [(tstr(set_ + shown_el), "ignored the error"), (tstr(set_ + shown_el + rate * F(shown_el, 1440)), "corrected in the wrong direction"), (tstr(tt + 60), "added an hour"), (tstr(tt - 60), "subtracted an hour"),

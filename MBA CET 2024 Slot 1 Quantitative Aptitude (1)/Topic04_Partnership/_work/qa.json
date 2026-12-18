@@ -28,5 +28,6 @@
   "difficult": 10
  },
  "max_run": 2,
- "pattern": "PYQ Q5 and Q40 (2 marks): profit-sharing ratio when partners join late or add/withdraw capital mid-way; options are three-term ratios with near-miss values. Medium questions use capital × time in new structures (unknown time, unknown capital, working-partner commission, charity first, grazing rent)."
+ "pattern": "PYQ Q5 and Q40 (2 marks): profit-sharing ratio when partners join late or add/withdraw capital mid-way; options are three-term ratios with near-miss values. Medium questions use capital × time in new structures (unknown time, unknown capital, working-partner commission, charity first, grazing rent).",
+ "skel_by_rule": false
 }

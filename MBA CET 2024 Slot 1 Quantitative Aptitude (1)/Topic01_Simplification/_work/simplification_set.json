@@ -32,18 +32,18 @@
   "no": 1,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "skipped the second fraction",
+   "C": "swapped and doubled",
+   "D": "skipped the first fraction",
+   "E": "added the fractions"
+  },
   "options": {
    "A": "120",
    "B": "600",
    "C": "240",
    "D": "320",
    "E": "920"
-  },
-  "why": {
-   "B": "skipped the second fraction",
-   "C": "swapped and doubled",
-   "D": "skipped the first fraction",
-   "E": "added the fractions"
   }
  },
  {
@@ -79,18 +79,18 @@
   "no": 2,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "gave the remainder",
+   "B": "used 40%",
+   "C": "added the rate",
+   "D": "divided by 10 instead of 100"
+  },
   "options": {
    "A": "559",
    "B": "344",
    "C": "336",
    "D": "3010",
    "E": "301"
-  },
-  "why": {
-   "A": "gave the remainder",
-   "B": "used 40%",
-   "C": "added the rate",
-   "D": "divided by 10 instead of 100"
   }
  },
  {
@@ -126,18 +126,18 @@
   "no": 3,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "raised the whole product",
+   "B": "used one power less",
+   "D": "multiplied by the exponent",
+   "E": "used one power more"
+  },
   "options": {
    "A": "1440000",
    "B": "1200",
    "C": "30000",
    "D": "2400",
    "E": "750000"
-  },
-  "why": {
-   "A": "raised the whole product",
-   "B": "used one power less",
-   "D": "multiplied by the exponent",
-   "E": "used one power more"
   }
  },
  {
@@ -173,18 +173,18 @@
   "no": 4,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "misplaced the decimal the other way",
+   "B": "slipped by one unit",
+   "C": "misplaced it two places",
+   "E": "divided the wrong way"
+  },
   "options": {
    "A": "120",
    "B": "22",
    "C": "0.12",
    "D": "12",
    "E": "0.08"
-  },
-  "why": {
-   "A": "misplaced the decimal the other way",
-   "B": "slipped by one unit",
-   "C": "misplaced it two places",
-   "E": "divided the wrong way"
   }
  },
  {
@@ -220,18 +220,18 @@
   "no": 5,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "skipped the second fraction",
+   "C": "swapped and doubled",
+   "D": "skipped the first fraction",
+   "E": "added the fractions"
+  },
   "options": {
    "A": "600",
    "B": "2100",
    "C": "1200",
    "D": "720",
    "E": "2820"
-  },
-  "why": {
-   "B": "skipped the second fraction",
-   "C": "swapped and doubled",
-   "D": "skipped the first fraction",
-   "E": "added the fractions"
   }
  },
  {
@@ -267,18 +267,18 @@
   "no": 6,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "borrowed a ten wrongly",
+   "B": "swapped the signs",
+   "C": "added all three",
+   "E": "carried a hundred wrongly"
+  },
   "options": {
    "A": "5507",
    "B": "8555",
    "C": "12471",
    "D": "5517",
    "E": "5617"
-  },
-  "why": {
-   "A": "borrowed a ten wrongly",
-   "B": "swapped the signs",
-   "C": "added all three",
-   "E": "carried a hundred wrongly"
   }
  },
  {
@@ -314,18 +314,18 @@
   "no": 7,
   "key": "E",
   "time": 30,
+  "why": {
+   "A": "misplaced the decimal one place",
+   "B": "misplaced the decimal the other way",
+   "C": "misplaced it two places",
+   "D": "slipped by one unit"
+  },
   "options": {
    "A": "8",
    "B": "800",
    "C": "0.8",
    "D": "90",
    "E": "80"
-  },
-  "why": {
-   "A": "misplaced the decimal one place",
-   "B": "misplaced the decimal the other way",
-   "C": "misplaced it two places",
-   "D": "slipped by one unit"
   }
  },
  {
@@ -361,18 +361,18 @@
   "no": 8,
   "key": "D",
   "time": 30,
+  "why": {
+   "A": "multiplied by the exponent",
+   "B": "used one power less",
+   "C": "used one power more",
+   "E": "raised the whole product"
+  },
   "options": {
    "A": "1440",
    "B": "2400",
    "C": "60000",
    "D": "12000",
    "E": "120000"
-  },
-  "why": {
-   "A": "multiplied by the exponent",
-   "B": "used one power less",
-   "C": "used one power more",
-   "E": "raised the whole product"
   }
  },
  {
@@ -408,18 +408,18 @@
   "no": 9,
   "key": "A",
   "time": 30,
+  "why": {
+   "B": "carried a hundred wrongly",
+   "C": "borrowed a ten wrongly",
+   "D": "swapped the signs",
+   "E": "added all three"
+  },
   "options": {
    "A": "5082",
    "B": "5182",
    "C": "5072",
    "D": "4092",
    "E": "8830"
-  },
-  "why": {
-   "B": "carried a hundred wrongly",
-   "C": "borrowed a ten wrongly",
-   "D": "swapped the signs",
-   "E": "added all three"
   }
  },
  {
@@ -455,18 +455,18 @@
   "no": 10,
   "key": "C",
   "time": 30,
+  "why": {
+   "A": "gave the remainder",
+   "B": "used 20%",
+   "D": "divided by 10 instead of 100",
+   "E": "added the rate"
+  },
   "options": {
    "A": "544",
    "B": "128",
    "C": "96",
    "D": "960",
    "E": "111"
-  },
-  "why": {
-   "A": "gave the remainder",
-   "B": "used 20%",
-   "D": "divided by 10 instead of 100",
-   "E": "added the rate"
   }
  },
  {
@@ -502,18 +502,18 @@
   "no": 11,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "dropped the brackets",
+   "C": "subtracted first",
+   "D": "added the bracket",
+   "E": "slipped by 2"
+  },
   "options": {
    "A": "122",
    "B": "112",
    "C": "12",
    "D": "128",
    "E": "110"
-  },
-  "why": {
-   "A": "dropped the brackets",
-   "C": "subtracted first",
-   "D": "added the bracket",
-   "E": "slipped by 2"
   }
  },
  {
@@ -549,18 +549,18 @@
   "no": 12,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "added one power of 10",
+   "B": "used 5 to the first power",
+   "C": "kept an extra factor 2",
+   "D": "dropped one power of 10"
+  },
   "options": {
    "A": "40",
    "B": "0",
    "C": "800",
    "D": "4000",
    "E": "400"
-  },
-  "why": {
-   "A": "added one power of 10",
-   "B": "used 5 to the first power",
-   "C": "kept an extra factor 2",
-   "D": "dropped one power of 10"
   }
  },
  {
@@ -596,18 +596,18 @@
   "no": 13,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "added both terms",
+   "C": "subtracted both terms",
+   "D": "added the wrong term",
+   "E": "slipped a ten"
+  },
   "options": {
    "A": "8566",
    "B": "3654",
    "C": "76",
    "D": "4988",
    "E": "3664"
-  },
-  "why": {
-   "A": "added both terms",
-   "C": "subtracted both terms",
-   "D": "added the wrong term",
-   "E": "slipped a ten"
   }
  },
  {
@@ -646,18 +646,18 @@
   "no": 14,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "added an extra ninth",
+   "B": "used 100 instead of 99 or 90",
+   "C": "took the complement",
+   "E": "used the wrong 9s"
+  },
   "options": {
    "A": "25/18",
    "B": "127/100",
    "C": "5/18",
    "D": "23/18",
    "E": "14/11"
-  },
-  "why": {
-   "A": "added an extra ninth",
-   "B": "used 100 instead of 99 or 90",
-   "C": "took the complement",
-   "E": "used the wrong 9s"
   }
  },
  {
@@ -693,18 +693,18 @@
   "no": 15,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "divided the wrong way",
+   "B": "divided only the second fraction",
+   "D": "added tops and bottoms",
+   "E": "multiplied instead of dividing"
+  },
   "options": {
    "A": "7/19",
    "B": "61/28",
    "C": "19/7",
    "D": "48/35",
    "E": "133/144"
-  },
-  "why": {
-   "A": "divided the wrong way",
-   "B": "divided only the second fraction",
-   "D": "added tops and bottoms",
-   "E": "multiplied instead of dividing"
   }
  },
  {
@@ -740,18 +740,18 @@
   "no": 16,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "divided by 1000 instead of 10000",
+   "C": "used only 40%",
+   "D": "added the percentages",
+   "E": "used only 25%"
+  },
   "options": {
    "A": "960",
    "B": "96",
    "C": "384",
    "D": "624",
    "E": "240"
-  },
-  "why": {
-   "A": "divided by 1000 instead of 10000",
-   "C": "used only 40%",
-   "D": "added the percentages",
-   "E": "used only 25%"
   }
  },
  {
@@ -787,18 +787,18 @@
   "no": 17,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used 1 m = 1000 cm",
+   "C": "converted metres to decimetres",
+   "D": "counted cuts, not pieces",
+   "E": "counted one extra piece"
+  },
   "options": {
    "A": "300",
    "B": "30",
    "C": "3",
    "D": "29",
    "E": "31"
-  },
-  "why": {
-   "A": "used 1 m = 1000 cm",
-   "C": "converted metres to decimetres",
-   "D": "counted cuts, not pieces",
-   "E": "counted one extra piece"
   }
  },
  {
@@ -838,18 +838,18 @@
   "no": 18,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "took the next cube root for the second",
+   "B": "added the roots",
+   "C": "took the next cube root",
+   "E": "doubled the product"
+  },
   "options": {
    "A": "84",
    "B": "19",
    "C": "75",
    "D": "70",
    "E": "140"
-  },
-  "why": {
-   "A": "took the next cube root for the second",
-   "B": "added the roots",
-   "C": "took the next cube root",
-   "E": "doubled the product"
   }
  },
  {
@@ -885,18 +885,18 @@
   "no": 19,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "misjudged a root by 1",
+   "B": "doubled the first root",
+   "D": "misjudged a root by 2",
+   "E": "subtracted the roots"
+  },
   "options": {
    "A": "68",
    "B": "84",
    "C": "69",
    "D": "71",
    "E": "15"
-  },
-  "why": {
-   "A": "misjudged a root by 1",
-   "B": "doubled the first root",
-   "D": "misjudged a root by 2",
-   "E": "subtracted the roots"
   }
  },
  {
@@ -932,18 +932,18 @@
   "no": 20,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "multiplied",
+   "C": "counted one more",
+   "D": "used 1 litre = 10000 ml",
+   "E": "halved the bottle size"
+  },
   "options": {
    "A": "75",
    "B": "6750",
    "C": "76",
    "D": "750",
    "E": "150"
-  },
-  "why": {
-   "B": "multiplied",
-   "C": "counted one more",
-   "D": "used 1 litre = 10000 ml",
-   "E": "halved the bottle size"
   }
  },
  {
@@ -979,18 +979,18 @@
   "no": 21,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "used 1 m = 1000 cm",
+   "C": "halved the piece length",
+   "D": "counted one extra piece",
+   "E": "counted cuts, not pieces"
+  },
   "options": {
    "A": "480",
    "B": "48",
    "C": "96",
    "D": "49",
    "E": "47"
-  },
-  "why": {
-   "A": "used 1 m = 1000 cm",
-   "C": "halved the piece length",
-   "D": "counted one extra piece",
-   "E": "counted cuts, not pieces"
   }
  },
  {
@@ -1026,18 +1026,18 @@
   "no": 22,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "ignored ÷ 5",
+   "B": "multiplied by 5 instead of dividing",
+   "C": "rounded up",
+   "E": "ignored × 24"
+  },
   "options": {
    "A": "120",
    "B": "600",
    "C": "25",
    "D": "24",
    "E": "576"
-  },
-  "why": {
-   "A": "ignored ÷ 5",
-   "B": "multiplied by 5 instead of dividing",
-   "C": "rounded up",
-   "E": "ignored × 24"
   }
  },
  {
@@ -1073,18 +1073,18 @@
   "no": 23,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "subtracted the roots",
+   "C": "misjudged a root by 1",
+   "D": "doubled the first root",
+   "E": "misjudged a root by 2"
+  },
   "options": {
    "A": "11",
    "B": "83",
    "C": "82",
    "D": "94",
    "E": "85"
-  },
-  "why": {
-   "A": "subtracted the roots",
-   "C": "misjudged a root by 1",
-   "D": "doubled the first root",
-   "E": "misjudged a root by 2"
   }
  },
  {
@@ -1120,18 +1120,18 @@
   "no": 24,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "used only 60%",
+   "B": "added the percentages",
+   "C": "used only 15%",
+   "D": "divided by 1000 instead of 10000"
+  },
   "options": {
    "A": "1440",
    "B": "1800",
    "C": "360",
    "D": "2160",
    "E": "216"
-  },
-  "why": {
-   "A": "used only 60%",
-   "B": "added the percentages",
-   "C": "used only 15%",
-   "D": "divided by 1000 instead of 10000"
   }
  },
  {
@@ -1170,18 +1170,18 @@
   "no": 25,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "gave the quotient, not the power",
+   "B": "counted one power less",
+   "D": "counted one power more",
+   "E": "added the exponent of 25"
+  },
   "options": {
    "A": "125",
    "B": "2",
    "C": "3",
    "D": "4",
    "E": "5"
-  },
-  "why": {
-   "A": "gave the quotient, not the power",
-   "B": "counted one power less",
-   "D": "counted one power more",
-   "E": "added the exponent of 25"
   }
  },
  {
@@ -1217,18 +1217,18 @@
   "no": 26,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "left out the second term",
+   "C": "divided by 10",
+   "D": "subtracted the second term",
+   "E": "slipped a ten"
+  },
   "options": {
    "A": "144",
    "B": "354",
    "C": "3540",
    "D": "66",
    "E": "364"
-  },
-  "why": {
-   "A": "left out the second term",
-   "C": "divided by 10",
-   "D": "subtracted the second term",
-   "E": "slipped a ten"
   }
  },
  {
@@ -1264,18 +1264,18 @@
   "no": 27,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "dropped the brackets",
+   "C": "added the bracket",
+   "D": "added inside instead of multiplying",
+   "E": "subtracted first"
+  },
   "options": {
    "A": "85.67",
    "B": "95.4",
    "C": "104.33",
    "D": "86.6",
    "E": "1.22"
-  },
-  "why": {
-   "B": "dropped the brackets",
-   "C": "added the bracket",
-   "D": "added inside instead of multiplying",
-   "E": "subtracted first"
   }
  },
  {
@@ -1312,18 +1312,18 @@
   "no": 28,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "went one term further",
+   "B": "stopped one term early",
+   "D": "kept only the last term",
+   "E": "kept only the first term"
+  },
   "options": {
    "A": "15/16",
    "B": "13/14",
    "C": "14/15",
    "D": "1/15",
    "E": "1/2"
-  },
-  "why": {
-   "A": "went one term further",
-   "B": "stopped one term early",
-   "D": "kept only the last term",
-   "E": "kept only the first term"
   }
  },
  {
@@ -1363,18 +1363,18 @@
   "no": 29,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "took the next cube root",
+   "B": "took the next cube root for the second",
+   "D": "added the roots",
+   "E": "doubled the product"
+  },
   "options": {
    "A": "96",
    "B": "105",
    "C": "90",
    "D": "21",
    "E": "180"
-  },
-  "why": {
-   "A": "took the next cube root",
-   "B": "took the next cube root for the second",
-   "D": "added the roots",
-   "E": "doubled the product"
   }
  },
  {
@@ -1410,18 +1410,18 @@
   "no": 30,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "ignored the food",
+   "B": "halved",
+   "C": "took both fractions of the whole salary",
+   "E": "ignored the rent"
+  },
   "options": {
    "A": "Rs 13,500",
    "B": "Rs 9,000",
    "C": "Rs 21,600",
    "D": "Rs 18,000",
    "E": "Rs 12,000"
-  },
-  "why": {
-   "A": "ignored the food",
-   "B": "halved",
-   "C": "took both fractions of the whole salary",
-   "E": "ignored the rent"
   }
  },
  {
@@ -1457,18 +1457,18 @@
   "no": 31,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "counted one more",
+   "B": "used 1 litre = 10000 ml",
+   "C": "multiplied",
+   "D": "used 1 litre = 100 ml"
+  },
   "options": {
    "A": "151",
    "B": "1500",
    "C": "9375",
    "D": "15",
    "E": "150"
-  },
-  "why": {
-   "A": "counted one more",
-   "B": "used 1 litre = 10000 ml",
-   "C": "multiplied",
-   "D": "used 1 litre = 100 ml"
   }
  },
  {
@@ -1504,18 +1504,18 @@
   "no": 32,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "doubled instead of squaring",
+   "B": "added before multiplying",
+   "D": "added the square",
+   "E": "multiplied before dividing"
+  },
   "options": {
    "A": "44",
    "B": "236",
    "C": "36",
    "D": "68",
    "E": "12"
-  },
-  "why": {
-   "A": "doubled instead of squaring",
-   "B": "added before multiplying",
-   "D": "added the square",
-   "E": "multiplied before dividing"
   }
  },
  {
@@ -1551,18 +1551,18 @@
   "no": 33,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "misplaced the decimal",
+   "B": "misplaced two places",
+   "C": "doubled",
+   "D": "misplaced the decimal the other way"
+  },
   "options": {
    "A": "0.6",
    "B": "0.06",
    "C": "12",
    "D": "60",
    "E": "6"
-  },
-  "why": {
-   "A": "misplaced the decimal",
-   "B": "misplaced two places",
-   "C": "doubled",
-   "D": "misplaced the decimal the other way"
   }
  },
  {
@@ -1601,18 +1601,18 @@
   "no": 34,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "gave the quotient, not the power",
+   "C": "counted one power more",
+   "D": "added the exponent of 27",
+   "E": "counted one power less"
+  },
   "options": {
    "A": "5",
    "B": "243",
    "C": "6",
    "D": "7",
    "E": "4"
-  },
-  "why": {
-   "B": "gave the quotient, not the power",
-   "C": "counted one power more",
-   "D": "added the exponent of 27",
-   "E": "counted one power less"
   }
  },
  {
@@ -1651,18 +1651,18 @@
   "no": 35,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "added an extra ninth",
+   "B": "took the complement",
+   "D": "used the wrong 9s",
+   "E": "used 100 instead of 99 or 90"
+  },
   "options": {
    "A": "47/99",
    "B": "7/11",
    "C": "4/11",
    "D": "4",
    "E": "9/25"
-  },
-  "why": {
-   "A": "added an extra ninth",
-   "B": "took the complement",
-   "D": "used the wrong 9s",
-   "E": "used 100 instead of 99 or 90"
   }
  },
  {
@@ -1698,18 +1698,18 @@
   "no": 36,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "squared the difference",
+   "C": "doubled",
+   "D": "gave a + b",
+   "E": "slipped a hundred"
+  },
   "options": {
    "A": "2600",
    "B": "676",
    "C": "5200",
    "D": "100",
    "E": "2500"
-  },
-  "why": {
-   "B": "squared the difference",
-   "C": "doubled",
-   "D": "gave a + b",
-   "E": "slipped a hundred"
   }
  },
  {
@@ -1745,18 +1745,18 @@
   "no": 37,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "misplaced the decimal",
+   "B": "doubled",
+   "C": "misplaced the decimal the other way",
+   "D": "misplaced two places"
+  },
   "options": {
    "A": "0.2",
    "B": "4",
    "C": "20",
    "D": "0.02",
    "E": "2"
-  },
-  "why": {
-   "A": "misplaced the decimal",
-   "B": "doubled",
-   "C": "misplaced the decimal the other way",
-   "D": "misplaced two places"
   }
  },
  {
@@ -1792,18 +1792,18 @@
   "no": 38,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "doubled",
+   "B": "squared the difference",
+   "D": "slipped a hundred",
+   "E": "gave a + b"
+  },
   "options": {
    "A": "3200",
    "B": "100",
    "C": "1600",
    "D": "1500",
    "E": "160"
-  },
-  "why": {
-   "A": "doubled",
-   "B": "squared the difference",
-   "D": "slipped a hundred",
-   "E": "gave a + b"
   }
  },
  {
@@ -1839,18 +1839,18 @@
   "no": 39,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "left out the second term",
+   "C": "paired the rates wrongly",
+   "D": "added the rates and the numbers",
+   "E": "divided by 10"
+  },
   "options": {
    "A": "198",
    "B": "108",
    "C": "222",
    "D": "420",
    "E": "1980"
-  },
-  "why": {
-   "B": "left out the second term",
-   "C": "paired the rates wrongly",
-   "D": "added the rates and the numbers",
-   "E": "divided by 10"
   }
  },
  {
@@ -1886,18 +1886,18 @@
   "no": 40,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "ignored the rent",
+   "B": "took both fractions of the whole salary",
+   "C": "halved",
+   "E": "ignored the food"
+  },
   "options": {
    "A": "Rs 18,000",
    "B": "Rs 45,000",
    "C": "Rs 15,000",
    "D": "Rs 30,000",
    "E": "Rs 20,000"
-  },
-  "why": {
-   "A": "ignored the rent",
-   "B": "took both fractions of the whole salary",
-   "C": "halved",
-   "E": "ignored the food"
   }
  },
  {
@@ -1933,18 +1933,18 @@
   "no": 41,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "dropped the second square",
+   "B": "multiplied 4 by the sum",
+   "C": "slipped one term",
+   "E": "used 2ab"
+  },
   "options": {
    "A": "10000",
    "B": "400",
    "C": "9576",
    "D": "9744",
    "E": "4872"
-  },
-  "why": {
-   "A": "dropped the second square",
-   "B": "multiplied 4 by the sum",
-   "C": "slipped one term",
-   "E": "used 2ab"
   }
  },
  {
@@ -1980,18 +1980,18 @@
   "no": 42,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "rounded up",
+   "C": "ignored ÷ 4",
+   "D": "multiplied by 4 instead of dividing",
+   "E": "ignored × 18"
+  },
   "options": {
    "A": "19",
    "B": "18",
    "C": "72",
    "D": "288",
    "E": "324"
-  },
-  "why": {
-   "A": "rounded up",
-   "C": "ignored ÷ 4",
-   "D": "multiplied by 4 instead of dividing",
-   "E": "ignored × 18"
   }
  },
  {
@@ -2027,18 +2027,18 @@
   "no": 43,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "slipped a ten",
+   "C": "subtracted both terms",
+   "D": "added the wrong term",
+   "E": "added both terms"
+  },
   "options": {
    "A": "4441",
    "B": "4451",
    "C": "−1387",
    "D": "5969",
    "E": "11797"
-  },
-  "why": {
-   "B": "slipped a ten",
-   "C": "subtracted both terms",
-   "D": "added the wrong term",
-   "E": "added both terms"
   }
  },
  {
@@ -2074,18 +2074,18 @@
   "no": 44,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "added instead of subtracting",
+   "B": "slipped a ten",
+   "C": "multiplied by 1000",
+   "D": "slipped a thousand"
+  },
   "options": {
    "A": "3832829",
    "B": "3825161",
    "C": "3829000",
    "D": "3826171",
    "E": "3825171"
-  },
-  "why": {
-   "A": "added instead of subtracting",
-   "B": "slipped a ten",
-   "C": "multiplied by 1000",
-   "D": "slipped a thousand"
   }
  },
  {
@@ -2121,18 +2121,18 @@
   "no": 45,
   "key": "A",
   "time": 50,
+  "why": {
+   "B": "added before multiplying",
+   "C": "added the square",
+   "D": "multiplied before dividing",
+   "E": "doubled instead of squaring"
+  },
   "options": {
    "A": "41",
    "B": "167",
    "C": "59",
    "D": "11",
    "E": "44"
-  },
-  "why": {
-   "B": "added before multiplying",
-   "C": "added the square",
-   "D": "multiplied before dividing",
-   "E": "doubled instead of squaring"
   }
  },
  {
@@ -2168,18 +2168,18 @@
   "no": 46,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "slipped a ten",
+   "B": "slipped a thousand",
+   "C": "added instead of subtracting",
+   "E": "multiplied by 100"
+  },
   "options": {
    "A": "452123",
    "B": "453133",
    "C": "461267",
    "D": "452133",
    "E": "456700"
-  },
-  "why": {
-   "A": "slipped a ten",
-   "B": "slipped a thousand",
-   "C": "added instead of subtracting",
-   "E": "multiplied by 100"
   }
  },
  {
@@ -2215,18 +2215,18 @@
   "no": 47,
   "key": "C",
   "time": 50,
+  "why": {
+   "A": "dropped one power of 10",
+   "B": "lost a factor 2",
+   "D": "added one power of 10",
+   "E": "kept an extra factor 2"
+  },
   "options": {
    "A": "800",
    "B": "40",
    "C": "80",
    "D": "8",
    "E": "160"
-  },
-  "why": {
-   "A": "dropped one power of 10",
-   "B": "lost a factor 2",
-   "D": "added one power of 10",
-   "E": "kept an extra factor 2"
   }
  },
  {
@@ -2262,18 +2262,18 @@
   "no": 48,
   "key": "B",
   "time": 50,
+  "why": {
+   "A": "slipped one term",
+   "C": "dropped the second square",
+   "D": "used 2ab",
+   "E": "multiplied 4 by the sum"
+  },
   "options": {
    "A": "8712",
    "B": "8844",
    "C": "10000",
    "D": "4422",
    "E": "400"
-  },
-  "why": {
-   "A": "slipped one term",
-   "C": "dropped the second square",
-   "D": "used 2ab",
-   "E": "multiplied 4 by the sum"
   }
  },
  {
@@ -2309,18 +2309,18 @@
   "no": 49,
   "key": "E",
   "time": 50,
+  "why": {
+   "A": "divided the wrong way",
+   "B": "added tops and bottoms",
+   "C": "multiplied instead of dividing",
+   "D": "divided only the second fraction"
+  },
   "options": {
    "A": "2/3",
    "B": "3/5",
    "C": "25/54",
    "D": "29/30",
    "E": "3/2"
-  },
-  "why": {
-   "A": "divided the wrong way",
-   "B": "added tops and bottoms",
-   "C": "multiplied instead of dividing",
-   "D": "divided only the second fraction"
   }
  },
  {
@@ -2357,18 +2357,18 @@
   "no": 50,
   "key": "D",
   "time": 50,
+  "why": {
+   "A": "kept only the first term",
+   "B": "went one term further",
+   "C": "kept only the last term",
+   "E": "stopped one term early"
+  },
   "options": {
    "A": "1/2",
    "B": "10/11",
    "C": "1/10",
    "D": "9/10",
    "E": "8/9"
-  },
-  "why": {
-   "A": "kept only the first term",
-   "B": "went one term further",
-   "C": "kept only the last term",
-   "E": "stopped one term early"
   }
  },
  {
@@ -2404,18 +2404,18 @@
   "no": 51,
   "key": "D",
   "time": 80,
+  "why": {
+   "A": "squared",
+   "B": "multiplied",
+   "C": "slipped by 1",
+   "E": "used the difference identity"
+  },
   "options": {
    "A": "4900",
    "B": "1081",
    "C": "71",
    "D": "70",
    "E": "24"
-  },
-  "why": {
-   "A": "squared",
-   "B": "multiplied",
-   "C": "slipped by 1",
-   "E": "used the difference identity"
   }
  },
  {
@@ -2451,18 +2451,18 @@
   "no": 52,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "halved",
+   "C": "added the litres again",
+   "D": "ignored the water left",
+   "E": "compared the two fullness levels"
+  },
   "options": {
    "A": "200 litres",
    "B": "400 litres",
    "C": "520 litres",
    "D": "240 litres",
    "E": "1200 litres"
-  },
-  "why": {
-   "A": "halved",
-   "C": "added the litres again",
-   "D": "ignored the water left",
-   "E": "compared the two fullness levels"
   }
  },
  {
@@ -2500,18 +2500,18 @@
   "no": 53,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "kept only the last factor",
+   "B": "kept only the first factor",
+   "C": "went one factor further",
+   "D": "stopped one factor early"
+  },
   "options": {
    "A": "21/20",
    "B": "1/2",
    "C": "11",
    "D": "10",
    "E": "21/2"
-  },
-  "why": {
-   "A": "kept only the last factor",
-   "B": "kept only the first factor",
-   "C": "went one factor further",
-   "D": "stopped one factor early"
   }
  },
  {
@@ -2547,18 +2547,18 @@
   "no": 54,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "squared",
+   "C": "used the difference identity",
+   "D": "multiplied",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "65",
    "B": "4225",
    "C": "13",
    "D": "1014",
    "E": "66"
-  },
-  "why": {
-   "B": "squared",
-   "C": "used the difference identity",
-   "D": "multiplied",
-   "E": "slipped by 1"
   }
  },
  {
@@ -2594,18 +2594,18 @@
   "no": 55,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "slipped by 1",
+   "B": "stopped at the inner root",
+   "C": "added the outer numbers first",
+   "D": "forgot the last root"
+  },
   "options": {
    "A": "6",
    "B": "11",
    "C": "8",
    "D": "49",
    "E": "7"
-  },
-  "why": {
-   "A": "slipped by 1",
-   "B": "stopped at the inner root",
-   "C": "added the outer numbers first",
-   "D": "forgot the last root"
   }
  },
  {
@@ -2641,18 +2641,18 @@
   "no": 56,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "slipped by 1",
+   "C": "added a ten-times term",
+   "D": "added 2 in the bracket",
+   "E": "left out the last term"
+  },
   "options": {
    "A": "999001",
    "B": "999000",
    "C": "1007991",
    "D": "999999",
    "E": "998001"
-  },
-  "why": {
-   "A": "slipped by 1",
-   "C": "added a ten-times term",
-   "D": "added 2 in the bracket",
-   "E": "left out the last term"
   }
  },
  {
@@ -2688,18 +2688,18 @@
   "no": 57,
   "key": "E",
   "time": 80,
+  "why": {
+   "A": "added the outer numbers first",
+   "B": "stopped at the inner root",
+   "C": "slipped by 1",
+   "D": "forgot the last root"
+  },
   "options": {
    "A": "9",
    "B": "11",
    "C": "7",
    "D": "64",
    "E": "8"
-  },
-  "why": {
-   "A": "added the outer numbers first",
-   "B": "stopped at the inner root",
-   "C": "slipped by 1",
-   "D": "forgot the last root"
   }
  },
  {
@@ -2737,18 +2737,18 @@
   "no": 58,
   "key": "C",
   "time": 80,
+  "why": {
+   "A": "went one factor further",
+   "B": "stopped one factor early",
+   "D": "kept only the last factor",
+   "E": "kept only the first factor"
+  },
   "options": {
    "A": "1/51",
    "B": "1/49",
    "C": "1/50",
    "D": "49/50",
    "E": "1/2"
-  },
-  "why": {
-   "A": "went one factor further",
-   "B": "stopped one factor early",
-   "D": "kept only the last factor",
-   "E": "kept only the first factor"
   }
  },
  {
@@ -2784,18 +2784,18 @@
   "no": 59,
   "key": "B",
   "time": 80,
+  "why": {
+   "A": "added a ten-times term",
+   "C": "left out the last term",
+   "D": "added 2 in the bracket",
+   "E": "slipped by 1"
+  },
   "options": {
    "A": "796536",
    "B": "788544",
    "C": "787656",
    "D": "789432",
    "E": "788545"
-  },
-  "why": {
-   "A": "added a ten-times term",
-   "C": "left out the last term",
-   "D": "added 2 in the bracket",
-   "E": "slipped by 1"
   }
  },
  {
@@ -2831,18 +2831,18 @@
   "no": 60,
   "key": "A",
   "time": 80,
+  "why": {
+   "B": "compared the two fullness levels",
+   "C": "added the litres again",
+   "D": "ignored the water left",
+   "E": "subtracted the litres"
+  },
   "options": {
    "A": "525 litres",
    "B": "1050 litres",
    "C": "735 litres",
    "D": "350 litres",
    "E": "315 litres"
-  },
-  "why": {
-   "B": "compared the two fullness levels",
-   "C": "added the litres again",
-   "D": "ignored the water left",
-   "E": "subtracted the litres"
   }
  }
 ]

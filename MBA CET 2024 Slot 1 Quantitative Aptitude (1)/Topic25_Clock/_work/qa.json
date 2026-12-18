@@ -28,5 +28,6 @@
   "difficult": 10
  },
  "max_run": 2,
- "pattern": "PYQ Q2 and Q30 (2 marks): counting hand positions (right angles in a day) and a watch that gains a fixed amount per interval; options are counts and clock times ('11 : 36 a.m.'). Medium questions add angles at a given time, coincide/opposite/right-angle times between two hours, faulty clocks (gain/loss per day), mirror images and striking clocks."
+ "pattern": "PYQ Q2 and Q30 (2 marks): counting hand positions (right angles in a day) and a watch that gains a fixed amount per interval; options are counts and clock times ('11 : 36 a.m.'). Medium questions add angles at a given time, coincide/opposite/right-angle times between two hours, faulty clocks (gain/loss per day), mirror images and striking clocks.",
+ "skel_by_rule": false
 }
