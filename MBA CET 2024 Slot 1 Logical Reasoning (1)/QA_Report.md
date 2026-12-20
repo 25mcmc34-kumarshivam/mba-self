@@ -170,3 +170,17 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 
 - 12 sets of five: rows of 5 and 7 (North, South), circles of 5 to 8 (centre, outside), two rows of three (form of the paper) and of four, square table, and two difficult sets with mixed facing.
 - Found and fixed while checking: in the two mixed sets the clues first allowed 2 and 4 arrangements, because the generator assumed that at least two persons face each way. Now the clues alone give exactly one arrangement in all 12 sets.
+
+## Topic19_Character_Puzzle
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The stem and the options are read back from the final PDF; the solver gets only the characters of the figure in their places, tries several hundred rules on the complete figures, and needs exactly one option that fits a rule which works for all of them |
+| 2. Template check (by rule, because the wording is fixed) | max 2 questions per rule |
+| 3. Similarity to all 75 PYQs | max 0.456 (Q4 vs PYQ Q62); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 24 pages viewed as images |
+
+- All figures are drawn by code from the data of the question: crosses, L-shapes, triangles, squares, circles with four and six sectors, wheels, matrices with 3 and 4 numbers, letters in boxes.
+- The rules of the five PYQs (for example top × right + left × bottom) are not used again; the same kinds of figures carry other rules.
+- A second rule that also fits the complete figures can exist, as always in this topic; its answer is never among the options (tested against the whole rule family).

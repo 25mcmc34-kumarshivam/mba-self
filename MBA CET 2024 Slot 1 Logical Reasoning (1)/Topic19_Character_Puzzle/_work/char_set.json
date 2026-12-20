@@ -1,0 +1,4134 @@
+[
+ {
+  "diff": "easy",
+  "concept": "crosses: sum of the arms",
+  "fmt": "numbers",
+  "stem": "Three crosses are made by one rule. Which number is missing in the third cross?",
+  "correct": "31",
+  "wrong": [
+   [
+    "27",
+    "leaves out the left arm"
+   ],
+   [
+    "23",
+    "leaves out the top arm"
+   ],
+   [
+    "30",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "34",
+    "slip of 3 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = sum of the four arms. 12 + 13 + 12 + 6 = 43; 4 + 9 + 6 + 9 = 28; 8 + 6 + 13 + 4 = 31.",
+  "set": null,
+  "data": {
+   "shape": "cross",
+   "figs": [
+    [
+     12,
+     13,
+     12,
+     6,
+     43
+    ],
+    [
+     4,
+     9,
+     6,
+     9,
+     28
+    ],
+    [
+     8,
+     6,
+     13,
+     4,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c01.png",
+  "width": 112,
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "31",
+   "B": "27",
+   "C": "34",
+   "D": "23",
+   "E": "30"
+  },
+  "why": {
+   "B": "leaves out the left arm",
+   "C": "slip of 3 in the calculation",
+   "D": "leaves out the top arm",
+   "E": "slip of 1 in the calculation"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "triangles: sum of the corners",
+  "fmt": "numbers",
+  "stem": "Three triangles are made by one rule. Which number is missing in the third triangle?",
+  "correct": "5",
+  "wrong": [
+   [
+    "15",
+    "leaves out the top corner"
+   ],
+   [
+    "7",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "2",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "4",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: inside = sum of the three corners. 19 + 18 + 14 = 51; 16 + 20 + 8 = 44; 3 + 10 + 5 = 18.",
+  "set": null,
+  "data": {
+   "shape": "tri",
+   "figs": [
+    [
+     19,
+     18,
+     14,
+     51
+    ],
+    [
+     16,
+     20,
+     8,
+     44
+    ],
+    [
+     3,
+     10,
+     null,
+     18
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c02.png",
+  "width": 126,
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "7",
+   "B": "4",
+   "C": "2",
+   "D": "15",
+   "E": "5"
+  },
+  "why": {
+   "A": "slip of 2 in the calculation",
+   "B": "slip of 1 in the calculation",
+   "C": "slip of 3 in the calculation",
+   "D": "leaves out the top corner"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "matrix columns: product",
+  "fmt": "numbers",
+  "stem": "Every column of the matrix follows one rule. Which number is missing?",
+  "correct": "11",
+  "wrong": [
+   [
+    "60",
+    "adds instead of multiplying"
+   ],
+   [
+    "14",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "12",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "13",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: first × second = third. 9 × 11 = 99; 7 × 13 = 91; 11 × 6 = 66.",
+  "set": null,
+  "data": {
+   "shape": "cols",
+   "figs": [
+    [
+     9,
+     11,
+     99
+    ],
+    [
+     7,
+     13,
+     91
+    ],
+    [
+     null,
+     6,
+     66
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c03.png",
+  "width": 38,
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "13",
+   "B": "14",
+   "C": "11",
+   "D": "60",
+   "E": "12"
+  },
+  "why": {
+   "A": "slip of 2 in the calculation",
+   "B": "slip of 3 in the calculation",
+   "D": "adds instead of multiplying",
+   "E": "slip of 1 in the calculation"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "L-shapes: difference",
+  "fmt": "numbers",
+  "stem": "Three L-shapes are made by one rule. Which number is missing in the third one?",
+  "correct": "53",
+  "wrong": [
+   [
+    "43",
+    "subtracts digit by digit without borrowing"
+   ],
+   [
+    "51",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "52",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "55",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: corner = top − right. 35 − 20 = 15; 74 − 28 = 46; 53 − 28 = 25.",
+  "set": null,
+  "data": {
+   "shape": "L",
+   "figs": [
+    [
+     35,
+     20,
+     15
+    ],
+    [
+     74,
+     28,
+     46
+    ],
+    [
+     null,
+     28,
+     25
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c04.png",
+  "width": 100,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "43",
+   "B": "51",
+   "C": "52",
+   "D": "53",
+   "E": "55"
+  },
+  "why": {
+   "A": "subtracts digit by digit without borrowing",
+   "B": "slip of 2 in the calculation",
+   "C": "slip of 1 in the calculation",
+   "E": "slip of 2 in the calculation"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "crosses: sum of the arms",
+  "fmt": "numbers",
+  "stem": "Three crosses are made by one rule. Which number is missing in the third cross?",
+  "correct": "6",
+  "wrong": [
+   [
+    "10",
+    "leaves out the top arm"
+   ],
+   [
+    "8",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "4",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "9",
+    "slip of 3 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = sum of the four arms. 6 + 12 + 14 + 8 = 40; 10 + 9 + 12 + 2 = 33; 4 + 8 + 12 + 6 = 30.",
+  "set": null,
+  "data": {
+   "shape": "cross",
+   "figs": [
+    [
+     6,
+     12,
+     14,
+     8,
+     40
+    ],
+    [
+     10,
+     9,
+     12,
+     2,
+     33
+    ],
+    [
+     4,
+     8,
+     12,
+     null,
+     30
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c05.png",
+  "width": 112,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "6",
+   "B": "10",
+   "C": "9",
+   "D": "8",
+   "E": "4"
+  },
+  "why": {
+   "B": "leaves out the top arm",
+   "C": "slip of 3 in the calculation",
+   "D": "slip of 2 in the calculation",
+   "E": "slip of 2 in the calculation"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "matrix rows: sum",
+  "fmt": "numbers",
+  "stem": "Every row of the matrix follows one rule. Which number is missing?",
+  "correct": "37",
+  "wrong": [
+   [
+    "95",
+    "takes the difference"
+   ],
+   [
+    "27",
+    "slip of 10 in the calculation"
+   ],
+   [
+    "35",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "40",
+    "slip of 3 in the calculation"
+   ]
+  ],
+  "method": "Rule: first + second = third. 18 + 19 = 37; 38 + 21 = 59; 29 + 37 = 66.",
+  "set": null,
+  "data": {
+   "shape": "rows",
+   "figs": [
+    [
+     18,
+     19,
+     37
+    ],
+    [
+     38,
+     21,
+     59
+    ],
+    [
+     29,
+     null,
+     66
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c06.png",
+  "width": 38,
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "40",
+   "B": "95",
+   "C": "27",
+   "D": "37",
+   "E": "35"
+  },
+  "why": {
+   "A": "slip of 3 in the calculation",
+   "B": "takes the difference",
+   "C": "slip of 10 in the calculation",
+   "E": "slip of 2 in the calculation"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "L-shapes: difference",
+  "fmt": "numbers",
+  "stem": "Three L-shapes are made by one rule. Which number is missing in the third one?",
+  "correct": "20",
+  "wrong": [
+   [
+    "74",
+    "adds instead of subtracting"
+   ],
+   [
+    "30",
+    "subtracts digit by digit without borrowing"
+   ],
+   [
+    "19",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "23",
+    "slip of 3 in the calculation"
+   ]
+  ],
+  "method": "Rule: corner = top − right. 53 − 22 = 31; 88 − 11 = 77; 47 − 27 = 20.",
+  "set": null,
+  "data": {
+   "shape": "L",
+   "figs": [
+    [
+     53,
+     22,
+     31
+    ],
+    [
+     88,
+     11,
+     77
+    ],
+    [
+     47,
+     27,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c07.png",
+  "width": 100,
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "74",
+   "B": "30",
+   "C": "23",
+   "D": "19",
+   "E": "20"
+  },
+  "why": {
+   "A": "adds instead of subtracting",
+   "B": "subtracts digit by digit without borrowing",
+   "C": "slip of 3 in the calculation",
+   "D": "slip of 1 in the calculation"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "matrix columns: product",
+  "fmt": "numbers",
+  "stem": "Every column of the matrix follows one rule. Which number is missing?",
+  "correct": "100",
+  "wrong": [
+   [
+    "20",
+    "adds instead of multiplying"
+   ],
+   [
+    "102",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "90",
+    "slip of 10 in the calculation"
+   ],
+   [
+    "103",
+    "slip of 3 in the calculation"
+   ]
+  ],
+  "method": "Rule: first × second = third. 4 × 7 = 28; 4 × 12 = 48; 10 × 10 = 100.",
+  "set": null,
+  "data": {
+   "shape": "cols",
+   "figs": [
+    [
+     4,
+     7,
+     28
+    ],
+    [
+     4,
+     12,
+     48
+    ],
+    [
+     10,
+     10,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c08.png",
+  "width": 38,
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "20",
+   "B": "102",
+   "C": "90",
+   "D": "100",
+   "E": "103"
+  },
+  "why": {
+   "A": "adds instead of multiplying",
+   "B": "slip of 2 in the calculation",
+   "C": "slip of 10 in the calculation",
+   "E": "slip of 3 in the calculation"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "matrix rows: sum",
+  "fmt": "numbers",
+  "stem": "Every row of the matrix follows one rule. Which number is missing?",
+  "correct": "61",
+  "wrong": [
+   [
+    "27",
+    "takes the difference"
+   ],
+   [
+    "45",
+    "adds only one digit"
+   ],
+   [
+    "62",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "59",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: first + second = third. 14 + 36 = 50; 45 + 14 = 59; 44 + 17 = 61.",
+  "set": null,
+  "data": {
+   "shape": "rows",
+   "figs": [
+    [
+     14,
+     36,
+     50
+    ],
+    [
+     45,
+     14,
+     59
+    ],
+    [
+     44,
+     17,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c09.png",
+  "width": 38,
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "61",
+   "B": "62",
+   "C": "59",
+   "D": "27",
+   "E": "45"
+  },
+  "why": {
+   "B": "slip of 1 in the calculation",
+   "C": "slip of 2 in the calculation",
+   "D": "takes the difference",
+   "E": "adds only one digit"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "triangles: sum of the corners",
+  "fmt": "numbers",
+  "stem": "Three triangles are made by one rule. Which number is missing in the third triangle?",
+  "correct": "43",
+  "wrong": [
+   [
+    "23",
+    "leaves out the top corner"
+   ],
+   [
+    "26",
+    "leaves out the right corner"
+   ],
+   [
+    "40",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "42",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: inside = sum of the three corners. 9 + 15 + 9 = 33; 7 + 7 + 18 = 32; 6 + 20 + 17 = 43.",
+  "set": null,
+  "data": {
+   "shape": "tri",
+   "figs": [
+    [
+     9,
+     15,
+     9,
+     33
+    ],
+    [
+     7,
+     7,
+     18,
+     32
+    ],
+    [
+     6,
+     20,
+     17,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c10.png",
+  "width": 126,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "26",
+   "B": "42",
+   "C": "43",
+   "D": "23",
+   "E": "40"
+  },
+  "why": {
+   "A": "leaves out the right corner",
+   "B": "slip of 1 in the calculation",
+   "D": "leaves out the top corner",
+   "E": "slip of 3 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "squares: root of the sum",
+  "fmt": "numbers",
+  "stem": "Three squares are made by one rule. Which number is missing in the third square?",
+  "correct": "11",
+  "wrong": [
+   [
+    "66",
+    "leaves out one corner"
+   ],
+   [
+    "8",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "9",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "13",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = square root of the sum of the corners. 60 + 46 + 13 + 50 = 13²; 40 + 6 + 23 + 12 = 9²; 20 + 21 + 25 + 55 = 11².",
+  "set": null,
+  "data": {
+   "shape": "sq",
+   "figs": [
+    [
+     60,
+     46,
+     13,
+     50,
+     13
+    ],
+    [
+     40,
+     6,
+     23,
+     12,
+     9
+    ],
+    [
+     20,
+     21,
+     25,
+     55,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c11.png",
+  "width": 126,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "66",
+   "B": "11",
+   "C": "8",
+   "D": "9",
+   "E": "13"
+  },
+  "why": {
+   "A": "leaves out one corner",
+   "C": "slip of 3 in the calculation",
+   "D": "slip of 2 in the calculation",
+   "E": "slip of 2 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "triangles: sum of squares",
+  "fmt": "numbers",
+  "stem": "Three triangles are made by one rule. Which number is missing in the third triangle?",
+  "correct": "5",
+  "wrong": [
+   [
+    "157",
+    "adds the corners"
+   ],
+   [
+    "3",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "7",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "6",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: inside = sum of the squares of the corners. 5² + 10² + 3² = 134; 10² + 8² + 7² = 213; 5² + 7² + 10² = 174.",
+  "set": null,
+  "data": {
+   "shape": "tri",
+   "figs": [
+    [
+     5,
+     10,
+     3,
+     134
+    ],
+    [
+     10,
+     8,
+     7,
+     213
+    ],
+    [
+     null,
+     7,
+     10,
+     174
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c12.png",
+  "width": 126,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "3",
+   "B": "7",
+   "C": "6",
+   "D": "157",
+   "E": "5"
+  },
+  "why": {
+   "A": "slip of 2 in the calculation",
+   "B": "slip of 2 in the calculation",
+   "C": "slip of 1 in the calculation",
+   "D": "adds the corners"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "crosses: products of opposite arms, sum",
+  "fmt": "numbers",
+  "stem": "Three crosses are made by one rule. Which number is missing in the third cross?",
+  "correct": "68",
+  "wrong": [
+   [
+    "75",
+    "multiplies neighbours"
+   ],
+   [
+    "32",
+    "takes the difference of the products"
+   ],
+   [
+    "24",
+    "adds all four arms"
+   ],
+   [
+    "69",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = top × bottom + left × right. 6 × 7 + 2 × 10 = 62; 2 × 12 + 5 × 6 = 54; 3 × 6 + 10 × 5 = 68.",
+  "set": null,
+  "data": {
+   "shape": "cross",
+   "figs": [
+    [
+     6,
+     10,
+     7,
+     2,
+     62
+    ],
+    [
+     2,
+     6,
+     12,
+     5,
+     54
+    ],
+    [
+     3,
+     5,
+     6,
+     10,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c13.png",
+  "width": 112,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "24",
+   "B": "68",
+   "C": "75",
+   "D": "32",
+   "E": "69"
+  },
+  "why": {
+   "A": "adds all four arms",
+   "C": "multiplies neighbours",
+   "D": "takes the difference of the products",
+   "E": "slip of 1 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "matrix columns: third part of the sum",
+  "fmt": "numbers",
+  "stem": "Every column of the matrix follows one rule. Which number is missing?",
+  "correct": "57",
+  "wrong": [
+   [
+    "35",
+    "divides by 2"
+   ],
+   [
+    "75",
+    "takes the difference"
+   ],
+   [
+    "13",
+    "does not divide"
+   ],
+   [
+    "58",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: (first + second) ÷ 3 = third. (57 + 24) ÷ 3 = 27; (40 + 50) ÷ 3 = 30; (57 + 9) ÷ 3 = 22.",
+  "set": null,
+  "data": {
+   "shape": "cols",
+   "figs": [
+    [
+     57,
+     24,
+     27
+    ],
+    [
+     40,
+     50,
+     30
+    ],
+    [
+     null,
+     9,
+     22
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c14.png",
+  "width": 38,
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "13",
+   "B": "35",
+   "C": "58",
+   "D": "57",
+   "E": "75"
+  },
+  "why": {
+   "A": "does not divide",
+   "B": "divides by 2",
+   "C": "slip of 1 in the calculation",
+   "E": "takes the difference"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "triangles: sum times a number",
+  "fmt": "numbers",
+  "stem": "Three triangles are made by one rule. Which number is missing in the third triangle?",
+  "correct": "115",
+  "wrong": [
+   [
+    "63",
+    "multiplies only the right number"
+   ],
+   [
+    "15",
+    "takes the difference of left and right"
+   ],
+   [
+    "135",
+    "multiplies left and right"
+   ],
+   [
+    "114",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: inside = (left + right) × top. (12 + 3) × 3 = 45; (8 + 4) × 4 = 48; (13 + 10) × 5 = 115.",
+  "set": null,
+  "data": {
+   "shape": "tri",
+   "figs": [
+    [
+     12,
+     3,
+     3,
+     45
+    ],
+    [
+     8,
+     4,
+     4,
+     48
+    ],
+    [
+     13,
+     5,
+     10,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c15.png",
+  "width": 126,
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "114",
+   "B": "135",
+   "C": "115",
+   "D": "15",
+   "E": "63"
+  },
+  "why": {
+   "A": "slip of 1 in the calculation",
+   "B": "multiplies left and right",
+   "D": "takes the difference of left and right",
+   "E": "multiplies only the right number"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "matrix rows: square and sum",
+  "fmt": "numbers",
+  "stem": "Every row of the matrix follows one rule. Which number is missing?",
+  "correct": "85",
+  "wrong": [
+   [
+    "37",
+    "doubles the first number"
+   ],
+   [
+    "43",
+    "subtracts the second number"
+   ],
+   [
+    "168",
+    "multiplies the two numbers"
+   ],
+   [
+    "83",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: first² + second = third. 8² + 27 = 91; 8² + 24 = 88; 8² + 21 = 85.",
+  "set": null,
+  "data": {
+   "shape": "rows",
+   "figs": [
+    [
+     8,
+     27,
+     91
+    ],
+    [
+     8,
+     24,
+     88
+    ],
+    [
+     8,
+     21,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c16.png",
+  "width": 38,
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "83",
+   "B": "85",
+   "C": "43",
+   "D": "37",
+   "E": "168"
+  },
+  "why": {
+   "A": "slip of 2 in the calculation",
+   "C": "subtracts the second number",
+   "D": "doubles the first number",
+   "E": "multiplies the two numbers"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "L-shapes: square and difference",
+  "fmt": "numbers",
+  "stem": "Three L-shapes are made by one rule. Which number is missing in the third one?",
+  "correct": "199",
+  "wrong": [
+   [
+    "251",
+    "adds the right number"
+   ],
+   [
+    "4",
+    "doubles the top number"
+   ],
+   [
+    "225",
+    "forgets the right number"
+   ],
+   [
+    "197",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: corner = top² − right. 12² − 19 = 125; 15² − 7 = 218; 15² − 26 = 199.",
+  "set": null,
+  "data": {
+   "shape": "L",
+   "figs": [
+    [
+     12,
+     19,
+     125
+    ],
+    [
+     15,
+     7,
+     218
+    ],
+    [
+     15,
+     26,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c17.png",
+  "width": 100,
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "225",
+   "B": "199",
+   "C": "4",
+   "D": "197",
+   "E": "251"
+  },
+  "why": {
+   "A": "forgets the right number",
+   "C": "doubles the top number",
+   "D": "slip of 2 in the calculation",
+   "E": "adds the right number"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "L-shapes: multiple and difference",
+  "fmt": "numbers",
+  "stem": "Three L-shapes are made by one rule. Which number is missing in the third one?",
+  "correct": "58",
+  "wrong": [
+   [
+    "33",
+    "takes 2 × top − right"
+   ],
+   [
+    "92",
+    "adds the right number"
+   ],
+   [
+    "26",
+    "multiplies the right number"
+   ],
+   [
+    "68",
+    "slip of 10 in the calculation"
+   ]
+  ],
+  "method": "Rule: corner = 3 × top − right. 3 × 24 − 15 = 57; 3 × 23 − 5 = 64; 3 × 25 − 17 = 58.",
+  "set": null,
+  "data": {
+   "shape": "L",
+   "figs": [
+    [
+     24,
+     15,
+     57
+    ],
+    [
+     23,
+     5,
+     64
+    ],
+    [
+     25,
+     17,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c18.png",
+  "width": 100,
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "68",
+   "B": "33",
+   "C": "26",
+   "D": "58",
+   "E": "92"
+  },
+  "why": {
+   "A": "slip of 10 in the calculation",
+   "B": "takes 2 × top − right",
+   "C": "multiplies the right number",
+   "E": "adds the right number"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "crosses: half of the sum",
+  "fmt": "numbers",
+  "stem": "Three crosses are made by one rule. Which number is missing in the third cross?",
+  "correct": "26",
+  "wrong": [
+   [
+    "52",
+    "does not divide"
+   ],
+   [
+    "13",
+    "divides by 4"
+   ],
+   [
+    "35",
+    "adds top and bottom only"
+   ],
+   [
+    "36",
+    "slip of 10 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = sum of the four arms ÷ 2. (24 + 21 + 7 + 6) ÷ 2 = 29; (23 + 18 + 6 + 9) ÷ 2 = 28; (22 + 6 + 13 + 11) ÷ 2 = 26.",
+  "set": null,
+  "data": {
+   "shape": "cross",
+   "figs": [
+    [
+     24,
+     21,
+     7,
+     6,
+     29
+    ],
+    [
+     23,
+     18,
+     6,
+     9,
+     28
+    ],
+    [
+     22,
+     6,
+     13,
+     11,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c19.png",
+  "width": 112,
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "36",
+   "B": "13",
+   "C": "26",
+   "D": "35",
+   "E": "52"
+  },
+  "why": {
+   "A": "slip of 10 in the calculation",
+   "B": "divides by 4",
+   "D": "adds top and bottom only",
+   "E": "does not divide"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "matrix with four numbers in a column",
+  "fmt": "numbers",
+  "stem": "Every column of the matrix follows one rule. Which number is missing?",
+  "correct": "13",
+  "wrong": [
+   [
+    "15",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "14",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "16",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "11",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: first + second = third + fourth. 21 + 12 = 29 + 4; 37 + 35 = 14 + 58; 13 + 21 = 31 + 3.",
+  "set": null,
+  "data": {
+   "shape": "cols",
+   "figs": [
+    [
+     21,
+     12,
+     29,
+     4
+    ],
+    [
+     37,
+     35,
+     14,
+     58
+    ],
+    [
+     null,
+     21,
+     31,
+     3
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c20.png",
+  "width": 38,
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "13",
+   "B": "14",
+   "C": "16",
+   "D": "15",
+   "E": "11"
+  },
+  "why": {
+   "B": "slip of 1 in the calculation",
+   "C": "slip of 3 in the calculation",
+   "D": "slip of 2 in the calculation",
+   "E": "slip of 2 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "L-shapes: square and difference",
+  "fmt": "numbers",
+  "stem": "Three L-shapes are made by one rule. Which number is missing in the third one?",
+  "correct": "19",
+  "wrong": [
+   [
+    "16",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "21",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "22",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "18",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: corner = top² − right. 8² − 28 = 36; 14² − 17 = 179; 10² − 19 = 81.",
+  "set": null,
+  "data": {
+   "shape": "L",
+   "figs": [
+    [
+     8,
+     28,
+     36
+    ],
+    [
+     14,
+     17,
+     179
+    ],
+    [
+     10,
+     null,
+     81
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c21.png",
+  "width": 100,
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "21",
+   "B": "19",
+   "C": "18",
+   "D": "16",
+   "E": "22"
+  },
+  "why": {
+   "A": "slip of 2 in the calculation",
+   "C": "slip of 1 in the calculation",
+   "D": "slip of 3 in the calculation",
+   "E": "slip of 3 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "circles with four sectors: equal products",
+  "fmt": "numbers",
+  "stem": "Three circles are made by one rule. Which number is missing in the third circle?",
+  "correct": "4",
+  "wrong": [
+   [
+    "16",
+    "takes the next sectors"
+   ],
+   [
+    "5",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "3",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "1",
+    "slip of 3 in the calculation"
+   ]
+  ],
+  "method": "Rule: the products of opposite sectors are equal. 4 × 12 = 6 × 8; 13 × 15 = 3 × 65; 8 × 9 = 4 × 18.",
+  "set": null,
+  "data": {
+   "shape": "circ",
+   "figs": [
+    [
+     4,
+     6,
+     12,
+     8
+    ],
+    [
+     13,
+     3,
+     15,
+     65
+    ],
+    [
+     8,
+     null,
+     9,
+     18
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c22.png",
+  "width": 100,
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "5",
+   "B": "16",
+   "C": "1",
+   "D": "4",
+   "E": "3"
+  },
+  "why": {
+   "A": "slip of 1 in the calculation",
+   "B": "takes the next sectors",
+   "C": "slip of 3 in the calculation",
+   "E": "slip of 1 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "crosses: half of the sum",
+  "fmt": "numbers",
+  "stem": "Three crosses are made by one rule. Which number is missing in the third cross?",
+  "correct": "8",
+  "wrong": [
+   [
+    "70",
+    "divides by 4"
+   ],
+   [
+    "5",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "10",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "11",
+    "slip of 3 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = sum of the four arms ÷ 2. (19 + 14 + 22 + 17) ÷ 2 = 36; (12 + 13 + 9 + 16) ÷ 2 = 25; (19 + 8 + 11 + 24) ÷ 2 = 31.",
+  "set": null,
+  "data": {
+   "shape": "cross",
+   "figs": [
+    [
+     19,
+     14,
+     22,
+     17,
+     36
+    ],
+    [
+     12,
+     13,
+     9,
+     16,
+     25
+    ],
+    [
+     19,
+     null,
+     11,
+     24,
+     31
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c23.png",
+  "width": 112,
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "70",
+   "B": "8",
+   "C": "11",
+   "D": "5",
+   "E": "10"
+  },
+  "why": {
+   "A": "divides by 4",
+   "C": "slip of 3 in the calculation",
+   "D": "slip of 3 in the calculation",
+   "E": "slip of 2 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "matrix rows: square and sum",
+  "fmt": "numbers",
+  "stem": "Every row of the matrix follows one rule. Which number is missing?",
+  "correct": "34",
+  "wrong": [
+   [
+    "133",
+    "doubles the first number"
+   ],
+   [
+    "33",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "31",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "37",
+    "slip of 3 in the calculation"
+   ]
+  ],
+  "method": "Rule: first² + second = third. 8² + 23 = 87; 11² + 16 = 137; 11² + 34 = 155.",
+  "set": null,
+  "data": {
+   "shape": "rows",
+   "figs": [
+    [
+     8,
+     23,
+     87
+    ],
+    [
+     11,
+     16,
+     137
+    ],
+    [
+     11,
+     null,
+     155
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c24.png",
+  "width": 38,
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "31",
+   "B": "133",
+   "C": "33",
+   "D": "37",
+   "E": "34"
+  },
+  "why": {
+   "A": "slip of 3 in the calculation",
+   "B": "doubles the first number",
+   "C": "slip of 1 in the calculation",
+   "D": "slip of 3 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters and numbers: places multiplied",
+  "fmt": "numbers",
+  "stem": "Letters stand for their places in the alphabet. Every row follows one rule. Which number is missing?",
+  "correct": "30",
+  "wrong": [
+   [
+    "11",
+    "adds the places"
+   ],
+   [
+    "35",
+    "takes the next place"
+   ],
+   [
+    "32",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "31",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: place of the first letter × place of the second letter. M = 13, D = 4: 13 × 4 = 52; D = 4, O = 15: 4 × 15 = 60; E = 5, F = 6: 5 × 6 = 30.",
+  "set": null,
+  "data": {
+   "shape": "rows",
+   "figs": [
+    [
+     13,
+     4,
+     52
+    ],
+    [
+     4,
+     15,
+     60
+    ],
+    [
+     5,
+     6,
+     null
+    ]
+   ],
+   "letters": [
+    0,
+    1
+   ]
+  },
+  "img": "c25.png",
+  "width": 38,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "31",
+   "B": "32",
+   "C": "30",
+   "D": "35",
+   "E": "11"
+  },
+  "why": {
+   "A": "slip of 1 in the calculation",
+   "B": "slip of 2 in the calculation",
+   "D": "takes the next place",
+   "E": "adds the places"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "triangles: product and sum",
+  "fmt": "numbers",
+  "stem": "Three triangles are made by one rule. Which number is missing in the third triangle?",
+  "correct": "7",
+  "wrong": [
+   [
+    "54",
+    "adds all corners"
+   ],
+   [
+    "6",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "5",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "8",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: inside = left × right + top. 4 × 13 + 6 = 58; 4 × 10 + 22 = 62; 9 × 7 + 20 = 83.",
+  "set": null,
+  "data": {
+   "shape": "tri",
+   "figs": [
+    [
+     4,
+     6,
+     13,
+     58
+    ],
+    [
+     4,
+     22,
+     10,
+     62
+    ],
+    [
+     9,
+     20,
+     null,
+     83
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c26.png",
+  "width": 126,
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "54",
+   "B": "7",
+   "C": "6",
+   "D": "5",
+   "E": "8"
+  },
+  "why": {
+   "A": "adds all corners",
+   "C": "slip of 1 in the calculation",
+   "D": "slip of 2 in the calculation",
+   "E": "slip of 1 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "squares: root of the sum",
+  "fmt": "numbers",
+  "stem": "Three squares are made by one rule. Which number is missing in the third square?",
+  "correct": "31",
+  "wrong": [
+   [
+    "32",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "33",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "30",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "41",
+    "slip of 10 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = square root of the sum of the corners. 40 + 59 + 51 + 46 = 14²; 19 + 30 + 11 + 21 = 9²; 34 + 20 + 15 + 31 = 10².",
+  "set": null,
+  "data": {
+   "shape": "sq",
+   "figs": [
+    [
+     40,
+     59,
+     51,
+     46,
+     14
+    ],
+    [
+     19,
+     30,
+     11,
+     21,
+     9
+    ],
+    [
+     34,
+     20,
+     15,
+     null,
+     10
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c27.png",
+  "width": 126,
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "31",
+   "B": "32",
+   "C": "41",
+   "D": "30",
+   "E": "33"
+  },
+  "why": {
+   "B": "slip of 1 in the calculation",
+   "C": "slip of 10 in the calculation",
+   "D": "slip of 1 in the calculation",
+   "E": "slip of 2 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "wheel: clockwise step",
+  "fmt": "numbers",
+  "stem": "The numbers in the wheel follow one rule. Which number is missing?",
+  "correct": "49",
+  "wrong": [
+   [
+    "50",
+    "doubles and forgets the 1"
+   ],
+   [
+    "51",
+    "adds 1 instead of taking it away"
+   ],
+   [
+    "37",
+    "adds 12 again"
+   ],
+   [
+    "61",
+    "takes the mean of the neighbours"
+   ]
+  ],
+  "method": "Rule: clockwise, every number is twice the one before it less 1. 25 × 2 − 1 = 49, 49 × 2 − 1 = 97.",
+  "set": null,
+  "data": {
+   "shape": "wheel",
+   "figs": [
+    [
+     4,
+     7,
+     13,
+     25,
+     null,
+     97,
+     193,
+     385
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c28.png",
+  "width": 40,
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "37",
+   "B": "51",
+   "C": "49",
+   "D": "50",
+   "E": "61"
+  },
+  "why": {
+   "A": "adds 12 again",
+   "B": "adds 1 instead of taking it away",
+   "D": "doubles and forgets the 1",
+   "E": "takes the mean of the neighbours"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "L-shapes: multiple and difference",
+  "fmt": "numbers",
+  "stem": "Three L-shapes are made by one rule. Which number is missing in the third one?",
+  "correct": "16",
+  "wrong": [
+   [
+    "24",
+    "takes 2 × top − right"
+   ],
+   [
+    "18",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "19",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "17",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: corner = 3 × top − right. 3 × 22 − 24 = 42; 3 × 13 − 21 = 18; 3 × 16 − 8 = 40.",
+  "set": null,
+  "data": {
+   "shape": "L",
+   "figs": [
+    [
+     22,
+     24,
+     42
+    ],
+    [
+     13,
+     21,
+     18
+    ],
+    [
+     null,
+     8,
+     40
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c29.png",
+  "width": 100,
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "19",
+   "B": "17",
+   "C": "16",
+   "D": "24",
+   "E": "18"
+  },
+  "why": {
+   "A": "slip of 3 in the calculation",
+   "B": "slip of 1 in the calculation",
+   "D": "takes 2 × top − right",
+   "E": "slip of 2 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "squares: product of differences",
+  "fmt": "numbers",
+  "stem": "Three squares are made by one rule. Which number is missing in the third square?",
+  "correct": "70",
+  "wrong": [
+   [
+    "19",
+    "adds the two differences"
+   ],
+   [
+    "18",
+    "takes the differences along the sides"
+   ],
+   [
+    "49",
+    "adds all corners"
+   ],
+   [
+    "71",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = (upper left − lower right) × (upper right − lower left). (21 − 8) × (10 − 8) = 26; (14 − 4) × (19 − 3) = 160; (20 − 6) × (14 − 9) = 70.",
+  "set": null,
+  "data": {
+   "shape": "sq",
+   "figs": [
+    [
+     21,
+     10,
+     8,
+     8,
+     26
+    ],
+    [
+     14,
+     19,
+     4,
+     3,
+     160
+    ],
+    [
+     20,
+     14,
+     6,
+     9,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c30.png",
+  "width": 126,
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "18",
+   "B": "71",
+   "C": "19",
+   "D": "70",
+   "E": "49"
+  },
+  "why": {
+   "A": "takes the differences along the sides",
+   "B": "slip of 1 in the calculation",
+   "C": "adds the two differences",
+   "E": "adds all corners"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "matrix with four numbers in a column",
+  "fmt": "numbers",
+  "stem": "Every column of the matrix follows one rule. Which number is missing?",
+  "correct": "21",
+  "wrong": [
+   [
+    "67",
+    "adds all three numbers"
+   ],
+   [
+    "13",
+    "adds the first and the third"
+   ],
+   [
+    "22",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "19",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: first + second = third + fourth. 27 + 34 = 36 + 25; 14 + 11 = 17 + 8; 17 + 27 = 23 + 21.",
+  "set": null,
+  "data": {
+   "shape": "cols",
+   "figs": [
+    [
+     27,
+     34,
+     36,
+     25
+    ],
+    [
+     14,
+     11,
+     17,
+     8
+    ],
+    [
+     17,
+     27,
+     23,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c31.png",
+  "width": 38,
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "19",
+   "B": "13",
+   "C": "22",
+   "D": "67",
+   "E": "21"
+  },
+  "why": {
+   "A": "slip of 2 in the calculation",
+   "B": "adds the first and the third",
+   "C": "slip of 1 in the calculation",
+   "D": "adds all three numbers"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "crosses: products of opposite arms, difference",
+  "fmt": "numbers",
+  "stem": "Three crosses are made by one rule. Which number is missing in the third cross?",
+  "correct": "10",
+  "wrong": [
+   [
+    "13",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "11",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "12",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "8",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = top × bottom − left × right. 14 × 12 − 4 × 6 = 144; 7 × 9 − 4 × 4 = 47; 8 × 10 − 2 × 3 = 74.",
+  "set": null,
+  "data": {
+   "shape": "cross",
+   "figs": [
+    [
+     14,
+     6,
+     12,
+     4,
+     144
+    ],
+    [
+     7,
+     4,
+     9,
+     4,
+     47
+    ],
+    [
+     8,
+     3,
+     null,
+     2,
+     74
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c32.png",
+  "width": 112,
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "11",
+   "B": "12",
+   "C": "10",
+   "D": "8",
+   "E": "13"
+  },
+  "why": {
+   "A": "slip of 1 in the calculation",
+   "B": "slip of 2 in the calculation",
+   "D": "slip of 2 in the calculation",
+   "E": "slip of 3 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "circles with six sectors: digit sums",
+  "fmt": "numbers",
+  "stem": "Each circle has six digits round a number. Which number is missing in the third circle?",
+  "correct": "192",
+  "wrong": [
+   [
+    "28",
+    "adds all six digits"
+   ],
+   [
+    "144",
+    "multiplies the sums of left and right halves"
+   ],
+   [
+    "56",
+    "adds the two sums twice"
+   ],
+   [
+    "182",
+    "slip of 10 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = sum of the upper digits × sum of the lower digits. (6 + 3 + 9) × (7 + 8 + 5) = 360; (1 + 3 + 8) × (4 + 6 + 5) = 180; (5 + 1 + 6) × (7 + 3 + 6) = 192.",
+  "set": null,
+  "data": {
+   "shape": "spokes",
+   "figs": [
+    [
+     6,
+     3,
+     9,
+     7,
+     8,
+     5,
+     360
+    ],
+    [
+     1,
+     3,
+     8,
+     4,
+     6,
+     5,
+     180
+    ],
+    [
+     5,
+     1,
+     6,
+     7,
+     3,
+     6,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c33.png",
+  "width": 112,
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "56",
+   "B": "182",
+   "C": "144",
+   "D": "28",
+   "E": "192"
+  },
+  "why": {
+   "A": "adds the two sums twice",
+   "B": "slip of 10 in the calculation",
+   "C": "multiplies the sums of left and right halves",
+   "D": "adds all six digits"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters and numbers: places multiplied",
+  "fmt": "letters",
+  "stem": "Letters stand for their places in the alphabet. Every row follows one rule. Which letter is missing?",
+  "correct": "O",
+  "wrong": [
+   [
+    "N",
+    "takes the next place"
+   ],
+   [
+    "P",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "R",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "M",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: place of the first letter × place of the second letter. D = 4, J = 10: 4 × 10 = 40; E = 5, H = 8: 5 × 8 = 40; N = 14, O = 15: 14 × 15 = 210.",
+  "set": null,
+  "data": {
+   "shape": "rows",
+   "figs": [
+    [
+     4,
+     10,
+     40
+    ],
+    [
+     5,
+     8,
+     40
+    ],
+    [
+     14,
+     null,
+     210
+    ]
+   ],
+   "letters": [
+    0,
+    1
+   ]
+  },
+  "img": "c34.png",
+  "width": 38,
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "O",
+   "B": "M",
+   "C": "P",
+   "D": "N",
+   "E": "R"
+  },
+  "why": {
+   "B": "slip of 2 in the calculation",
+   "C": "slip of 1 in the calculation",
+   "D": "takes the next place",
+   "E": "slip of 3 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "matrix columns: third part of the sum",
+  "fmt": "numbers",
+  "stem": "Every column of the matrix follows one rule. Which number is missing?",
+  "correct": "20",
+  "wrong": [
+   [
+    "30",
+    "divides by 2"
+   ],
+   [
+    "8",
+    "takes the difference"
+   ],
+   [
+    "60",
+    "does not divide"
+   ],
+   [
+    "21",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: (first + second) ÷ 3 = third. (32 + 16) ÷ 3 = 16; (32 + 37) ÷ 3 = 23; (42 + 18) ÷ 3 = 20.",
+  "set": null,
+  "data": {
+   "shape": "cols",
+   "figs": [
+    [
+     32,
+     16,
+     16
+    ],
+    [
+     32,
+     37,
+     23
+    ],
+    [
+     42,
+     18,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c35.png",
+  "width": 38,
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "60",
+   "B": "21",
+   "C": "20",
+   "D": "8",
+   "E": "30"
+  },
+  "why": {
+   "A": "does not divide",
+   "B": "slip of 1 in the calculation",
+   "D": "takes the difference",
+   "E": "divides by 2"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "matrix rows: the same product",
+  "fmt": "numbers",
+  "stem": "Every row of the matrix follows one rule. Which number is missing?",
+  "correct": "4",
+  "wrong": [
+   [
+    "7",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "6",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "3",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "2",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: the product of every row is 240. 15 × 2 × 8 = 240; 4 × 3 × 20 = 240; 12 × 4 × 5 = 240.",
+  "set": null,
+  "data": {
+   "shape": "rows",
+   "figs": [
+    [
+     15,
+     2,
+     8
+    ],
+    [
+     4,
+     3,
+     20
+    ],
+    [
+     12,
+     null,
+     5
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c36.png",
+  "width": 38,
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "4",
+   "B": "7",
+   "C": "3",
+   "D": "6",
+   "E": "2"
+  },
+  "why": {
+   "B": "slip of 3 in the calculation",
+   "C": "slip of 1 in the calculation",
+   "D": "slip of 2 in the calculation",
+   "E": "slip of 2 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "circles with six sectors: digit sums",
+  "fmt": "numbers",
+  "stem": "Each circle has six digits round a number. Which number is missing in the third circle?",
+  "correct": "380",
+  "wrong": [
+   [
+    "39",
+    "adds all six digits"
+   ],
+   [
+    "208",
+    "multiplies the sums of left and right halves"
+   ],
+   [
+    "78",
+    "adds the two sums twice"
+   ],
+   [
+    "377",
+    "slip of 3 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = sum of the upper digits × sum of the lower digits. (2 + 6 + 6) × (3 + 4 + 5) = 168; (3 + 6 + 5) × (9 + 7 + 8) = 336; (7 + 8 + 5) × (9 + 2 + 8) = 380.",
+  "set": null,
+  "data": {
+   "shape": "spokes",
+   "figs": [
+    [
+     2,
+     6,
+     6,
+     3,
+     4,
+     5,
+     168
+    ],
+    [
+     3,
+     6,
+     5,
+     9,
+     7,
+     8,
+     336
+    ],
+    [
+     7,
+     8,
+     5,
+     9,
+     2,
+     8,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c37.png",
+  "width": 112,
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "78",
+   "B": "208",
+   "C": "39",
+   "D": "377",
+   "E": "380"
+  },
+  "why": {
+   "A": "adds the two sums twice",
+   "B": "multiplies the sums of left and right halves",
+   "C": "adds all six digits",
+   "D": "slip of 3 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "matrix rows: the same product",
+  "fmt": "numbers",
+  "stem": "Every row of the matrix follows one rule. Which number is missing?",
+  "correct": "36",
+  "wrong": [
+   [
+    "72",
+    "multiplies only two numbers"
+   ],
+   [
+    "37",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "34",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "38",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: the product of every row is 360. 18 × 4 × 5 = 360; 9 × 8 × 5 = 360; 5 × 2 × 36 = 360.",
+  "set": null,
+  "data": {
+   "shape": "rows",
+   "figs": [
+    [
+     18,
+     4,
+     5
+    ],
+    [
+     9,
+     8,
+     5
+    ],
+    [
+     5,
+     2,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c38.png",
+  "width": 38,
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "34",
+   "B": "72",
+   "C": "36",
+   "D": "38",
+   "E": "37"
+  },
+  "why": {
+   "A": "slip of 2 in the calculation",
+   "B": "multiplies only two numbers",
+   "D": "slip of 2 in the calculation",
+   "E": "slip of 1 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "triangles: product and sum",
+  "fmt": "numbers",
+  "stem": "Three triangles are made by one rule. Which number is missing in the third triangle?",
+  "correct": "68",
+  "wrong": [
+   [
+    "44",
+    "subtracts the top number"
+   ],
+   [
+    "103",
+    "multiplies left and top"
+   ],
+   [
+    "27",
+    "adds all corners"
+   ],
+   [
+    "67",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: inside = left × right + top. 9 × 7 + 5 = 68; 12 × 12 + 20 = 164; 8 × 7 + 12 = 68.",
+  "set": null,
+  "data": {
+   "shape": "tri",
+   "figs": [
+    [
+     9,
+     5,
+     7,
+     68
+    ],
+    [
+     12,
+     20,
+     12,
+     164
+    ],
+    [
+     8,
+     12,
+     7,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c39.png",
+  "width": 126,
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "68",
+   "B": "27",
+   "C": "103",
+   "D": "44",
+   "E": "67"
+  },
+  "why": {
+   "B": "adds all corners",
+   "C": "multiplies left and top",
+   "D": "subtracts the top number",
+   "E": "slip of 1 in the calculation"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "squares: product of differences",
+  "fmt": "numbers",
+  "stem": "Three squares are made by one rule. Which number is missing in the third square?",
+  "correct": "17",
+  "wrong": [
+   [
+    "124",
+    "adds the two differences"
+   ],
+   [
+    "102",
+    "adds all corners"
+   ],
+   [
+    "18",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "15",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = (upper left − lower right) × (upper right − lower left). (20 − 6) × (25 − 6) = 266; (21 − 5) × (17 − 8) = 144; (17 − 7) × (17 − 4) = 130.",
+  "set": null,
+  "data": {
+   "shape": "sq",
+   "figs": [
+    [
+     20,
+     25,
+     6,
+     6,
+     266
+    ],
+    [
+     21,
+     17,
+     5,
+     8,
+     144
+    ],
+    [
+     17,
+     null,
+     7,
+     4,
+     130
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c40.png",
+  "width": 126,
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "18",
+   "B": "124",
+   "C": "15",
+   "D": "17",
+   "E": "102"
+  },
+  "why": {
+   "A": "slip of 1 in the calculation",
+   "B": "adds the two differences",
+   "C": "slip of 2 in the calculation",
+   "E": "adds all corners"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "matrix with four numbers in a row",
+  "fmt": "numbers",
+  "stem": "Every row of the matrix follows one rule. Which number is missing?",
+  "correct": "4",
+  "wrong": [
+   [
+    "13",
+    "adds the first two numbers"
+   ],
+   [
+    "12",
+    "multiplies the first and the third"
+   ],
+   [
+    "3",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "2",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: first × second − third = fourth. 7 × 11 − 20 = 57; 4 × 11 − 19 = 25; 3 × 10 − 4 = 26.",
+  "set": null,
+  "data": {
+   "shape": "rows",
+   "figs": [
+    [
+     7,
+     11,
+     20,
+     57
+    ],
+    [
+     4,
+     11,
+     19,
+     25
+    ],
+    [
+     3,
+     10,
+     null,
+     26
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c41.png",
+  "width": 50,
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "12",
+   "B": "3",
+   "C": "2",
+   "D": "4",
+   "E": "13"
+  },
+  "why": {
+   "A": "multiplies the first and the third",
+   "B": "slip of 1 in the calculation",
+   "C": "slip of 2 in the calculation",
+   "E": "adds the first two numbers"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "circles with four sectors: equal products",
+  "fmt": "numbers",
+  "stem": "Three circles are made by one rule. Which number is missing in the third circle?",
+  "correct": "12",
+  "wrong": [
+   [
+    "15",
+    "adds opposite sectors"
+   ],
+   [
+    "27",
+    "multiplies neighbours"
+   ],
+   [
+    "3",
+    "takes the next sectors"
+   ],
+   [
+    "14",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: the products of opposite sectors are equal. 15 × 12 = 9 × 20; 18 × 17 = 3 × 102; 18 × 6 = 9 × 12.",
+  "set": null,
+  "data": {
+   "shape": "circ",
+   "figs": [
+    [
+     15,
+     9,
+     12,
+     20
+    ],
+    [
+     18,
+     3,
+     17,
+     102
+    ],
+    [
+     18,
+     9,
+     6,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c42.png",
+  "width": 100,
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "14",
+   "B": "12",
+   "C": "27",
+   "D": "15",
+   "E": "3"
+  },
+  "why": {
+   "A": "slip of 2 in the calculation",
+   "C": "multiplies neighbours",
+   "D": "adds opposite sectors",
+   "E": "takes the next sectors"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "crosses: products of opposite arms, sum",
+  "fmt": "numbers",
+  "stem": "Three crosses are made by one rule. Which number is missing in the third cross?",
+  "correct": "5",
+  "wrong": [
+   [
+    "7",
+    "multiplies neighbours"
+   ],
+   [
+    "41",
+    "takes the difference of the products"
+   ],
+   [
+    "31",
+    "adds all four arms"
+   ],
+   [
+    "3",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = top × bottom + left × right. 10 × 12 + 12 × 6 = 192; 11 × 9 + 2 × 8 = 115; 5 × 2 + 9 × 4 = 46.",
+  "set": null,
+  "data": {
+   "shape": "cross",
+   "figs": [
+    [
+     10,
+     6,
+     12,
+     12,
+     192
+    ],
+    [
+     11,
+     8,
+     9,
+     2,
+     115
+    ],
+    [
+     null,
+     4,
+     2,
+     9,
+     46
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c43.png",
+  "width": 112,
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "5",
+   "B": "3",
+   "C": "7",
+   "D": "41",
+   "E": "31"
+  },
+  "why": {
+   "B": "slip of 2 in the calculation",
+   "C": "multiplies neighbours",
+   "D": "takes the difference of the products",
+   "E": "adds all four arms"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "wheel: opposite sectors",
+  "fmt": "numbers",
+  "stem": "The numbers in the wheel follow one rule. Which number is missing?",
+  "correct": "6",
+  "wrong": [
+   [
+    "36",
+    "squares instead of finding the cube root"
+   ],
+   [
+    "72",
+    "divides 216 by 3"
+   ],
+   [
+    "8",
+    "wrong cube root"
+   ],
+   [
+    "14",
+    "takes a square root"
+   ]
+  ],
+  "method": "Rule: opposite sectors: one number is the cube of the other. 4³ = 64, 6³ = 216, 3³ = 27, 5³ = 125.",
+  "set": null,
+  "data": {
+   "shape": "wheel",
+   "figs": [
+    [
+     4,
+     null,
+     3,
+     5,
+     64,
+     216,
+     27,
+     125
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c44.png",
+  "width": 40,
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "72",
+   "B": "8",
+   "C": "36",
+   "D": "14",
+   "E": "6"
+  },
+  "why": {
+   "A": "divides 216 by 3",
+   "B": "wrong cube root",
+   "C": "squares instead of finding the cube root",
+   "D": "takes a square root"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "crosses: products of opposite arms, difference",
+  "fmt": "numbers",
+  "stem": "Three crosses are made by one rule. Which number is missing in the third cross?",
+  "correct": "120",
+  "wrong": [
+   [
+    "180",
+    "adds the products"
+   ],
+   [
+    "15",
+    "multiplies neighbours"
+   ],
+   [
+    "139",
+    "subtracts the side arms singly"
+   ],
+   [
+    "123",
+    "slip of 3 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = top × bottom − left × right. 13 × 9 − 4 × 7 = 89; 12 × 10 − 8 × 3 = 96; 15 × 10 − 6 × 5 = 120.",
+  "set": null,
+  "data": {
+   "shape": "cross",
+   "figs": [
+    [
+     13,
+     7,
+     9,
+     4,
+     89
+    ],
+    [
+     12,
+     3,
+     10,
+     8,
+     96
+    ],
+    [
+     15,
+     5,
+     10,
+     6,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c45.png",
+  "width": 112,
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "120",
+   "B": "139",
+   "C": "123",
+   "D": "180",
+   "E": "15"
+  },
+  "why": {
+   "B": "subtracts the side arms singly",
+   "C": "slip of 3 in the calculation",
+   "D": "adds the products",
+   "E": "multiplies neighbours"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "wheel: opposite sectors",
+  "fmt": "numbers",
+  "stem": "The numbers in the wheel follow one rule. Which number is missing?",
+  "correct": "145",
+  "wrong": [
+   [
+    "144",
+    "forgets to add 1"
+   ],
+   [
+    "143",
+    "takes 1 away"
+   ],
+   [
+    "146",
+    "adds 2"
+   ],
+   [
+    "24",
+    "doubles instead of squaring"
+   ]
+  ],
+  "method": "Rule: opposite sectors: lower number = upper number² + 1. 7² + 1 = 50, 9² + 1 = 82, 12² + 1 = 145, 5² + 1 = 26.",
+  "set": null,
+  "data": {
+   "shape": "wheel",
+   "figs": [
+    [
+     7,
+     9,
+     12,
+     5,
+     50,
+     82,
+     null,
+     26
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c46.png",
+  "width": 40,
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "146",
+   "B": "24",
+   "C": "143",
+   "D": "145",
+   "E": "144"
+  },
+  "why": {
+   "A": "adds 2",
+   "B": "doubles instead of squaring",
+   "C": "takes 1 away",
+   "E": "forgets to add 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "triangles: sum of squares",
+  "fmt": "numbers",
+  "stem": "Three triangles are made by one rule. Which number is missing in the third triangle?",
+  "correct": "125",
+  "wrong": [
+   [
+    "17",
+    "adds the corners"
+   ],
+   [
+    "119",
+    "squares only two corners"
+   ],
+   [
+    "120",
+    "multiplies the corners"
+   ],
+   [
+    "122",
+    "slip of 3 in the calculation"
+   ]
+  ],
+  "method": "Rule: inside = sum of the squares of the corners. 9² + 5² + 4² = 122; 4² + 4² + 8² = 96; 4² + 10² + 3² = 125.",
+  "set": null,
+  "data": {
+   "shape": "tri",
+   "figs": [
+    [
+     9,
+     5,
+     4,
+     122
+    ],
+    [
+     4,
+     4,
+     8,
+     96
+    ],
+    [
+     4,
+     10,
+     3,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c47.png",
+  "width": 126,
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "17",
+   "B": "122",
+   "C": "125",
+   "D": "119",
+   "E": "120"
+  },
+  "why": {
+   "A": "adds the corners",
+   "B": "slip of 3 in the calculation",
+   "D": "squares only two corners",
+   "E": "multiplies the corners"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "matrix with four numbers in a row",
+  "fmt": "numbers",
+  "stem": "Every row of the matrix follows one rule. Which number is missing?",
+  "correct": "15",
+  "wrong": [
+   [
+    "69",
+    "adds the third number"
+   ],
+   [
+    "40",
+    "adds the first two numbers"
+   ],
+   [
+    "155",
+    "multiplies the first and the third"
+   ],
+   [
+    "13",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: first × second − third = fourth. 8 × 7 − 8 = 48; 4 × 7 − 27 = 1; 6 × 7 − 27 = 15.",
+  "set": null,
+  "data": {
+   "shape": "rows",
+   "figs": [
+    [
+     8,
+     7,
+     8,
+     48
+    ],
+    [
+     4,
+     7,
+     27,
+     1
+    ],
+    [
+     6,
+     7,
+     27,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c48.png",
+  "width": 50,
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "13",
+   "B": "15",
+   "C": "40",
+   "D": "69",
+   "E": "155"
+  },
+  "why": {
+   "A": "slip of 2 in the calculation",
+   "C": "adds the first two numbers",
+   "D": "adds the third number",
+   "E": "multiplies the first and the third"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "triangles: sum times a number",
+  "fmt": "numbers",
+  "stem": "Three triangles are made by one rule. Which number is missing in the third triangle?",
+  "correct": "5",
+  "wrong": [
+   [
+    "17",
+    "multiplies only the right number"
+   ],
+   [
+    "10",
+    "takes the difference of left and right"
+   ],
+   [
+    "33",
+    "multiplies left and right"
+   ],
+   [
+    "2",
+    "slip of 3 in the calculation"
+   ]
+  ],
+  "method": "Rule: inside = (left + right) × top. (3 + 5) × 7 = 56; (7 + 12) × 9 = 171; (9 + 3) × 5 = 60.",
+  "set": null,
+  "data": {
+   "shape": "tri",
+   "figs": [
+    [
+     3,
+     7,
+     5,
+     56
+    ],
+    [
+     7,
+     9,
+     12,
+     171
+    ],
+    [
+     9,
+     null,
+     3,
+     60
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c49.png",
+  "width": 126,
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "2",
+   "B": "10",
+   "C": "17",
+   "D": "33",
+   "E": "5"
+  },
+  "why": {
+   "A": "slip of 3 in the calculation",
+   "B": "takes the difference of left and right",
+   "C": "multiplies only the right number",
+   "D": "multiplies left and right"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "wheel: clockwise step",
+  "fmt": "numbers",
+  "stem": "The numbers in the wheel follow one rule. Which number is missing?",
+  "correct": "127",
+  "wrong": [
+   [
+    "126",
+    "doubles and forgets the 1"
+   ],
+   [
+    "95",
+    "adds 32 once more"
+   ],
+   [
+    "128",
+    "adds 2 instead of 1"
+   ],
+   [
+    "159",
+    "takes the mean of the neighbours"
+   ]
+  ],
+  "method": "Rule: clockwise, every number is twice the one before it plus 1. 63 × 2 + 1 = 127, 127 × 2 + 1 = 255.",
+  "set": null,
+  "data": {
+   "shape": "wheel",
+   "figs": [
+    [
+     3,
+     7,
+     15,
+     31,
+     63,
+     null,
+     255,
+     511
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c50.png",
+  "width": 40,
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "159",
+   "B": "128",
+   "C": "126",
+   "D": "127",
+   "E": "95"
+  },
+  "why": {
+   "A": "takes the mean of the neighbours",
+   "B": "adds 2 instead of 1",
+   "C": "doubles and forgets the 1",
+   "E": "adds 32 once more"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "triangles: square of a sum",
+  "fmt": "numbers",
+  "stem": "Three triangles are made by one rule. Which number is missing in the third triangle?",
+  "correct": "41",
+  "wrong": [
+   [
+    "87",
+    "adds the top number"
+   ],
+   [
+    "11",
+    "squares singly"
+   ],
+   [
+    "38",
+    "multiplies left and right"
+   ],
+   [
+    "31",
+    "slip of 10 in the calculation"
+   ]
+  ],
+  "method": "Rule: inside = (left + right)² − top. (7 + 6)² − 28 = 141; (6 + 8)² − 8 = 188; (5 + 3)² − 23 = 41.",
+  "set": null,
+  "data": {
+   "shape": "tri",
+   "figs": [
+    [
+     7,
+     28,
+     6,
+     141
+    ],
+    [
+     6,
+     8,
+     8,
+     188
+    ],
+    [
+     5,
+     23,
+     3,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c51.png",
+  "width": 126,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "38",
+   "B": "11",
+   "C": "31",
+   "D": "41",
+   "E": "87"
+  },
+  "why": {
+   "A": "multiplies left and right",
+   "B": "squares singly",
+   "C": "slip of 10 in the calculation",
+   "E": "adds the top number"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "matrix rows: digits turned round",
+  "fmt": "numbers",
+  "stem": "Every row of the matrix follows one rule. Which number is missing?",
+  "correct": "72",
+  "wrong": [
+   [
+    "90",
+    "adds without turning the digits round"
+   ],
+   [
+    "108",
+    "turns the second number round as well"
+   ],
+   [
+    "126",
+    "turns only the second number round"
+   ],
+   [
+    "62",
+    "slip of 10 in the calculation"
+   ]
+  ],
+  "method": "Rule: turn the digits of the first number round and add the second. 48 → 84, 84 + 38 = 122; 21 → 12, 12 + 12 = 24; 53 → 35, 35 + 37 = 72.",
+  "set": null,
+  "data": {
+   "shape": "rows",
+   "figs": [
+    [
+     48,
+     38,
+     122
+    ],
+    [
+     21,
+     12,
+     24
+    ],
+    [
+     53,
+     37,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c52.png",
+  "width": 38,
+  "no": 52,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "126",
+   "B": "72",
+   "C": "62",
+   "D": "90",
+   "E": "108"
+  },
+  "why": {
+   "A": "turns only the second number round",
+   "C": "slip of 10 in the calculation",
+   "D": "adds without turning the digits round",
+   "E": "turns the second number round as well"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "circles with six sectors: numbers of three digits",
+  "fmt": "numbers",
+  "stem": "Each circle has six digits round a number. Which number is missing in the third circle?",
+  "correct": "89",
+  "wrong": [
+   [
+    "267",
+    "does not divide"
+   ],
+   [
+    "130",
+    "multiplies the digit sums"
+   ],
+   [
+    "56",
+    "reads the lower digits from right to left"
+   ],
+   [
+    "87",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: read the upper and the lower digits as numbers; centre = difference ÷ 3. (534 − 189) ÷ 3 = 115; (834 − 327) ÷ 3 = 169; (514 − 247) ÷ 3 = 89.",
+  "set": null,
+  "data": {
+   "shape": "spokes",
+   "figs": [
+    [
+     1,
+     8,
+     9,
+     5,
+     3,
+     4,
+     115
+    ],
+    [
+     8,
+     3,
+     4,
+     3,
+     2,
+     7,
+     169
+    ],
+    [
+     2,
+     4,
+     7,
+     5,
+     1,
+     4,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c53.png",
+  "width": 112,
+  "no": 53,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "56",
+   "B": "87",
+   "C": "130",
+   "D": "267",
+   "E": "89"
+  },
+  "why": {
+   "A": "reads the lower digits from right to left",
+   "B": "slip of 2 in the calculation",
+   "C": "multiplies the digit sums",
+   "D": "does not divide"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "triangles: square of a sum",
+  "fmt": "numbers",
+  "stem": "Three triangles are made by one rule. Which number is missing in the third triangle?",
+  "correct": "8",
+  "wrong": [
+   [
+    "34",
+    "multiplies left and right"
+   ],
+   [
+    "7",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "10",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "6",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: inside = (left + right)² − top. (5 + 8)² − 24 = 145; (6 + 8)² − 24 = 172; (8 + 2)² − 16 = 84.",
+  "set": null,
+  "data": {
+   "shape": "tri",
+   "figs": [
+    [
+     5,
+     24,
+     8,
+     145
+    ],
+    [
+     6,
+     24,
+     8,
+     172
+    ],
+    [
+     null,
+     16,
+     2,
+     84
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c54.png",
+  "width": 126,
+  "no": 54,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "8",
+   "B": "10",
+   "C": "34",
+   "D": "7",
+   "E": "6"
+  },
+  "why": {
+   "B": "slip of 2 in the calculation",
+   "C": "multiplies left and right",
+   "D": "slip of 1 in the calculation",
+   "E": "slip of 2 in the calculation"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "crosses: squares and a product",
+  "fmt": "numbers",
+  "stem": "Three crosses are made by one rule. Which number is missing in the third cross?",
+  "correct": "194",
+  "wrong": [
+   [
+    "206",
+    "adds the product"
+   ],
+   [
+    "94",
+    "multiplies top and bottom"
+   ],
+   [
+    "87",
+    "squares the side arms"
+   ],
+   [
+    "192",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = top² + bottom² − left × right. 9² + 7² − 9 × 10 = 40; 12² + 10² − 11 × 7 = 167; 10² + 10² − 3 × 2 = 194.",
+  "set": null,
+  "data": {
+   "shape": "cross",
+   "figs": [
+    [
+     9,
+     10,
+     7,
+     9,
+     40
+    ],
+    [
+     12,
+     7,
+     10,
+     11,
+     167
+    ],
+    [
+     10,
+     2,
+     10,
+     3,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c55.png",
+  "width": 112,
+  "no": 55,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "87",
+   "B": "192",
+   "C": "206",
+   "D": "94",
+   "E": "194"
+  },
+  "why": {
+   "A": "squares the side arms",
+   "B": "slip of 2 in the calculation",
+   "C": "adds the product",
+   "D": "multiplies top and bottom"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "letters and numbers: two operations",
+  "fmt": "numbers",
+  "stem": "Letters stand for their places in the alphabet. Every column follows one rule. Which number is missing?",
+  "correct": "160",
+  "wrong": [
+   [
+    "192",
+    "multiplies the places"
+   ],
+   [
+    "28",
+    "adds the places"
+   ],
+   [
+    "268",
+    "squares the lower letter"
+   ],
+   [
+    "161",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: place of the upper letter squared + place of the lower letter. M = 13, S = 19: 13² + 19 = 188; E = 5, P = 16: 5² + 16 = 41; L = 12, P = 16: 12² + 16 = 160.",
+  "set": null,
+  "data": {
+   "shape": "cols",
+   "figs": [
+    [
+     13,
+     19,
+     188
+    ],
+    [
+     5,
+     16,
+     41
+    ],
+    [
+     12,
+     16,
+     null
+    ]
+   ],
+   "letters": [
+    0,
+    1
+   ]
+  },
+  "img": "c56.png",
+  "width": 38,
+  "no": 56,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "161",
+   "B": "160",
+   "C": "268",
+   "D": "28",
+   "E": "192"
+  },
+  "why": {
+   "A": "slip of 1 in the calculation",
+   "C": "squares the lower letter",
+   "D": "adds the places",
+   "E": "multiplies the places"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "crosses: squares and a product",
+  "fmt": "numbers",
+  "stem": "Three crosses are made by one rule. Which number is missing in the third cross?",
+  "correct": "4",
+  "wrong": [
+   [
+    "1",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "7",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "6",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "3",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: centre = top² + bottom² − left × right. 11² + 5² − 2 × 7 = 132; 11² + 12² − 10 × 10 = 165; 11² + 10² − 10 × 4 = 181.",
+  "set": null,
+  "data": {
+   "shape": "cross",
+   "figs": [
+    [
+     11,
+     7,
+     5,
+     2,
+     132
+    ],
+    [
+     11,
+     10,
+     12,
+     10,
+     165
+    ],
+    [
+     11,
+     null,
+     10,
+     10,
+     181
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c57.png",
+  "width": 112,
+  "no": 57,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "1",
+   "B": "3",
+   "C": "6",
+   "D": "7",
+   "E": "4"
+  },
+  "why": {
+   "A": "slip of 3 in the calculation",
+   "B": "slip of 1 in the calculation",
+   "C": "slip of 2 in the calculation",
+   "D": "slip of 3 in the calculation"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "circles with six sectors: numbers of three digits",
+  "fmt": "numbers",
+  "stem": "Each circle has six digits round a number. Which number is missing in the third circle?",
+  "correct": "246",
+  "wrong": [
+   [
+    "738",
+    "does not divide"
+   ],
+   [
+    "369",
+    "divides by 2"
+   ],
+   [
+    "324",
+    "multiplies the digit sums"
+   ],
+   [
+    "244",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: read the upper and the lower digits as numbers; centre = difference ÷ 3. (985 − 646) ÷ 3 = 113; (983 − 752) ÷ 3 = 77; (936 − 198) ÷ 3 = 246.",
+  "set": null,
+  "data": {
+   "shape": "spokes",
+   "figs": [
+    [
+     9,
+     8,
+     5,
+     6,
+     4,
+     6,
+     113
+    ],
+    [
+     7,
+     5,
+     2,
+     9,
+     8,
+     3,
+     77
+    ],
+    [
+     9,
+     3,
+     6,
+     1,
+     9,
+     8,
+     null
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c58.png",
+  "width": 112,
+  "no": 58,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "369",
+   "B": "738",
+   "C": "246",
+   "D": "324",
+   "E": "244"
+  },
+  "why": {
+   "A": "divides by 2",
+   "B": "does not divide",
+   "D": "multiplies the digit sums",
+   "E": "slip of 2 in the calculation"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "letters and numbers: two operations",
+  "fmt": "letters",
+  "stem": "Letters stand for their places in the alphabet. Every column follows one rule. Which letter is missing?",
+  "correct": "Y",
+  "wrong": [
+   [
+    "V",
+    "slip of 3 in the calculation"
+   ],
+   [
+    "Z",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "X",
+    "slip of 1 in the calculation"
+   ],
+   [
+    "W",
+    "slip of 2 in the calculation"
+   ]
+  ],
+  "method": "Rule: place of the upper letter squared + place of the lower letter. M = 13, Q = 17: 13² + 17 = 186; J = 10, P = 16: 10² + 16 = 116; C = 3, Y = 25: 3² + 25 = 34.",
+  "set": null,
+  "data": {
+   "shape": "cols",
+   "figs": [
+    [
+     13,
+     17,
+     186
+    ],
+    [
+     10,
+     16,
+     116
+    ],
+    [
+     3,
+     null,
+     34
+    ]
+   ],
+   "letters": [
+    0,
+    1
+   ]
+  },
+  "img": "c59.png",
+  "width": 38,
+  "no": 59,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "X",
+   "B": "Y",
+   "C": "V",
+   "D": "Z",
+   "E": "W"
+  },
+  "why": {
+   "A": "slip of 1 in the calculation",
+   "C": "slip of 3 in the calculation",
+   "D": "slip of 1 in the calculation",
+   "E": "slip of 2 in the calculation"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "matrix rows: digits turned round",
+  "fmt": "numbers",
+  "stem": "Every row of the matrix follows one rule. Which number is missing?",
+  "correct": "21",
+  "wrong": [
+   [
+    "12",
+    "turns the second number round as well"
+   ],
+   [
+    "66",
+    "adds without turning the digits round"
+   ],
+   [
+    "23",
+    "slip of 2 in the calculation"
+   ],
+   [
+    "20",
+    "slip of 1 in the calculation"
+   ]
+  ],
+  "method": "Rule: turn the digits of the first number round and add the second. 81 → 18, 18 + 32 = 50; 53 → 35, 35 + 27 = 62; 16 → 61, 61 + 21 = 82.",
+  "set": null,
+  "data": {
+   "shape": "rows",
+   "figs": [
+    [
+     81,
+     32,
+     50
+    ],
+    [
+     53,
+     27,
+     62
+    ],
+    [
+     16,
+     null,
+     82
+    ]
+   ],
+   "letters": []
+  },
+  "img": "c60.png",
+  "width": 38,
+  "no": 60,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "21",
+   "B": "66",
+   "C": "23",
+   "D": "12",
+   "E": "20"
+  },
+  "why": {
+   "B": "adds without turning the digits round",
+   "C": "slip of 2 in the calculation",
+   "D": "turns the second number round as well",
+   "E": "slip of 1 in the calculation"
+  }
+ }
+]

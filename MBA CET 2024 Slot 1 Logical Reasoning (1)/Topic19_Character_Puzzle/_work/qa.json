@@ -1,0 +1,43 @@
+{
+ "topic": "Character Puzzle",
+ "slug": "Topic19_Character_Puzzle",
+ "pdf": "Character_Puzzle_60_Practice.pdf",
+ "pages": 24,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  4,
+  0.456,
+  62
+ ],
+ "sim_over": [],
+ "sim_raw": [
+  4,
+  0.456,
+  62
+ ],
+ "sim_raw_over": 0,
+ "frame": "",
+ "rulewise": true,
+ "solver": "The stem and the options are read back from the final PDF; the solver gets only the characters of the figure in their places, tries several hundred rules on the complete figures, and needs exactly one option that fits a rule which works for all of them",
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "n_sets": 0,
+ "formats": {
+  "numbers": 58,
+  "letters": 2
+ }
+}

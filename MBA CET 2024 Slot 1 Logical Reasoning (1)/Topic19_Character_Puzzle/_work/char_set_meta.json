@@ -1,0 +1,11 @@
+{
+ "pattern": "2024 Slot 1 LR: five questions with figures: three crosses, one single cross, three L-shapes, a 4 × 4 matrix and three circles with six sectors. Triangles, squares, circles with four sectors, 3 × 3 matrices and letters in boxes follow the syllabus.",
+ "times": {
+  "easy": 25,
+  "medium": 45,
+  "difficult": 75
+ },
+ "sets": {},
+ "easy_text": "One operation.",
+ "note": "<b>All questions:</b> the figures (or the rows or columns of one figure) follow the same rule. Find the character that must stand in place of the question mark."
+}
