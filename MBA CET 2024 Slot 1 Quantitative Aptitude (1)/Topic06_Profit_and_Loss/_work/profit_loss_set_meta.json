@@ -1,8 +1,0 @@
-{
- "pattern": "PYQ Q9, Q15, Q26 (3 marks): overall profit % when lots are sold at different margins, 'sell n items for Rs a at a loss — how many for Rs b to gain', and 'two buying rates, one selling rate, total gain → quantity'. Medium questions use these ideas in new structures plus false weights, equal selling prices, price gaps and chains of resale.",
- "times": {
-  "easy": 30,
-  "medium": 50,
-  "difficult": 80
- }
-}

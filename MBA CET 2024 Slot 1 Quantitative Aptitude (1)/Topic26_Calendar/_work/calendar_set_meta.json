@@ -1,8 +1,0 @@
-{
- "pattern": "No pattern in this paper: the 2024 Slot 1 QA paper asked no calendar question. The set follows the syllabus: odd days, leap years, the day of the week for a date, repeating calendars and day counts across months.",
- "times": {
-  "easy": 30,
-  "medium": 50,
-  "difficult": 80
- }
-}

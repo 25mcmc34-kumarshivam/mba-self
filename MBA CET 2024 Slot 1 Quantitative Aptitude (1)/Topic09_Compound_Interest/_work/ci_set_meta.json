@@ -1,8 +1,0 @@
-{
- "pattern": "PYQ Q3 (2 marks): compound interest for a part-year period with quarterly compounding (rate per quarter, number of quarters). Medium questions use half-yearly/quarterly compounding, CI − SI gaps, amounts after two periods, rate from growth and equal instalments, with clean powers.",
- "times": {
-  "easy": 30,
-  "medium": 50,
-  "difficult": 80
- }
-}

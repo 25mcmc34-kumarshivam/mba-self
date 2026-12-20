@@ -1,2 +1,11 @@
+# Only learning content goes to GitHub. Everything else stays on the computer.
+*
+!*/
+!.gitignore
+!.gitattributes
+!README.md
+!00_Analysis.pdf
+!*_60_Practice.pdf
+_work/
+_tools/
 __pycache__/
-*.pyc

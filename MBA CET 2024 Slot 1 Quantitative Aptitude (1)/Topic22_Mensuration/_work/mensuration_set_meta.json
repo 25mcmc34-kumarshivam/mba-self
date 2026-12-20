@@ -1,8 +1,0 @@
-{
- "pattern": "No pattern in this paper: the 2024 Slot 1 QA paper asked no mensuration question. The set follows the syllabus: perimeter and area of rectangles, squares, triangles, circles, paths and sectors; volume and surface area of cubes, cuboids, cylinders, cones and spheres; melting and recasting; percentage change in area.",
- "times": {
-  "easy": 30,
-  "medium": 50,
-  "difficult": 80
- }
-}

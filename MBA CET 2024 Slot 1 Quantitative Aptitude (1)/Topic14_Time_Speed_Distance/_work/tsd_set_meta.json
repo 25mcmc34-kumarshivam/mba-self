@@ -1,8 +1,0 @@
-{
- "pattern": "PYQ Q16 (2 marks): ratio of speeds when distance and time are both scaled (speed = distance ÷ time). Medium questions use speed ratios from distance/time changes, average speed, late/early arrival, relative speed (meeting and overtaking) and unit conversion.",
- "times": {
-  "easy": 30,
-  "medium": 50,
-  "difficult": 80
- }
-}

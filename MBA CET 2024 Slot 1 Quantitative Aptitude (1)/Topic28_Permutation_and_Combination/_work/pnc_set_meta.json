@@ -1,8 +1,0 @@
-{
- "pattern": "PYQ Q31 (2 marks): choose a committee from two groups with an 'at least' condition, adding the cases case by case (nCr × nCr). Medium questions use selection with conditions, arrangements of letters and people, digits, together/apart rules and the factorial basics.",
- "times": {
-  "easy": 30,
-  "medium": 50,
-  "difficult": 80
- }
-}

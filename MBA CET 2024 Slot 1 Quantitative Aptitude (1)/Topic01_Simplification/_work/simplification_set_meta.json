@@ -1,8 +1,0 @@
-{
- "pattern": "PYQ Q17, Q25, Q33 (3 marks): find-the-missing-term with 4-digit numbers, a decimal word problem (cloth cut into pieces) and a product with a power (112 × 5⁴). Medium questions use BODMAS, roots, powers, fractions, recurring decimals and algebraic identities in new structures; options are close whole numbers.",
- "times": {
-  "easy": 30,
-  "medium": 50,
-  "difficult": 80
- }
-}

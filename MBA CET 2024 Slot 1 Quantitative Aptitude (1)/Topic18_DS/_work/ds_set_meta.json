@@ -1,8 +1,0 @@
-{
- "pattern": "No pattern in this paper: the 2024 Slot 1 QA paper asked no data-sufficiency question. The set follows the syllabus: a question with two statements, answered with the standard five codes, over equations, ages, numbers, divisibility, averages, profit, interest, work, speed and geometry. Hidden traps: integers, signs, and statements that only look new.",
- "times": {
-  "easy": 30,
-  "medium": 50,
-  "difficult": 80
- }
-}
