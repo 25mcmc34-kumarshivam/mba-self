@@ -1,0 +1,11 @@
+{
+ "pattern": "No pattern in this paper: 2024 Slot 1 LR did not ask Inequality. The set follows the usual CET forms: statements with two conclusions, coded symbols, either-or, and the sign or the statement that makes a relation true.",
+ "times": {
+  "easy": 25,
+  "medium": 45,
+  "difficult": 75
+ },
+ "sets": {},
+ "easy_text": "One chain, read between the two letters.",
+ "note": "<b>All questions:</b> treat the statements as true. Read '≥' as 'greater than or equal to' and '≤' as 'less than or equal to'."
+}

@@ -250,3 +250,18 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 
 - No pattern in this paper: the 2024 Slot 1 paper did not ask this topic; the set follows the usual CET form.
 - 30 question forms: both directions, one direction, digits, only consonants, sorted or changed words, finding the pair. Words have no repeated letter, so every count is clear.
+
+## Topic03_Inequality
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF, decodes the symbols, tries every possible order of the letters (with equal values allowed) and keeps the orders in which all statements are true; a conclusion follows when it is true in all of them |
+| 2. Template check (by rule, because the wording is fixed) | max 2 questions per rule |
+| 3. Similarity to all 75 PYQs | max 0.48 (Q33 vs PYQ Q66); none over 0.60. With the frame included: max 0.571 (Q33 vs PYQ Q53), 0 questions over 0.60 because the frame itself is the same. Frame: the list of code signs is left out |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 19 pages viewed as images |
+
+- No pattern in this paper: the 2024 Slot 1 paper did not ask this topic; the set follows the usual CET forms.
+- The five verdicts of the two-conclusion questions (only I, only II, either, neither, both) are the key about equally often.
+- Found and fixed while building: in "extra statement" questions the conclusion itself was offered as the answer; such options are no longer allowed.
+- The PDF tools read "<" as the start of a tag; they now print and read it as a sign.

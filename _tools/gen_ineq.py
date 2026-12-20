@@ -69,6 +69,7 @@ f3 = lambda c: " ".join(c)
 def why(R, c, st):
     r = rel(R, c[0], c[2])
     if foll(R, c): return f"{f3(c)} is true, because the statements give {c[0]} {r} {c[2]}."
+    if r and (c[1] == NEG.get(r) or c[1] == OPP[r] and r in "<>" or {c[1], r} in ({"=", ">"}, {"=", "<"}) and r != "=" or r == "=" and c[1] in "<>" or (r, c[1]) in ((">", "≤"), ("<", "≥"))): return f"{f3(c)} is false: the statements give {c[0]} {r} {c[2]}."
     if r: return f"{f3(c)} is not certain: the statements give only {c[0]} {r} {c[2]}."
     return f"{f3(c)} is not certain: the signs between {c[0]} and {c[2]} do not all point the same way."
 def key2(R, c1, c2):
@@ -83,7 +84,7 @@ def wrong2(R, c1, c2, key):
     a, b = foll(R, c1), foll(R, c2); w = []
     for x, (p, q) in zip(OPT, ((1, 0), (0, 1), (None, None), (0, 0), (1, 1))):
         if x == key: continue
-        if x == OPT[2]: w.append((x, "one of them follows for certain, so this is not an either-or case" if a or b else "the two conclusions leave a third case open")); continue
+        if x == OPT[2]: w.append((x, "one of them follows for certain, so this is not an either-or case" if a or b else "the two conclusions are about different letters, so they are no pair" if {c1[0], c1[2]} != {c2[0], c2[2]} else "the two conclusions leave a third case open")); continue
         if key == OPT[2]: w.append((x, "misses that one of the two must be true: together they cover every case" if x == OPT[3] else "takes a possible case as certain")); continue
         e = []
         for n, g, h in (("I", p, a), ("II", q, b)):
@@ -206,7 +207,7 @@ def _(m, o, d, x): return two(m, o)
 def fill(d, concept, text, sh):
     for _ in range(8000):
         L = letters(5); S = [rng.choice(SA) for _ in range(4)]; h = rng.choice([1, 2]); c = (L[0], rng.choice("><"), L[4]); ok = [s for s in SG if c[1] in IMP[rel(table(cst(L, S[:h]+[s]+S[h+1:])), c[0], c[2])]]
-        if len(ok) == 1 and len(set(S[:h]+S[h+1:])) > 1: break
+        if len(ok) == 1 and len(set(S[:h]+S[h+1:])) > 1 and (ok[0] == '>') == bool(sh): break
     else: raise AssertionError(concept)
     c = c if sh else (L[4], OPP[c[1]], L[0]); r = ok[0]; s = chain(L, S[:h]+["__"]+S[h+1:]); T = {x: rel(table(cst(L, S[:h]+[x]+S[h+1:])), L[0], L[4]) for x in SG}
     K.add(d, concept, text.format(s=s, c=f3(c)), r, [(x, f"with {x} the chain gives "+(f"only {L[0]} {T[x]} {L[4]}" if T[x] else f"no certain relation between {L[0]} and {L[4]}")) for x in SG if x != r], f"The other signs {'have no strict sign, so the gap must bring it' if r in '<>' else 'must not be turned round by the gap'}: with {r} the chain gives {L[0]} {T[r]} {L[4]}. Every other sign leaves it open.", "signs")
@@ -295,6 +296,15 @@ def order5(d, concept, text, up):
 order5("M", "arranging by size", "Arrange from the largest to the smallest: {s}.", 0); order5("M", "arranging by size", "Arrange in rising order, the smallest first: {s}.", 1)
 @K.rule(r"^Arrange (?P<k>from the largest|in rising order).*?: (?P<s>.+)\.$")
 def _(m, o, d, x): W = worlds(parse(m["s"])); assert len(W) == 1; w = W[0]; return ", ".join(sorted(w, key=lambda c: w[c]*(1 if "rising" in m["k"] else -1)))
+def same(d, concept, text):
+    for _ in range(9000):
+        L = letters(4); S = rs(3); R = table(cst(L, S))
+        if len(set(S)) == 3 and "=" not in S and not all(rel(R, a, b) for a, b in itertools.combinations(L, 2)): break
+    rv = lambda L, S: (L[::-1], [OPP[s] for s in S[::-1]]); good = rv(L, S); bad = [((L[::-1], S[::-1]), "turns the letters round but not the signs"), ((L, [OPP[s] for s in S]), "turns the signs but not the letters"), ((good[0], [good[1][0], S[1], good[1][2]]), "forgets to turn the middle sign"), ((good[0], [{">": "≥", "≥": ">", "<": "≤", "≤": "<"}[good[1][0]]]+good[1][1:]), "changes a strict sign and an 'or equal' sign")]
+    K.add(d, concept, text.format(s=chain(L, S)), chain(*good), [(chain(*x), y) for x, y in bad]+[(chain(good[0], good[1][:2]+[S[0]]), "forgets to turn the last sign")], f"Read the chain from right to left and turn every sign: {chain(*good)}.", "chains")
+for _ in range(2): same("M", "same statement read backwards", "Which of these says exactly the same as {s}?")
+@K.rule(r"^Which of these says exactly the same as (?P<s>[^?]+)")
+def _(m, o, d, x): f = lambda t: sorted(tuple(sorted(w.items())) for w in worlds(parse(t))); W = f(m["s"]); return [v for v in o.values() if f(v) == W]
 # ---------------- difficult
 def threeL(): L = letters(6); return [(L[:3], rs(2)), ([L[3], L[1]], rs(1)), ([L[4], L[3], L[5]], rs(2))]
 for _ in range(2): multi("D", "three statements, six letters", "Combine all three statements {s} and test both conclusions. Conclusions: I. {a} II. {b}", threeL)
@@ -302,7 +312,7 @@ for _ in range(2): multi("D", "three statements, six letters", "Combine all thre
 def _(m, o, d, x): return two(m, o)
 def extra(d, concept, text):
     for _ in range(9000):
-        L = letters(5); S1, S2 = rs(1), rs(1); A_, B_ = [L[0], L[1]], [L[2], L[3]]; st = cst(A_, S1)+cst(B_, S2); c = (L[0], rng.choice("><"), L[3]); O = [(a, s, b) for a in A_ for b in B_ for s in ">≥=≤<"]
+        L = letters(5); S1, S2 = rs(1), rs(1); A_, B_ = [L[0], L[1]], [L[2], L[3]]; st = cst(A_, S1)+cst(B_, S2); c = (L[0], rng.choice("><"), L[3]); O = [(a, s, b) for a in A_ for b in B_ for s in ">≥=≤<" if (a, b) != (c[0], c[2])]
         ok = [q for q in O if foll(table(st+[q]), c)]
         if ok and c[1] not in S1+S2 or len(ok) in (1, 2): pass
         else: continue
@@ -332,6 +342,7 @@ def _(m, o, d, x):
         a, b = v.split(" and "); i = iter((a, b)); W = worlds(parse(re.sub("_", lambda z: next(i), m["s"])))
         if holds(W, parse(m["a"])[0]) and holds(W, parse(m["b"])[0]): r.append(v)
     return r
+for q in K.Q: q["stem"] = re.sub(r" (Conclusions: I\. .+?) (II\. )", r"<br/>\1&nbsp;&nbsp;&nbsp;&nbsp;\2", q["stem"])
 SIM = "tokens"; SKEL_BY_RULE = True
 def core(s): return re.sub(r"'P \S Q' means P is [^;.]*[;.]", " ", clean(s))
 FRAME = "the list of code signs is left out"

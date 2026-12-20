@@ -1,0 +1,2762 @@
+[
+ {
+  "diff": "easy",
+  "concept": "statement in words",
+  "fmt": "relations",
+  "stem": "E is equal to B, and B is greater than R. What follows for E and R?",
+  "correct": "E > R",
+  "wrong": [
+   [
+    "E < R",
+    "reads the relation in the wrong direction"
+   ],
+   [
+    "E = R",
+    "looks only at the equal pair"
+   ],
+   [
+    "E ≥ R",
+    "keeps an 'or equal' that is not there"
+   ],
+   [
+    "Nothing is certain",
+    "does not put the equal value in"
+   ]
+  ],
+  "method": "E = B > R gives E > R.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "E > R",
+   "B": "E < R",
+   "C": "Nothing is certain",
+   "D": "E = R",
+   "E": "E ≥ R"
+  },
+  "why": {
+   "B": "reads the relation in the wrong direction",
+   "C": "does not put the equal value in",
+   "D": "looks only at the equal pair",
+   "E": "keeps an 'or equal' that is not there"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "largest or smallest of five",
+  "fmt": "letters",
+  "stem": "Five numbers satisfy N < M, D > M, J < N, B > D. Which of them is the smallest?",
+  "correct": "J",
+  "wrong": [
+   [
+    "B",
+    "is the largest"
+   ],
+   [
+    "N",
+    "J < N"
+   ],
+   [
+    "M",
+    "N is smaller than M"
+   ],
+   [
+    "D",
+    "M is smaller than D"
+   ]
+  ],
+  "method": "One chain: J < N < M < D < B.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "N",
+   "B": "D",
+   "C": "M",
+   "D": "B",
+   "E": "J"
+  },
+  "why": {
+   "A": "J < N",
+   "B": "M is smaller than D",
+   "C": "N is smaller than M",
+   "D": "is the largest"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "relation between the ends of a chain",
+  "fmt": "relations",
+  "stem": "Given that D = T = E ≤ L, which relation between D and L is certain?",
+  "correct": "D ≤ L",
+  "wrong": [
+   [
+    "No relation is certain",
+    "gives up, although all signs point the same way"
+   ],
+   [
+    "D < L",
+    "takes a strict sign, although all letters may be equal"
+   ],
+   [
+    "D = L",
+    "looks only at the equal signs"
+   ],
+   [
+    "D > L",
+    "reads the chain in the wrong direction"
+   ]
+  ],
+  "method": "All signs from D to L point the same way; there is no strict sign, so 'or equal' stays: D ≤ L.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "D > L",
+   "B": "D < L",
+   "C": "D ≤ L",
+   "D": "No relation is certain",
+   "E": "D = L"
+  },
+  "why": {
+   "A": "reads the chain in the wrong direction",
+   "B": "takes a strict sign, although all letters may be equal",
+   "D": "gives up, although all signs point the same way",
+   "E": "looks only at the equal signs"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "one coded chain",
+  "fmt": "coded relations",
+  "stem": "'P # Q' means P is greater than Q; 'P @ Q' means P is equal to Q; 'P & Q' means P is smaller than Q. If N & Q & T @ C, which statement is true?",
+  "correct": "N & C",
+  "wrong": [
+   [
+    "N # C",
+    "decodes the sign the wrong way round"
+   ],
+   [
+    "N @ C",
+    "looks only at the equal pair"
+   ],
+   [
+    "T & N",
+    "takes the two letters in the wrong order"
+   ],
+   [
+    "C & Q",
+    "takes the last letter first"
+   ]
+  ],
+  "method": "Decoded: N < Q < T = C. So N < C, which is written N & C.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "N # C",
+   "B": "N @ C",
+   "C": "T & N",
+   "D": "N & C",
+   "E": "C & Q"
+  },
+  "why": {
+   "A": "decodes the sign the wrong way round",
+   "B": "looks only at the equal pair",
+   "C": "takes the two letters in the wrong order",
+   "E": "takes the last letter first"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "statement in words",
+  "fmt": "relations",
+  "stem": "S is smaller than J, and J is equal to H. What follows for S and H?",
+  "correct": "S < H",
+  "wrong": [
+   [
+    "S > H",
+    "reads the relation in the wrong direction"
+   ],
+   [
+    "S = H",
+    "looks only at the equal pair"
+   ],
+   [
+    "S ≤ H",
+    "keeps an 'or equal' that is not there"
+   ],
+   [
+    "Nothing is certain",
+    "does not put the equal value in"
+   ]
+  ],
+  "method": "S < J = H gives S < H.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "S < H",
+   "B": "S > H",
+   "C": "Nothing is certain",
+   "D": "S = H",
+   "E": "S ≤ H"
+  },
+  "why": {
+   "B": "reads the relation in the wrong direction",
+   "C": "does not put the equal value in",
+   "D": "looks only at the equal pair",
+   "E": "keeps an 'or equal' that is not there"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "one chain, one way",
+  "fmt": "two conclusions",
+  "stem": "Statement: D ≤ R = Z = Y.<br/>Conclusions: I. D = Z&nbsp;&nbsp;&nbsp;&nbsp;II. D < Z",
+  "correct": "Either I or II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes a possible case as certain"
+   ],
+   [
+    "Only conclusion II follows",
+    "takes a possible case as certain"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses that one of the two must be true: together they cover every case"
+   ],
+   [
+    "Both I and II follow",
+    "takes a possible case as certain"
+   ]
+  ],
+  "method": "I: D = Z is not certain: the statements give only D ≤ Z. II: D < Z is not certain: the statements give only D ≤ Z. But one of the two must be true, so either I or II follows.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "Both I and II follow",
+   "B": "Only conclusion I follows",
+   "C": "Only conclusion II follows",
+   "D": "Either I or II follows",
+   "E": "Neither I nor II follows"
+  },
+  "why": {
+   "A": "takes a possible case as certain",
+   "B": "takes a possible case as certain",
+   "C": "takes a possible case as certain",
+   "E": "misses that one of the two must be true: together they cover every case"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "one coded chain",
+  "fmt": "coded relations",
+  "stem": "'P @ Q' means P is greater than Q; 'P # Q' means P is equal to Q; 'P $ Q' means P is smaller than Q. If Y @ S # M @ L, which statement is true?",
+  "correct": "Y @ L",
+  "wrong": [
+   [
+    "Y $ L",
+    "decodes the sign the wrong way round"
+   ],
+   [
+    "Y # L",
+    "looks only at the equal pair"
+   ],
+   [
+    "M @ Y",
+    "takes the two letters in the wrong order"
+   ],
+   [
+    "L @ S",
+    "takes the last letter first"
+   ]
+  ],
+  "method": "Decoded: Y > S = M > L. So Y > L, which is written Y @ L.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "Y $ L",
+   "B": "Y # L",
+   "C": "L @ S",
+   "D": "M @ Y",
+   "E": "Y @ L"
+  },
+  "why": {
+   "A": "decodes the sign the wrong way round",
+   "B": "looks only at the equal pair",
+   "C": "takes the last letter first",
+   "D": "takes the two letters in the wrong order"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "relation between the ends of a chain",
+  "fmt": "relations",
+  "stem": "Given that U ≥ J ≥ G > K, which relation between U and K is certain?",
+  "correct": "U > K",
+  "wrong": [
+   [
+    "No relation is certain",
+    "gives up, although all signs point the same way"
+   ],
+   [
+    "U < K",
+    "reads the chain in the wrong direction"
+   ],
+   [
+    "U = K",
+    "looks only at the equal signs"
+   ],
+   [
+    "U ≥ K",
+    "keeps the 'or equal', although the chain has a strict sign"
+   ]
+  ],
+  "method": "All signs from U to K point the same way; there is a strict sign, so the result is strict: U > K.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "No relation is certain",
+   "B": "U < K",
+   "C": "U = K",
+   "D": "U > K",
+   "E": "U ≥ K"
+  },
+  "why": {
+   "A": "gives up, although all signs point the same way",
+   "B": "reads the chain in the wrong direction",
+   "C": "looks only at the equal signs",
+   "E": "keeps the 'or equal', although the chain has a strict sign"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "one chain, one way",
+  "fmt": "two conclusions",
+  "stem": "Statement: T ≥ J > Y ≥ U.<br/>Conclusions: I. T > Y&nbsp;&nbsp;&nbsp;&nbsp;II. T = Y",
+  "correct": "Only conclusion I follows",
+  "wrong": [
+   [
+    "Only conclusion II follows",
+    "misses I and takes II as certain"
+   ],
+   [
+    "Either I or II follows",
+    "one of them follows for certain, so this is not an either-or case"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses I"
+   ],
+   [
+    "Both I and II follow",
+    "takes II as certain"
+   ]
+  ],
+  "method": "I: T > Y is true, because the statements give T > Y. II: T = Y is false: the statements give T > Y.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "Only conclusion I follows",
+   "B": "Neither I nor II follows",
+   "C": "Both I and II follow",
+   "D": "Only conclusion II follows",
+   "E": "Either I or II follows"
+  },
+  "why": {
+   "B": "misses I",
+   "C": "takes II as certain",
+   "D": "misses I and takes II as certain",
+   "E": "one of them follows for certain, so this is not an either-or case"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "largest or smallest of five",
+  "fmt": "letters",
+  "stem": "Five numbers satisfy Y > F, T < F, U > Y, Z < T. Which of them is the largest?",
+  "correct": "U",
+  "wrong": [
+   [
+    "Z",
+    "is the smallest"
+   ],
+   [
+    "Y",
+    "U > Y"
+   ],
+   [
+    "F",
+    "Y is larger than F"
+   ],
+   [
+    "T",
+    "F is larger than T"
+   ]
+  ],
+  "method": "One chain: U > Y > F > T > Z.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "Y",
+   "B": "T",
+   "C": "U",
+   "D": "Z",
+   "E": "F"
+  },
+  "why": {
+   "A": "U > Y",
+   "B": "F is larger than T",
+   "D": "is the smallest",
+   "E": "Y is larger than F"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "comparison in words",
+  "fmt": "sentences",
+  "stem": "Dev is taller than Bimal; Bimal is not shorter than Indu; Indu is taller than Hari. Which of the following is certain?",
+  "correct": "Dev is taller than Hari",
+  "wrong": [
+   [
+    "Hari is taller than Dev",
+    "turns the relation round"
+   ],
+   [
+    "Bimal is taller than Indu",
+    "'not shorter than' also allows an equal value"
+   ],
+   [
+    "Indu is as tall as Dev",
+    "ignores the strict sign"
+   ],
+   [
+    "Indu is as tall as Bimal",
+    "equal is possible but not certain"
+   ]
+  ],
+  "method": "In signs: Dev > Bimal ≥ Indu > Hari. All signs point the same way and one is strict.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Hari is taller than Dev",
+   "B": "Dev is taller than Hari",
+   "C": "Bimal is taller than Indu",
+   "D": "Indu is as tall as Dev",
+   "E": "Indu is as tall as Bimal"
+  },
+  "why": {
+   "A": "turns the relation round",
+   "C": "'not shorter than' also allows an equal value",
+   "D": "ignores the strict sign",
+   "E": "equal is possible but not certain"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "either-or with the same two letters",
+  "fmt": "two conclusions",
+  "stem": "It is known that H > B > R ≤ C = J. Look at the conclusions as a pair.<br/>Conclusions: I. H ≤ C&nbsp;&nbsp;&nbsp;&nbsp;II. H > C",
+  "correct": "Either I or II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes a possible case as certain"
+   ],
+   [
+    "Only conclusion II follows",
+    "takes a possible case as certain"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses that one of the two must be true: together they cover every case"
+   ],
+   [
+    "Both I and II follow",
+    "takes a possible case as certain"
+   ]
+  ],
+  "method": "I: H ≤ C is not certain: the signs between H and C do not all point the same way. II: H > C is not certain: the signs between H and C do not all point the same way. But one of the two must be true, so either I or II follows.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Only conclusion II follows",
+   "B": "Neither I nor II follows",
+   "C": "Both I and II follow",
+   "D": "Only conclusion I follows",
+   "E": "Either I or II follows"
+  },
+  "why": {
+   "A": "takes a possible case as certain",
+   "B": "misses that one of the two must be true: together they cover every case",
+   "C": "takes a possible case as certain",
+   "D": "takes a possible case as certain"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain of five with mixed signs",
+  "fmt": "two conclusions",
+  "stem": "Study the statement U ≥ F > G = J = M. Decide which conclusion is certain.<br/>Conclusions: I. M = G&nbsp;&nbsp;&nbsp;&nbsp;II. M < U",
+  "correct": "Both I and II follow",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "misses II"
+   ],
+   [
+    "Only conclusion II follows",
+    "misses I"
+   ],
+   [
+    "Either I or II follows",
+    "one of them follows for certain, so this is not an either-or case"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses I and misses II"
+   ]
+  ],
+  "method": "I: M = G is true, because the statements give M = G. II: M < U is true, because the statements give M < U.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Either I or II follows",
+   "B": "Both I and II follow",
+   "C": "Only conclusion I follows",
+   "D": "Only conclusion II follows",
+   "E": "Neither I nor II follows"
+  },
+  "why": {
+   "A": "one of them follows for certain, so this is not an either-or case",
+   "C": "misses II",
+   "D": "misses I",
+   "E": "misses I and misses II"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "relation from two statements",
+  "fmt": "relations",
+  "stem": "Two statements are true: T = W = U, H > U > Z. Choose the relation that must hold.",
+  "correct": "Z ≤ H",
+  "wrong": [
+   [
+    "T > U",
+    "T > U is false: the statements give T = U"
+   ],
+   [
+    "W = H",
+    "W = H is false: the statements give W < H"
+   ],
+   [
+    "T = H",
+    "T = H is false: the statements give T < H"
+   ],
+   [
+    "Z = W",
+    "Z = W is false: the statements give Z < W"
+   ]
+  ],
+  "method": "Z ≤ H is true, because the statements give Z < H. None of the others is certain.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "T = H",
+   "B": "T > U",
+   "C": "Z = W",
+   "D": "Z ≤ H",
+   "E": "W = H"
+  },
+  "why": {
+   "A": "T = H is false: the statements give T < H",
+   "B": "T > U is false: the statements give T = U",
+   "C": "Z = W is false: the statements give Z < W",
+   "E": "W = H is false: the statements give W < H"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "code with negative words",
+  "fmt": "two conclusions",
+  "stem": "In a code, 'P & Q' means P is neither smaller than nor equal to Q; 'P $ Q' means P is not smaller than Q; 'P # Q' means P is neither greater than nor smaller than Q; 'P % Q' means P is not greater than Q; 'P @ Q' means P is neither greater than nor equal to Q. The statement reads U $ P # E @ Y.<br/>Conclusions: I. Y $ U&nbsp;&nbsp;&nbsp;&nbsp;II. Y @ U",
+  "correct": "Either I or II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes a possible case as certain"
+   ],
+   [
+    "Only conclusion II follows",
+    "takes a possible case as certain"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses that one of the two must be true: together they cover every case"
+   ],
+   [
+    "Both I and II follow",
+    "takes a possible case as certain"
+   ]
+  ],
+  "method": "Decoded: U ≥ P = E < Y. I: Y ≥ U is not certain: the signs between Y and U do not all point the same way. II: Y < U is not certain: the signs between Y and U do not all point the same way. But one of the two must be true, so either I or II follows.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Both I and II follow",
+   "B": "Neither I nor II follows",
+   "C": "Either I or II follows",
+   "D": "Only conclusion II follows",
+   "E": "Only conclusion I follows"
+  },
+  "why": {
+   "A": "takes a possible case as certain",
+   "B": "misses that one of the two must be true: together they cover every case",
+   "D": "takes a possible case as certain",
+   "E": "takes a possible case as certain"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "which relation is not certain",
+  "fmt": "relations",
+  "stem": "Four of these relations are certain when V > T ≥ M > H = W ≥ K. Which one is not?",
+  "correct": "H = K",
+  "wrong": [
+   [
+    "M ≥ K",
+    "M ≥ K is true, because the statements give M > K"
+   ],
+   [
+    "W < T",
+    "W < T is true, because the statements give W < T"
+   ],
+   [
+    "T > K",
+    "T > K is true, because the statements give T > K"
+   ],
+   [
+    "V > M",
+    "V > M is true, because the statements give V > M"
+   ]
+  ],
+  "method": "H = K is not certain: the statements give only H ≥ K. The other four are certain.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "V > M",
+   "B": "H = K",
+   "C": "W < T",
+   "D": "M ≥ K",
+   "E": "T > K"
+  },
+  "why": {
+   "A": "V > M is true, because the statements give V > M",
+   "C": "W < T is true, because the statements give W < T",
+   "D": "M ≥ K is true, because the statements give M > K",
+   "E": "T > K is true, because the statements give T > K"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "long and short statement",
+  "fmt": "two conclusions",
+  "stem": "Join the two statements before you decide: H > R ≤ G < X, M = R < Z.<br/>Conclusions: I. X ≤ M&nbsp;&nbsp;&nbsp;&nbsp;II. Z < X",
+  "correct": "Neither I nor II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes I as certain"
+   ],
+   [
+    "Only conclusion II follows",
+    "takes II as certain"
+   ],
+   [
+    "Either I or II follows",
+    "the two conclusions are about different letters, so they are no pair"
+   ],
+   [
+    "Both I and II follow",
+    "takes I as certain and takes II as certain"
+   ]
+  ],
+  "method": "I: X ≤ M is false: the statements give X > M. II: Z < X is not certain: the signs between Z and X do not all point the same way.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Either I or II follows",
+   "B": "Neither I nor II follows",
+   "C": "Only conclusion II follows",
+   "D": "Both I and II follow",
+   "E": "Only conclusion I follows"
+  },
+  "why": {
+   "A": "the two conclusions are about different letters, so they are no pair",
+   "C": "takes II as certain",
+   "D": "takes I as certain and takes II as certain",
+   "E": "takes I as certain"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three short statements",
+  "fmt": "two conclusions",
+  "stem": "Three facts are known: S > H, U = H, U < C = F. Which conclusion follows from them?<br/>Conclusions: I. H < C&nbsp;&nbsp;&nbsp;&nbsp;II. F ≤ S",
+  "correct": "Only conclusion I follows",
+  "wrong": [
+   [
+    "Only conclusion II follows",
+    "misses I and takes II as certain"
+   ],
+   [
+    "Either I or II follows",
+    "one of them follows for certain, so this is not an either-or case"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses I"
+   ],
+   [
+    "Both I and II follow",
+    "takes II as certain"
+   ]
+  ],
+  "method": "I: H < C is true, because the statements give H < C. II: F ≤ S is not certain: the signs between F and S do not all point the same way.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Both I and II follow",
+   "B": "Only conclusion II follows",
+   "C": "Neither I nor II follows",
+   "D": "Only conclusion I follows",
+   "E": "Either I or II follows"
+  },
+  "why": {
+   "A": "takes II as certain",
+   "B": "misses I and takes II as certain",
+   "C": "misses I",
+   "E": "one of them follows for certain, so this is not an either-or case"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two statements with a common letter",
+  "fmt": "two conclusions",
+  "stem": "Statements: V < J < A, L > A = U.<br/>Conclusions: I. V < U&nbsp;&nbsp;&nbsp;&nbsp;II. A > J",
+  "correct": "Both I and II follow",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "misses II"
+   ],
+   [
+    "Only conclusion II follows",
+    "misses I"
+   ],
+   [
+    "Either I or II follows",
+    "one of them follows for certain, so this is not an either-or case"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses I and misses II"
+   ]
+  ],
+  "method": "I: V < U is true, because the statements give V < U. II: A > J is true, because the statements give A > J.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Neither I nor II follows",
+   "B": "Only conclusion II follows",
+   "C": "Both I and II follow",
+   "D": "Either I or II follows",
+   "E": "Only conclusion I follows"
+  },
+  "why": {
+   "A": "misses I and misses II",
+   "B": "misses I",
+   "D": "one of them follows for certain, so this is not an either-or case",
+   "E": "misses II"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "relation in a longer chain",
+  "fmt": "relations",
+  "stem": "From K = M > X < Q < T > F find the strongest certain relation of K to F.",
+  "correct": "No relation is certain",
+  "wrong": [
+   [
+    "K ≤ F",
+    "two signs of the chain point in opposite directions, so this is not certain"
+   ],
+   [
+    "K < F",
+    "two signs of the chain point in opposite directions, so this is not certain"
+   ],
+   [
+    "K = F",
+    "two signs of the chain point in opposite directions, so this is not certain"
+   ],
+   [
+    "K > F",
+    "two signs of the chain point in opposite directions, so this is not certain"
+   ]
+  ],
+  "method": "Between K and F there are signs in both directions, so nothing is certain.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "No relation is certain",
+   "B": "K < F",
+   "C": "K = F",
+   "D": "K ≤ F",
+   "E": "K > F"
+  },
+  "why": {
+   "B": "two signs of the chain point in opposite directions, so this is not certain",
+   "C": "two signs of the chain point in opposite directions, so this is not certain",
+   "D": "two signs of the chain point in opposite directions, so this is not certain",
+   "E": "two signs of the chain point in opposite directions, so this is not certain"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "long and short statement",
+  "fmt": "two conclusions",
+  "stem": "Join the two statements before you decide: Z < R > P ≤ Y, G > R < L.<br/>Conclusions: I. Z ≤ R&nbsp;&nbsp;&nbsp;&nbsp;II. G ≥ R",
+  "correct": "Both I and II follow",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "misses II"
+   ],
+   [
+    "Only conclusion II follows",
+    "misses I"
+   ],
+   [
+    "Either I or II follows",
+    "one of them follows for certain, so this is not an either-or case"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses I and misses II"
+   ]
+  ],
+  "method": "I: Z ≤ R is true, because the statements give Z < R. II: G ≥ R is true, because the statements give G > R.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Only conclusion II follows",
+   "B": "Both I and II follow",
+   "C": "Neither I nor II follows",
+   "D": "Only conclusion I follows",
+   "E": "Either I or II follows"
+  },
+  "why": {
+   "A": "misses I",
+   "C": "misses I and misses II",
+   "D": "misses II",
+   "E": "one of them follows for certain, so this is not an either-or case"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "missing sign",
+  "fmt": "signs",
+  "stem": "Which sign must stand in the gap of U = E ≤ W __ F = M so that M > U is certain?",
+  "correct": "<",
+  "wrong": [
+   [
+    ">",
+    "with > the chain gives no certain relation between U and M"
+   ],
+   [
+    "≥",
+    "with ≥ the chain gives no certain relation between U and M"
+   ],
+   [
+    "=",
+    "with = the chain gives only U ≤ M"
+   ],
+   [
+    "≤",
+    "with ≤ the chain gives only U ≤ M"
+   ]
+  ],
+  "method": "The other signs have no strict sign, so the gap must bring it: with < the chain gives U < M. Every other sign leaves it open.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "≥",
+   "B": ">",
+   "C": "≤",
+   "D": "<",
+   "E": "="
+  },
+  "why": {
+   "A": "with ≥ the chain gives no certain relation between U and M",
+   "B": "with > the chain gives no certain relation between U and M",
+   "C": "with ≤ the chain gives only U ≤ M",
+   "E": "with = the chain gives only U ≤ M"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two statements with a common letter",
+  "fmt": "two conclusions",
+  "stem": "Statements: Z < G > Q, L < Q = X.<br/>Conclusions: I. Z ≥ L&nbsp;&nbsp;&nbsp;&nbsp;II. Z < L",
+  "correct": "Either I or II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes a possible case as certain"
+   ],
+   [
+    "Only conclusion II follows",
+    "takes a possible case as certain"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses that one of the two must be true: together they cover every case"
+   ],
+   [
+    "Both I and II follow",
+    "takes a possible case as certain"
+   ]
+  ],
+  "method": "I: Z ≥ L is not certain: the signs between Z and L do not all point the same way. II: Z < L is not certain: the signs between Z and L do not all point the same way. But one of the two must be true, so either I or II follows.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Only conclusion I follows",
+   "B": "Either I or II follows",
+   "C": "Both I and II follow",
+   "D": "Only conclusion II follows",
+   "E": "Neither I nor II follows"
+  },
+  "why": {
+   "A": "takes a possible case as certain",
+   "C": "takes a possible case as certain",
+   "D": "takes a possible case as certain",
+   "E": "misses that one of the two must be true: together they cover every case"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "which relation is not certain",
+  "fmt": "relations",
+  "stem": "Four of these relations are certain when C = E ≥ Q > A > N > Y. Which one is not?",
+  "correct": "Q < C",
+  "wrong": [
+   [
+    "Q ≥ N",
+    "Q ≥ N is true, because the statements give Q > N"
+   ],
+   [
+    "C > A",
+    "C > A is true, because the statements give C > A"
+   ],
+   [
+    "Y < C",
+    "Y < C is true, because the statements give Y < C"
+   ],
+   [
+    "C ≥ N",
+    "C ≥ N is true, because the statements give C > N"
+   ]
+  ],
+  "method": "Q < C is not certain: the statements give only Q ≤ C. The other four are certain.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Y < C",
+   "B": "Q ≥ N",
+   "C": "C > A",
+   "D": "C ≥ N",
+   "E": "Q < C"
+  },
+  "why": {
+   "A": "Y < C is true, because the statements give Y < C",
+   "B": "Q ≥ N is true, because the statements give Q > N",
+   "C": "C > A is true, because the statements give C > A",
+   "D": "C ≥ N is true, because the statements give C > N"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "relation that cannot be true",
+  "fmt": "relations",
+  "stem": "Suppose T ≤ D = H ≥ M ≥ R. Which of these can never be true?",
+  "correct": "H < R",
+  "wrong": [
+   [
+    "T = R",
+    "is possible, although it is not certain"
+   ],
+   [
+    "T < H",
+    "is possible, although it is not certain"
+   ],
+   [
+    "D = M",
+    "is possible, although it is not certain"
+   ],
+   [
+    "D = R",
+    "is possible, although it is not certain"
+   ]
+  ],
+  "method": "The statement gives H ≥ R, so H < R is impossible.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "D = R",
+   "B": "D = M",
+   "C": "H < R",
+   "D": "T < H",
+   "E": "T = R"
+  },
+  "why": {
+   "A": "is possible, although it is not certain",
+   "B": "is possible, although it is not certain",
+   "D": "is possible, although it is not certain",
+   "E": "is possible, although it is not certain"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "coded chain",
+  "fmt": "two conclusions",
+  "stem": "'P % Q' means P is greater than Q; 'P & Q' means P is greater than or equal to Q; 'P @ Q' means P is equal to Q; 'P # Q' means P is smaller than or equal to Q; 'P $ Q' means P is smaller than Q. Statement: Q $ X # P % W.<br/>Conclusions: I. W $ Q&nbsp;&nbsp;&nbsp;&nbsp;II. Q $ P",
+  "correct": "Only conclusion II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes I as certain and misses II"
+   ],
+   [
+    "Either I or II follows",
+    "one of them follows for certain, so this is not an either-or case"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses II"
+   ],
+   [
+    "Both I and II follow",
+    "takes I as certain"
+   ]
+  ],
+  "method": "Decoded: Q < X ≤ P > W. I: W < Q is not certain: the signs between W and Q do not all point the same way. II: Q < P is true, because the statements give Q < P.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Only conclusion I follows",
+   "B": "Only conclusion II follows",
+   "C": "Either I or II follows",
+   "D": "Neither I nor II follows",
+   "E": "Both I and II follow"
+  },
+  "why": {
+   "A": "takes I as certain and misses II",
+   "C": "one of them follows for certain, so this is not an either-or case",
+   "D": "misses II",
+   "E": "takes I as certain"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "comparison in words",
+  "fmt": "sentences",
+  "stem": "Esha is younger than Gita; Gita is not older than Dev; Dev is as old as Hari. Which of the following is certain?",
+  "correct": "Esha is younger than Hari",
+  "wrong": [
+   [
+    "Hari is younger than Esha",
+    "turns the relation round"
+   ],
+   [
+    "Gita is younger than Dev",
+    "'not older than' also allows an equal value"
+   ],
+   [
+    "Dev is as old as Esha",
+    "ignores the strict sign"
+   ],
+   [
+    "Dev is as old as Gita",
+    "equal is possible but not certain"
+   ]
+  ],
+  "method": "In signs: Esha < Gita ≤ Dev = Hari. All signs point the same way and one is strict.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Esha is younger than Hari",
+   "B": "Hari is younger than Esha",
+   "C": "Dev is as old as Gita",
+   "D": "Dev is as old as Esha",
+   "E": "Gita is younger than Dev"
+  },
+  "why": {
+   "B": "turns the relation round",
+   "C": "equal is possible but not certain",
+   "D": "ignores the strict sign",
+   "E": "'not older than' also allows an equal value"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "arranging by size",
+  "fmt": "orders",
+  "stem": "Arrange in rising order, the smallest first: K < Y, R < D, K > F, R > Y.",
+  "correct": "F, K, Y, R, D",
+  "wrong": [
+   [
+    "D, R, Y, K, F",
+    "gives the opposite order"
+   ],
+   [
+    "K, F, Y, R, D",
+    "F and K are exchanged"
+   ],
+   [
+    "F, Y, K, R, D",
+    "K and Y are exchanged"
+   ],
+   [
+    "F, K, Y, D, R",
+    "R and D are exchanged"
+   ]
+  ],
+  "method": "One chain: D > R > Y > K > F.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "F, Y, K, R, D",
+   "B": "K, F, Y, R, D",
+   "C": "F, K, Y, R, D",
+   "D": "D, R, Y, K, F",
+   "E": "F, K, Y, D, R"
+  },
+  "why": {
+   "A": "K and Y are exchanged",
+   "B": "F and K are exchanged",
+   "D": "gives the opposite order",
+   "E": "R and D are exchanged"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three short statements",
+  "fmt": "two conclusions",
+  "stem": "Three facts are known: V ≤ S, M ≤ S, M < L > U. Which conclusion follows from them?<br/>Conclusions: I. S > U&nbsp;&nbsp;&nbsp;&nbsp;II. L < V",
+  "correct": "Neither I nor II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes I as certain"
+   ],
+   [
+    "Only conclusion II follows",
+    "takes II as certain"
+   ],
+   [
+    "Either I or II follows",
+    "the two conclusions are about different letters, so they are no pair"
+   ],
+   [
+    "Both I and II follow",
+    "takes I as certain and takes II as certain"
+   ]
+  ],
+  "method": "I: S > U is not certain: the signs between S and U do not all point the same way. II: L < V is not certain: the signs between L and V do not all point the same way.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Either I or II follows",
+   "B": "Both I and II follow",
+   "C": "Neither I nor II follows",
+   "D": "Only conclusion I follows",
+   "E": "Only conclusion II follows"
+  },
+  "why": {
+   "A": "the two conclusions are about different letters, so they are no pair",
+   "B": "takes I as certain and takes II as certain",
+   "D": "takes I as certain",
+   "E": "takes II as certain"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number of certain relations",
+  "fmt": "number words",
+  "stem": "How many of the relations N ≤ Z, S < Z, L ≤ G, S ≥ N are certain if N = G ≥ Z > L ≥ S?",
+  "correct": "Two",
+  "wrong": [
+   [
+    "One",
+    "misses at least one that is certain"
+   ],
+   [
+    "Three",
+    "counts too many"
+   ],
+   [
+    "None",
+    "misses at least one that is certain"
+   ],
+   [
+    "Four",
+    "counts too many"
+   ]
+  ],
+  "method": "N ≤ Z is not certain: the statements give only N ≥ Z. S < Z is true, because the statements give S < Z. L ≤ G is true, because the statements give L < G. S ≥ N is false: the statements give S < N.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Three",
+   "B": "Four",
+   "C": "One",
+   "D": "Two",
+   "E": "None"
+  },
+  "why": {
+   "A": "counts too many",
+   "B": "counts too many",
+   "C": "misses at least one that is certain",
+   "E": "misses at least one that is certain"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "relation in a longer chain",
+  "fmt": "relations",
+  "stem": "From J ≤ S = Y = M < F ≤ X find the strongest certain relation of J to X.",
+  "correct": "J < X",
+  "wrong": [
+   [
+    "No relation is certain",
+    "gives up, although all signs point the same way"
+   ],
+   [
+    "J ≥ X",
+    "keeps the 'or equal' in the wrong direction"
+   ],
+   [
+    "J ≤ X",
+    "keeps the 'or equal', although the chain has a strict sign"
+   ],
+   [
+    "J > X",
+    "reads the chain in the wrong direction"
+   ]
+  ],
+  "method": "All signs from J to X point the same way; there is a strict sign, so the result is strict: J < X.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "J > X",
+   "B": "J ≥ X",
+   "C": "J ≤ X",
+   "D": "No relation is certain",
+   "E": "J < X"
+  },
+  "why": {
+   "A": "reads the chain in the wrong direction",
+   "B": "keeps the 'or equal' in the wrong direction",
+   "C": "keeps the 'or equal', although the chain has a strict sign",
+   "D": "gives up, although all signs point the same way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain of six",
+  "fmt": "two conclusions",
+  "stem": "The relation between six numbers is C > B ≥ D > V > A = X. What can be said about the two conclusions?<br/>Conclusions: I. V ≥ C&nbsp;&nbsp;&nbsp;&nbsp;II. C ≥ A",
+  "correct": "Only conclusion II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes I as certain and misses II"
+   ],
+   [
+    "Either I or II follows",
+    "one of them follows for certain, so this is not an either-or case"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses II"
+   ],
+   [
+    "Both I and II follow",
+    "takes I as certain"
+   ]
+  ],
+  "method": "I: V ≥ C is false: the statements give V < C. II: C ≥ A is true, because the statements give C > A.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Either I or II follows",
+   "B": "Neither I nor II follows",
+   "C": "Only conclusion II follows",
+   "D": "Both I and II follow",
+   "E": "Only conclusion I follows"
+  },
+  "why": {
+   "A": "one of them follows for certain, so this is not an either-or case",
+   "B": "misses II",
+   "D": "takes I as certain",
+   "E": "takes I as certain and misses II"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "which relation is certain",
+  "fmt": "relations",
+  "stem": "If F ≤ L > T < P = M, which of the following is definitely true?",
+  "correct": "T < M",
+  "wrong": [
+   [
+    "L = M",
+    "L = M is not certain: the signs between L and M do not all point the same way"
+   ],
+   [
+    "T > F",
+    "T > F is not certain: the signs between T and F do not all point the same way"
+   ],
+   [
+    "L ≥ P",
+    "L ≥ P is not certain: the signs between L and P do not all point the same way"
+   ],
+   [
+    "M ≤ F",
+    "M ≤ F is not certain: the signs between M and F do not all point the same way"
+   ]
+  ],
+  "method": "T < M is true, because the statements give T < M. None of the others is certain.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "L ≥ P",
+   "B": "M ≤ F",
+   "C": "T > F",
+   "D": "L = M",
+   "E": "T < M"
+  },
+  "why": {
+   "A": "L ≥ P is not certain: the signs between L and P do not all point the same way",
+   "B": "M ≤ F is not certain: the signs between M and F do not all point the same way",
+   "C": "T > F is not certain: the signs between T and F do not all point the same way",
+   "D": "L = M is not certain: the signs between L and M do not all point the same way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "relation that cannot be true",
+  "fmt": "relations",
+  "stem": "Suppose U ≤ N ≤ R < J > K. Which of these can never be true?",
+  "correct": "U = J",
+  "wrong": [
+   [
+    "N > K",
+    "is possible, although it is not certain"
+   ],
+   [
+    "R = K",
+    "is possible, although it is not certain"
+   ],
+   [
+    "N < J",
+    "is certain"
+   ],
+   [
+    "U < R",
+    "is possible, although it is not certain"
+   ]
+  ],
+  "method": "The statement gives U < J, so U = J is impossible.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "U = J",
+   "B": "U < R",
+   "C": "R = K",
+   "D": "N > K",
+   "E": "N < J"
+  },
+  "why": {
+   "B": "is possible, although it is not certain",
+   "C": "is possible, although it is not certain",
+   "D": "is possible, although it is not certain",
+   "E": "is certain"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "relation from two statements",
+  "fmt": "relations",
+  "stem": "Two statements are true: G < P < B, R ≤ B ≥ X. Choose the relation that must hold.",
+  "correct": "G < B",
+  "wrong": [
+   [
+    "R < G",
+    "R < G is not certain: the signs between R and G do not all point the same way"
+   ],
+   [
+    "P > X",
+    "P > X is not certain: the signs between P and X do not all point the same way"
+   ],
+   [
+    "R = P",
+    "R = P is not certain: the signs between R and P do not all point the same way"
+   ],
+   [
+    "R > X",
+    "R > X is not certain: the signs between R and X do not all point the same way"
+   ]
+  ],
+  "method": "G < B is true, because the statements give G < B. None of the others is certain.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "R = P",
+   "B": "R > X",
+   "C": "G < B",
+   "D": "P > X",
+   "E": "R < G"
+  },
+  "why": {
+   "A": "R = P is not certain: the signs between R and P do not all point the same way",
+   "B": "R > X is not certain: the signs between R and X do not all point the same way",
+   "D": "P > X is not certain: the signs between P and X do not all point the same way",
+   "E": "R < G is not certain: the signs between R and G do not all point the same way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain that gives a conclusion",
+  "fmt": "chains",
+  "stem": "Which of these statements makes A > Q certain?",
+  "correct": "A ≥ F > B = Q",
+  "wrong": [
+   [
+    "A > F ≥ B < Q",
+    "has signs in both directions between A and Q"
+   ],
+   [
+    "A = F < B ≥ Q",
+    "has signs in both directions between A and Q"
+   ],
+   [
+    "A < F > B < Q",
+    "has signs in both directions between A and Q"
+   ],
+   [
+    "A > F < B > Q",
+    "has signs in both directions between A and Q"
+   ]
+  ],
+  "method": "A ≥ F > B = Q gives A > Q; no other chain makes it certain.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "A ≥ F > B = Q",
+   "B": "A > F ≥ B < Q",
+   "C": "A < F > B < Q",
+   "D": "A = F < B ≥ Q",
+   "E": "A > F < B > Q"
+  },
+  "why": {
+   "B": "has signs in both directions between A and Q",
+   "C": "has signs in both directions between A and Q",
+   "D": "has signs in both directions between A and Q",
+   "E": "has signs in both directions between A and Q"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "which relation is certain",
+  "fmt": "relations",
+  "stem": "If L = W ≥ Z ≤ K ≥ C, which of the following is definitely true?",
+  "correct": "Z ≤ L",
+  "wrong": [
+   [
+    "L ≤ C",
+    "L ≤ C is not certain: the signs between L and C do not all point the same way"
+   ],
+   [
+    "C ≥ Z",
+    "C ≥ Z is not certain: the signs between C and Z do not all point the same way"
+   ],
+   [
+    "K > W",
+    "K > W is not certain: the signs between K and W do not all point the same way"
+   ],
+   [
+    "W > C",
+    "W > C is not certain: the signs between W and C do not all point the same way"
+   ]
+  ],
+  "method": "Z ≤ L is true, because the statements give Z ≤ L. None of the others is certain.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "K > W",
+   "B": "C ≥ Z",
+   "C": "L ≤ C",
+   "D": "W > C",
+   "E": "Z ≤ L"
+  },
+  "why": {
+   "A": "K > W is not certain: the signs between K and W do not all point the same way",
+   "B": "C ≥ Z is not certain: the signs between C and Z do not all point the same way",
+   "C": "L ≤ C is not certain: the signs between L and C do not all point the same way",
+   "D": "W > C is not certain: the signs between W and C do not all point the same way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain that gives a conclusion",
+  "fmt": "chains",
+  "stem": "Which of these statements makes E < J certain?",
+  "correct": "E < X = U ≤ J",
+  "wrong": [
+   [
+    "E > X > U = J",
+    "gives E > J"
+   ],
+   [
+    "E = X = U ≥ J",
+    "gives E ≥ J"
+   ],
+   [
+    "E ≥ X = U ≤ J",
+    "has signs in both directions between E and J"
+   ],
+   [
+    "E ≥ X ≤ U ≤ J",
+    "has signs in both directions between E and J"
+   ]
+  ],
+  "method": "E < X = U ≤ J gives E < J; no other chain makes it certain.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "E ≥ X = U ≤ J",
+   "B": "E > X > U = J",
+   "C": "E < X = U ≤ J",
+   "D": "E ≥ X ≤ U ≤ J",
+   "E": "E = X = U ≥ J"
+  },
+  "why": {
+   "A": "has signs in both directions between E and J",
+   "B": "gives E > J",
+   "D": "has signs in both directions between E and J",
+   "E": "gives E ≥ J"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "coded chain",
+  "fmt": "two conclusions",
+  "stem": "'P # Q' means P is greater than Q; 'P @ Q' means P is greater than or equal to Q; 'P & Q' means P is equal to Q; 'P $ Q' means P is smaller than or equal to Q; 'P % Q' means P is smaller than Q. Statement: G & W & T @ D.<br/>Conclusions: I. T @ G&nbsp;&nbsp;&nbsp;&nbsp;II. D @ W",
+  "correct": "Only conclusion I follows",
+  "wrong": [
+   [
+    "Only conclusion II follows",
+    "misses I and takes II as certain"
+   ],
+   [
+    "Either I or II follows",
+    "one of them follows for certain, so this is not an either-or case"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses I"
+   ],
+   [
+    "Both I and II follow",
+    "takes II as certain"
+   ]
+  ],
+  "method": "Decoded: G = W = T ≥ D. I: T ≥ G is true, because the statements give T = G. II: D ≥ W is not certain: the statements give only D ≤ W.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Only conclusion I follows",
+   "B": "Neither I nor II follows",
+   "C": "Either I or II follows",
+   "D": "Only conclusion II follows",
+   "E": "Both I and II follow"
+  },
+  "why": {
+   "B": "misses I",
+   "C": "one of them follows for certain, so this is not an either-or case",
+   "D": "misses I and takes II as certain",
+   "E": "takes II as certain"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number of certain relations",
+  "fmt": "number words",
+  "stem": "How many of the relations M ≥ Z, H > X, N ≤ M, Z < H are certain if M > H > N > Z < X?",
+  "correct": "Three",
+  "wrong": [
+   [
+    "Two",
+    "misses at least one that is certain"
+   ],
+   [
+    "Four",
+    "counts too many"
+   ],
+   [
+    "One",
+    "misses at least one that is certain"
+   ],
+   [
+    "None",
+    "misses at least one that is certain"
+   ]
+  ],
+  "method": "M ≥ Z is true, because the statements give M > Z. H > X is not certain: the signs between H and X do not all point the same way. N ≤ M is true, because the statements give N < M. Z < H is true, because the statements give Z < H.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "One",
+   "B": "Two",
+   "C": "None",
+   "D": "Three",
+   "E": "Four"
+  },
+  "why": {
+   "A": "misses at least one that is certain",
+   "B": "misses at least one that is certain",
+   "C": "misses at least one that is certain",
+   "E": "counts too many"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain that does not give a conclusion",
+  "fmt": "chains",
+  "stem": "M > X follows from four of these statements. From which one does it not follow?",
+  "correct": "M ≥ P ≤ N ≤ X",
+  "wrong": [
+   [
+    "M > P = N ≥ X",
+    "gives M > X"
+   ],
+   [
+    "M ≥ P > N ≥ X",
+    "gives M > X"
+   ],
+   [
+    "M = P = N > X",
+    "gives M > X"
+   ],
+   [
+    "M > P = N = X",
+    "gives M > X"
+   ]
+  ],
+  "method": "M ≥ P ≤ N ≤ X has signs in both directions between M and X; the other four give M > X.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "M ≥ P > N ≥ X",
+   "B": "M = P = N > X",
+   "C": "M > P = N = X",
+   "D": "M ≥ P ≤ N ≤ X",
+   "E": "M > P = N ≥ X"
+  },
+  "why": {
+   "A": "gives M > X",
+   "B": "gives M > X",
+   "C": "gives M > X",
+   "E": "gives M > X"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "missing sign",
+  "fmt": "signs",
+  "stem": "Which sign must stand in the gap of Z = J ≥ H __ X ≥ K so that Z > K is certain?",
+  "correct": ">",
+  "wrong": [
+   [
+    "≥",
+    "with ≥ the chain gives only Z ≥ K"
+   ],
+   [
+    "=",
+    "with = the chain gives only Z ≥ K"
+   ],
+   [
+    "≤",
+    "with ≤ the chain gives no certain relation between Z and K"
+   ],
+   [
+    "<",
+    "with < the chain gives no certain relation between Z and K"
+   ]
+  ],
+  "method": "The other signs have no strict sign, so the gap must bring it: with > the chain gives Z > K. Every other sign leaves it open.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "<",
+   "B": ">",
+   "C": "=",
+   "D": "≥",
+   "E": "≤"
+  },
+  "why": {
+   "A": "with < the chain gives no certain relation between Z and K",
+   "C": "with = the chain gives only Z ≥ K",
+   "D": "with ≥ the chain gives only Z ≥ K",
+   "E": "with ≤ the chain gives no certain relation between Z and K"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain of five with mixed signs",
+  "fmt": "two conclusions",
+  "stem": "Study the statement B < S ≥ W ≤ Q > D. Decide which conclusion is certain.<br/>Conclusions: I. Q = S&nbsp;&nbsp;&nbsp;&nbsp;II. B < D",
+  "correct": "Neither I nor II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes I as certain"
+   ],
+   [
+    "Only conclusion II follows",
+    "takes II as certain"
+   ],
+   [
+    "Either I or II follows",
+    "the two conclusions are about different letters, so they are no pair"
+   ],
+   [
+    "Both I and II follow",
+    "takes I as certain and takes II as certain"
+   ]
+  ],
+  "method": "I: Q = S is not certain: the signs between Q and S do not all point the same way. II: B < D is not certain: the signs between B and D do not all point the same way.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Neither I nor II follows",
+   "B": "Both I and II follow",
+   "C": "Only conclusion I follows",
+   "D": "Only conclusion II follows",
+   "E": "Either I or II follows"
+  },
+  "why": {
+   "B": "takes I as certain and takes II as certain",
+   "C": "takes I as certain",
+   "D": "takes II as certain",
+   "E": "the two conclusions are about different letters, so they are no pair"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "same statement read backwards",
+  "fmt": "chains",
+  "stem": "Which of these says exactly the same as S ≤ R ≥ H < T?",
+  "correct": "T > H ≤ R ≥ S",
+  "wrong": [
+   [
+    "T < H ≥ R ≤ S",
+    "turns the letters round but not the signs"
+   ],
+   [
+    "S ≥ R ≤ H > T",
+    "turns the signs but not the letters"
+   ],
+   [
+    "T > H ≥ R ≥ S",
+    "forgets to turn the middle sign"
+   ],
+   [
+    "T ≥ H ≤ R ≥ S",
+    "changes a strict sign and an 'or equal' sign"
+   ]
+  ],
+  "method": "Read the chain from right to left and turn every sign: T > H ≤ R ≥ S.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "S ≥ R ≤ H > T",
+   "B": "T > H ≥ R ≥ S",
+   "C": "T < H ≥ R ≤ S",
+   "D": "T ≥ H ≤ R ≥ S",
+   "E": "T > H ≤ R ≥ S"
+  },
+  "why": {
+   "A": "turns the signs but not the letters",
+   "B": "forgets to turn the middle sign",
+   "C": "turns the letters round but not the signs",
+   "D": "changes a strict sign and an 'or equal' sign"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain of six",
+  "fmt": "two conclusions",
+  "stem": "The relation between six numbers is T ≥ X > N ≥ F = Y = Z. What can be said about the two conclusions?<br/>Conclusions: I. Z = N&nbsp;&nbsp;&nbsp;&nbsp;II. T > F",
+  "correct": "Only conclusion II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes I as certain and misses II"
+   ],
+   [
+    "Either I or II follows",
+    "one of them follows for certain, so this is not an either-or case"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses II"
+   ],
+   [
+    "Both I and II follow",
+    "takes I as certain"
+   ]
+  ],
+  "method": "I: Z = N is not certain: the statements give only Z ≤ N. II: T > F is true, because the statements give T > F.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Only conclusion II follows",
+   "B": "Neither I nor II follows",
+   "C": "Both I and II follow",
+   "D": "Only conclusion I follows",
+   "E": "Either I or II follows"
+  },
+  "why": {
+   "B": "misses II",
+   "C": "takes I as certain",
+   "D": "takes I as certain and misses II",
+   "E": "one of them follows for certain, so this is not an either-or case"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "same statement read backwards",
+  "fmt": "chains",
+  "stem": "Which of these says exactly the same as U ≤ S > Z < P?",
+  "correct": "P > Z < S ≥ U",
+  "wrong": [
+   [
+    "P < Z > S ≤ U",
+    "turns the letters round but not the signs"
+   ],
+   [
+    "U ≥ S < Z > P",
+    "turns the signs but not the letters"
+   ],
+   [
+    "P > Z > S ≥ U",
+    "forgets to turn the middle sign"
+   ],
+   [
+    "P ≥ Z < S ≥ U",
+    "changes a strict sign and an 'or equal' sign"
+   ]
+  ],
+  "method": "Read the chain from right to left and turn every sign: P > Z < S ≥ U.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "P > Z > S ≥ U",
+   "B": "P ≥ Z < S ≥ U",
+   "C": "U ≥ S < Z > P",
+   "D": "P > Z < S ≥ U",
+   "E": "P < Z > S ≤ U"
+  },
+  "why": {
+   "A": "forgets to turn the middle sign",
+   "B": "changes a strict sign and an 'or equal' sign",
+   "C": "turns the signs but not the letters",
+   "E": "turns the letters round but not the signs"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "either-or with the same two letters",
+  "fmt": "two conclusions",
+  "stem": "It is known that W ≥ Z ≤ M > A ≤ K. Look at the conclusions as a pair.<br/>Conclusions: I. M > K&nbsp;&nbsp;&nbsp;&nbsp;II. M = K",
+  "correct": "Neither I nor II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes I as certain"
+   ],
+   [
+    "Only conclusion II follows",
+    "takes II as certain"
+   ],
+   [
+    "Either I or II follows",
+    "the two conclusions leave a third case open"
+   ],
+   [
+    "Both I and II follow",
+    "takes I as certain and takes II as certain"
+   ]
+  ],
+  "method": "I: M > K is not certain: the signs between M and K do not all point the same way. II: M = K is not certain: the signs between M and K do not all point the same way.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Only conclusion I follows",
+   "B": "Both I and II follow",
+   "C": "Neither I nor II follows",
+   "D": "Only conclusion II follows",
+   "E": "Either I or II follows"
+  },
+  "why": {
+   "A": "takes I as certain",
+   "B": "takes I as certain and takes II as certain",
+   "D": "takes II as certain",
+   "E": "the two conclusions leave a third case open"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain that does not give a conclusion",
+  "fmt": "chains",
+  "stem": "C < K follows from four of these statements. From which one does it not follow?",
+  "correct": "C > L > R ≤ K",
+  "wrong": [
+   [
+    "C < L ≤ R < K",
+    "gives C < K"
+   ],
+   [
+    "C < L = R = K",
+    "gives C < K"
+   ],
+   [
+    "C < L ≤ R ≤ K",
+    "gives C < K"
+   ],
+   [
+    "C = L < R < K",
+    "gives C < K"
+   ]
+  ],
+  "method": "C > L > R ≤ K has signs in both directions between C and K; the other four give C < K.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "C = L < R < K",
+   "B": "C > L > R ≤ K",
+   "C": "C < L = R = K",
+   "D": "C < L ≤ R < K",
+   "E": "C < L ≤ R ≤ K"
+  },
+  "why": {
+   "A": "gives C < K",
+   "C": "gives C < K",
+   "D": "gives C < K",
+   "E": "gives C < K"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "code with negative words",
+  "fmt": "two conclusions",
+  "stem": "In a code, 'P $ Q' means P is neither smaller than nor equal to Q; 'P % Q' means P is not smaller than Q; 'P & Q' means P is neither greater than nor smaller than Q; 'P @ Q' means P is not greater than Q; 'P # Q' means P is neither greater than nor equal to Q. The statement reads T % B $ M $ C.<br/>Conclusions: I. B % C&nbsp;&nbsp;&nbsp;&nbsp;II. C & B",
+  "correct": "Only conclusion I follows",
+  "wrong": [
+   [
+    "Only conclusion II follows",
+    "misses I and takes II as certain"
+   ],
+   [
+    "Either I or II follows",
+    "one of them follows for certain, so this is not an either-or case"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses I"
+   ],
+   [
+    "Both I and II follow",
+    "takes II as certain"
+   ]
+  ],
+  "method": "Decoded: T ≥ B > M > C. I: B ≥ C is true, because the statements give B > C. II: C = B is false: the statements give C < B.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Both I and II follow",
+   "B": "Either I or II follows",
+   "C": "Only conclusion II follows",
+   "D": "Neither I nor II follows",
+   "E": "Only conclusion I follows"
+  },
+  "why": {
+   "A": "takes II as certain",
+   "B": "one of them follows for certain, so this is not an either-or case",
+   "C": "misses I and takes II as certain",
+   "D": "misses I"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "arranging by size",
+  "fmt": "orders",
+  "stem": "Arrange from the largest to the smallest: F < K, P < V, F > E, P > K.",
+  "correct": "V, P, K, F, E",
+  "wrong": [
+   [
+    "E, F, K, P, V",
+    "gives the opposite order"
+   ],
+   [
+    "P, V, K, F, E",
+    "V and P are exchanged"
+   ],
+   [
+    "V, K, P, F, E",
+    "P and K are exchanged"
+   ],
+   [
+    "V, P, K, E, F",
+    "F and E are exchanged"
+   ]
+  ],
+  "method": "One chain: V > P > K > F > E.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "V, P, K, E, F",
+   "B": "V, K, P, F, E",
+   "C": "E, F, K, P, V",
+   "D": "V, P, K, F, E",
+   "E": "P, V, K, F, E"
+  },
+  "why": {
+   "A": "F and E are exchanged",
+   "B": "P and K are exchanged",
+   "C": "gives the opposite order",
+   "E": "V and P are exchanged"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three statements, six letters",
+  "fmt": "two conclusions",
+  "stem": "Combine all three statements L > Q > X, H > Q, P > H ≤ U and test both conclusions.<br/>Conclusions: I. X ≥ U&nbsp;&nbsp;&nbsp;&nbsp;II. H ≥ X",
+  "correct": "Only conclusion II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes I as certain and misses II"
+   ],
+   [
+    "Either I or II follows",
+    "one of them follows for certain, so this is not an either-or case"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses II"
+   ],
+   [
+    "Both I and II follow",
+    "takes I as certain"
+   ]
+  ],
+  "method": "I: X ≥ U is false: the statements give X < U. II: H ≥ X is true, because the statements give H > X.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "Neither I nor II follows",
+   "B": "Either I or II follows",
+   "C": "Both I and II follow",
+   "D": "Only conclusion II follows",
+   "E": "Only conclusion I follows"
+  },
+  "why": {
+   "A": "misses II",
+   "B": "one of them follows for certain, so this is not an either-or case",
+   "C": "takes I as certain",
+   "E": "takes I as certain and misses II"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "number of certain relations in a long chain",
+  "fmt": "number words",
+  "stem": "N > H > M = C = D = J < U is true. Out of C ≥ H, U ≤ H, N < C, D < H, C ≤ U, how many must be true?",
+  "correct": "Two",
+  "wrong": [
+   [
+    "One",
+    "misses at least one that is certain"
+   ],
+   [
+    "Three",
+    "counts too many"
+   ],
+   [
+    "None",
+    "misses at least one that is certain"
+   ],
+   [
+    "Four",
+    "counts too many"
+   ]
+  ],
+  "method": "C ≥ H is false: the statements give C < H. U ≤ H is not certain: the signs between U and H do not all point the same way. N < C is false: the statements give N > C. D < H is true, because the statements give D < H. C ≤ U is true, because the statements give C < U.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 52,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "None",
+   "B": "Two",
+   "C": "Four",
+   "D": "One",
+   "E": "Three"
+  },
+  "why": {
+   "A": "misses at least one that is certain",
+   "C": "counts too many",
+   "D": "misses at least one that is certain",
+   "E": "counts too many"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "extra statement that is needed",
+  "fmt": "relations",
+  "stem": "B > N, U ≤ Q are given. Which further statement makes B < Q certain?",
+  "correct": "B < U",
+  "wrong": [
+   [
+    "B ≥ U",
+    "leaves B and Q without a certain relation"
+   ],
+   [
+    "B ≤ U",
+    "gives only B ≤ Q"
+   ],
+   [
+    "N ≥ U",
+    "leaves B and Q without a certain relation"
+   ],
+   [
+    "N < Q",
+    "leaves B and Q without a certain relation"
+   ]
+  ],
+  "method": "With B < U the statements join to one chain from B to Q with a strict sign: B < Q.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 53,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "N ≥ U",
+   "B": "N < Q",
+   "C": "B ≤ U",
+   "D": "B ≥ U",
+   "E": "B < U"
+  },
+  "why": {
+   "A": "leaves B and Q without a certain relation",
+   "B": "leaves B and Q without a certain relation",
+   "C": "gives only B ≤ Q",
+   "D": "leaves B and Q without a certain relation"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three statements, six letters",
+  "fmt": "two conclusions",
+  "stem": "Combine all three statements H ≥ Y = C, S ≥ Y, G ≤ S > K and test both conclusions.<br/>Conclusions: I. C ≤ K&nbsp;&nbsp;&nbsp;&nbsp;II. K > Y",
+  "correct": "Neither I nor II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes I as certain"
+   ],
+   [
+    "Only conclusion II follows",
+    "takes II as certain"
+   ],
+   [
+    "Either I or II follows",
+    "the two conclusions are about different letters, so they are no pair"
+   ],
+   [
+    "Both I and II follow",
+    "takes I as certain and takes II as certain"
+   ]
+  ],
+  "method": "I: C ≤ K is not certain: the signs between C and K do not all point the same way. II: K > Y is not certain: the signs between K and Y do not all point the same way.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 54,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "Neither I nor II follows",
+   "B": "Either I or II follows",
+   "C": "Only conclusion I follows",
+   "D": "Only conclusion II follows",
+   "E": "Both I and II follow"
+  },
+  "why": {
+   "B": "the two conclusions are about different letters, so they are no pair",
+   "C": "takes I as certain",
+   "D": "takes II as certain",
+   "E": "takes I as certain and takes II as certain"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two coded statements with negative words",
+  "fmt": "two conclusions",
+  "stem": "Each symbol stands for a relation: 'P @ Q' means P is neither smaller than nor equal to Q; 'P # Q' means P is not smaller than Q; 'P $ Q' means P is neither greater than nor smaller than Q; 'P % Q' means P is not greater than Q; 'P & Q' means P is neither greater than nor equal to Q. Take these as true: H @ X $ S, J $ S @ D.<br/>Conclusions: I. S # J&nbsp;&nbsp;&nbsp;&nbsp;II. J % X",
+  "correct": "Both I and II follow",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "misses II"
+   ],
+   [
+    "Only conclusion II follows",
+    "misses I"
+   ],
+   [
+    "Either I or II follows",
+    "one of them follows for certain, so this is not an either-or case"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses I and misses II"
+   ]
+  ],
+  "method": "Decoded: H > X = S, J = S > D. I: S ≥ J is true, because the statements give S = J. II: J ≤ X is true, because the statements give J = X.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 55,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "Either I or II follows",
+   "B": "Neither I nor II follows",
+   "C": "Only conclusion I follows",
+   "D": "Only conclusion II follows",
+   "E": "Both I and II follow"
+  },
+  "why": {
+   "A": "one of them follows for certain, so this is not an either-or case",
+   "B": "misses I and misses II",
+   "C": "misses II",
+   "D": "misses I"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two missing signs",
+  "fmt": "pairs of signs",
+  "stem": "Put two signs into the gaps of G = V _ M = B _ X ≤ W, in this order, so that both G < B and W > M are certain.",
+  "correct": "< and <",
+  "wrong": [
+   [
+    "< and ≥",
+    "W > M is not certain with these signs"
+   ],
+   [
+    "≥ and <",
+    "G < B is not certain with these signs"
+   ],
+   [
+    "≤ and <",
+    "G < B is not certain with these signs"
+   ],
+   [
+    "= and <",
+    "G < B is not certain with these signs"
+   ]
+  ],
+  "method": "With < and < the chain is G = V < M = B < X ≤ W, which gives G < B and W > M.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 56,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "= and <",
+   "B": "< and <",
+   "C": "≤ and <",
+   "D": "≥ and <",
+   "E": "< and ≥"
+  },
+  "why": {
+   "A": "G < B is not certain with these signs",
+   "C": "G < B is not certain with these signs",
+   "D": "G < B is not certain with these signs",
+   "E": "W > M is not certain with these signs"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two coded statements with negative words",
+  "fmt": "two conclusions",
+  "stem": "Each symbol stands for a relation: 'P # Q' means P is neither smaller than nor equal to Q; 'P @ Q' means P is not smaller than Q; 'P & Q' means P is neither greater than nor smaller than Q; 'P $ Q' means P is not greater than Q; 'P % Q' means P is neither greater than nor equal to Q. Take these as true: P # A # E, N # E $ Q.<br/>Conclusions: I. E & Q&nbsp;&nbsp;&nbsp;&nbsp;II. E % Q",
+  "correct": "Either I or II follows",
+  "wrong": [
+   [
+    "Only conclusion I follows",
+    "takes a possible case as certain"
+   ],
+   [
+    "Only conclusion II follows",
+    "takes a possible case as certain"
+   ],
+   [
+    "Neither I nor II follows",
+    "misses that one of the two must be true: together they cover every case"
+   ],
+   [
+    "Both I and II follow",
+    "takes a possible case as certain"
+   ]
+  ],
+  "method": "Decoded: P > A > E, N > E ≤ Q. I: E = Q is not certain: the statements give only E ≤ Q. II: E < Q is not certain: the statements give only E ≤ Q. But one of the two must be true, so either I or II follows.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 57,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "Only conclusion I follows",
+   "B": "Both I and II follow",
+   "C": "Neither I nor II follows",
+   "D": "Only conclusion II follows",
+   "E": "Either I or II follows"
+  },
+  "why": {
+   "A": "takes a possible case as certain",
+   "B": "takes a possible case as certain",
+   "C": "misses that one of the two must be true: together they cover every case",
+   "D": "takes a possible case as certain"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "extra statement that is needed",
+  "fmt": "relations",
+  "stem": "M ≥ K, Y ≤ C are given. Which further statement makes M < C certain?",
+  "correct": "M < Y",
+  "wrong": [
+   [
+    "M ≥ Y",
+    "leaves M and C without a certain relation"
+   ],
+   [
+    "K = C",
+    "gives only M ≥ C"
+   ],
+   [
+    "K > C",
+    "gives only M > C"
+   ],
+   [
+    "M = Y",
+    "gives only M ≤ C"
+   ]
+  ],
+  "method": "With M < Y the statements join to one chain from M to C with a strict sign: M < C.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 58,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "K = C",
+   "B": "M ≥ Y",
+   "C": "M < Y",
+   "D": "K > C",
+   "E": "M = Y"
+  },
+  "why": {
+   "A": "gives only M ≥ C",
+   "B": "leaves M and C without a certain relation",
+   "D": "gives only M > C",
+   "E": "gives only M ≤ C"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two missing signs",
+  "fmt": "pairs of signs",
+  "stem": "Put two signs into the gaps of Y ≤ S _ H ≤ B _ F ≤ G, in this order, so that both Y < B and G ≥ H are certain.",
+  "correct": "< and <",
+  "wrong": [
+   [
+    "≤ and <",
+    "Y < B is not certain with these signs"
+   ],
+   [
+    "= and <",
+    "Y < B is not certain with these signs"
+   ],
+   [
+    "< and >",
+    "G ≥ H is not certain with these signs"
+   ],
+   [
+    "< and ≥",
+    "G ≥ H is not certain with these signs"
+   ]
+  ],
+  "method": "With < and < the chain is Y ≤ S < H ≤ B < F ≤ G, which gives Y < B and G ≥ H.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 59,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "< and >",
+   "B": "< and <",
+   "C": "≤ and <",
+   "D": "= and <",
+   "E": "< and ≥"
+  },
+  "why": {
+   "A": "G ≥ H is not certain with these signs",
+   "C": "Y < B is not certain with these signs",
+   "D": "Y < B is not certain with these signs",
+   "E": "G ≥ H is not certain with these signs"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "number of certain relations in a long chain",
+  "fmt": "number words",
+  "stem": "D < A > S ≥ U ≥ W > P ≥ M is true. Out of W = S, A = U, A > M, S > M, U > M, how many must be true?",
+  "correct": "Three",
+  "wrong": [
+   [
+    "Two",
+    "misses at least one that is certain"
+   ],
+   [
+    "Four",
+    "counts too many"
+   ],
+   [
+    "One",
+    "misses at least one that is certain"
+   ],
+   [
+    "Five",
+    "counts too many"
+   ]
+  ],
+  "method": "W = S is not certain: the statements give only W ≤ S. A = U is false: the statements give A > U. A > M is true, because the statements give A > M. S > M is true, because the statements give S > M. U > M is true, because the statements give U > M.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 60,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "Three",
+   "B": "Four",
+   "C": "One",
+   "D": "Two",
+   "E": "Five"
+  },
+  "why": {
+   "B": "counts too many",
+   "C": "misses at least one that is certain",
+   "D": "misses at least one that is certain",
+   "E": "counts too many"
+  }
+ }
+]

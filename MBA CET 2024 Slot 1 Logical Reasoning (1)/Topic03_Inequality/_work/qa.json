@@ -1,0 +1,51 @@
+{
+ "topic": "Inequality",
+ "slug": "Topic03_Inequality",
+ "pdf": "Inequality_60_Practice.pdf",
+ "pages": 19,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  33,
+  0.48,
+  66
+ ],
+ "sim_over": [],
+ "sim_raw": [
+  33,
+  0.571,
+  53
+ ],
+ "sim_raw_over": 0,
+ "frame": "the list of code signs is left out",
+ "rulewise": true,
+ "solver": "The solver gets only the text read back from the final PDF, decodes the symbols, tries every possible order of the letters (with equal values allowed) and keeps the orders in which all statements are true; a conclusion follows when it is true in all of them",
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "n_sets": 0,
+ "formats": {
+  "relations": 16,
+  "letters": 2,
+  "coded relations": 2,
+  "two conclusions": 22,
+  "sentences": 2,
+  "signs": 2,
+  "orders": 2,
+  "number words": 4,
+  "chains": 6,
+  "pairs of signs": 2
+ }
+}
