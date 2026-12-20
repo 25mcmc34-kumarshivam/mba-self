@@ -196,3 +196,23 @@ Problems found and fixed during QA:
 - Two questions had the same figure (drawn by two different recipes), and two more were nearly the same. Both were replaced, and the count by size is now different for every figure.
 - One medium figure (56 triangles) was too hard for 45 seconds and was made simpler.
 - Figures have no box around them, because a box could be counted as a square.
+
+## Topic10_Dice_and_Cube
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. Views: the labels were read from the printed faces, all 720 ways to label a dice were tried, and every dice that fits all views gives the same answer. Open dice: read from the page and folded with vectors. Painted cubes and stacks: the unit faces were read from the printed figure, the solid was rebuilt and every small cube was checked one by one. The building program works in another way (rolling a dice, formulas) |
+| 2. Template check (by rule, because the wording is the same in every question) | max 2 questions per rule |
+| 3. Similarity to the PYQ questions of this type (by parts and changes) | this paper has no question of this type, so there is nothing to copy |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 20 pages viewed as images |
+
+Limit of gate 1: which faces are painted is read from the wording by key words; everything else is read from the figure.
+
+This paper has no question of this type, so the set has no pattern from this paper. It uses the standard exam forms: views of a dice, open dice, painted cubes and cube stacks.
+
+Problems found and fixed during QA:
+
+- One planned question type was impossible (two common faces in the same places fix the whole dice); it was replaced by two common faces in different places.
+- The top number of the dice towers, which the answer needs, was too small; the towers were drawn again.
+- One question stood alone on a page; the figures were made a little smaller.

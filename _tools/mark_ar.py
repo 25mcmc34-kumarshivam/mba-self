@@ -34,6 +34,6 @@ done = len(re.findall(r"(?m)^\| Topic\d+_.*done", c[c.index(f"## {A}.pdf"):])); 
 c, n = re.subn(rf"(?m)^\| 3 \| {re.escape(A)}\.pdf \|.*$", f"| 3 | {A}.pdf | {'done' if done == tot else f'in progress ({done} of {tot} topic sets)'} | {A}/ |", c); assert n == 1
 c = c[:c.index("## Resume point")]+f"""## Resume point
 
-PDF #1 done. PDF #3 (Abstract Reasoning), started before #2 at the user's request: {done} of {tot} topic sets done. Next: {nxt['slug'] if nxt else 'PDF #2, Logical Reasoning, Steps 1-3'}. PDF #2 (Logical Reasoning) is still todo. Each finished set is committed and pushed. Tools: _tools/figkit.py (drawing), gen_*.py (rules), run_fig_topic.py (series), run_fig2.py <gen> <solver> (analogy and later types), mark_ar.py <no> (report and checklist), topics_ar.py, build_ar_docs.py.
+PDF #1 done. PDF #3 (Abstract Reasoning), started before #2 at the user's request: {done} of {tot} topic sets done. Next: {nxt['slug'] if nxt else 'PDF #2, Logical Reasoning, Steps 1-3'}. PDF #2 (Logical Reasoning) is still todo. Each finished set is committed and pushed with ship.sh. Tools: _tools/figkit.py (drawing), gen_*.py (rules), run_fig_topic.py (series), run_fig2.py <gen> <solver> (analogy, odd one out), run_fig3.py <gen> <solver> (Topics 04-10), mark_ar.py <no> (report and checklist), topics_ar.py, build_ar_docs.py.
 """
 open("00_Checklist.md", "w", encoding="utf-8").write(c); print("marked", slug, f"{done}/{tot}", "next", nxt and nxt["slug"])
