@@ -1,0 +1,11 @@
+{
+ "pattern": "2024 Slot 1 LR: two questions, both with the missing term inside the series: two steps by turns (up and down), and two series mixed. Growing differences, factors, powers, primes and sums of earlier terms follow the syllabus.",
+ "times": {
+  "easy": 25,
+  "medium": 45,
+  "difficult": 75
+ },
+ "sets": {},
+ "easy_text": "Look at the differences first.",
+ "note": "<b>All questions:</b> a series is given with one term missing. Choose the number that must stand in place of the question mark."
+}

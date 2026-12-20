@@ -1,0 +1,42 @@
+{
+ "topic": "Number Series",
+ "slug": "Topic16_Number_Series",
+ "pdf": "Number_Series_60_Practice.pdf",
+ "pages": 16,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  27,
+  0.444,
+  9
+ ],
+ "sim_over": [],
+ "sim_raw": [
+  45,
+  0.473,
+  1
+ ],
+ "sim_raw_over": 0,
+ "frame": "the sentence before the series is left out, the terms are compared",
+ "rulewise": true,
+ "solver": "The solver gets only the text read back from the final PDF, puts every option into the gap and tests the series against a family of rules (steps, steps by turns, mixed series, second and third differences, factors, factor and step, powers, primes, sums of terms, digit rules); exactly one option may fit",
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "n_sets": 0,
+ "formats": {
+  "numbers": 60
+ }
+}

@@ -42,6 +42,7 @@ def rules(t):
             for c in range(-12, 13):
                 if all(y == k*x+c for x, y in zip(t, t[1:])): out.add("factor and step")
                 if c and all(k*y == x+c for x, y in zip(t, t[1:])): out.add("divide and step")
+        if all(y*(n-i) == x for i, (x, y) in enumerate(zip(t, t[1:]))): out.add("shrinking divisor")
         for k0 in range(1, 8):
             for c in range(-6, 7):
                 if all(y == x*(k0+i)+c for i, (x, y) in enumerate(zip(t, t[1:]))): out.add("growing factor")
@@ -126,7 +127,7 @@ s("M", "growing factor and + 1", it(1, lambda x, i: x*(i+1)+1, 7), 4, "× 1 + 1,
 s("M", "growing factor and + 1", it(5, lambda x, i: x*(i+2)-1, 6), 2, "× 2 − 1, × 3 − 1, × 4 − 1 …: 9 × 3 − 1 = 26.", (27, "forgets the − 1"), (28, "adds 1"), (17, "multiplies by 2 again"), (35, "multiplies by 4"))
 s("M", "squares with a fixed change", [x*x+2 for x in range(4, 11)], 4, "The terms are 4² + 2, 5² + 2, 6² + 2 …: 8² + 2 = 66.", (64, "forgets the + 2"), (62, "takes 2 away"), (68, "adds 4"), (72, "takes 8 × 9"))
 s("M", "squares with a fixed change", [x*x-3 for x in range(13, 6, -1)], 3, "The terms are 13² − 3, 12² − 3, 11² − 3 …: 10² − 3 = 97.", (100, "forgets the − 3"), (103, "adds 3"), (99, "takes 1 away"), (95, "takes 5 away"))
-s("M", "cubes with a fixed change", [x**3+1 for x in range(1, 8)], 4, "The terms are 1³ + 1, 2³ + 1, 3³ + 1 …: 5³ + 1 = 126.", (125, "forgets the + 1"), (124, "takes 1 away"), (141, "takes the mean of the neighbours"), (101, "adds 36 again"))
+s("M", "cubes with a fixed change", [x**3+1 for x in range(1, 8)], 4, "The terms are 1³ + 1, 2³ + 1, 3³ + 1 …: 5³ + 1 = 126.", (125, "forgets the + 1"), (124, "takes 1 away"), (141, "takes the mean of the neighbours"), (101, "adds 36 instead of 61"))
 s("M", "cubes with a fixed change", [x**3-2 for x in range(2, 9)], 5, "The terms are 2³ − 2, 3³ − 2, 4³ − 2 …: 7³ − 2 = 341.", (343, "forgets the − 2"), (345, "adds 2"), (362, "takes the mean of the neighbours"), (294, "takes 6 × 49"))
 s("M", "product of neighbouring numbers", [x*(x+1) for x in range(5, 12)], 3, "The terms are 5 × 6, 6 × 7, 7 × 8, 8 × 9 …: 72.", (64, "takes 8²"), (70, "adds 14 again"), (81, "takes 9²"), (74, "adds 18"))
 s("M", "product of neighbouring numbers", [x**3-x for x in range(2, 8)], 3, "The terms are n³ − n: 2³ − 2, 3³ − 3, 4³ − 4, 5³ − 5 = 120.", (125, "forgets to take 5 away"), (130, "adds 5"), (135, "takes the mean of the neighbours"), (100, "takes 5² away"))
@@ -141,7 +142,7 @@ s("M", "sum of the three terms before", [1, 4, 6, 11, 21, 38, 70, 129], 4, "Ever
 s("M", "divisors that get smaller", [5040, 720, 120, 24, 6, 2, 1], 3, "Divide by 7, 6, 5, 4, 3, 2: 120 ÷ 5 = 24.", (20, "divides by 6 again"), (30, "divides by 4"), (40, "divides by 3"), (60, "divides by 2"))
 s("M", "divisors that get smaller", [1440, 240, 48, 12, 4, 2], 2, "Divide by 6, 5, 4, 3, 2: 240 ÷ 5 = 48.", (40, "divides by 6 again"), (60, "divides by 4"), (80, "divides by 3"), (126, "takes the mean of the neighbours"))
 s("M", "step, then division", [198, 102, 54, 30, 18, 12], 3, "Add 6 and halve: (54 + 6) ÷ 2 = 30.", (27, "halves and forgets the 6"), (33, "halves first and then adds 6"), (24, "takes 6 away and halves"), (36, "takes the mean of the neighbours"))
-s("M", "step, then division", [727, 241, 79, 25, 7, 1], 2, "Take 4 away and divide by 3: (241 − 4) ÷ 3 = 79.", (80, "forgets to take 4 away and cuts off the rest"), (76, "divides first and then takes 4 away"), (133, "takes the mean of the neighbours"), (120, "divides by 2"))
+s("M", "step, then division", [727, 241, 79, 25, 7, 1], 2, "Take 4 away and divide by 3: (241 − 4) ÷ 3 = 79.", (80, "divides 241 by 3 without taking 4 away and drops the remainder"), (76, "divides first and then takes 4 away"), (133, "takes the mean of the neighbours"), (120, "divides by 2"))
 # difficult
 s("D", "third differences", st(3, [2, 5, 11, 20, 32, 47]), 5, "The steps are 2, 5, 11, 20, 32, 47 and their steps 3, 6, 9, 12, 15: 41 + 32 = 73.", (70, "adds 29 (steps grow by 9 again)"), (72, "adds 31"), (61, "adds 20 again"), (76, "adds 35"))
 s("D", "third differences", st(6, [4, 6, 12, 22, 36, 54]), 4, "The steps are 4, 6, 12, 22, 36, 54 and their steps 2, 6, 10, 14, 18: 28 + 22 = 50.", (46, "adds 18 (steps grow by 6 again)"), (52, "adds 24"), (57, "takes the mean of the neighbours"), (40, "adds 12 again"))
