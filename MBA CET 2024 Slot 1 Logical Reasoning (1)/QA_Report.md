@@ -102,3 +102,17 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 - 18 word questions, 24 number questions, 10 letter groups, 8 pairs and sets. Because the stems are only symbols, gate 2 counts the rule and not the wording, and gate 3 compares the items.
 - Where a second simple rule also fits a number pair, its answer is never among the options.
 - Limit of gate 1: meanings of words come from a hand-made relation table.
+
+## Topic18_Odd_One_Out
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. Number and letter sets: the solver tests the printed items against a list of common properties, and every property that splits them 4 to 1 must point to the key. Words: it looks them up in a hand-made table of classes, so facts of language are checked by hand only |
+| 2. Template check (by rule, because the wording is fixed) | max 2 questions per rule |
+| 3. Similarity to all 75 PYQs | max 0.316 (Q27 vs PYQ Q1); none over 0.60. With the frame included: max 0.536 (Q31 vs PYQ Q23), 0 questions over 0.60 because the frame itself is the same. Frame: the stems are short rows of symbols, so the items (numbers, words, letter groups) are compared one by one; 'with the frame' means the plain comparison of characters, where colons, spaces and the fixed format count too |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 16 pages viewed as images |
+
+- 20 number sets, 12 letter sets, 16 word sets, 12 pairs and mixed sets. Number and letter sets are searched: no other common property (from a list of about 60) may point to another member.
+- Found and fixed while checking: 'Kennel' among Herd, Flock, Pack, Swarm had two readings (it is also a word for a group of dogs); replaced.
+- Limit of gate 1: classes of words come from a hand-made table. Gate 2 counts the rule, gate 3 compares the items, because the wording is the same in all questions, as in the paper.
