@@ -1,0 +1,49 @@
+{
+ "topic": "Sign Replacement",
+ "slug": "Topic20_Sign_Replacement",
+ "pdf": "Sign_Replacement_60_Practice.pdf",
+ "pages": 16,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  6,
+  0.381,
+  73
+ ],
+ "sim_over": [],
+ "sim_raw": [
+  1,
+  0.44,
+  68
+ ],
+ "sim_raw_over": 0,
+ "frame": "",
+ "rulewise": true,
+ "solver": "The solver gets only the text read back from the final PDF, changes the signs and numbers as the question says and works the line out with its own parser (brackets, then × and ÷, then + and −); for 'which makes it true' it tries every option",
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "n_sets": 0,
+ "formats": {
+  "signs": 2,
+  "numbers": 34,
+  "pairs of signs": 6,
+  "expressions": 2,
+  "rows of signs": 6,
+  "equations": 6,
+  "pairs of numbers": 2,
+  "signs and numbers": 2
+ }
+}

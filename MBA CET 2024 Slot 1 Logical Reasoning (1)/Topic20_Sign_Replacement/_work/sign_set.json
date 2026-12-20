@@ -1,0 +1,2762 @@
+[
+ {
+  "diff": "easy",
+  "concept": "one missing sign",
+  "fmt": "signs",
+  "stem": "Which sign takes the place of the star in 33 * 11 + 8 = 11?",
+  "correct": "÷",
+  "wrong": [
+   [
+    "+",
+    "gives 52"
+   ],
+   [
+    "−",
+    "gives 30"
+   ],
+   [
+    "×",
+    "gives 371"
+   ],
+   [
+    "No sign fits",
+    "÷ gives 11"
+   ]
+  ],
+  "method": "Try the signs: 33 ÷ 11 + 8: 33 ÷ 11 = 3; result 11.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "÷",
+   "B": "+",
+   "C": "No sign fits",
+   "D": "−",
+   "E": "×"
+  },
+  "why": {
+   "B": "gives 52",
+   "C": "÷ gives 11",
+   "D": "gives 30",
+   "E": "gives 371"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "two signs exchanged",
+  "fmt": "numbers",
+  "stem": "The signs − and ÷ change places. Calculate 12 ÷ 54 − 9.",
+  "correct": "6",
+  "wrong": [
+   [
+    "7",
+    "slip of 1"
+   ],
+   [
+    "5",
+    "slip of 1"
+   ],
+   [
+    "16",
+    "slip of 10"
+   ],
+   [
+    "8",
+    "slip of 2"
+   ]
+  ],
+  "method": "After the change: 12 − 54 ÷ 9: 54 ÷ 9 = 6; result 6.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "5",
+   "B": "8",
+   "C": "16",
+   "D": "7",
+   "E": "6"
+  },
+  "why": {
+   "A": "slip of 1",
+   "B": "slip of 2",
+   "C": "slip of 10",
+   "D": "slip of 1"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "letters as signs",
+  "fmt": "numbers",
+  "stem": "'A' means '×', 'B' means '−' and 'C' means '÷'. Work out: what is the value of 11 B 24 C 12?",
+  "correct": "9",
+  "wrong": [
+   [
+    "22",
+    "takes × for −"
+   ],
+   [
+    "10",
+    "slip of 1"
+   ],
+   [
+    "8",
+    "slip of 1"
+   ],
+   [
+    "19",
+    "slip of 10"
+   ]
+  ],
+  "method": "After the change: 11 − 24 ÷ 12: 24 ÷ 12 = 2; result 9.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "19",
+   "B": "10",
+   "C": "9",
+   "D": "22",
+   "E": "8"
+  },
+  "why": {
+   "A": "slip of 10",
+   "B": "slip of 1",
+   "D": "takes × for −",
+   "E": "slip of 1"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "pair of signs to exchange, short",
+  "fmt": "pairs of signs",
+  "stem": "10 − 34 ÷ 17 + 3 = 9 is wrong. Which two signs must change places to make it right?",
+  "correct": "+ and −",
+  "wrong": [
+   [
+    "× and ÷",
+    "gives −565 instead of 9"
+   ],
+   [
+    "+ and ×",
+    "gives 4 instead of 9"
+   ],
+   [
+    "+ and ÷",
+    "gives no whole number instead of 9"
+   ],
+   [
+    "− and ÷",
+    "gives no whole number instead of 9"
+   ]
+  ],
+  "method": "After + and − change places: 10 + 34 ÷ 17 − 3: 34 ÷ 17 = 2; result 9.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "× and ÷",
+   "B": "+ and ×",
+   "C": "+ and ÷",
+   "D": "+ and −",
+   "E": "− and ÷"
+  },
+  "why": {
+   "A": "gives −565 instead of 9",
+   "B": "gives 4 instead of 9",
+   "C": "gives no whole number instead of 9",
+   "E": "gives no whole number instead of 9"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "one missing sign",
+  "fmt": "signs",
+  "stem": "Which sign takes the place of the star in 10 + 17 * 6 = 112?",
+  "correct": "×",
+  "wrong": [
+   [
+    "+",
+    "gives 33"
+   ],
+   [
+    "−",
+    "gives 21"
+   ],
+   [
+    "÷",
+    "gives 77/6"
+   ],
+   [
+    "No sign fits",
+    "× gives 112"
+   ]
+  ],
+  "method": "Try the signs: 10 + 17 × 6: 17 × 6 = 102; result 112.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "×",
+   "B": "+",
+   "C": "No sign fits",
+   "D": "−",
+   "E": "÷"
+  },
+  "why": {
+   "B": "gives 33",
+   "C": "× gives 112",
+   "D": "gives 21",
+   "E": "gives 77/6"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "two coded signs",
+  "fmt": "numbers",
+  "stem": "If '×' means '−' and '+' means '÷', what is the value of 25 + 5 × 4?",
+  "correct": "1",
+  "wrong": [
+   [
+    "45",
+    "calculates with the printed signs"
+   ],
+   [
+    "26",
+    "changes only the sign ×"
+   ],
+   [
+    "20",
+    "changes only the sign +"
+   ],
+   [
+    "2",
+    "slip of 1"
+   ]
+  ],
+  "method": "After the change: 25 ÷ 5 − 4: 25 ÷ 5 = 5; result 1.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "2",
+   "B": "45",
+   "C": "26",
+   "D": "1",
+   "E": "20"
+  },
+  "why": {
+   "A": "slip of 1",
+   "B": "calculates with the printed signs",
+   "C": "changes only the sign ×",
+   "E": "changes only the sign +"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "pair of signs to exchange, short",
+  "fmt": "pairs of signs",
+  "stem": "11 − 10 × 6 + 3 = 107 is wrong. Which two signs must change places to make it right?",
+  "correct": "− and ×",
+  "wrong": [
+   [
+    "+ and ×",
+    "gives 19 instead of 107"
+   ],
+   [
+    "+ and ÷",
+    "gives −9 instead of 107"
+   ],
+   [
+    "+ and −",
+    "gives 68 instead of 107"
+   ],
+   [
+    "− and ÷",
+    "gives no whole number instead of 107"
+   ]
+  ],
+  "method": "After − and × change places: 11 × 10 − 6 + 3: 11 × 10 = 110; result 107.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "+ and ×",
+   "B": "+ and ÷",
+   "C": "− and ÷",
+   "D": "+ and −",
+   "E": "− and ×"
+  },
+  "why": {
+   "A": "gives 19 instead of 107",
+   "B": "gives −9 instead of 107",
+   "C": "gives no whole number instead of 107",
+   "D": "gives 68 instead of 107"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "letters as signs",
+  "fmt": "numbers",
+  "stem": "'P' means '+', 'Q' means '×' and 'R' means '−'. Work out: what is the value of 2 P 7 Q 10?",
+  "correct": "72",
+  "wrong": [
+   [
+    "90",
+    "works from left to right without the order of × and ÷"
+   ],
+   [
+    "24",
+    "takes + for ×"
+   ],
+   [
+    "73",
+    "slip of 1"
+   ],
+   [
+    "71",
+    "slip of 1"
+   ]
+  ],
+  "method": "After the change: 2 + 7 × 10: 7 × 10 = 70; result 72.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "90",
+   "B": "24",
+   "C": "73",
+   "D": "72",
+   "E": "71"
+  },
+  "why": {
+   "A": "works from left to right without the order of × and ÷",
+   "B": "takes + for ×",
+   "C": "slip of 1",
+   "E": "slip of 1"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "two coded signs",
+  "fmt": "numbers",
+  "stem": "If '+' means '×' and '−' means '+', what is the value of 5 + 2 − 10?",
+  "correct": "20",
+  "wrong": [
+   [
+    "17",
+    "changes only the sign −"
+   ],
+   [
+    "25",
+    "takes × for +"
+   ],
+   [
+    "21",
+    "slip of 1"
+   ],
+   [
+    "19",
+    "slip of 1"
+   ]
+  ],
+  "method": "After the change: 5 × 2 + 10: 5 × 2 = 10; result 20.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "20",
+   "B": "21",
+   "C": "19",
+   "D": "17",
+   "E": "25"
+  },
+  "why": {
+   "B": "slip of 1",
+   "C": "slip of 1",
+   "D": "changes only the sign −",
+   "E": "takes × for +"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "two signs exchanged",
+  "fmt": "numbers",
+  "stem": "The signs + and × change places. Calculate 12 + 7 × 15.",
+  "correct": "99",
+  "wrong": [
+   [
+    "117",
+    "calculates with the printed signs"
+   ],
+   [
+    "1260",
+    "changes + to ×, but not × to +"
+   ],
+   [
+    "34",
+    "changes × to +, but not + to ×"
+   ],
+   [
+    "285",
+    "printed signs from left to right"
+   ]
+  ],
+  "method": "After the change: 12 × 7 + 15: 12 × 7 = 84; result 99.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "1260",
+   "B": "285",
+   "C": "99",
+   "D": "117",
+   "E": "34"
+  },
+  "why": {
+   "A": "changes + to ×, but not × to +",
+   "B": "printed signs from left to right",
+   "D": "calculates with the printed signs",
+   "E": "changes × to +, but not + to ×"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "largest or smallest value",
+  "fmt": "expressions",
+  "stem": "After + and × have been interchanged, which expression has the largest value?",
+  "correct": "15 + 8 − 19",
+  "wrong": [
+   [
+    "3 + 5 × 9",
+    "gives 24"
+   ],
+   [
+    "5 × 15 + 2",
+    "gives 35; it is the largest only with the printed signs"
+   ],
+   [
+    "40 ÷ 8 × 5",
+    "gives 10"
+   ],
+   [
+    "16 − 39 ÷ 13",
+    "gives 13"
+   ]
+  ],
+  "method": "After the change: 15 × 8 − 19 = 101; the others give 24, 35, 10, 13.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "3 + 5 × 9",
+   "B": "15 + 8 − 19",
+   "C": "5 × 15 + 2",
+   "D": "40 ÷ 8 × 5",
+   "E": "16 − 39 ÷ 13"
+  },
+  "why": {
+   "A": "gives 24",
+   "C": "gives 35; it is the largest only with the printed signs",
+   "D": "gives 10",
+   "E": "gives 13"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "pair of signs to exchange",
+  "fmt": "pairs of signs",
+  "stem": "Which interchange of two signs corrects the equation 4 × 7 − 30 ÷ 15 + 14 = 4?",
+  "correct": "− and ×",
+  "wrong": [
+   [
+    "+ and ÷",
+    "gives no whole number instead of 4"
+   ],
+   [
+    "+ and ×",
+    "gives −17 instead of 4"
+   ],
+   [
+    "× and ÷",
+    "gives no whole number instead of 4"
+   ],
+   [
+    "+ and −",
+    "gives 16 instead of 4"
+   ]
+  ],
+  "method": "After − and × change places: 4 − 7 × 30 ÷ 15 + 14: 7 × 30 ÷ 15 = 14; result 4.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "+ and ×",
+   "B": "× and ÷",
+   "C": "+ and −",
+   "D": "+ and ÷",
+   "E": "− and ×"
+  },
+  "why": {
+   "A": "gives −17 instead of 4",
+   "B": "gives no whole number instead of 4",
+   "C": "gives 16 instead of 4",
+   "D": "gives no whole number instead of 4"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "four coded signs",
+  "fmt": "numbers",
+  "stem": "In a code '+' means '×', '−' means '+', '×' means '÷' and '÷' means '−'. In this code, what is the value of 4 + 17 ÷ 65 × 13 − 6?",
+  "correct": "69",
+  "wrong": [
+   [
+    "67",
+    "takes + for −"
+   ],
+   [
+    "70",
+    "slip of 1"
+   ],
+   [
+    "68",
+    "slip of 1"
+   ],
+   [
+    "79",
+    "slip of 10"
+   ]
+  ],
+  "method": "After the change: 4 × 17 − 65 ÷ 13 + 6: 4 × 17 = 68; 65 ÷ 13 = 5; result 69.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "68",
+   "B": "69",
+   "C": "67",
+   "D": "70",
+   "E": "79"
+  },
+  "why": {
+   "A": "slip of 1",
+   "C": "takes + for −",
+   "D": "slip of 1",
+   "E": "slip of 10"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "signs that balance an equation",
+  "fmt": "rows of signs",
+  "stem": "Which row of signs, put in place of the stars in 40 * 10 * 3 * 18 * 11, gives a true equation?",
+  "correct": "÷ + = −",
+  "wrong": [
+   [
+    "÷ + = +",
+    "the two sides are 7 and 29"
+   ],
+   [
+    "÷ × = −",
+    "the two sides are 12 and 7"
+   ],
+   [
+    "÷ + = ×",
+    "the two sides are 7 and 198"
+   ],
+   [
+    "÷ + = ÷",
+    "the two sides are 7 and 18/11"
+   ]
+  ],
+  "method": "40 ÷ 10 + 3 = 7 and 18 − 11 = 7.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "÷ + = ×",
+   "B": "÷ + = +",
+   "C": "÷ + = ÷",
+   "D": "÷ + = −",
+   "E": "÷ × = −"
+  },
+  "why": {
+   "A": "the two sides are 7 and 198",
+   "B": "the two sides are 7 and 29",
+   "C": "the two sides are 7 and 18/11",
+   "E": "the two sides are 12 and 7"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "change of the value",
+  "fmt": "numbers",
+  "stem": "By how much does the value of 17 × 8 − 20 + 19 change when + and − are interchanged?",
+  "correct": "2",
+  "wrong": [
+   [
+    "137",
+    "gives the new value, not the change"
+   ],
+   [
+    "135",
+    "gives the old value, not the change"
+   ],
+   [
+    "272",
+    "adds the two values"
+   ],
+   [
+    "3",
+    "slip of 1"
+   ]
+  ],
+  "method": "Before: 17 × 8 − 20 + 19: 17 × 8 = 136; result 135. After: 17 × 8 + 20 − 19: 17 × 8 = 136; result 137. Change: 2.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "3",
+   "B": "272",
+   "C": "2",
+   "D": "135",
+   "E": "137"
+  },
+  "why": {
+   "A": "slip of 1",
+   "B": "adds the two values",
+   "D": "gives the old value, not the change",
+   "E": "gives the new value, not the change"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "order of given signs",
+  "fmt": "rows of signs",
+  "stem": "The signs +, −, ÷ are used once each. In which order do they replace the stars in 15 * 80 * 20 * 10 to give 21?",
+  "correct": "− ÷ +",
+  "wrong": [
+   [
+    "+ ÷ −",
+    "gives 9 instead of 21"
+   ],
+   [
+    "− + ÷",
+    "gives −63 instead of 21"
+   ],
+   [
+    "÷ − +",
+    "gives no whole number instead of 21"
+   ],
+   [
+    "+ − ÷",
+    "gives 93 instead of 21"
+   ]
+  ],
+  "method": "15 − 80 ÷ 20 + 10: 80 ÷ 20 = 4; result 21.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "+ − ÷",
+   "B": "− ÷ +",
+   "C": "− + ÷",
+   "D": "+ ÷ −",
+   "E": "÷ − +"
+  },
+  "why": {
+   "A": "gives 93 instead of 21",
+   "C": "gives −63 instead of 21",
+   "D": "gives 9 instead of 21",
+   "E": "gives no whole number instead of 21"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two signs exchanged in a long line",
+  "fmt": "numbers",
+  "stem": "Find the result of 18 ÷ 33 + 11 − 2 × 8 after the signs ÷ and + have been interchanged.",
+  "correct": "5",
+  "wrong": [
+   [
+    "46",
+    "changes ÷ to +, but not + to ÷"
+   ],
+   [
+    "6",
+    "slip of 1"
+   ],
+   [
+    "4",
+    "slip of 1"
+   ],
+   [
+    "15",
+    "slip of 10"
+   ]
+  ],
+  "method": "After the change: 18 + 33 ÷ 11 − 2 × 8: 33 ÷ 11 = 3; 2 × 8 = 16; result 5.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "4",
+   "B": "5",
+   "C": "6",
+   "D": "15",
+   "E": "46"
+  },
+  "why": {
+   "A": "slip of 1",
+   "C": "slip of 1",
+   "D": "slip of 10",
+   "E": "changes ÷ to +, but not + to ÷"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "coded signs with brackets",
+  "fmt": "numbers",
+  "stem": "Keep the brackets: '@' means '×', '#' means '−', '$' means '÷' and '%' means '+'. Then what is the value of 18 @ (7 % 3) # 9?",
+  "correct": "171",
+  "wrong": [
+   [
+    "120",
+    "forgets the brackets"
+   ],
+   [
+    "30",
+    "takes × for +"
+   ],
+   [
+    "20",
+    "takes − for ÷"
+   ],
+   [
+    "81",
+    "takes − for +"
+   ]
+  ],
+  "method": "After the change: 18 × (7 + 3) − 9: result 171.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "81",
+   "B": "120",
+   "C": "20",
+   "D": "171",
+   "E": "30"
+  },
+  "why": {
+   "A": "takes − for +",
+   "B": "forgets the brackets",
+   "C": "takes − for ÷",
+   "E": "takes × for +"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "signs given in words",
+  "fmt": "numbers",
+  "stem": "On a faulty calculator 'multiplied by' means 'plus'; 'plus' means 'multiplied by'; 'minus' means 'divided by' and 'divided by' means 'minus'. On it, what is the value of 2 + 35 − 5 × 17?",
+  "correct": "31",
+  "wrong": [
+   [
+    "49",
+    "changes only the sign ×"
+   ],
+   [
+    "121",
+    "takes + for ×"
+   ],
+   [
+    "12",
+    "takes × for −"
+   ],
+   [
+    "82",
+    "takes ÷ for −"
+   ]
+  ],
+  "method": "After the change: 2 × 35 ÷ 5 + 17: 2 × 35 ÷ 5 = 14; result 31.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "82",
+   "B": "121",
+   "C": "31",
+   "D": "12",
+   "E": "49"
+  },
+  "why": {
+   "A": "takes ÷ for −",
+   "B": "takes + for ×",
+   "D": "takes × for −",
+   "E": "changes only the sign ×"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "true equation after an exchange",
+  "fmt": "equations",
+  "stem": "The signs × and − are interchanged everywhere. Which of these becomes a true equation?",
+  "correct": "21 ÷ 3 + 20 = 27",
+  "wrong": [
+   [
+    "11 − 3 × 12 = 31",
+    "11 × 3 − 12 = 21, so it does not come out"
+   ],
+   [
+    "5 + 8 − 2 = 11",
+    "5 + 8 × 2 = 21, so it is right only with the printed signs"
+   ],
+   [
+    "9 × 12 ÷ 3 = 36",
+    "9 − 12 ÷ 3 = 5, so it is right only with the printed signs"
+   ],
+   [
+    "3 − 10 + 8 = 1",
+    "3 × 10 + 8 = 38, so it is right only with the printed signs"
+   ]
+  ],
+  "method": "After the change: 21 ÷ 3 + 20 = 27.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "21 ÷ 3 + 20 = 27",
+   "B": "5 + 8 − 2 = 11",
+   "C": "9 × 12 ÷ 3 = 36",
+   "D": "11 − 3 × 12 = 31",
+   "E": "3 − 10 + 8 = 1"
+  },
+  "why": {
+   "B": "5 + 8 × 2 = 21, so it is right only with the printed signs",
+   "C": "9 − 12 ÷ 3 = 5, so it is right only with the printed signs",
+   "D": "11 × 3 − 12 = 21, so it does not come out",
+   "E": "3 × 10 + 8 = 38, so it is right only with the printed signs"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two signs exchanged in a long line",
+  "fmt": "numbers",
+  "stem": "Find the result of 7 − 16 + 42 ÷ 6 × 3 after the signs × and − have been interchanged.",
+  "correct": "116",
+  "wrong": [
+   [
+    "12",
+    "calculates with the printed signs"
+   ],
+   [
+    "133",
+    "changes − to ×, but not × to −"
+   ],
+   [
+    "117",
+    "slip of 1"
+   ],
+   [
+    "115",
+    "slip of 1"
+   ]
+  ],
+  "method": "After the change: 7 × 16 + 42 ÷ 6 − 3: 7 × 16 = 112; 42 ÷ 6 = 7; result 116.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "133",
+   "B": "116",
+   "C": "115",
+   "D": "12",
+   "E": "117"
+  },
+  "why": {
+   "A": "changes − to ×, but not × to −",
+   "C": "slip of 1",
+   "D": "calculates with the printed signs",
+   "E": "slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "pair of numbers to exchange",
+  "fmt": "pairs of numbers",
+  "stem": "Which two numbers have to be interchanged so that 9 − 42 ÷ 17 + 6 = 19 becomes true?",
+  "correct": "17 and 6",
+  "wrong": [
+   [
+    "9 and 42",
+    "gives no whole number instead of 19"
+   ],
+   [
+    "9 and 17",
+    "gives no whole number instead of 19"
+   ],
+   [
+    "9 and 6",
+    "gives no whole number instead of 19"
+   ],
+   [
+    "42 and 17",
+    "gives no whole number instead of 19"
+   ]
+  ],
+  "method": "After 6 and 17 change places: 9 − 42 ÷ 6 + 17: 42 ÷ 6 = 7; result 19.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "9 and 17",
+   "B": "9 and 42",
+   "C": "42 and 17",
+   "D": "17 and 6",
+   "E": "9 and 6"
+  },
+  "why": {
+   "A": "gives no whole number instead of 19",
+   "B": "gives no whole number instead of 19",
+   "C": "gives no whole number instead of 19",
+   "E": "gives no whole number instead of 19"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "signs given in words",
+  "fmt": "numbers",
+  "stem": "On a faulty calculator 'minus' means 'plus'; 'divided by' means 'multiplied by'; 'plus' means 'divided by' and 'multiplied by' means 'minus'. On it, what is the value of 11 × 3 ÷ 6 − 13?",
+  "correct": "6",
+  "wrong": [
+   [
+    "61",
+    "works from left to right without the order of × and ÷"
+   ],
+   [
+    "185",
+    "changes only the sign ÷"
+   ],
+   [
+    "86",
+    "takes + for ×"
+   ],
+   [
+    "16",
+    "takes + for −"
+   ]
+  ],
+  "method": "After the change: 11 − 3 × 6 + 13: 3 × 6 = 18; result 6.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "61",
+   "B": "6",
+   "C": "16",
+   "D": "185",
+   "E": "86"
+  },
+  "why": {
+   "A": "works from left to right without the order of × and ÷",
+   "C": "takes + for −",
+   "D": "changes only the sign ÷",
+   "E": "takes + for ×"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "order of given signs",
+  "fmt": "rows of signs",
+  "stem": "The signs +, ×, ÷ are used once each. In which order do they replace the stars in 16 * 5 * 24 * 6 to give 36?",
+  "correct": "+ × ÷",
+  "wrong": [
+   [
+    "× + ÷",
+    "gives 84 instead of 36"
+   ],
+   [
+    "+ ÷ ×",
+    "gives no whole number instead of 36"
+   ],
+   [
+    "÷ × +",
+    "gives no whole number instead of 36"
+   ],
+   [
+    "× ÷ +",
+    "gives no whole number instead of 36"
+   ]
+  ],
+  "method": "16 + 5 × 24 ÷ 6: 5 × 24 ÷ 6 = 20; result 36.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "÷ × +",
+   "B": "× + ÷",
+   "C": "+ ÷ ×",
+   "D": "× ÷ +",
+   "E": "+ × ÷"
+  },
+  "why": {
+   "A": "gives no whole number instead of 36",
+   "B": "gives 84 instead of 36",
+   "C": "gives no whole number instead of 36",
+   "D": "gives no whole number instead of 36"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two new operations",
+  "fmt": "numbers",
+  "stem": "For any numbers, a △ b = 2a + b and a □ b = a × b − a. What is (4 △ 3) □ 5?",
+  "correct": "44",
+  "wrong": [
+   [
+    "40",
+    "exchanges the two numbers in the first step"
+   ],
+   [
+    "50",
+    "exchanges the two numbers in the second step"
+   ],
+   [
+    "20",
+    "starts with the second operation"
+   ],
+   [
+    "27",
+    "uses the first rule twice"
+   ]
+  ],
+  "method": "First 4 and 3: 2a + b = 11. Then 11 and 5: a × b − a = 44.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "27",
+   "B": "20",
+   "C": "44",
+   "D": "50",
+   "E": "40"
+  },
+  "why": {
+   "A": "uses the first rule twice",
+   "B": "starts with the second operation",
+   "D": "exchanges the two numbers in the second step",
+   "E": "exchanges the two numbers in the first step"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "signs and numbers exchanged",
+  "fmt": "numbers",
+  "stem": "Interchange × and ÷, and also the numbers 20 and 91. What does 20 × 13 + 91 ÷ 7 give then?",
+  "correct": "147",
+  "wrong": [
+   [
+    "273",
+    "changes nothing"
+   ],
+   [
+    "189",
+    "works from left to right without the order of × and ÷"
+   ],
+   [
+    "148",
+    "slip of 1"
+   ],
+   [
+    "146",
+    "slip of 1"
+   ]
+  ],
+  "method": "After the change: 91 ÷ 13 + 20 × 7: 91 ÷ 13 = 7; 20 × 7 = 140; result 147.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "273",
+   "B": "147",
+   "C": "189",
+   "D": "148",
+   "E": "146"
+  },
+  "why": {
+   "A": "changes nothing",
+   "C": "works from left to right without the order of × and ÷",
+   "D": "slip of 1",
+   "E": "slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "largest or smallest value",
+  "fmt": "expressions",
+  "stem": "After − and ÷ have been interchanged, which expression has the smallest value?",
+  "correct": "20 − 10 + 2",
+  "wrong": [
+   [
+    "6 × 11 + 9",
+    "gives 75"
+   ],
+   [
+    "18 + 2 × 10",
+    "gives 38"
+   ],
+   [
+    "20 ÷ 27 − 3",
+    "gives 11; it is the smallest only with the printed signs"
+   ],
+   [
+    "12 × 10 ÷ 7",
+    "gives 113"
+   ]
+  ],
+  "method": "After the change: 20 ÷ 10 + 2 = 4; the others give 75, 38, 11, 113.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "20 − 10 + 2",
+   "B": "6 × 11 + 9",
+   "C": "12 × 10 ÷ 7",
+   "D": "20 ÷ 27 − 3",
+   "E": "18 + 2 × 10"
+  },
+  "why": {
+   "B": "gives 75",
+   "C": "gives 113",
+   "D": "gives 11; it is the smallest only with the printed signs",
+   "E": "gives 38"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two digits exchanged",
+  "fmt": "numbers",
+  "stem": "In every number of 12 + 10 ÷ 4 − 6 the digits 2 and 4 are interchanged. What is the new result?",
+  "correct": "13",
+  "wrong": [
+   [
+    "11",
+    "changes only 4 to 2"
+   ],
+   [
+    "6",
+    "works from left to right without the order of × and ÷"
+   ],
+   [
+    "14",
+    "slip of 1"
+   ],
+   [
+    "12",
+    "slip of 1"
+   ]
+  ],
+  "method": "After the change: 14 + 10 ÷ 2 − 6: 10 ÷ 2 = 5; result 13.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "14",
+   "B": "6",
+   "C": "13",
+   "D": "11",
+   "E": "12"
+  },
+  "why": {
+   "A": "slip of 1",
+   "B": "works from left to right without the order of × and ÷",
+   "D": "changes only 4 to 2",
+   "E": "slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "coded signs with brackets",
+  "fmt": "numbers",
+  "stem": "Keep the brackets: '&' means '+', '%' means '÷', '@' means '×' and '#' means '−'. Then what is the value of 36 % (18 # 9) & 12?",
+  "correct": "16",
+  "wrong": [
+   [
+    "5",
+    "forgets the brackets"
+   ],
+   [
+    "48",
+    "takes + for ×"
+   ],
+   [
+    "336",
+    "takes ÷ for ×"
+   ],
+   [
+    "46",
+    "takes ÷ for −"
+   ]
+  ],
+  "method": "After the change: 36 ÷ (18 − 9) + 12: result 16.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "336",
+   "B": "46",
+   "C": "16",
+   "D": "5",
+   "E": "48"
+  },
+  "why": {
+   "A": "takes ÷ for ×",
+   "B": "takes ÷ for −",
+   "D": "forgets the brackets",
+   "E": "takes + for ×"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "missing number in a coded equation",
+  "fmt": "numbers",
+  "stem": "If 'W' means '−', 'X' means '+', 'Y' means '÷', 'Z' means '×', which number is missing in 9 Z 10 W ? X 12 = 89?",
+  "correct": "13",
+  "wrong": [
+   [
+    "11",
+    "takes + for −"
+   ],
+   [
+    "12",
+    "takes + for ÷"
+   ],
+   [
+    "14",
+    "slip of 1"
+   ],
+   [
+    "23",
+    "slip of 10"
+   ]
+  ],
+  "method": "In real signs: 9 × 10 − ? + 12 = 89. The missing number is 13, because 9 × 10 − 13 + 12: 9 × 10 = 90; result 89.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "12",
+   "B": "23",
+   "C": "11",
+   "D": "13",
+   "E": "14"
+  },
+  "why": {
+   "A": "takes + for ÷",
+   "B": "slip of 10",
+   "C": "takes + for −",
+   "E": "slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "true equation after an exchange",
+  "fmt": "equations",
+  "stem": "The signs + and ÷ are interchanged everywhere. Which of these becomes a true equation?",
+  "correct": "10 × 4 − 12 = 28",
+  "wrong": [
+   [
+    "56 + 8 ÷ 7 = 24",
+    "56 ÷ 8 + 7 = 14, so it does not come out"
+   ],
+   [
+    "3 ÷ 13 × 7 = 112",
+    "3 + 13 × 7 = 94, so it is right only when one works from left to right"
+   ],
+   [
+    "11 − 56 + 8 = 6",
+    "11 − 56 ÷ 8 = 4, so it does not come out"
+   ],
+   [
+    "10 × 8 ÷ 6 = 88",
+    "10 × 8 + 6 = 86, so it does not come out"
+   ]
+  ],
+  "method": "After the change: 10 × 4 − 12 = 28.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "10 × 8 ÷ 6 = 88",
+   "B": "3 ÷ 13 × 7 = 112",
+   "C": "11 − 56 + 8 = 6",
+   "D": "56 + 8 ÷ 7 = 24",
+   "E": "10 × 4 − 12 = 28"
+  },
+  "why": {
+   "A": "10 × 8 + 6 = 86, so it does not come out",
+   "B": "3 + 13 × 7 = 94, so it is right only when one works from left to right",
+   "C": "11 − 56 ÷ 8 = 4, so it does not come out",
+   "D": "56 ÷ 8 + 7 = 14, so it does not come out"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "four letters as signs",
+  "fmt": "numbers",
+  "stem": "'K' means '÷', 'L' means '×', 'M' means '−' and 'N' means '+'. Using these meanings, what is the value of 19 N 6 L 12 K 3 M 2?",
+  "correct": "41",
+  "wrong": [
+   [
+    "98",
+    "works from left to right without the order of × and ÷"
+   ],
+   [
+    "39",
+    "takes ÷ for +"
+   ],
+   [
+    "17",
+    "takes × for −"
+   ],
+   [
+    "116",
+    "takes × for +"
+   ]
+  ],
+  "method": "After the change: 19 + 6 × 12 ÷ 3 − 2: 6 × 12 ÷ 3 = 24; result 41.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "39",
+   "B": "17",
+   "C": "41",
+   "D": "116",
+   "E": "98"
+  },
+  "why": {
+   "A": "takes ÷ for +",
+   "B": "takes × for −",
+   "D": "takes × for +",
+   "E": "works from left to right without the order of × and ÷"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three signs to fill in",
+  "fmt": "rows of signs",
+  "stem": "Put signs in place of the stars, from left to right, so that 16 * 2 * 19 * 3 = 65.",
+  "correct": "÷ + ×",
+  "wrong": [
+   [
+    "÷ × ×",
+    "gives 456 instead of 65"
+   ],
+   [
+    "÷ + +",
+    "gives 30 instead of 65"
+   ],
+   [
+    "− + ×",
+    "gives 71 instead of 65"
+   ],
+   [
+    "× + ×",
+    "gives 89 instead of 65"
+   ]
+  ],
+  "method": "16 ÷ 2 + 19 × 3: 16 ÷ 2 = 8; 19 × 3 = 57; result 65.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "− + ×",
+   "B": "× + ×",
+   "C": "÷ + +",
+   "D": "÷ × ×",
+   "E": "÷ + ×"
+  },
+  "why": {
+   "A": "gives 71 instead of 65",
+   "B": "gives 89 instead of 65",
+   "C": "gives 30 instead of 65",
+   "D": "gives 456 instead of 65"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two new operations",
+  "fmt": "numbers",
+  "stem": "For any numbers, a △ b = a² − b and a □ b = (a + b) × 2. What is (5 △ 12) □ 6?",
+  "correct": "38",
+  "wrong": [
+   [
+    "290",
+    "exchanges the two numbers in the first step"
+   ],
+   [
+    "163",
+    "uses the first rule twice"
+   ],
+   [
+    "80",
+    "uses the second rule twice"
+   ],
+   [
+    "1150",
+    "exchanges the two rules"
+   ]
+  ],
+  "method": "First 5 and 12: a² − b = 13. Then 13 and 6: (a + b) × 2 = 38.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "38",
+   "B": "1150",
+   "C": "163",
+   "D": "290",
+   "E": "80"
+  },
+  "why": {
+   "B": "exchanges the two rules",
+   "C": "uses the first rule twice",
+   "D": "exchanges the two numbers in the first step",
+   "E": "uses the second rule twice"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "signs that balance an equation",
+  "fmt": "rows of signs",
+  "stem": "Which row of signs, put in place of the stars in 20 * 2 * 12 * 17 * 11, gives a true equation?",
+  "correct": "× − = +",
+  "wrong": [
+   [
+    "× − = −",
+    "the two sides are 28 and 6"
+   ],
+   [
+    "− − = +",
+    "the two sides are 6 and 28"
+   ],
+   [
+    "× − = ÷",
+    "the two sides are 28 and 17/11"
+   ],
+   [
+    "× − = ×",
+    "the two sides are 28 and 187"
+   ]
+  ],
+  "method": "20 × 2 − 12 = 28 and 17 + 11 = 28.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "× − = ÷",
+   "B": "× − = ×",
+   "C": "× − = +",
+   "D": "− − = +",
+   "E": "× − = −"
+  },
+  "why": {
+   "A": "the two sides are 28 and 17/11",
+   "B": "the two sides are 28 and 187",
+   "D": "the two sides are 6 and 28",
+   "E": "the two sides are 28 and 6"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "true equation in a code",
+  "fmt": "equations",
+  "stem": "Here 'A' means '+', 'B' means '÷', 'C' means '−', 'D' means '×'. Which equation is then correct?",
+  "correct": "18 C 24 B 8 = 15",
+  "wrong": [
+   [
+    "16 A 4 D 15 = 78",
+    "16 + 4 × 15 = 76, so it does not come out"
+   ],
+   [
+    "5 D 19 C 15 = 83",
+    "5 × 19 − 15 = 80, so it does not come out"
+   ],
+   [
+    "4 B 2 A 18 = 30",
+    "4 ÷ 2 + 18 = 20, so it does not come out"
+   ],
+   [
+    "15 D 4 A 12 = 74",
+    "15 × 4 + 12 = 72, so it does not come out"
+   ]
+  ],
+  "method": "After the change: 18 − 24 ÷ 8 = 15.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "18 C 24 B 8 = 15",
+   "B": "16 A 4 D 15 = 78",
+   "C": "4 B 2 A 18 = 30",
+   "D": "5 D 19 C 15 = 83",
+   "E": "15 D 4 A 12 = 74"
+  },
+  "why": {
+   "B": "16 + 4 × 15 = 76, so it does not come out",
+   "C": "4 ÷ 2 + 18 = 20, so it does not come out",
+   "D": "5 × 19 − 15 = 80, so it does not come out",
+   "E": "15 × 4 + 12 = 72, so it does not come out"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three signs to fill in",
+  "fmt": "rows of signs",
+  "stem": "Put signs in place of the stars, from left to right, so that 2 * 13 * 20 * 17 = 23.",
+  "correct": "× − +",
+  "wrong": [
+   [
+    "+ − +",
+    "gives 12 instead of 23"
+   ],
+   [
+    "× − −",
+    "gives −11 instead of 23"
+   ],
+   [
+    "− − +",
+    "gives −14 instead of 23"
+   ],
+   [
+    "× − ×",
+    "gives −314 instead of 23"
+   ]
+  ],
+  "method": "2 × 13 − 20 + 17: 2 × 13 = 26; result 23.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "− − +",
+   "B": "× − −",
+   "C": "+ − +",
+   "D": "× − ×",
+   "E": "× − +"
+  },
+  "why": {
+   "A": "gives −14 instead of 23",
+   "B": "gives −11 instead of 23",
+   "C": "gives 12 instead of 23",
+   "D": "gives −314 instead of 23"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "true equation in a code",
+  "fmt": "equations",
+  "stem": "Here '+' means '÷', '÷' means '×', '×' means '−', '−' means '+'. Which equation is then correct?",
+  "correct": "11 ÷ 7 − 10 = 87",
+  "wrong": [
+   [
+    "72 + 8 × 6 = 120",
+    "72 ÷ 8 − 6 = 3, so it is right only with the printed signs"
+   ],
+   [
+    "3 − 4 ÷ 19 = 133",
+    "3 + 4 × 19 = 79, so it is right only when one works from left to right"
+   ],
+   [
+    "14 × 70 + 10 = 17",
+    "14 − 70 ÷ 10 = 7, so it does not come out"
+   ],
+   [
+    "7 ÷ 8 × 6 = 60",
+    "7 × 8 − 6 = 50, so it does not come out"
+   ]
+  ],
+  "method": "After the change: 11 × 7 + 10 = 87.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "14 × 70 + 10 = 17",
+   "B": "72 + 8 × 6 = 120",
+   "C": "11 ÷ 7 − 10 = 87",
+   "D": "7 ÷ 8 × 6 = 60",
+   "E": "3 − 4 ÷ 19 = 133"
+  },
+  "why": {
+   "A": "14 − 70 ÷ 10 = 7, so it does not come out",
+   "B": "72 ÷ 8 − 6 = 3, so it is right only with the printed signs",
+   "D": "7 × 8 − 6 = 50, so it does not come out",
+   "E": "3 + 4 × 19 = 79, so it is right only when one works from left to right"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "signs and numbers exchanged",
+  "fmt": "numbers",
+  "stem": "Interchange + and −, and also the numbers 13 and 3. What does 7 × 3 − 13 + 19 give then?",
+  "correct": "75",
+  "wrong": [
+   [
+    "15",
+    "exchanges only the signs"
+   ],
+   [
+    "107",
+    "exchanges only the numbers"
+   ],
+   [
+    "27",
+    "changes nothing"
+   ],
+   [
+    "76",
+    "slip of 1"
+   ]
+  ],
+  "method": "After the change: 7 × 13 + 3 − 19: 7 × 13 = 91; result 75.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "75",
+   "B": "27",
+   "C": "107",
+   "D": "15",
+   "E": "76"
+  },
+  "why": {
+   "B": "changes nothing",
+   "C": "exchanges only the numbers",
+   "D": "exchanges only the signs",
+   "E": "slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "missing number in a coded equation",
+  "fmt": "numbers",
+  "stem": "If '÷' means '+', '×' means '÷', '+' means '−', '−' means '×', which number is missing in 5 ÷ ? − 3 + 11 = 54?",
+  "correct": "20",
+  "wrong": [
+   [
+    "82",
+    "takes − for ×"
+   ],
+   [
+    "21",
+    "slip of 1"
+   ],
+   [
+    "19",
+    "slip of 1"
+   ],
+   [
+    "30",
+    "slip of 10"
+   ]
+  ],
+  "method": "In real signs: 5 + ? × 3 − 11 = 54. The missing number is 20, because 5 + 20 × 3 − 11: 20 × 3 = 60; result 54.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "19",
+   "B": "82",
+   "C": "30",
+   "D": "20",
+   "E": "21"
+  },
+  "why": {
+   "A": "slip of 1",
+   "B": "takes − for ×",
+   "C": "slip of 10",
+   "E": "slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "false equation in a code",
+  "fmt": "equations",
+  "stem": "Suppose '×' means '+', '+' means '×', '÷' means '−', '−' means '÷'. Four equations are then correct. Which one is wrong?",
+  "correct": "12 − 2 × 15 = 23",
+  "wrong": [
+   [
+    "7 + 12 ÷ 16 = 68",
+    "7 × 12 − 16 = 68; so it is right"
+   ],
+   [
+    "4 × 3 + 5 = 19",
+    "4 + 3 × 5 = 19; so it is right"
+   ],
+   [
+    "17 ÷ 18 − 9 = 15",
+    "17 − 18 ÷ 9 = 15; so it is right"
+   ],
+   [
+    "11 + 7 × 16 = 93",
+    "11 × 7 + 16 = 93; so it is right"
+   ]
+  ],
+  "method": "After the change: 12 ÷ 2 + 15 = 21, and not 23. The other four are right.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "4 × 3 + 5 = 19",
+   "B": "17 ÷ 18 − 9 = 15",
+   "C": "11 + 7 × 16 = 93",
+   "D": "12 − 2 × 15 = 23",
+   "E": "7 + 12 ÷ 16 = 68"
+  },
+  "why": {
+   "A": "4 + 3 × 5 = 19; so it is right",
+   "B": "17 − 18 ÷ 9 = 15; so it is right",
+   "C": "11 × 7 + 16 = 93; so it is right",
+   "E": "7 × 12 − 16 = 68; so it is right"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "pair of numbers to exchange",
+  "fmt": "pairs of numbers",
+  "stem": "Which two numbers have to be interchanged so that 10 × 2 + 12 − 11 = 111 becomes true?",
+  "correct": "2 and 12",
+  "wrong": [
+   [
+    "2 and 11",
+    "gives 120 instead of 111"
+   ],
+   [
+    "10 and 11",
+    "gives 24 instead of 111"
+   ],
+   [
+    "12 and 11",
+    "gives 19 instead of 111"
+   ],
+   [
+    "10 and 2",
+    "gives 21 instead of 111"
+   ]
+  ],
+  "method": "After 12 and 2 change places: 10 × 12 + 2 − 11: 10 × 12 = 120; result 111.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "10 and 2",
+   "B": "2 and 12",
+   "C": "10 and 11",
+   "D": "2 and 11",
+   "E": "12 and 11"
+  },
+  "why": {
+   "A": "gives 21 instead of 111",
+   "C": "gives 24 instead of 111",
+   "D": "gives 120 instead of 111",
+   "E": "gives 19 instead of 111"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "four coded signs",
+  "fmt": "numbers",
+  "stem": "In a code '÷' means '−', '×' means '+', '−' means '×' and '+' means '÷'. In this code, what is the value of 16 × 27 + 3 ÷ 2 − 8?",
+  "correct": "9",
+  "wrong": [
+   [
+    "425",
+    "changes only the sign ÷"
+   ],
+   [
+    "23",
+    "takes − for +"
+   ],
+   [
+    "26",
+    "takes − for ×"
+   ],
+   [
+    "31",
+    "takes − for ÷"
+   ]
+  ],
+  "method": "After the change: 16 + 27 ÷ 3 − 2 × 8: 27 ÷ 3 = 9; 2 × 8 = 16; result 9.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "9",
+   "B": "31",
+   "C": "425",
+   "D": "23",
+   "E": "26"
+  },
+  "why": {
+   "B": "takes − for ÷",
+   "C": "changes only the sign ÷",
+   "D": "takes − for +",
+   "E": "takes − for ×"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "difference of two coded lines",
+  "fmt": "numbers",
+  "stem": "'÷' means '+', '−' means '×', '+' means '−', '×' means '÷'. By how much is 3 ÷ 5 − 12 greater than 20 × 5 ÷ 16?",
+  "correct": "43",
+  "wrong": [
+   [
+    "63",
+    "gives only the first value"
+   ],
+   [
+    "20",
+    "gives only the second value"
+   ],
+   [
+    "83",
+    "adds the two values"
+   ],
+   [
+    "76",
+    "works from left to right without the order of × and ÷"
+   ]
+  ],
+  "method": "First: 3 + 5 × 12: 5 × 12 = 60; result 63. Second: 20 ÷ 5 + 16: 20 ÷ 5 = 4; result 20. Difference: 43.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "20",
+   "B": "83",
+   "C": "63",
+   "D": "76",
+   "E": "43"
+  },
+  "why": {
+   "A": "gives only the second value",
+   "B": "adds the two values",
+   "C": "gives only the first value",
+   "D": "works from left to right without the order of × and ÷"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "four letters as signs",
+  "fmt": "numbers",
+  "stem": "'P' means '×', 'Q' means '−', 'R' means '+' and 'S' means '÷'. Using these meanings, what is the value of 24 S 8 P 7 Q 9?",
+  "correct": "12",
+  "wrong": [
+   [
+    "1",
+    "takes × for +"
+   ],
+   [
+    "30",
+    "takes − for +"
+   ],
+   [
+    "71",
+    "takes + for ÷"
+   ],
+   [
+    "13",
+    "slip of 1"
+   ]
+  ],
+  "method": "After the change: 24 ÷ 8 × 7 − 9: 24 ÷ 8 × 7 = 21; result 12.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "12",
+   "B": "71",
+   "C": "13",
+   "D": "1",
+   "E": "30"
+  },
+  "why": {
+   "B": "takes + for ÷",
+   "C": "slip of 1",
+   "D": "takes × for +",
+   "E": "takes − for +"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "difference of two coded lines",
+  "fmt": "numbers",
+  "stem": "'E' means '×', 'F' means '+', 'G' means '÷', 'H' means '−'. By how much is 2 E 4 F 13 greater than 7 H 78 G 13?",
+  "correct": "20",
+  "wrong": [
+   [
+    "21",
+    "gives only the first value"
+   ],
+   [
+    "1",
+    "gives only the second value"
+   ],
+   [
+    "22",
+    "adds the two values"
+   ],
+   [
+    "19",
+    "slip of 1"
+   ]
+  ],
+  "method": "First: 2 × 4 + 13: 2 × 4 = 8; result 21. Second: 7 − 78 ÷ 13: 78 ÷ 13 = 6; result 1. Difference: 20.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "22",
+   "B": "19",
+   "C": "1",
+   "D": "20",
+   "E": "21"
+  },
+  "why": {
+   "A": "adds the two values",
+   "B": "slip of 1",
+   "C": "gives only the second value",
+   "E": "gives only the first value"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "pair of signs to exchange",
+  "fmt": "pairs of signs",
+  "stem": "Which interchange of two signs corrects the equation 9 + 3 × 5 − 10 ÷ 11 = 16?",
+  "correct": "+ and ÷",
+  "wrong": [
+   [
+    "− and ÷",
+    "gives no whole number instead of 16"
+   ],
+   [
+    "× and ÷",
+    "gives no whole number instead of 16"
+   ],
+   [
+    "− and ×",
+    "gives no whole number instead of 16"
+   ],
+   [
+    "+ and −",
+    "gives no whole number instead of 16"
+   ]
+  ],
+  "method": "After + and ÷ change places: 9 ÷ 3 × 5 − 10 + 11: 9 ÷ 3 × 5 = 15; result 16.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "− and ÷",
+   "B": "+ and −",
+   "C": "+ and ÷",
+   "D": "× and ÷",
+   "E": "− and ×"
+  },
+  "why": {
+   "A": "gives no whole number instead of 16",
+   "B": "gives no whole number instead of 16",
+   "D": "gives no whole number instead of 16",
+   "E": "gives no whole number instead of 16"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "false equation in a code",
+  "fmt": "equations",
+  "stem": "Suppose '△' means '×', '□' means '−', '○' means '÷', '◇' means '+'. Four equations are then correct. Which one is wrong?",
+  "correct": "13 △ 5 ◇ 20 = 88",
+  "wrong": [
+   [
+    "72 ○ 12 □ 2 = 4",
+    "72 ÷ 12 − 2 = 4; so it is right"
+   ],
+   [
+    "19 ◇ 2 △ 4 = 27",
+    "19 + 2 × 4 = 27; so it is right"
+   ],
+   [
+    "14 □ 6 ○ 2 = 11",
+    "14 − 6 ÷ 2 = 11; so it is right"
+   ],
+   [
+    "2 △ 16 □ 6 = 26",
+    "2 × 16 − 6 = 26; so it is right"
+   ]
+  ],
+  "method": "After the change: 13 × 5 + 20 = 85, and not 88. The other four are right.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "2 △ 16 □ 6 = 26",
+   "B": "13 △ 5 ◇ 20 = 88",
+   "C": "19 ◇ 2 △ 4 = 27",
+   "D": "72 ○ 12 □ 2 = 4",
+   "E": "14 □ 6 ○ 2 = 11"
+  },
+  "why": {
+   "A": "2 × 16 − 6 = 26; so it is right",
+   "C": "19 + 2 × 4 = 27; so it is right",
+   "D": "72 ÷ 12 − 2 = 4; so it is right",
+   "E": "14 − 6 ÷ 2 = 11; so it is right"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "change of the value",
+  "fmt": "numbers",
+  "stem": "By how much does the value of 20 × 4 + 6 − 10 change when × and + are interchanged?",
+  "correct": "42",
+  "wrong": [
+   [
+    "34",
+    "gives the new value, not the change"
+   ],
+   [
+    "76",
+    "gives the old value, not the change"
+   ],
+   [
+    "110",
+    "adds the two values"
+   ],
+   [
+    "58",
+    "works from left to right without the order of × and ÷"
+   ]
+  ],
+  "method": "Before: 20 × 4 + 6 − 10: 20 × 4 = 80; result 76. After: 20 + 4 × 6 − 10: 4 × 6 = 24; result 34. Change: 42.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "58",
+   "B": "76",
+   "C": "34",
+   "D": "110",
+   "E": "42"
+  },
+  "why": {
+   "A": "works from left to right without the order of × and ÷",
+   "B": "gives the old value, not the change",
+   "C": "gives the new value, not the change",
+   "D": "adds the two values"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two digits exchanged",
+  "fmt": "numbers",
+  "stem": "In every number of 4 × 17 + 3 − 15 the digits 3 and 5 are interchanged. What is the new result?",
+  "correct": "60",
+  "wrong": [
+   [
+    "56",
+    "changes nothing"
+   ],
+   [
+    "58",
+    "changes only 3 to 5"
+   ],
+   [
+    "61",
+    "slip of 1"
+   ],
+   [
+    "59",
+    "slip of 1"
+   ]
+  ],
+  "method": "After the change: 4 × 17 + 5 − 13: 4 × 17 = 68; result 60.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "59",
+   "B": "61",
+   "C": "56",
+   "D": "60",
+   "E": "58"
+  },
+  "why": {
+   "A": "slip of 1",
+   "B": "slip of 1",
+   "C": "changes nothing",
+   "E": "changes only 3 to 5"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "finding the code from examples",
+  "fmt": "numbers",
+  "stem": "The letters stand for the signs +, −, × or ÷: 12 P 4 = 16; 11 Q 4 = 44; 12 R 4 = 3. Find the value of 56 R 14 Q 3 P 18.",
+  "correct": "30",
+  "wrong": [
+   [
+    "58",
+    "takes + for ×"
+   ],
+   [
+    "31",
+    "slip of 1"
+   ],
+   [
+    "29",
+    "slip of 1"
+   ],
+   [
+    "40",
+    "slip of 10"
+   ]
+  ],
+  "method": "The examples show: P = +, Q = ×, R = ÷. Then 56 ÷ 14 × 3 + 18: 56 ÷ 14 × 3 = 12; result 30.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "29",
+   "B": "31",
+   "C": "40",
+   "D": "30",
+   "E": "58"
+  },
+  "why": {
+   "A": "slip of 1",
+   "B": "slip of 1",
+   "C": "slip of 10",
+   "E": "takes + for ×"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "one exchange for two equations",
+  "fmt": "pairs of signs",
+  "stem": "The same exchange of two signs makes both 3 − 6 × 56 ÷ 14 = 14 and 56 ÷ 8 × 2 − 3 = 1 true. Which signs are exchanged?",
+  "correct": "− and ×",
+  "wrong": [
+   [
+    "+ and ÷",
+    "no equation becomes true"
+   ],
+   [
+    "+ and −",
+    "no equation becomes true"
+   ],
+   [
+    "+ and ×",
+    "no equation becomes true"
+   ],
+   [
+    "× and ÷",
+    "no equation becomes true"
+   ]
+  ],
+  "method": "After − and × change places: 3 × 6 − 56 ÷ 14 = 14 and 56 ÷ 8 − 2 × 3 = 1.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 52,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "+ and ×",
+   "B": "− and ×",
+   "C": "× and ÷",
+   "D": "+ and ÷",
+   "E": "+ and −"
+  },
+  "why": {
+   "A": "no equation becomes true",
+   "C": "no equation becomes true",
+   "D": "no equation becomes true",
+   "E": "no equation becomes true"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "unknown number in a new operation",
+  "fmt": "numbers",
+  "stem": "a ○ b stands for a × b + 1. If (n ○ 4) ○ 3 = 76, what is n?",
+  "correct": "6",
+  "wrong": [
+   [
+    "25",
+    "goes back only one step"
+   ],
+   [
+    "9",
+    "slip of 3"
+   ],
+   [
+    "4",
+    "slip of 2"
+   ],
+   [
+    "7",
+    "slip of 1"
+   ]
+  ],
+  "method": "Go back step by step: the bracket must be 25, because with b = 3 the rule then gives 76. So the number is 6: with b = 4 the rule gives 25.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 53,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "4",
+   "B": "7",
+   "C": "9",
+   "D": "25",
+   "E": "6"
+  },
+  "why": {
+   "A": "slip of 2",
+   "B": "slip of 1",
+   "C": "slip of 3",
+   "D": "goes back only one step"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "finding the code from examples",
+  "fmt": "numbers",
+  "stem": "The letters stand for the signs +, −, × or ÷: 2 X 3 = 6; 6 Y 12 = 18; 33 Z 11 = 3. Find the value of 14 Y 17 X 80 Z 20.",
+  "correct": "82",
+  "wrong": [
+   [
+    "124",
+    "finds the signs, but works from left to right"
+   ],
+   [
+    "242",
+    "takes × for +"
+   ],
+   [
+    "83",
+    "slip of 1"
+   ],
+   [
+    "81",
+    "slip of 1"
+   ]
+  ],
+  "method": "The examples show: X = ×, Y = +, Z = ÷. Then 14 + 17 × 80 ÷ 20: 17 × 80 ÷ 20 = 68; result 82.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 54,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "82",
+   "B": "83",
+   "C": "124",
+   "D": "242",
+   "E": "81"
+  },
+  "why": {
+   "B": "slip of 1",
+   "C": "finds the signs, but works from left to right",
+   "D": "takes × for +",
+   "E": "slip of 1"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "signs and numbers to exchange",
+  "fmt": "signs and numbers",
+  "stem": "One pair of signs and one pair of numbers must change places so that 6 × 17 − 3 + 12 = 45 becomes true. Which pairs?",
+  "correct": "+ and −, 6 and 3",
+  "wrong": [
+   [
+    "+ and −, 17 and 12",
+    "gives 58 instead of 45"
+   ],
+   [
+    "+ and −, 6 and 17",
+    "gives 93 instead of 45"
+   ],
+   [
+    "+ and ×, 6 and 3",
+    "gives −52 instead of 45"
+   ],
+   [
+    "− and ×, 6 and 3",
+    "gives −87 instead of 45"
+   ]
+  ],
+  "method": "After both changes: 3 × 17 + 6 − 12: 3 × 17 = 51; result 45.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 55,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "+ and ×, 6 and 3",
+   "B": "− and ×, 6 and 3",
+   "C": "+ and −, 17 and 12",
+   "D": "+ and −, 6 and 17",
+   "E": "+ and −, 6 and 3"
+  },
+  "why": {
+   "A": "gives −52 instead of 45",
+   "B": "gives −87 instead of 45",
+   "C": "gives 58 instead of 45",
+   "D": "gives 93 instead of 45"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "code and exchange of two numbers",
+  "fmt": "numbers",
+  "stem": "'E' means '−', 'F' means '÷', 'G' means '+', 'H' means '×'. The first and the last number also change places. Find the result of 12 F 18 G 16 H 3 E 72 now.",
+  "correct": "40",
+  "wrong": [
+   [
+    "48",
+    "works from left to right without the order of × and ÷"
+   ],
+   [
+    "55",
+    "takes + for ×"
+   ],
+   [
+    "58",
+    "takes − for ÷"
+   ],
+   [
+    "41",
+    "slip of 1"
+   ]
+  ],
+  "method": "After both changes: 72 ÷ 18 + 16 × 3 − 12: 72 ÷ 18 = 4; 16 × 3 = 48; result 40.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 56,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "41",
+   "B": "40",
+   "C": "58",
+   "D": "55",
+   "E": "48"
+  },
+  "why": {
+   "A": "slip of 1",
+   "C": "takes − for ÷",
+   "D": "takes + for ×",
+   "E": "works from left to right without the order of × and ÷"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "signs and numbers to exchange",
+  "fmt": "signs and numbers",
+  "stem": "One pair of signs and one pair of numbers must change places so that 56 ÷ 2 × 8 − 3 = 1 becomes true. Which pairs?",
+  "correct": "− and ×, 2 and 8",
+  "wrong": [
+   [
+    "− and ÷, 2 and 8",
+    "gives no whole number instead of 1"
+   ],
+   [
+    "− and ×, 56 and 3",
+    "gives no whole number instead of 1"
+   ],
+   [
+    "× and ÷, 2 and 8",
+    "gives 221 instead of 1"
+   ],
+   [
+    "− and ÷, 56 and 8",
+    "gives no whole number instead of 1"
+   ]
+  ],
+  "method": "After both changes: 56 ÷ 8 − 2 × 3: 56 ÷ 8 = 7; 2 × 3 = 6; result 1.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 57,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "− and ÷, 2 and 8",
+   "B": "− and ÷, 56 and 8",
+   "C": "× and ÷, 2 and 8",
+   "D": "− and ×, 56 and 3",
+   "E": "− and ×, 2 and 8"
+  },
+  "why": {
+   "A": "gives no whole number instead of 1",
+   "B": "gives no whole number instead of 1",
+   "C": "gives 221 instead of 1",
+   "D": "gives no whole number instead of 1"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "unknown number in a new operation",
+  "fmt": "numbers",
+  "stem": "a ○ b stands for 3a − b. If (n ○ 5) ○ 8 = 40, what is n?",
+  "correct": "7",
+  "wrong": [
+   [
+    "15",
+    "goes back only one step"
+   ],
+   [
+    "16",
+    "goes back only one step"
+   ],
+   [
+    "10",
+    "slip of 3"
+   ],
+   [
+    "5",
+    "slip of 2"
+   ]
+  ],
+  "method": "Go back step by step: the bracket must be 16, because with b = 8 the rule then gives 40. So the number is 7: with b = 5 the rule gives 16.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 58,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "16",
+   "B": "15",
+   "C": "7",
+   "D": "10",
+   "E": "5"
+  },
+  "why": {
+   "A": "goes back only one step",
+   "B": "goes back only one step",
+   "D": "slip of 3",
+   "E": "slip of 2"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "code and exchange of two numbers",
+  "fmt": "numbers",
+  "stem": "'S' means '−', 'T' means '×', 'U' means '÷', 'V' means '+'. The first and the last number also change places. Find the result of 20 T 7 S 30 U 10 V 12 now.",
+  "correct": "101",
+  "wrong": [
+   [
+    "149",
+    "forgets to exchange the numbers"
+   ],
+   [
+    "67",
+    "takes + for −"
+   ],
+   [
+    "11",
+    "takes − for ×"
+   ],
+   [
+    "102",
+    "slip of 1"
+   ]
+  ],
+  "method": "After both changes: 12 × 7 − 30 ÷ 10 + 20: 12 × 7 = 84; 30 ÷ 10 = 3; result 101.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 59,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "11",
+   "B": "101",
+   "C": "149",
+   "D": "67",
+   "E": "102"
+  },
+  "why": {
+   "A": "takes − for ×",
+   "C": "forgets to exchange the numbers",
+   "D": "takes + for −",
+   "E": "slip of 1"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "one exchange for two equations",
+  "fmt": "pairs of signs",
+  "stem": "The same exchange of two signs makes both 19 ÷ 10 + 2 − 14 = 10 and 7 − 24 + 6 ÷ 4 = 7 true. Which signs are exchanged?",
+  "correct": "+ and ÷",
+  "wrong": [
+   [
+    "+ and −",
+    "no equation becomes true"
+   ],
+   [
+    "− and ×",
+    "no equation becomes true"
+   ],
+   [
+    "− and ÷",
+    "no equation becomes true"
+   ],
+   [
+    "+ and ×",
+    "no equation becomes true"
+   ]
+  ],
+  "method": "After + and ÷ change places: 19 + 10 ÷ 2 − 14 = 10 and 7 − 24 ÷ 6 + 4 = 7.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 60,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "+ and ÷",
+   "B": "− and ×",
+   "C": "− and ÷",
+   "D": "+ and −",
+   "E": "+ and ×"
+  },
+  "why": {
+   "B": "no equation becomes true",
+   "C": "no equation becomes true",
+   "D": "no equation becomes true",
+   "E": "no equation becomes true"
+  }
+ }
+]

@@ -265,3 +265,17 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 - The five verdicts of the two-conclusion questions (only I, only II, either, neither, both) are the key about equally often.
 - Found and fixed while building: in "extra statement" questions the conclusion itself was offered as the answer; such options are no longer allowed.
 - The PDF tools read "<" as the start of a tag; they now print and read it as a sign.
+
+## Topic20_Sign_Replacement
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF, changes the signs and numbers as the question says and works the line out with its own parser (brackets, then × and ÷, then + and −); for 'which makes it true' it tries every option |
+| 2. Template check (by rule, because the wording is fixed) | max 2 questions per rule |
+| 3. Similarity to all 75 PYQs | max 0.381 (Q6 vs PYQ Q73); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 16 pages viewed as images |
+
+- No pattern in this paper: the 2024 Slot 1 paper did not ask this topic; the set follows the usual CET forms.
+- 30 question forms: coded signs, exchanged signs, exchanged numbers, signs in gaps, true and false equations, new operations, finding the code from examples.
+- The generator works with exact fractions; the solver has its own parser. Where a pair or a row of signs is asked, all options are tried.

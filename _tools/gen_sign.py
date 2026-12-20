@@ -255,11 +255,20 @@ def digits(d, concept, text, ops, x, y):
     tr = str.maketrans(x+y, y+x)
     for _ in range(9999):
         t = find(ops); p = [z.translate(tr) for z in t]
-        if sum(a != b for a, b in zip(t, p)) > 1 and any(len(a) == 2 and a != b for a, b in zip(t, p)) and all(z != "0" and not z.startswith("0") for z in p) and x in "".join(p) and y in "".join(p): break
+        if sum(a != b for a, b in zip(t, p)) > 1 and any(len(a) == 2 and a != b for a, b in zip(t, p)) and all(z != "0" and not z.startswith("0") for z in p) and x in "".join(p) and y in "".join(p) and E(t) > 12: break
     v = E(t); K.add(d, concept, text.format(x=x, y=y, s=J(p)), str(v), opts(v, [(E(p), "changes nothing"), (E([z.translate(str.maketrans(x, y)) for z in p]), f"changes only {x} to {y}"), (E([z.translate(str.maketrans(y, x)) for z in p]), f"changes only {y} to {x}"), (LR(t), "works from left to right without the order of × and ÷"), (E([z.translate(tr) if len(z) == 1 else z for z in p]), "does not change the digits inside the numbers of two digits")]), "After the change: "+steps(t))
 digits("M", "two digits exchanged", "In every number of {s} the digits {x} and {y} are interchanged. What is the new result?", "×+−", "3", "5"); digits("M", "two digits exchanged", "In every number of {s} the digits {x} and {y} are interchanged. What is the new result?", "+÷−", "2", "4")
 @K.rule(r"^In every number of (.+?) the digits (\d) and (\d) are interchanged")
 def _(m, o, d, x): return str(ev("".join({m[2]: m[3], m[3]: m[2]}.get(c, c) for c in m[1])))
+def compare(d, concept, text, keys, real, o1, o2):
+    back = dict(zip(real, keys))
+    while True:
+        t, u = find(o1, top=99), find(o2, top=60)
+        if E(t)-E(u) > 8: break
+    v = E(t)-E(u); K.add(d, concept, text.format(l=qq(keys, real), s=J(mp(t, back)), u=J(mp(u, back))), str(v), opts(v, [(E(t), "gives only the first value"), (E(u), "gives only the second value"), (E(t)+E(u), "adds the two values"), (abs(LR(t)-LR(u)), "works from left to right without the order of × and ÷")]), f"First: {steps(t)} Second: {steps(u)} Difference: {v}.")
+compare("M", "difference of two coded lines", "{l}. By how much is {s} greater than {u}?", "EFGH", "×+÷−", "×+", "−÷"); compare("M", "difference of two coded lines", "{l}. By how much is {s} greater than {u}?", "÷−+×", "+×−÷", "+×", "÷+")
+@K.rule(r"By how much is (.+?) greater than (.+?)\?$")
+def _(m, o, d, x): k = dec(m.string); return str(ev(subs(m[1], k))-ev(subs(m[2], k)))
 # ---------------- difficult
 def both(d, concept, text, ops):
     for _ in range(40000):
@@ -297,14 +306,14 @@ def new2(d, concept, text, f, h, v):
     F = NEW[f]; r = F(F(h, v[0]), v[1]);
     sol = [n for n in range(1, 60) if F(F(n, v[0]), v[1]) == r]; assert sol == [h], sol
     a1 = [n for n in range(1, 300) if F(n, v[0]) == r]; a2 = [n for n in range(1, 300) if F(n, v[1]) == r]
-    K.add(d, concept, text.format(f=f, a=v[0], b=v[1], r=r), str(h), opts(Fr(h), [(Fr(n), "goes back only one step") for n in a1+a2]+[(Fr(h*2), "forgets to halve")]+[(Fr(h+3), "slip of 3")]), f"Go back step by step: the bracket must be {F(h, v[0])}, because with b = {v[1]} the rule then gives {r}. So the number is {h}: with b = {v[0]} the rule gives {F(h, v[0])}.")
+    K.add(d, concept, text.format(f=f, a=v[0], b=v[1], r=r), str(h), opts(Fr(h), [(Fr(n), "goes back only one step") for n in a1+a2]+[(Fr(h+3), "slip of 3"), (Fr(h-2), "slip of 2")]), f"Go back step by step: the bracket must be {F(h, v[0])}, because with b = {v[1]} the rule then gives {r}. So the number is {h}: with b = {v[0]} the rule gives {F(h, v[0])}.")
 new2("D", "unknown number in a new operation", "a ○ b stands for {f}. If (n ○ {a}) ○ {b} = {r}, what is n?", "3a − b", 7, (5, 8)); new2("D", "unknown number in a new operation", "a ○ b stands for {f}. If (n ○ {a}) ○ {b} = {r}, what is n?", "a × b + 1", 6, (4, 3))
 @K.rule(r"^a ○ b stands for (.+?)\. If \(n ○ (\d+)\) ○ (\d+) = (\d+), what is n")
 def _(m, o, d, x): return [str(n) for n in range(1, 400) if lit(m[1], lit(m[1], n, int(m[2])), int(m[3])) == int(m[4])]
 def twoeq(d, concept, text, ops):
     for _ in range(40000):
         t, u = find(ops), find(ops[::-1]); a, b = rng.choice([q for q in PAIRS if set(q) <= set(ops)]); p, q = mp(t, ex(a, b)), mp(u, ex(a, b)); A_ = {s: (E(mp(p, ex(*s))) == E(t), E(mp(q, ex(*s))) == E(u)) for s in PAIRS}
-        if sum(all(v) for v in A_.values()) == 1 and sum(any(v) for v in A_.values()) >= 1 and E(p) != E(t) and E(q) != E(u): break
+        if sum(all(v) for v in A_.values()) == 1 and sum(any(v) for v in A_.values()) >= 2 and E(p) != E(t) and E(q) != E(u): break
     g = lambda s: "only the first equation becomes true" if A_[s][0] else "only the second equation becomes true" if A_[s][1] else "no equation becomes true"
     K.add(d, concept, text.format(s=f"{J(p)} = {E(t)}", u=f"{J(q)} = {E(u)}"), f"{a} and {b}", [(f"{s[0]} and {s[1]}", g(s)) for s in rng.sample(PAIRS, 6) if s != (a, b)], f"After {a} and {b} change places: {J(t)} = {E(t)} and {J(u)} = {E(u)}.", "pairs of signs")
 twoeq("D", "one exchange for two equations", "The same exchange of two signs makes both {s} and {u} true. Which signs are exchanged?", "×−÷"); twoeq("D", "one exchange for two equations", "The same exchange of two signs makes both {s} and {u} true. Which signs are exchanged?", "+÷−")
@@ -317,4 +326,5 @@ for o, w in (("÷+×−", "+×"), ("×−÷+", "−÷")):     # code and exchang
     K.add("D", "code and exchange of two numbers", f"{qq(keys, real)}. The first and the last number also change places. Find the result of {J(p)} now.", str(v), opts(v, [(one, "forgets to exchange the numbers"), (LR(t), "works from left to right without the order of × and ÷")]+[(E(mp(t, ex(x, y))), f"takes {x} for {y}") for x, y in PAIRS]), "After both changes: "+steps(t))
 @K.rule(r"The first and the last number also change places\. Find the result of (.+?) now")
 def _(m, o, d, x): s = subs(m[1], dec(m.string)); n = re.findall(r"\d+", s); i = iter([n[-1]]+n[1:-1]+[n[0]]); return str(ev(re.sub(r"\d+", lambda z: next(i), s)))
+for q in K.Q: q["wrong"] = [(a, re.sub(r"(?<![\w)])-(?=\d)", "−", b)) for a, b in q["wrong"]]
 SIM = "tokens"; SKEL_BY_RULE = True
