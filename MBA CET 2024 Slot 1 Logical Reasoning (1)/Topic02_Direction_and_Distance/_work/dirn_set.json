@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "South-West",
-   "B": "North-East",
-   "C": "South",
-   "D": "South-East",
-   "E": "North-West"
+   "A": "South-East",
+   "B": "North-West",
+   "C": "North-East",
+   "D": "South-West",
+   "E": "South"
   },
   "why": {
-   "B": "repeats the given direction",
-   "C": "turns 135° instead of 180°",
-   "D": "turns only 90°",
-   "E": "turns only 90°"
+   "A": "turns only 90°",
+   "B": "turns only 90°",
+   "C": "repeats the given direction",
+   "E": "turns 135° instead of 180°"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "1 km",
-   "B": "27 km",
-   "C": "30 km",
-   "D": "41 km",
-   "E": "29 km"
+   "A": "30 km",
+   "B": "1 km",
+   "C": "29 km",
+   "D": "27 km",
+   "E": "41 km"
   },
   "why": {
-   "A": "subtracts the two legs",
-   "B": "root slip",
-   "C": "root slip",
-   "D": "adds the two legs"
+   "A": "root slip",
+   "B": "subtracts the two legs",
+   "D": "root slip",
+   "E": "adds the two legs"
   }
  },
  {
@@ -121,20 +121,20 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "24 km",
-   "B": "12 km",
-   "C": "23 km",
-   "D": "47 km",
-   "E": "35 km"
+   "A": "47 km",
+   "B": "24 km",
+   "C": "12 km",
+   "D": "35 km",
+   "E": "23 km"
   },
   "why": {
-   "A": "subtraction slip",
-   "B": "gives the way back",
-   "D": "adds the two distances",
-   "E": "ignores the way back"
+   "A": "adds the two distances",
+   "B": "subtraction slip",
+   "C": "gives the way back",
+   "D": "ignores the way back"
   }
  },
  {
@@ -167,20 +167,20 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "West",
-   "B": "North",
-   "C": "South",
-   "D": "East",
-   "E": "North-West"
+   "A": "North",
+   "B": "South",
+   "C": "East",
+   "D": "North-West",
+   "E": "West"
   },
   "why": {
-   "A": "is the side of the sun, not of the shadow",
+   "A": "near sunrise and sunset the shadow lies on the East–West line",
    "B": "near sunrise and sunset the shadow lies on the East–West line",
-   "C": "near sunrise and sunset the shadow lies on the East–West line",
-   "E": "mixes the side of the sun with the midday side"
+   "D": "mixes the side of the sun with the midday side",
+   "E": "is the side of the sun, not of the shadow"
   }
  },
  {
@@ -213,20 +213,20 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "North-East",
-   "B": "South-West",
-   "C": "North",
-   "D": "North-West",
-   "E": "South-East"
+   "A": "South-West",
+   "B": "North-West",
+   "C": "North-East",
+   "D": "South-East",
+   "E": "North"
   },
   "why": {
-   "B": "repeats the given direction",
-   "C": "turns 135° instead of 180°",
+   "A": "repeats the given direction",
+   "B": "turns only 90°",
    "D": "turns only 90°",
-   "E": "turns only 90°"
+   "E": "turns 135° instead of 180°"
   }
  },
  {
@@ -259,20 +259,20 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "North-East",
-   "B": "North",
-   "C": "South",
-   "D": "East",
-   "E": "West"
+   "A": "South",
+   "B": "East",
+   "C": "West",
+   "D": "North-East",
+   "E": "North"
   },
   "why": {
-   "A": "quarter turns from a main direction always end in a main direction",
-   "B": "is 90° off: one turn was read wrongly",
-   "C": "is the starting direction",
-   "E": "comes from taking left for right"
+   "A": "is the starting direction",
+   "C": "comes from taking left for right",
+   "D": "quarter turns from a main direction always end in a main direction",
+   "E": "is 90° off: one turn was read wrongly"
   }
  },
  {
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "B",
   "time": 25,
   "options": {
    "A": "East",
-   "B": "North",
+   "B": "West",
    "C": "North-East",
    "D": "South",
-   "E": "West"
+   "E": "North"
   },
   "why": {
    "A": "is the side of the sun, not of the shadow",
-   "B": "near sunrise and sunset the shadow lies on the East–West line",
    "C": "mixes the side of the sun with the midday side",
-   "D": "near sunrise and sunset the shadow lies on the East–West line"
+   "D": "near sunrise and sunset the shadow lies on the East–West line",
+   "E": "near sunrise and sunset the shadow lies on the East–West line"
   }
  },
  {
@@ -351,20 +351,20 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "25 m",
-   "B": "7 m",
+   "A": "11 m",
+   "B": "25 m",
    "C": "18 m",
-   "D": "11 m",
-   "E": "12 m"
+   "D": "12 m",
+   "E": "7 m"
   },
   "why": {
-   "A": "adds the two distances",
-   "B": "gives the way back",
+   "B": "adds the two distances",
    "C": "ignores the way back",
-   "E": "subtraction slip"
+   "D": "subtraction slip",
+   "E": "gives the way back"
   }
  },
  {
@@ -397,20 +397,20 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "East",
-   "B": "West",
+   "A": "South",
+   "B": "North",
    "C": "North-East",
-   "D": "North",
-   "E": "South"
+   "D": "East",
+   "E": "West"
   },
   "why": {
-   "B": "is the starting direction",
+   "A": "is 90° off: one turn was read wrongly",
+   "B": "stops one turn early",
    "C": "quarter turns from a main direction always end in a main direction",
-   "D": "stops one turn early",
-   "E": "is 90° off: one turn was read wrongly"
+   "E": "is the starting direction"
   }
  },
  {
@@ -443,20 +443,20 @@
   "img": null,
   "width": 60,
   "no": 10,
-  "key": "C",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "3 m",
-   "B": "13 m",
-   "C": "15 m",
-   "D": "21 m",
-   "E": "16 m"
+   "A": "21 m",
+   "B": "16 m",
+   "C": "3 m",
+   "D": "13 m",
+   "E": "15 m"
   },
   "why": {
-   "A": "subtracts the two legs",
+   "A": "adds the two legs",
    "B": "root slip",
-   "D": "adds the two legs",
-   "E": "root slip"
+   "C": "subtracts the two legs",
+   "D": "root slip"
   }
  },
  {
@@ -489,19 +489,19 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "51 m",
-   "B": "39 m",
-   "C": "67 m",
-   "D": "21 m",
+   "A": "67 m",
+   "B": "21 m",
+   "C": "51 m",
+   "D": "39 m",
    "E": "63 m"
   },
   "why": {
-   "A": "adds the two net shifts",
-   "C": "gives the whole way walked",
-   "D": "subtracts the two net shifts",
+   "A": "gives the whole way walked",
+   "B": "subtracts the two net shifts",
+   "C": "adds the two net shifts",
    "E": "adds the last leg once more"
   }
  },
@@ -535,20 +535,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "North-East",
-   "B": "South-West",
-   "C": "West",
-   "D": "South-East",
-   "E": "North-West"
+   "A": "West",
+   "B": "North-West",
+   "C": "South-East",
+   "D": "South-West",
+   "E": "North-East"
   },
   "why": {
-   "A": "mixes up one of the two net shifts",
-   "B": "mixes up the other net shift",
-   "C": "uses only the East–West shift",
-   "D": "gives the direction of L from P"
+   "A": "uses only the East–West shift",
+   "C": "gives the direction of L from P",
+   "D": "mixes up the other net shift",
+   "E": "mixes up one of the two net shifts"
   }
  },
  {
@@ -581,19 +581,19 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "40 m East",
-   "B": "25 m East",
-   "C": "25 m West",
-   "D": "25 m South",
+   "A": "25 m West",
+   "B": "25 m South",
+   "C": "25 m East",
+   "D": "40 m East",
    "E": "125 m East"
   },
   "why": {
-   "A": "adds the last leg wrongly",
-   "C": "gives the direction of the start from the end",
-   "D": "right distance, wrong direction",
+   "A": "gives the direction of the start from the end",
+   "B": "right distance, wrong direction",
+   "D": "adds the last leg wrongly",
    "E": "gives the whole way walked"
   }
  },
@@ -627,19 +627,19 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "South-East",
-   "B": "North-East",
-   "C": "South",
-   "D": "South-West",
+   "A": "South",
+   "B": "South-West",
+   "C": "South-East",
+   "D": "North-East",
    "E": "North-West"
   },
   "why": {
-   "A": "takes the other sign the wrong way round",
-   "B": "gives the direction of N from K",
-   "C": "leaves one sign out",
+   "A": "leaves one sign out",
+   "C": "takes the other sign the wrong way round",
+   "D": "gives the direction of N from K",
    "E": "takes one sign the wrong way round"
   }
  },
@@ -676,17 +676,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "13 km",
+   "A": "38 km",
    "B": "2 km",
    "C": "10 km",
-   "D": "38 km",
-   "E": "14 km"
+   "D": "14 km",
+   "E": "13 km"
   },
   "why": {
-   "A": "leaves one leg out",
+   "A": "adds all the distances",
    "B": "subtracts the two net shifts",
-   "D": "adds all the distances",
-   "E": "adds the two net shifts"
+   "D": "adds the two net shifts",
+   "E": "leaves one leg out"
   }
  },
  {
@@ -722,16 +722,16 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "56 m",
+   "A": "24 m",
    "B": "30 m",
-   "C": "24 m",
-   "D": "42 m",
+   "C": "42 m",
+   "D": "56 m",
    "E": "22 m"
   },
   "why": {
-   "A": "adds all the distances",
-   "C": "uses only the first legs",
-   "D": "adds the two differences",
+   "A": "uses only the first legs",
+   "C": "adds the two differences",
+   "D": "adds all the distances",
    "E": "subtracts the opposite legs"
   }
  },
@@ -765,20 +765,20 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "East",
-   "B": "North",
-   "C": "West",
-   "D": "North-East",
-   "E": "South"
+   "B": "North-East",
+   "C": "North",
+   "D": "South",
+   "E": "West"
   },
   "why": {
    "A": "gives the direction of the sun",
-   "C": "gives the direction of the shadow",
-   "D": "a shadow exactly at the side needs a main direction",
-   "E": "takes the side of the sun (East) for the side of the shadow"
+   "B": "a shadow exactly at the side needs a main direction",
+   "D": "takes the side of the sun (East) for the side of the shadow",
+   "E": "gives the direction of the shadow"
   }
  },
  {
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "South-East",
-   "B": "North",
-   "C": "South-West",
-   "D": "East",
-   "E": "West"
+   "A": "North",
+   "B": "South-West",
+   "C": "South-East",
+   "D": "West",
+   "E": "East"
   },
   "why": {
-   "A": "turns 45° too far",
-   "B": "takes clockwise for anticlockwise",
-   "C": "repeats the starting direction",
-   "E": "adds all the angles"
+   "A": "takes clockwise for anticlockwise",
+   "B": "repeats the starting direction",
+   "C": "turns 45° too far",
+   "D": "adds all the angles"
   }
  },
  {
@@ -857,20 +857,20 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "North-East",
-   "B": "South",
-   "C": "North",
-   "D": "West",
-   "E": "East"
+   "A": "South",
+   "B": "North",
+   "C": "North-East",
+   "D": "East",
+   "E": "West"
   },
   "why": {
-   "A": "quarter turns never end in a middle direction",
-   "B": "makes the last turn the wrong way",
-   "D": "loses two turns on the way",
-   "E": "stops before the last turn"
+   "A": "makes the last turn the wrong way",
+   "C": "quarter turns never end in a middle direction",
+   "D": "stops before the last turn",
+   "E": "loses two turns on the way"
   }
  },
  {
@@ -903,19 +903,19 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "8",
+   "A": "26",
    "B": "34",
-   "C": "14",
-   "D": "26",
+   "C": "8",
+   "D": "14",
    "E": "10"
   },
   "why": {
+   "A": "gives the length of the straight path",
    "B": "gives the length of the way walked",
-   "C": "subtracts the two legs",
-   "D": "gives the length of the straight path",
+   "D": "subtracts the two legs",
    "E": "root slip"
   }
  },
@@ -952,17 +952,17 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "East",
+   "A": "South",
    "B": "North",
-   "C": "North-East",
-   "D": "South",
-   "E": "West"
+   "C": "West",
+   "D": "North-East",
+   "E": "East"
   },
   "why": {
-   "A": "gives the direction of the shadow",
-   "C": "a shadow exactly at the side needs a main direction",
-   "D": "takes the side of the sun (West) for the side of the shadow",
-   "E": "gives the direction of the sun"
+   "A": "takes the side of the sun (West) for the side of the shadow",
+   "C": "gives the direction of the sun",
+   "D": "a shadow exactly at the side needs a main direction",
+   "E": "gives the direction of the shadow"
   }
  },
  {
@@ -995,20 +995,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "South-East",
-   "B": "North-East",
-   "C": "West",
-   "D": "North-West",
-   "E": "North"
+   "A": "North-West",
+   "B": "West",
+   "C": "North-East",
+   "D": "North",
+   "E": "South-East"
   },
   "why": {
-   "A": "half a turn off",
-   "B": "turns the wrong way round",
-   "C": "counts 45° too little",
-   "E": "counts 45° too much"
+   "B": "counts 45° too little",
+   "C": "turns the wrong way round",
+   "D": "counts 45° too much",
+   "E": "half a turn off"
   }
  },
  {
@@ -1041,17 +1041,17 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "North",
-   "B": "West",
+   "A": "West",
+   "B": "North",
    "C": "North-West",
    "D": "East",
    "E": "South"
   },
   "why": {
-   "A": "is the starting direction",
+   "B": "is the starting direction",
    "C": "quarter turns never end in a middle direction",
    "D": "makes the last turn the wrong way",
    "E": "stops before the last turn"
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "9 km",
-   "B": "23 km",
-   "C": "15 km",
-   "D": "45 km",
-   "E": "17 km"
+   "A": "15 km",
+   "B": "45 km",
+   "C": "23 km",
+   "D": "17 km",
+   "E": "9 km"
   },
   "why": {
-   "A": "subtracts the opposite legs",
-   "B": "adds the two differences",
-   "C": "uses only the first legs",
-   "D": "adds all the distances"
+   "A": "uses only the first legs",
+   "B": "adds all the distances",
+   "C": "adds the two differences",
+   "E": "subtracts the opposite legs"
   }
  },
  {
@@ -1133,20 +1133,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "North",
+   "A": "North-West",
    "B": "South-West",
-   "C": "North-West",
+   "C": "South-East",
    "D": "North-East",
-   "E": "South-East"
+   "E": "North"
   },
   "why": {
-   "A": "gives the direction of the last walk",
    "B": "takes the other shift the wrong way",
+   "C": "gives the direction of the start from the end",
    "D": "takes one shift the wrong way",
-   "E": "gives the direction of the start from the end"
+   "E": "gives the direction of the last walk"
   }
  },
  {
@@ -1179,20 +1179,20 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "South",
-   "B": "North",
-   "C": "East",
-   "D": "West",
-   "E": "North-East"
+   "A": "North",
+   "B": "West",
+   "C": "North-East",
+   "D": "South",
+   "E": "East"
   },
   "why": {
-   "A": "gives the direction of Nalini",
-   "C": "gives the direction of the shadow",
-   "D": "gives the direction of the sun",
-   "E": "only main directions are possible here"
+   "B": "gives the direction of the sun",
+   "C": "only main directions are possible here",
+   "D": "gives the direction of Nalini",
+   "E": "gives the direction of the shadow"
   }
  },
  {
@@ -1225,20 +1225,20 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "25 m",
+   "A": "63 m",
    "B": "31 m",
-   "C": "35 m",
-   "D": "17 m",
-   "E": "63 m"
+   "C": "17 m",
+   "D": "25 m",
+   "E": "35 m"
   },
   "why": {
+   "A": "gives the whole way walked",
    "B": "adds the two net shifts",
-   "C": "adds the last leg once more",
-   "D": "subtracts the two net shifts",
-   "E": "gives the whole way walked"
+   "C": "subtracts the two net shifts",
+   "E": "adds the last leg once more"
   }
  },
  {
@@ -1271,20 +1271,20 @@
   "img": null,
   "width": 60,
   "no": 28,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "East",
-   "B": "North-West",
-   "C": "North-East",
+   "A": "North",
+   "B": "North-East",
+   "C": "East",
    "D": "South-West",
-   "E": "North"
+   "E": "North-West"
   },
   "why": {
    "A": "45° off",
-   "B": "makes both turns to the left",
+   "C": "45° off",
    "D": "forgets the second turn",
-   "E": "45° off"
+   "E": "makes both turns to the left"
   }
  },
  {
@@ -1317,20 +1317,20 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "South",
-   "B": "South-East",
-   "C": "East",
-   "D": "West",
-   "E": "North"
+   "A": "West",
+   "B": "North",
+   "C": "South-East",
+   "D": "East",
+   "E": "South"
   },
   "why": {
-   "A": "stops before the last turn",
-   "B": "turns 45° too far",
-   "D": "takes clockwise for anticlockwise",
-   "E": "adds all the angles"
+   "A": "takes clockwise for anticlockwise",
+   "B": "adds all the angles",
+   "C": "turns 45° too far",
+   "E": "stops before the last turn"
   }
  },
  {
@@ -1363,20 +1363,20 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "90 km",
-   "B": "108 km",
-   "C": "97 km",
-   "D": "72 km",
-   "E": "60 km"
+   "A": "72 km",
+   "B": "97 km",
+   "C": "90 km",
+   "D": "60 km",
+   "E": "108 km"
   },
   "why": {
-   "A": "forgets the second truck",
-   "B": "adds the way of the second truck",
-   "C": "forgets the 25 km driven along the main road's direction",
-   "E": "subtracts the 12 km across the road as well"
+   "B": "forgets the 25 km driven along the main road's direction",
+   "C": "forgets the second truck",
+   "D": "subtracts the 12 km across the road as well",
+   "E": "adds the way of the second truck"
   }
  },
  {
@@ -1412,17 +1412,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "10",
+   "A": "20",
    "B": "28",
    "C": "4",
-   "D": "20",
+   "D": "10",
    "E": "8"
   },
   "why": {
-   "A": "root slip",
+   "A": "gives the length of the straight path",
    "B": "gives the length of the way walked",
    "C": "subtracts the two legs",
-   "D": "gives the length of the straight path"
+   "D": "root slip"
   }
  },
  {
@@ -1461,14 +1461,14 @@
    "A": "47 m",
    "B": "7 m",
    "C": "17 m",
-   "D": "29 m",
-   "E": "23 m"
+   "D": "23 m",
+   "E": "29 m"
   },
   "why": {
    "A": "gives the whole way walked",
    "B": "subtracts the two net shifts",
-   "D": "adds the last leg once more",
-   "E": "adds the two net shifts"
+   "D": "adds the two net shifts",
+   "E": "adds the last leg once more"
   }
  },
  {
@@ -1501,20 +1501,20 @@
   "img": null,
   "width": 60,
   "no": 33,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "North",
+   "A": "South",
    "B": "North-West",
-   "C": "South",
-   "D": "East",
-   "E": "West"
+   "C": "East",
+   "D": "West",
+   "E": "North"
   },
   "why": {
-   "A": "takes the two hands as opposite",
+   "A": "gives the direction of the other hand",
    "B": "45° off",
-   "C": "gives the direction of the other hand",
-   "D": "turns the wrong way round"
+   "C": "turns the wrong way round",
+   "E": "takes the two hands as opposite"
   }
  },
  {
@@ -1547,20 +1547,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "South-East",
+   "A": "North-East",
    "B": "South",
-   "C": "South-West",
-   "D": "North-West",
-   "E": "North-East"
+   "C": "South-East",
+   "D": "South-West",
+   "E": "North-West"
   },
   "why": {
+   "A": "takes the other shift the wrong way",
    "B": "gives the direction of the last walk",
-   "C": "takes one shift the wrong way",
-   "D": "gives the direction of the start from the end",
-   "E": "takes the other shift the wrong way"
+   "D": "takes one shift the wrong way",
+   "E": "gives the direction of the start from the end"
   }
  },
  {
@@ -1593,20 +1593,20 @@
   "img": null,
   "width": 60,
   "no": 35,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "North-West",
-   "B": "North",
-   "C": "North-East",
-   "D": "South-East",
-   "E": "South-West"
+   "A": "North",
+   "B": "North-West",
+   "C": "South-West",
+   "D": "North-East",
+   "E": "South-East"
   },
   "why": {
-   "A": "takes the other sign the wrong way round",
-   "B": "leaves one sign out",
-   "D": "takes one sign the wrong way round",
-   "E": "gives the direction of S from P"
+   "A": "leaves one sign out",
+   "B": "takes the other sign the wrong way round",
+   "C": "gives the direction of S from P",
+   "E": "takes one sign the wrong way round"
   }
  },
  {
@@ -1639,19 +1639,19 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "North-West",
-   "B": "South-East",
-   "C": "South-West",
-   "D": "North-East",
+   "A": "South-West",
+   "B": "North-East",
+   "C": "North-West",
+   "D": "South-East",
    "E": "North"
   },
   "why": {
-   "B": "turns forward instead of back",
-   "C": "half a turn off",
-   "D": "repeats the last direction",
+   "A": "half a turn off",
+   "B": "repeats the last direction",
+   "D": "turns forward instead of back",
    "E": "45° off"
   }
  },
@@ -1689,16 +1689,16 @@
   "time": 45,
   "options": {
    "A": "South-West",
-   "B": "North-East",
+   "B": "South",
    "C": "North-West",
-   "D": "South",
+   "D": "North-East",
    "E": "South-East"
   },
   "why": {
    "A": "takes the two hands as opposite",
-   "B": "gives the direction of the other hand",
+   "B": "45° off",
    "C": "turns the wrong way round",
-   "D": "45° off"
+   "D": "gives the direction of the other hand"
   }
  },
  {
@@ -1731,20 +1731,20 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "North",
+   "A": "East",
    "B": "West",
-   "C": "East",
+   "C": "South",
    "D": "South-East",
-   "E": "South"
+   "E": "North"
   },
   "why": {
-   "A": "half a turn off",
    "B": "turns forward instead of back",
+   "C": "repeats the last direction",
    "D": "45° off",
-   "E": "repeats the last direction"
+   "E": "half a turn off"
   }
  },
  {
@@ -1777,20 +1777,20 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "North",
+   "A": "North-East",
    "B": "East",
-   "C": "West",
+   "C": "North",
    "D": "South",
-   "E": "North-East"
+   "E": "West"
   },
   "why": {
+   "A": "only main directions are possible here",
    "B": "gives the direction of the sun",
-   "C": "gives the direction of the shadow",
    "D": "gives the direction of Balu",
-   "E": "only main directions are possible here"
+   "E": "gives the direction of the shadow"
   }
  },
  {
@@ -1823,19 +1823,19 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "79 km",
-   "B": "136 km",
-   "C": "151 km",
-   "D": "99 km",
+   "A": "99 km",
+   "B": "151 km",
+   "C": "136 km",
+   "D": "79 km",
    "E": "125 km"
   },
   "why": {
-   "A": "subtracts the 20 km across the road as well",
-   "B": "forgets the 37 km driven along the main road's direction",
-   "C": "adds the way of the second truck",
+   "B": "adds the way of the second truck",
+   "C": "forgets the 37 km driven along the main road's direction",
+   "D": "subtracts the 20 km across the road as well",
    "E": "forgets the second truck"
   }
  },
@@ -1872,15 +1872,15 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "South-East",
-   "B": "North-West",
+   "A": "North-West",
+   "B": "South-East",
    "C": "East",
    "D": "North-East",
    "E": "South-West"
   },
   "why": {
-   "A": "mixes up one of the two shifts",
-   "B": "mixes up the other shift",
+   "A": "mixes up the other shift",
+   "B": "mixes up one of the two shifts",
    "C": "only turns back on the last road",
    "E": "gives the direction of the last place from home"
   }
@@ -1915,20 +1915,20 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "East",
-   "B": "South-East",
-   "C": "North-West",
-   "D": "North-East",
-   "E": "South"
+   "A": "North-West",
+   "B": "South",
+   "C": "North-East",
+   "D": "East",
+   "E": "South-East"
   },
   "why": {
-   "A": "counts 45° too little",
-   "C": "half a turn off",
-   "D": "turns the wrong way round",
-   "E": "counts 45° too much"
+   "A": "half a turn off",
+   "B": "counts 45° too much",
+   "C": "turns the wrong way round",
+   "D": "counts 45° too little"
   }
  },
  {
@@ -1961,20 +1961,20 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "29 m South",
-   "B": "117 m South",
+   "A": "29 m West",
+   "B": "29 m South",
    "C": "29 m North",
-   "D": "29 m West",
-   "E": "74 m South"
+   "D": "74 m South",
+   "E": "117 m South"
   },
   "why": {
-   "B": "gives the whole way walked",
+   "A": "right distance, wrong direction",
    "C": "gives the direction of the start from the end",
-   "D": "right distance, wrong direction",
-   "E": "adds the last leg wrongly"
+   "D": "adds the last leg wrongly",
+   "E": "gives the whole way walked"
   }
  },
  {
@@ -2007,20 +2007,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Mill",
+   "A": "Fort",
    "B": "Dam",
-   "C": "Farm",
-   "D": "Fort",
-   "E": "Lake"
+   "C": "Mill",
+   "D": "Lake",
+   "E": "Farm"
   },
   "why": {
-   "A": "is number 5 from South to North",
+   "A": "is number 4 from South to North",
    "B": "is number 1 from South to North",
-   "C": "is number 2 from South to North",
-   "D": "is number 4 from South to North"
+   "C": "is number 5 from South to North",
+   "E": "is number 2 from South to North"
   }
  },
  {
@@ -2053,20 +2053,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "30 m",
-   "B": "6 m",
+   "A": "6 m",
+   "B": "42 m",
    "C": "34 m",
-   "D": "42 m",
-   "E": "50 m"
+   "D": "50 m",
+   "E": "30 m"
   },
   "why": {
-   "B": "subtracts the two net shifts",
+   "A": "subtracts the two net shifts",
+   "B": "adds the two net shifts",
    "C": "adds the last leg once more",
-   "D": "adds the two net shifts",
-   "E": "gives the whole way walked"
+   "D": "gives the whole way walked"
   }
  },
  {
@@ -2099,20 +2099,20 @@
   "img": null,
   "width": 60,
   "no": 46,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Park",
-   "B": "Zoo",
+   "A": "Hotel",
+   "B": "Stadium",
    "C": "Bank",
-   "D": "Stadium",
-   "E": "Hotel"
+   "D": "Park",
+   "E": "Zoo"
   },
   "why": {
-   "A": "is number 2 from West to East",
-   "B": "is number 3 from West to East",
+   "A": "is number 4 from West to East",
    "C": "is number 5 from West to East",
-   "E": "is number 4 from West to East"
+   "D": "is number 2 from West to East",
+   "E": "is number 3 from West to East"
   }
  },
  {
@@ -2145,20 +2145,20 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "North-West",
+   "A": "South-East",
    "B": "East",
-   "C": "South-East",
-   "D": "South-West",
-   "E": "North-East"
+   "C": "South-West",
+   "D": "North-East",
+   "E": "North-West"
   },
   "why": {
-   "A": "gives the direction of A from D",
    "B": "uses only the East–West shift",
-   "D": "mixes up one of the two net shifts",
-   "E": "mixes up the other net shift"
+   "C": "mixes up one of the two net shifts",
+   "D": "mixes up the other net shift",
+   "E": "gives the direction of A from D"
   }
  },
  {
@@ -2191,20 +2191,20 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "South",
-   "B": "South-West",
-   "C": "North-West",
-   "D": "North-East",
-   "E": "South-East"
+   "A": "North-West",
+   "B": "North-East",
+   "C": "South-West",
+   "D": "South-East",
+   "E": "South"
   },
   "why": {
-   "A": "only turns back on the last road",
-   "C": "mixes up one of the two shifts",
-   "D": "gives the direction of the last place from home",
-   "E": "mixes up the other shift"
+   "A": "mixes up one of the two shifts",
+   "B": "gives the direction of the last place from home",
+   "D": "mixes up the other shift",
+   "E": "only turns back on the last road"
   }
  },
  {
@@ -2237,20 +2237,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "16 km",
-   "B": "35 km",
-   "C": "17 km",
-   "D": "7 km",
-   "E": "13 km"
+   "A": "13 km",
+   "B": "17 km",
+   "C": "7 km",
+   "D": "16 km",
+   "E": "35 km"
   },
   "why": {
-   "A": "leaves one leg out",
-   "B": "adds all the distances",
-   "C": "adds the two net shifts",
-   "D": "subtracts the two net shifts"
+   "B": "adds the two net shifts",
+   "C": "subtracts the two net shifts",
+   "D": "leaves one leg out",
+   "E": "adds all the distances"
   }
  },
  {
@@ -2283,20 +2283,20 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "North-West",
-   "B": "North-East",
-   "C": "South",
-   "D": "North",
-   "E": "East"
+   "A": "South",
+   "B": "North",
+   "C": "North-West",
+   "D": "East",
+   "E": "North-East"
   },
   "why": {
-   "A": "45° off",
-   "B": "45° off",
-   "C": "makes the second turn to the right",
-   "E": "gives the direction of the walk"
+   "A": "makes the second turn to the right",
+   "C": "45° off",
+   "D": "gives the direction of the walk",
+   "E": "45° off"
   }
  },
  {
@@ -2329,20 +2329,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "P $ Q @ R $ S # T",
-   "B": "P % Q @ R % S @ T",
-   "C": "P # Q # R $ S # T",
-   "D": "P $ Q # R $ S # T",
-   "E": "P $ Q # R % S # T"
+   "A": "P $ Q # R % S # T",
+   "B": "P $ Q @ R $ S # T",
+   "C": "P % Q @ R % S @ T",
+   "D": "P # Q # R $ S # T",
+   "E": "P $ Q # R $ S # T"
   },
   "why": {
-   "A": "here P is 6 m East of T",
-   "B": "here P is 6 m West and 8 m South of T",
-   "C": "here P is 3 m East and 12 m North of T",
-   "E": "here P is 8 m North of T"
+   "A": "here P is 8 m North of T",
+   "B": "here P is 6 m East of T",
+   "C": "here P is 6 m West and 8 m South of T",
+   "D": "here P is 3 m East and 12 m North of T"
   }
  },
  {
@@ -2375,20 +2375,20 @@
   "img": null,
   "width": 60,
   "no": 52,
-  "key": "B",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "South-West",
-   "B": "South-East",
-   "C": "North-East",
-   "D": "North-West",
-   "E": "South"
+   "A": "North-East",
+   "B": "North-West",
+   "C": "South",
+   "D": "South-East",
+   "E": "South-West"
   },
   "why": {
-   "A": "takes one sum with the wrong sign",
-   "C": "takes the other sum with the wrong sign",
-   "D": "gives the direction of the start from the ant",
-   "E": "gives the direction of the last stretch"
+   "A": "takes the other sum with the wrong sign",
+   "B": "gives the direction of the start from the ant",
+   "C": "gives the direction of the last stretch",
+   "E": "takes one sum with the wrong sign"
   }
  },
  {
@@ -2425,16 +2425,16 @@
   "time": 75,
   "options": {
    "A": "North-East",
-   "B": "East",
+   "B": "South",
    "C": "South-East",
-   "D": "South",
+   "D": "East",
    "E": "North-West"
   },
   "why": {
    "A": "turns the other way",
-   "B": "gives the direction of the shadow",
+   "B": "forgets the turn",
    "C": "takes the side of the sun for the side of the shadow",
-   "D": "forgets the turn"
+   "D": "gives the direction of the shadow"
   }
  },
  {
@@ -2471,15 +2471,15 @@
   "time": 75,
   "options": {
    "A": "G @ H % I",
-   "B": "G # H $ I",
-   "C": "G # H % I",
-   "D": "G @ H $ I",
+   "B": "G @ H $ I",
+   "C": "G # H $ I",
+   "D": "G # H % I",
    "E": "G % H % I"
   },
   "why": {
-   "B": "here G is 3 m East and 4 m North of I",
-   "C": "here G is 3 m West and 4 m North of I",
-   "D": "here G is 3 m East and 4 m South of I",
+   "B": "here G is 3 m East and 4 m South of I",
+   "C": "here G is 3 m East and 4 m North of I",
+   "D": "here G is 3 m West and 4 m North of I",
    "E": "here G is 6 m West of I"
   }
  },
@@ -2562,16 +2562,16 @@
   "key": "B",
   "time": 75,
   "options": {
-   "A": "22 m",
+   "A": "40 m",
    "B": "20 m",
-   "C": "40 m",
-   "D": "12 m",
+   "C": "12 m",
+   "D": "22 m",
    "E": "28 m"
   },
   "why": {
-   "A": "root slip",
-   "C": "gives the gap of the houses",
-   "D": "uses only the East–West gap",
+   "A": "gives the gap of the houses",
+   "C": "uses only the East–West gap",
+   "D": "root slip",
    "E": "adds the two differences"
   }
  },
@@ -2609,16 +2609,16 @@
   "time": 75,
   "options": {
    "A": "47 m",
-   "B": "39 m",
+   "B": "35 m",
    "C": "59 m",
-   "D": "35 m",
+   "D": "39 m",
    "E": "37 m"
   },
   "why": {
    "A": "adds the two net shifts",
-   "B": "root slip",
+   "B": "ignores the sideways shift",
    "C": "adds the two walks",
-   "D": "ignores the sideways shift"
+   "D": "root slip"
   }
  },
  {
@@ -2651,19 +2651,19 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "West",
-   "B": "South",
-   "C": "East",
-   "D": "South-East",
+   "A": "South",
+   "B": "South-East",
+   "C": "West",
+   "D": "East",
    "E": "North-East"
   },
   "why": {
-   "A": "takes the side of the sun for the side of the shadow",
-   "B": "forgets the turn",
-   "D": "45° off",
+   "A": "forgets the turn",
+   "B": "45° off",
+   "C": "takes the side of the sun for the side of the shadow",
    "E": "45° off"
   }
  },
@@ -2697,20 +2697,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "25 m",
-   "B": "17 m",
-   "C": "23 m",
-   "D": "8 m",
-   "E": "19 m"
+   "A": "17 m",
+   "B": "23 m",
+   "C": "8 m",
+   "D": "19 m",
+   "E": "25 m"
   },
   "why": {
-   "A": "gives the gap of the houses",
-   "C": "adds the two differences",
-   "D": "uses only the East–West gap",
-   "E": "root slip"
+   "B": "adds the two differences",
+   "C": "uses only the East–West gap",
+   "D": "root slip",
+   "E": "gives the gap of the houses"
   }
  },
  {
@@ -2743,20 +2743,20 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "North-East",
+   "A": "South-East",
    "B": "North",
-   "C": "South-East",
-   "D": "South-West",
-   "E": "North-West"
+   "C": "South-West",
+   "D": "North-West",
+   "E": "North-East"
   },
   "why": {
+   "A": "takes one sum with the wrong sign",
    "B": "gives the direction of the last stretch",
-   "C": "takes one sum with the wrong sign",
-   "D": "gives the direction of the start from the ant",
-   "E": "takes the other sum with the wrong sign"
+   "C": "gives the direction of the start from the ant",
+   "D": "takes the other sum with the wrong sign"
   }
  }
 ]

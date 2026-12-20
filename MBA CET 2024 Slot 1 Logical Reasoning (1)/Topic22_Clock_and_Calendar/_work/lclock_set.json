@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "2000",
+   "A": "2100",
    "B": "1900",
-   "C": "2018",
+   "C": "2000",
    "D": "2022",
-   "E": "2100"
+   "E": "2018"
   },
   "why": {
+   "A": "2100 is divisible by 100 but not by 400",
    "B": "1900 is divisible by 100 but not by 400",
-   "C": "2018 leaves a remainder when it is divided by 4",
    "D": "2022 leaves a remainder when it is divided by 4",
-   "E": "2100 is divisible by 100 but not by 400"
+   "E": "2018 leaves a remainder when it is divided by 4"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "120°",
-   "B": "35°",
-   "C": "210°",
-   "D": "180°",
-   "E": "150°"
+   "A": "150°",
+   "B": "120°",
+   "C": "180°",
+   "D": "210°",
+   "E": "35°"
   },
   "why": {
-   "A": "counts one hour mark too few",
-   "B": "takes 5° for every hour mark",
-   "C": "gives the larger angle",
-   "D": "counts one hour mark too many"
+   "B": "counts one hour mark too few",
+   "C": "counts one hour mark too many",
+   "D": "gives the larger angle",
+   "E": "takes 5° for every hour mark"
   }
  },
  {
@@ -121,20 +121,20 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "Thursday",
-   "B": "Wednesday",
-   "C": "Tuesday",
-   "D": "Saturday",
-   "E": "Monday"
+   "A": "Monday",
+   "B": "Saturday",
+   "C": "Thursday",
+   "D": "Wednesday",
+   "E": "Tuesday"
   },
   "why": {
-   "A": "goes wrong by 2 days in the remainder",
-   "B": "counts one day too many",
-   "D": "counts forwards",
-   "E": "counts one day too few"
+   "A": "counts one day too few",
+   "B": "counts forwards",
+   "C": "goes wrong by 2 days in the remainder",
+   "D": "counts one day too many"
   }
  },
  {
@@ -167,19 +167,19 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "B",
   "time": 25,
   "options": {
    "A": "360°",
-   "B": "300°",
-   "C": "27.5°",
-   "D": "330°",
+   "B": "330°",
+   "C": "300°",
+   "D": "27.5°",
    "E": "30°"
   },
   "why": {
    "A": "counts 5 minutes too many",
-   "B": "counts 5 minutes too few",
-   "C": "gives the turn of the hour hand",
+   "C": "counts 5 minutes too few",
+   "D": "gives the turn of the hour hand",
    "E": "gives the rest of the circle"
   }
  },
@@ -213,18 +213,18 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "1996",
-   "B": "1800",
-   "C": "2300",
+   "A": "1800",
+   "B": "2300",
+   "C": "1996",
    "D": "1990",
    "E": "2026"
   },
   "why": {
-   "B": "1800 is divisible by 100 but not by 400",
-   "C": "2300 is divisible by 100 but not by 400",
+   "A": "1800 is divisible by 100 but not by 400",
+   "B": "2300 is divisible by 100 but not by 400",
    "D": "1990 leaves a remainder when it is divided by 4",
    "E": "2026 leaves a remainder when it is divided by 4"
   }
@@ -259,20 +259,20 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "Wednesday",
-   "B": "Thursday",
-   "C": "Tuesday",
-   "D": "Monday",
-   "E": "Sunday"
+   "A": "Thursday",
+   "B": "Tuesday",
+   "C": "Sunday",
+   "D": "Wednesday",
+   "E": "Monday"
   },
   "why": {
-   "A": "goes wrong by 2 days in the remainder",
-   "B": "counts backwards",
-   "C": "counts one day too many",
-   "E": "counts one day too few"
+   "A": "counts backwards",
+   "B": "counts one day too many",
+   "C": "counts one day too few",
+   "D": "goes wrong by 2 days in the remainder"
   }
  },
  {
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "240°",
-   "B": "180°",
-   "C": "150°",
-   "D": "17.5°",
-   "E": "210°"
+   "A": "210°",
+   "B": "240°",
+   "C": "17.5°",
+   "D": "180°",
+   "E": "150°"
   },
   "why": {
-   "A": "counts 5 minutes too many",
-   "B": "counts 5 minutes too few",
-   "C": "gives the rest of the circle",
-   "D": "gives the turn of the hour hand"
+   "B": "counts 5 minutes too many",
+   "C": "gives the turn of the hour hand",
+   "D": "counts 5 minutes too few",
+   "E": "gives the rest of the circle"
   }
  },
  {
@@ -351,20 +351,20 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "Saturday",
-   "B": "Thursday",
-   "C": "Tuesday",
-   "D": "Wednesday",
-   "E": "Friday"
+   "A": "Wednesday",
+   "B": "Tuesday",
+   "C": "Thursday",
+   "D": "Friday",
+   "E": "Saturday"
   },
   "why": {
-   "A": "counts forwards",
-   "B": "counts one day too many",
-   "C": "counts one day too few",
-   "E": "goes wrong by 2 days in the remainder"
+   "B": "counts one day too few",
+   "C": "counts one day too many",
+   "D": "goes wrong by 2 days in the remainder",
+   "E": "counts forwards"
   }
  },
  {
@@ -397,19 +397,19 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "Friday",
+   "A": "Wednesday",
    "B": "Sunday",
-   "C": "Wednesday",
-   "D": "Saturday",
+   "C": "Saturday",
+   "D": "Friday",
    "E": "Thursday"
   },
   "why": {
+   "A": "goes wrong by 2 days the other way",
    "B": "goes wrong by 2 days in the remainder",
-   "C": "goes wrong by 2 days the other way",
-   "D": "counts backwards",
+   "C": "counts backwards",
    "E": "counts one day too few"
   }
  },
@@ -446,17 +446,17 @@
   "key": "C",
   "time": 25,
   "options": {
-   "A": "90°",
-   "B": "20°",
+   "A": "20°",
+   "B": "240°",
    "C": "120°",
-   "D": "150°",
-   "E": "240°"
+   "D": "90°",
+   "E": "150°"
   },
   "why": {
-   "A": "counts one hour mark too few",
-   "B": "takes 5° for every hour mark",
-   "D": "counts one hour mark too many",
-   "E": "gives the larger angle"
+   "A": "takes 5° for every hour mark",
+   "B": "gives the larger angle",
+   "D": "counts one hour mark too few",
+   "E": "counts one hour mark too many"
   }
  },
  {
@@ -489,20 +489,20 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "11:05",
-   "B": "10:50",
+   "A": "11:20",
+   "B": "11:35",
    "C": "10:05",
-   "D": "11:20",
-   "E": "11:35"
+   "D": "10:50",
+   "E": "11:05"
   },
   "why": {
-   "A": "adds 45 minutes to the present time",
+   "A": "adds the 15 minutes instead of taking them away",
+   "B": "gives the bus after the next one",
    "C": "gives the time of the last bus",
-   "D": "adds the 15 minutes instead of taking them away",
-   "E": "gives the bus after the next one"
+   "E": "adds 45 minutes to the present time"
   }
  },
  {
@@ -535,20 +535,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Thursday",
-   "B": "Friday",
-   "C": "Monday",
-   "D": "Tuesday",
-   "E": "Wednesday"
+   "A": "Monday",
+   "B": "Wednesday",
+   "C": "Thursday",
+   "D": "Friday",
+   "E": "Tuesday"
   },
   "why": {
-   "A": "counts one day too many",
-   "B": "goes wrong by 2 days in the remainder",
-   "C": "goes wrong by 2 days the other way",
-   "D": "gives February the wrong number of days"
+   "A": "goes wrong by 2 days the other way",
+   "C": "counts one day too many",
+   "D": "goes wrong by 2 days in the remainder",
+   "E": "gives February the wrong number of days"
   }
  },
  {
@@ -581,20 +581,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Friday",
-   "B": "Wednesday",
-   "C": "Thursday",
-   "D": "Tuesday",
-   "E": "Monday"
+   "A": "Wednesday",
+   "B": "Tuesday",
+   "C": "Monday",
+   "D": "Thursday",
+   "E": "Friday"
   },
   "why": {
-   "A": "goes wrong by 2 days in the remainder",
-   "C": "counts one day too many",
-   "D": "counts one day too few",
-   "E": "goes wrong by 2 days the other way"
+   "B": "counts one day too few",
+   "C": "goes wrong by 2 days the other way",
+   "D": "counts one day too many",
+   "E": "goes wrong by 2 days in the remainder"
   }
  },
  {
@@ -627,20 +627,20 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "2:10",
-   "B": "4:50",
-   "C": "8:10",
-   "D": "3:50",
-   "E": "2:50"
+   "A": "2:50",
+   "B": "3:50",
+   "C": "4:50",
+   "D": "2:10",
+   "E": "8:10"
   },
   "why": {
-   "A": "turns the clock by half a circle",
-   "B": "takes the hour from 13 instead of 12",
-   "C": "copies the time in the mirror",
-   "E": "takes the hour from 11 in a wrong way"
+   "A": "takes the hour from 11 in a wrong way",
+   "C": "takes the hour from 13 instead of 12",
+   "D": "turns the clock by half a circle",
+   "E": "copies the time in the mirror"
   }
  },
  {
@@ -676,17 +676,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "Thursday",
-   "B": "Saturday",
+   "A": "Sunday",
+   "B": "Thursday",
    "C": "Friday",
    "D": "Tuesday",
-   "E": "Sunday"
+   "E": "Saturday"
   },
   "why": {
-   "A": "counts one day too few",
-   "B": "counts one day too many",
+   "A": "takes Thursday as today",
+   "B": "counts one day too few",
    "D": "moves the wrong way to find today",
-   "E": "takes Thursday as today"
+   "E": "counts one day too many"
   }
  },
  {
@@ -719,20 +719,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "130°",
-   "B": "100°",
-   "C": "260°",
-   "D": "90°",
-   "E": "110°"
+   "A": "260°",
+   "B": "90°",
+   "C": "110°",
+   "D": "130°",
+   "E": "100°"
   },
   "why": {
-   "A": "counts one hour mark too many",
-   "C": "gives the larger angle",
-   "D": "leaves the hour hand at 7; it has moved on by 10°",
-   "E": "slip of 10°"
+   "A": "gives the larger angle",
+   "B": "leaves the hour hand at 7; it has moved on by 10°",
+   "C": "slip of 10°",
+   "D": "counts one hour mark too many"
   }
  },
  {
@@ -765,20 +765,20 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "16th",
-   "B": "17th",
-   "C": "10th",
-   "D": "18th",
-   "E": "24th"
+   "B": "24th",
+   "C": "18th",
+   "D": "17th",
+   "E": "10th"
   },
   "why": {
    "A": "forgets that the month starts with 1, not 0",
-   "C": "counts one week too few",
-   "D": "counts one day too many",
-   "E": "counts one week too many"
+   "B": "counts one week too many",
+   "C": "counts one day too many",
+   "E": "counts one week too few"
   }
  },
  {
@@ -811,19 +811,19 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Tuesday, Wednesday, Thursday",
-   "B": "Monday, Tuesday, Wednesday",
-   "C": "Wednesday, Thursday, Friday",
-   "D": "Sunday, Monday, Tuesday",
+   "A": "Wednesday, Thursday, Friday",
+   "B": "Sunday, Monday, Tuesday",
+   "C": "Tuesday, Wednesday, Thursday",
+   "D": "Monday, Tuesday, Wednesday",
    "E": "Saturday, Sunday, Monday"
   },
   "why": {
-   "A": "starts with the third day of the month",
-   "B": "starts with the second day of the month",
-   "C": "starts after the first three days",
+   "A": "starts after the first three days",
+   "C": "starts with the third day of the month",
+   "D": "starts with the second day of the month",
    "E": "starts one day before the first"
   }
  },
@@ -857,20 +857,20 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "2031",
-   "B": "2025",
-   "C": "2030",
-   "D": "2047",
-   "E": "2026"
+   "A": "2025",
+   "B": "2031",
+   "C": "2026",
+   "D": "2030",
+   "E": "2047"
   },
   "why": {
-   "A": "counts one year too many",
-   "B": "adds 6 years; that works only for the year after a leap year",
-   "D": "adds the full cycle of 28 years; the same calendar comes earlier",
-   "E": "adds 7 years and forgets the leap years"
+   "A": "adds 6 years; that works only for the year after a leap year",
+   "B": "counts one year too many",
+   "C": "adds 7 years and forgets the leap years",
+   "E": "adds the full cycle of 28 years; the same calendar comes earlier"
   }
  },
  {
@@ -903,20 +903,20 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "22",
-   "B": "20",
-   "C": "11",
-   "D": "24",
-   "E": "44"
+   "A": "11",
+   "B": "22",
+   "C": "44",
+   "D": "20",
+   "E": "24"
   },
   "why": {
-   "B": "leaves out one position too many",
-   "C": "counts for only one of the two right angles",
-   "D": "counts twice for every hour",
-   "E": "counts for a whole day"
+   "A": "counts for only one of the two right angles",
+   "C": "counts for a whole day",
+   "D": "leaves out one position too many",
+   "E": "counts twice for every hour"
   }
  },
  {
@@ -949,20 +949,20 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "18th",
-   "B": "25th",
-   "C": "26th",
-   "D": "27th",
-   "E": "24th"
+   "A": "25th",
+   "B": "26th",
+   "C": "18th",
+   "D": "24th",
+   "E": "27th"
   },
   "why": {
-   "A": "counts one week too few",
-   "C": "counts one day too many",
-   "D": "counts two days too many",
-   "E": "forgets that the month starts with 1, not 0"
+   "B": "counts one day too many",
+   "C": "counts one week too few",
+   "D": "forgets that the month starts with 1, not 0",
+   "E": "counts two days too many"
   }
  },
  {
@@ -995,20 +995,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Monday",
-   "B": "Saturday",
-   "C": "Friday",
-   "D": "Sunday",
-   "E": "Tuesday"
+   "A": "Friday",
+   "B": "Monday",
+   "C": "Saturday",
+   "D": "Tuesday",
+   "E": "Sunday"
   },
   "why": {
-   "A": "counts one day too many",
-   "B": "treats the year as an ordinary year",
-   "C": "goes wrong by 2 days the other way",
-   "E": "goes wrong by 2 days in the remainder"
+   "A": "goes wrong by 2 days the other way",
+   "B": "counts one day too many",
+   "C": "treats the year as an ordinary year",
+   "D": "goes wrong by 2 days in the remainder"
   }
  },
  {
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "35°",
-   "B": "0°",
-   "C": "335°",
-   "D": "55°",
-   "E": "25°"
+   "A": "0°",
+   "B": "55°",
+   "C": "35°",
+   "D": "25°",
+   "E": "335°"
   },
   "why": {
-   "A": "slip of 10°",
-   "B": "leaves the hour hand at 10; it has moved on by 25°",
-   "C": "gives the larger angle",
-   "D": "counts one hour mark too many"
+   "A": "leaves the hour hand at 10; it has moved on by 25°",
+   "B": "counts one hour mark too many",
+   "C": "slip of 10°",
+   "E": "gives the larger angle"
   }
  },
  {
@@ -1133,20 +1133,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "170°",
-   "B": "195°",
-   "C": "165°",
-   "D": "150°",
-   "E": "180°"
+   "B": "150°",
+   "C": "180°",
+   "D": "195°",
+   "E": "165°"
   },
   "why": {
    "A": "counts 10 minutes too much",
-   "B": "counts one hour too many",
-   "D": "counts half an hour too little",
-   "E": "counts half an hour too much"
+   "B": "counts half an hour too little",
+   "C": "counts half an hour too much",
+   "D": "counts one hour too many"
   }
  },
  {
@@ -1179,20 +1179,20 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "104",
-   "B": "105",
-   "C": "106",
-   "D": "103",
-   "E": "107"
+   "A": "107",
+   "B": "104",
+   "C": "105",
+   "D": "106",
+   "E": "103"
   },
   "why": {
-   "A": "leaves out the first day",
-   "C": "counts one day twice",
-   "D": "leaves out the first and the last day",
-   "E": "takes a month with one day too many, twice"
+   "A": "takes a month with one day too many, twice",
+   "B": "leaves out the first day",
+   "D": "counts one day twice",
+   "E": "leaves out the first and the last day"
   }
  },
  {
@@ -1225,20 +1225,20 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "4:15",
-   "B": "4:40",
-   "C": "4:50",
-   "D": "5:05",
-   "E": "3:40"
+   "A": "4:50",
+   "B": "5:05",
+   "C": "3:40",
+   "D": "4:40",
+   "E": "4:15"
   },
   "why": {
-   "B": "adds 35 minutes to the present time",
-   "C": "gives the bus after the next one",
-   "D": "adds the 25 minutes instead of taking them away",
-   "E": "gives the time of the last bus"
+   "A": "gives the bus after the next one",
+   "B": "adds the 25 minutes instead of taking them away",
+   "C": "gives the time of the last bus",
+   "D": "adds 35 minutes to the present time"
   }
  },
  {
@@ -1271,20 +1271,20 @@
   "img": null,
   "width": 60,
   "no": 28,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "9:08",
-   "B": "9:30",
-   "C": "9:48",
+   "A": "9:30",
+   "B": "9:08",
+   "C": "9:58",
    "D": "9:12",
-   "E": "9:58"
+   "E": "9:48"
   },
   "why": {
-   "A": "forgets the journey",
-   "B": "forgets that the watch is slow",
-   "D": "takes the 18 minutes away; a slow watch shows too little",
-   "E": "slip of 10 minutes"
+   "A": "forgets that the watch is slow",
+   "B": "forgets the journey",
+   "C": "slip of 10 minutes",
+   "D": "takes the 18 minutes away; a slow watch shows too little"
   }
  },
  {
@@ -1320,17 +1320,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "Monday, Tuesday, Wednesday",
+   "A": "Saturday, Sunday, Monday",
    "B": "Sunday, Monday, Tuesday",
    "C": "Friday, Saturday, Sunday",
-   "D": "Saturday, Sunday, Monday",
-   "E": "Thursday, Friday, Saturday"
+   "D": "Thursday, Friday, Saturday",
+   "E": "Monday, Tuesday, Wednesday"
   },
   "why": {
-   "A": "starts after the first three days",
+   "A": "starts with the second day of the month",
    "B": "starts with the third day of the month",
-   "D": "starts with the second day of the month",
-   "E": "starts one day before the first"
+   "D": "starts one day before the first",
+   "E": "starts after the first three days"
   }
  },
  {
@@ -1363,20 +1363,20 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "18 seconds",
+   "A": "16 seconds",
    "B": "20 seconds",
-   "C": "14.4 seconds",
-   "D": "16 seconds",
-   "E": "14 seconds"
+   "C": "18 seconds",
+   "D": "14 seconds",
+   "E": "14.4 seconds"
   },
   "why": {
-   "A": "counts one gap too many",
    "B": "slip of 4 seconds",
-   "C": "divides by the strokes, not by the gaps",
-   "E": "counts one gap too few"
+   "C": "counts one gap too many",
+   "D": "counts one gap too few",
+   "E": "divides by the strokes, not by the gaps"
   }
  },
  {
@@ -1409,20 +1409,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "24",
-   "B": "10",
-   "C": "22",
-   "D": "12",
-   "E": "11"
+   "A": "22",
+   "B": "12",
+   "C": "11",
+   "D": "24",
+   "E": "10"
   },
   "why": {
-   "A": "counts twice for every hour",
-   "B": "leaves out one position too many",
-   "C": "counts for a whole day",
-   "D": "counts once for every hour"
+   "A": "counts for a whole day",
+   "B": "counts once for every hour",
+   "D": "counts twice for every hour",
+   "E": "leaves out one position too many"
   }
  },
  {
@@ -1455,20 +1455,20 @@
   "img": null,
   "width": 60,
   "no": 32,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Sunday",
-   "B": "Friday",
-   "C": "Saturday",
-   "D": "Monday",
-   "E": "Wednesday"
+   "A": "Monday",
+   "B": "Wednesday",
+   "C": "Sunday",
+   "D": "Friday",
+   "E": "Saturday"
   },
   "why": {
-   "A": "counts one day too many",
-   "B": "counts one day too few",
-   "D": "goes wrong by 2 days in the remainder",
-   "E": "forgets the 29 February in the leap years"
+   "A": "goes wrong by 2 days in the remainder",
+   "B": "forgets the 29 February in the leap years",
+   "C": "counts one day too many",
+   "D": "counts one day too few"
   }
  },
  {
@@ -1501,20 +1501,20 @@
   "img": null,
   "width": 60,
   "no": 33,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Friday",
-   "B": "Monday",
-   "C": "Tuesday",
-   "D": "Thursday",
-   "E": "Wednesday"
+   "A": "Wednesday",
+   "B": "Tuesday",
+   "C": "Friday",
+   "D": "Monday",
+   "E": "Thursday"
   },
   "why": {
-   "A": "goes wrong by 2 days in the remainder",
-   "B": "goes wrong by 2 days the other way",
-   "C": "counts one day too few",
-   "D": "counts one day too many"
+   "B": "counts one day too few",
+   "C": "goes wrong by 2 days in the remainder",
+   "D": "goes wrong by 2 days the other way",
+   "E": "counts one day too many"
   }
  },
  {
@@ -1547,20 +1547,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "170°",
-   "B": "200°",
-   "C": "155°",
-   "D": "185°",
-   "E": "150°"
+   "A": "155°",
+   "B": "150°",
+   "C": "200°",
+   "D": "170°",
+   "E": "185°"
   },
   "why": {
-   "B": "counts one hour too many",
-   "C": "counts half an hour too little",
-   "D": "counts half an hour too much",
-   "E": "counts only the full hours"
+   "A": "counts half an hour too little",
+   "B": "counts only the full hours",
+   "C": "counts one hour too many",
+   "E": "counts half an hour too much"
   }
  },
  {
@@ -1596,17 +1596,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "9:35",
+   "A": "9:25",
    "B": "3:35",
    "C": "8:25",
    "D": "7:25",
-   "E": "9:25"
+   "E": "9:35"
   },
   "why": {
-   "A": "turns the clock by half a circle",
+   "A": "takes the hour from 13 instead of 12",
    "B": "copies the time in the mirror",
    "D": "takes the hour from 11 in a wrong way",
-   "E": "takes the hour from 13 instead of 12"
+   "E": "turns the clock by half a circle"
   }
  },
  {
@@ -1639,20 +1639,20 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "49 1/11 minutes past 9",
-   "B": "45 minutes past 9",
-   "C": "54 6/11 minutes past 9",
-   "D": "41 7/13 minutes past 9",
-   "E": "43 7/11 minutes past 9"
+   "A": "45 minutes past 9",
+   "B": "41 7/13 minutes past 9",
+   "C": "43 7/11 minutes past 9",
+   "D": "49 1/11 minutes past 9",
+   "E": "54 6/11 minutes past 9"
   },
   "why": {
-   "B": "forgets that the hour hand moves on",
-   "C": "starts from 10 o'clock",
-   "D": "adds the two speeds instead of taking the difference",
-   "E": "starts from 8 o'clock"
+   "A": "forgets that the hour hand moves on",
+   "B": "adds the two speeds instead of taking the difference",
+   "C": "starts from 8 o'clock",
+   "E": "starts from 10 o'clock"
   }
  },
  {
@@ -1685,20 +1685,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Sunday",
-   "B": "Thursday",
-   "C": "Saturday",
-   "D": "Wednesday",
-   "E": "Friday"
+   "A": "Wednesday",
+   "B": "Friday",
+   "C": "Thursday",
+   "D": "Sunday",
+   "E": "Saturday"
   },
   "why": {
-   "A": "goes wrong by 2 days in the remainder",
-   "B": "counts one day too few",
-   "C": "counts one day too many",
-   "D": "goes wrong by 2 days the other way"
+   "A": "goes wrong by 2 days the other way",
+   "C": "counts one day too few",
+   "D": "goes wrong by 2 days in the remainder",
+   "E": "counts one day too many"
   }
  },
  {
@@ -1731,20 +1731,20 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "27 3/11 minutes past 4",
-   "B": "20 minutes past 4",
-   "C": "21 9/11 minutes past 4",
-   "D": "16 4/11 minutes past 4",
-   "E": "18 6/13 minutes past 4"
+   "A": "20 minutes past 4",
+   "B": "21 9/11 minutes past 4",
+   "C": "16 4/11 minutes past 4",
+   "D": "18 6/13 minutes past 4",
+   "E": "27 3/11 minutes past 4"
   },
   "why": {
-   "A": "starts from 5 o'clock",
-   "B": "forgets that the hour hand moves on",
-   "D": "starts from 3 o'clock",
-   "E": "adds the two speeds instead of taking the difference"
+   "A": "forgets that the hour hand moves on",
+   "C": "starts from 3 o'clock",
+   "D": "adds the two speeds instead of taking the difference",
+   "E": "starts from 5 o'clock"
   }
  },
  {
@@ -1777,18 +1777,18 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "79",
-   "B": "77",
-   "C": "80",
+   "A": "77",
+   "B": "80",
+   "C": "79",
    "D": "78",
    "E": "81"
   },
   "why": {
-   "B": "leaves out the first and the last day",
-   "C": "counts one day twice",
+   "A": "leaves out the first and the last day",
+   "B": "counts one day twice",
    "D": "leaves out the first day",
    "E": "takes a month with one day too many, twice"
   }
@@ -1823,20 +1823,20 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "18 seconds",
-   "B": "21 seconds",
-   "C": "24 seconds",
-   "D": "20 seconds",
-   "E": "22 seconds"
+   "A": "21 seconds",
+   "B": "20 seconds",
+   "C": "18 seconds",
+   "D": "22 seconds",
+   "E": "24 seconds"
   },
   "why": {
-   "A": "counts one gap too few",
-   "B": "slip of 1 second",
-   "C": "slip of 4 seconds",
-   "E": "counts one gap too many"
+   "A": "slip of 1 second",
+   "C": "counts one gap too few",
+   "D": "counts one gap too many",
+   "E": "slip of 4 seconds"
   }
  },
  {
@@ -1869,20 +1869,20 @@
   "img": null,
   "width": 60,
   "no": 41,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "3:00",
+   "A": "3:36",
    "B": "2:20",
-   "C": "2:28",
-   "D": "2:24",
-   "E": "3:36"
+   "C": "2:24",
+   "D": "3:00",
+   "E": "2:28"
   },
   "why": {
-   "A": "gives the real time",
+   "A": "moves the wrong way; the clock loses",
    "B": "counts one hour too many",
-   "C": "counts one hour too few",
-   "E": "moves the wrong way; the clock loses"
+   "D": "gives the real time",
+   "E": "counts one hour too few"
   }
  },
  {
@@ -1915,20 +1915,20 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "Friday",
-   "B": "Sunday",
-   "C": "Saturday",
-   "D": "Monday",
-   "E": "Tuesday"
+   "B": "Saturday",
+   "C": "Tuesday",
+   "D": "Sunday",
+   "E": "Monday"
   },
   "why": {
    "A": "goes wrong by 2 days the other way",
-   "C": "counts one day too few",
-   "D": "treats the year as a leap year",
-   "E": "goes wrong by 2 days in the remainder"
+   "B": "counts one day too few",
+   "C": "goes wrong by 2 days in the remainder",
+   "E": "treats the year as a leap year"
   }
  },
  {
@@ -1961,20 +1961,20 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Thursday",
-   "B": "Tuesday",
-   "C": "Friday",
+   "A": "Tuesday",
+   "B": "Thursday",
+   "C": "Saturday",
    "D": "Wednesday",
-   "E": "Saturday"
+   "E": "Friday"
   },
   "why": {
-   "B": "goes wrong by 2 days the other way",
-   "C": "counts one day too many",
+   "A": "goes wrong by 2 days the other way",
+   "C": "goes wrong by 2 days in the remainder",
    "D": "counts one day too few",
-   "E": "goes wrong by 2 days in the remainder"
+   "E": "counts one day too many"
   }
  },
  {
@@ -2010,17 +2010,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "38 2/11 minutes past 7",
-   "B": "57 3/11 minutes past 7",
-   "C": "21 9/11 minutes past 7",
-   "D": "50 minutes past 7",
+   "A": "21 9/11 minutes past 7",
+   "B": "38 2/11 minutes past 7",
+   "C": "50 minutes past 7",
+   "D": "57 3/11 minutes past 7",
    "E": "54 6/11 minutes past 7"
   },
   "why": {
-   "A": "gives the time when the hands are together",
-   "B": "adds 15° too much",
-   "C": "gives the other of the two times",
-   "D": "forgets that the hour hand moves on"
+   "A": "gives the other of the two times",
+   "B": "gives the time when the hands are together",
+   "C": "forgets that the hour hand moves on",
+   "D": "adds 15° too much"
   }
  },
  {
@@ -2057,16 +2057,16 @@
   "time": 45,
   "options": {
    "A": "Sunday",
-   "B": "Tuesday",
+   "B": "Saturday",
    "C": "Friday",
-   "D": "Saturday",
-   "E": "Monday"
+   "D": "Monday",
+   "E": "Tuesday"
   },
   "why": {
-   "B": "goes wrong by 2 days in the remainder",
+   "B": "forgets the 29 February in the leap years",
    "C": "goes wrong by 2 days the other way",
-   "D": "forgets the 29 February in the leap years",
-   "E": "counts one day too many"
+   "D": "counts one day too many",
+   "E": "goes wrong by 2 days in the remainder"
   }
  },
  {
@@ -2102,17 +2102,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "8 2/11 minutes past 5",
-   "B": "5 minutes past 5",
+   "A": "49 1/11 minutes past 5",
+   "B": "8 2/11 minutes past 5",
    "C": "27 3/11 minutes past 5",
    "D": "5 5/11 minutes past 5",
-   "E": "49 1/11 minutes past 5"
+   "E": "5 minutes past 5"
   },
   "why": {
-   "A": "adds 15° too much",
-   "B": "forgets that the hour hand moves on",
+   "A": "gives the other of the two times",
+   "B": "adds 15° too much",
    "C": "gives the time when the hands are together",
-   "E": "gives the other of the two times"
+   "E": "forgets that the hour hand moves on"
   }
  },
  {
@@ -2145,19 +2145,19 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Thursday",
-   "B": "Monday",
-   "C": "Wednesday",
-   "D": "Tuesday",
+   "A": "Wednesday",
+   "B": "Tuesday",
+   "C": "Thursday",
+   "D": "Monday",
    "E": "Friday"
   },
   "why": {
-   "A": "gives February the wrong number of days",
-   "B": "goes wrong by 2 days the other way",
-   "D": "counts one day too few",
+   "B": "counts one day too few",
+   "C": "gives February the wrong number of days",
+   "D": "goes wrong by 2 days the other way",
    "E": "goes wrong by 2 days in the remainder"
   }
  },
@@ -2191,20 +2191,20 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "6:27",
-   "B": "6:30",
-   "C": "6:00",
-   "D": "5:30",
-   "E": "6:33"
+   "A": "6:00",
+   "B": "5:30",
+   "C": "6:33",
+   "D": "6:30",
+   "E": "6:27"
   },
   "why": {
-   "A": "counts one hour too few",
-   "C": "gives the real time",
-   "D": "moves the wrong way; the clock gains",
-   "E": "counts one hour too many"
+   "A": "gives the real time",
+   "B": "moves the wrong way; the clock gains",
+   "C": "counts one hour too many",
+   "E": "counts one hour too few"
   }
  },
  {
@@ -2240,17 +2240,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "Saturday",
-   "B": "Wednesday",
-   "C": "Friday",
-   "D": "Monday",
+   "A": "Monday",
+   "B": "Friday",
+   "C": "Saturday",
+   "D": "Wednesday",
    "E": "Sunday"
   },
   "why": {
-   "A": "counts one day too few",
-   "B": "moves the wrong way to find today",
-   "C": "takes Sunday as today",
-   "D": "counts one day too many"
+   "A": "counts one day too many",
+   "B": "takes Sunday as today",
+   "C": "counts one day too few",
+   "D": "moves the wrong way to find today"
   }
  },
  {
@@ -2283,20 +2283,20 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "6:22",
-   "B": "5:47",
+   "A": "6:12",
+   "B": "6:00",
    "C": "5:48",
-   "D": "6:12",
-   "E": "6:00"
+   "D": "6:22",
+   "E": "5:47"
   },
   "why": {
-   "A": "slip of 10 minutes",
-   "B": "forgets the journey",
+   "B": "forgets that the watch is slow",
    "C": "takes the 12 minutes away; a slow watch shows too little",
-   "E": "forgets that the watch is slow"
+   "D": "slip of 10 minutes",
+   "E": "forgets the journey"
   }
  },
  {
@@ -2329,20 +2329,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "Wednesday",
-   "B": "Tuesday",
+   "A": "Tuesday",
+   "B": "Sunday",
    "C": "Saturday",
-   "D": "Monday",
-   "E": "Sunday"
+   "D": "Wednesday",
+   "E": "Monday"
   },
   "why": {
-   "A": "goes wrong by 2 days in the remainder",
-   "B": "counts one day too many",
+   "A": "counts one day too many",
+   "B": "gives February 28 days; 2024 is a leap year",
    "C": "goes wrong by 2 days the other way",
-   "E": "gives February 28 days; 2024 is a leap year"
+   "D": "goes wrong by 2 days in the remainder"
   }
  },
  {
@@ -2380,15 +2380,15 @@
   "options": {
    "A": "Thursday",
    "B": "Saturday",
-   "C": "Monday",
-   "D": "Friday",
-   "E": "Sunday"
+   "C": "Sunday",
+   "D": "Monday",
+   "E": "Friday"
   },
   "why": {
    "A": "takes the 15th, but the meeting is after it",
-   "C": "takes the 19th, but the meeting is before it",
-   "D": "takes the 16th, which is not an odd number",
-   "E": "takes the 18th, which is not an odd number"
+   "C": "takes the 18th, which is not an odd number",
+   "D": "takes the 19th, but the meeting is before it",
+   "E": "takes the 16th, which is not an odd number"
   }
  },
  {
@@ -2421,20 +2421,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "1:50",
-   "B": "1:10",
-   "C": "3:00",
-   "D": "2:00",
-   "E": "1:00"
+   "A": "2:00",
+   "B": "3:00",
+   "C": "1:00",
+   "D": "1:10",
+   "E": "1:50"
   },
   "why": {
-   "A": "takes the gain of one hour only",
-   "B": "counts the gain of one hour too few",
-   "C": "adds the gain instead of taking it away",
-   "D": "reads the clock as if it were right"
+   "A": "reads the clock as if it were right",
+   "B": "adds the gain instead of taking it away",
+   "D": "counts the gain of one hour too few",
+   "E": "takes the gain of one hour only"
   }
  },
  {
@@ -2471,16 +2471,16 @@
   "time": 75,
   "options": {
    "A": "Wednesday",
-   "B": "Friday",
-   "C": "Thursday",
-   "D": "Tuesday",
-   "E": "Monday"
+   "B": "Monday",
+   "C": "Friday",
+   "D": "Thursday",
+   "E": "Tuesday"
   },
   "why": {
-   "B": "goes wrong by 2 days in the remainder",
-   "C": "counts one day too many",
-   "D": "counts one day too few",
-   "E": "goes wrong by 2 days the other way"
+   "B": "goes wrong by 2 days the other way",
+   "C": "goes wrong by 2 days in the remainder",
+   "D": "counts one day too many",
+   "E": "counts one day too few"
   }
  },
  {
@@ -2513,20 +2513,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
    "A": "8:24 p.m.",
-   "B": "10:00 p.m.",
-   "C": "3:00 p.m.",
+   "B": "9:00 p.m.",
+   "C": "10:00 p.m.",
    "D": "9:24 p.m.",
-   "E": "9:00 p.m."
+   "E": "3:00 p.m."
   },
   "why": {
    "A": "gives the time on the slow clock",
-   "B": "counts one hour too many",
-   "C": "looks only at the clock that gains",
-   "D": "gives the time on the fast clock"
+   "C": "counts one hour too many",
+   "D": "gives the time on the fast clock",
+   "E": "looks only at the clock that gains"
   }
  },
  {
@@ -2559,19 +2559,19 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "November",
-   "B": "August",
+   "A": "February",
+   "B": "November",
    "C": "March",
-   "D": "February",
+   "D": "August",
    "E": "January"
   },
   "why": {
-   "A": "the 13th of November is a Saturday",
+   "A": "the 13th of February is a Saturday",
+   "B": "the 13th of November is a Saturday",
    "C": "the 13th of March is a Saturday",
-   "D": "the 13th of February is a Saturday",
    "E": "the 13th of January is a Wednesday"
   }
  },
@@ -2605,20 +2605,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "9:00 p.m.",
-   "B": "7:00 p.m.",
+   "A": "7:00 p.m.",
+   "B": "9:00 p.m.",
    "C": "5:48 p.m.",
-   "D": "6:48 p.m.",
-   "E": "6:00 p.m."
+   "D": "6:00 p.m.",
+   "E": "6:48 p.m."
   },
   "why": {
-   "A": "looks only at the clock that gains",
-   "B": "counts one hour too many",
+   "A": "counts one hour too many",
+   "B": "looks only at the clock that gains",
    "C": "gives the time on the slow clock",
-   "D": "gives the time on the fast clock"
+   "E": "gives the time on the fast clock"
   }
  },
  {
@@ -2654,17 +2654,17 @@
   "key": "C",
   "time": 75,
   "options": {
-   "A": "10:00",
-   "B": "9:00",
+   "A": "8:05",
+   "B": "8:55",
    "C": "8:00",
-   "D": "8:55",
-   "E": "8:05"
+   "D": "10:00",
+   "E": "9:00"
   },
   "why": {
-   "A": "adds the gain instead of taking it away",
-   "B": "reads the clock as if it were right",
-   "D": "takes the gain of one hour only",
-   "E": "counts the gain of one hour too few"
+   "A": "counts the gain of one hour too few",
+   "B": "takes the gain of one hour only",
+   "D": "adds the gain instead of taking it away",
+   "E": "reads the clock as if it were right"
   }
  },
  {
@@ -2697,20 +2697,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "August",
-   "B": "June",
-   "C": "January",
-   "D": "April",
-   "E": "December"
+   "A": "January",
+   "B": "April",
+   "C": "August",
+   "D": "December",
+   "E": "June"
   },
   "why": {
-   "A": "the 13th of August is a Wednesday",
-   "C": "the 13th of January is a Monday",
-   "D": "the 13th of April is a Sunday",
-   "E": "the 13th of December is a Saturday"
+   "A": "the 13th of January is a Monday",
+   "B": "the 13th of April is a Sunday",
+   "C": "the 13th of August is a Wednesday",
+   "D": "the 13th of December is a Saturday"
   }
  },
  {
@@ -2747,16 +2747,16 @@
   "time": 75,
   "options": {
    "A": "Friday",
-   "B": "Saturday",
-   "C": "Wednesday",
-   "D": "Thursday",
-   "E": "Sunday"
+   "B": "Sunday",
+   "C": "Thursday",
+   "D": "Saturday",
+   "E": "Wednesday"
   },
   "why": {
-   "B": "takes the 23rd, which is not an even number",
-   "C": "takes the 20th, but the meeting is after it",
-   "D": "takes the 21st, which is not an even number",
-   "E": "takes the 24th, but the meeting is before it"
+   "B": "takes the 24th, but the meeting is before it",
+   "C": "takes the 21st, which is not an even number",
+   "D": "takes the 23rd, which is not an even number",
+   "E": "takes the 20th, but the meeting is after it"
   }
  }
 ]

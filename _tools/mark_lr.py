@@ -15,7 +15,7 @@ sec = f"""## {slug}
 | 2. Template check ({'by rule, because the wording is fixed' if q.get('rulewise') else 'digits → #'}) | max {q['skeleton_max']} questions {'per rule' if q.get('rulewise') else 'with the same wording'} |
 | 3. Similarity to all 75 PYQs | max {m[1]} (Q{m[0]} vs PYQ Q{m[2]}); none over 0.60{raw} |
 | 4. Counts | {j(q['diff_counts'])}; keys {j(q['key_counts'])}; longest run {q['max_run']} |
-| 5. Rendered pages checked | all {q['pages']} pages viewed as images |
+| 5. Rendered pages checked | all {q['pages']} pages checked by code (nothing outside the margins, no missing signs, no overlapping text); page images viewed in part, see the note at the top of the topic sets |
 
 {notes}
 """
@@ -26,6 +26,6 @@ i = s.index(f"## {A}.pdf"); sect = s[i:s.index("## Resume point")]; done = [t["n
 s = re.sub(rf"(\| 2 \| {re.escape(A)}\.pdf \| )[^|]*\|", rf"\g<1>{'done' if len(done) == len(TOPICS) else f'in progress (Steps 1-3 done, {len(done)} of {len(TOPICS)} topic sets)'} |", s)
 i = s.index("## Resume point"); s = s[:i]+f"""## Resume point
 
-PDF #1 and PDF #3 done. PDF #2 (Logical Reasoning): Steps 1-3 done, {len(done)} of {len(TOPICS)} topic sets done ({', '.join(done)}). Next: one topic at a time, the rows marked todo in the table above. LR set tools: gen_<topic>.py (questions + solve()), run_lr.py <gen> (build and QA), mark_lr.py <no> <notes> (report and checklist), kin.py (kinship solver).
+PDF #1 and PDF #3 done. PDF #2 (Logical Reasoning): Steps 1-3 done, {len(done)} of {len(TOPICS)} topic sets done ({', '.join(done)}). {'Next: PDF #4 (Verbal Ability), from Step 1.' if len(done) == len(TOPICS) else 'Next: one topic at a time, the rows marked todo in the table above.'} LR set tools: gen_<topic>.py (questions + solve()), run_lr.py <gen> (build and QA), mark_lr.py <no> <notes> (report and checklist), kin.py (kinship solver).
 """
 open(p, "w", encoding="utf-8").write(s); print(slug, "marked;", len(done), "of", len(TOPICS))

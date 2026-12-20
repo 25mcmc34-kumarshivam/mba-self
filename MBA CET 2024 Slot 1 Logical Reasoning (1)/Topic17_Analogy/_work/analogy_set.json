@@ -33,16 +33,16 @@
   "time": 25,
   "options": {
    "A": "144",
-   "B": "54",
-   "C": "145",
-   "D": "169",
-   "E": "121"
+   "B": "145",
+   "C": "121",
+   "D": "54",
+   "E": "169"
   },
   "why": {
-   "B": "uses the difference +42 of the first pair",
-   "C": "calculation slip of 1",
-   "D": "applies the rule to 13",
-   "E": "applies the rule to 11"
+   "B": "calculation slip of 1",
+   "C": "applies the rule to 11",
+   "D": "uses the difference +42 of the first pair",
+   "E": "applies the rule to 13"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "Coins",
-   "B": "Gases",
+   "A": "Gases",
+   "B": "Alloys",
    "C": "Minerals",
-   "D": "Alloys",
-   "E": "Metals"
+   "D": "Metals",
+   "E": "Coins"
   },
   "why": {
-   "A": "are made of them",
-   "B": "are not solid metals",
+   "A": "are not solid metals",
+   "B": "are mixtures of metals such as brass",
    "C": "are the ores in which they are found",
-   "D": "are mixtures of metals such as brass"
+   "E": "are made of them"
   }
  },
  {
@@ -121,20 +121,20 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "Keyhole",
-   "B": "Music",
-   "C": "Piano",
-   "D": "Lock",
-   "E": "Door"
+   "A": "Piano",
+   "B": "Lock",
+   "C": "Keyhole",
+   "D": "Door",
+   "E": "Music"
   },
   "why": {
-   "A": "takes the key; a key is not a part of it",
-   "B": "is made with the piano; a key is not a part of music",
-   "D": "a key opens a lock; it is not a part of it",
-   "E": "a key opens a door; it is not a part of it"
+   "B": "a key opens a lock; it is not a part of it",
+   "C": "takes the key; a key is not a part of it",
+   "D": "a key opens a door; it is not a part of it",
+   "E": "is made with the piano; a key is not a part of music"
   }
  },
  {
@@ -167,20 +167,20 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "10",
-   "B": "8",
-   "C": "19",
-   "D": "9",
-   "E": "11"
+   "A": "11",
+   "B": "19",
+   "C": "8",
+   "D": "10",
+   "E": "9"
   },
   "why": {
-   "A": "calculation slip of 1",
-   "B": "calculation slip of 1",
-   "C": "carrying slip of 10",
-   "E": "calculation slip of 2"
+   "A": "calculation slip of 2",
+   "B": "carrying slip of 10",
+   "C": "calculation slip of 1",
+   "D": "calculation slip of 1"
   }
  },
  {
@@ -213,20 +213,20 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "216",
-   "B": "66",
-   "C": "217",
-   "D": "343",
-   "E": "125"
+   "A": "125",
+   "B": "217",
+   "C": "66",
+   "D": "216",
+   "E": "343"
   },
   "why": {
-   "B": "uses the difference +60 of the first pair",
-   "C": "calculation slip of 1",
-   "D": "applies the rule to 7",
-   "E": "applies the rule to 5"
+   "A": "applies the rule to 5",
+   "B": "calculation slip of 1",
+   "C": "uses the difference +60 of the first pair",
+   "E": "applies the rule to 7"
   }
  },
  {
@@ -259,20 +259,20 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
    "A": "Law",
    "B": "Lawyer",
-   "C": "Stage",
-   "D": "Court",
-   "E": "Hospital"
+   "C": "Hospital",
+   "D": "Stage",
+   "E": "Court"
   },
   "why": {
    "A": "is what the judge uses; not the place",
    "B": "works before the judge; not the place",
-   "C": "goes with Actor (worker and place of work), not with Judge",
-   "E": "goes with Doctor (worker and place of work), not with Judge"
+   "C": "goes with Doctor (worker and place of work), not with Judge",
+   "D": "goes with Actor (worker and place of work), not with Judge"
   }
  },
  {
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "56",
-   "B": "72",
-   "C": "69",
-   "D": "64",
-   "E": "68"
+   "A": "69",
+   "B": "56",
+   "C": "72",
+   "D": "68",
+   "E": "64"
   },
   "why": {
-   "A": "uses the difference +39 of the first pair",
-   "B": "applies the rule to 18",
-   "C": "calculation slip of 1",
-   "D": "applies the rule to 16"
+   "A": "calculation slip of 1",
+   "B": "uses the difference +39 of the first pair",
+   "C": "applies the rule to 18",
+   "E": "applies the rule to 16"
   }
  },
  {
@@ -351,19 +351,19 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "Enlarge",
-   "B": "Extend",
-   "C": "Depart",
-   "D": "Contract",
-   "E": "Stretch"
+   "A": "Stretch",
+   "B": "Contract",
+   "C": "Enlarge",
+   "D": "Depart",
+   "E": "Extend"
   },
   "why": {
-   "A": "means the same as Expand",
-   "B": "means nearly the same as Expand",
-   "C": "goes with Arrive (opposite words), not with Expand",
+   "A": "means nearly the same as Expand",
+   "C": "means the same as Expand",
+   "D": "goes with Arrive (opposite words), not with Expand",
    "E": "means nearly the same as Expand"
   }
  },
@@ -397,20 +397,20 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "Foal",
-   "B": "Stable",
-   "C": "Kid",
-   "D": "Fawn",
-   "E": "Lamb"
+   "A": "Stable",
+   "B": "Lamb",
+   "C": "Fawn",
+   "D": "Kid",
+   "E": "Foal"
   },
   "why": {
-   "B": "has another relation to Horse (animal and its home)",
-   "C": "goes with Goat (animal and its young one), not with Horse",
-   "D": "goes with Deer (animal and its young one), not with Horse",
-   "E": "goes with Sheep (animal and its young one), not with Horse"
+   "A": "has another relation to Horse (animal and its home)",
+   "B": "goes with Sheep (animal and its young one), not with Horse",
+   "C": "goes with Deer (animal and its young one), not with Horse",
+   "D": "goes with Goat (animal and its young one), not with Horse"
   }
  },
  {
@@ -446,17 +446,17 @@
   "key": "C",
   "time": 25,
   "options": {
-   "A": "Fruits",
-   "B": "Colours",
+   "A": "Colours",
+   "B": "Fruits",
    "C": "Spices",
-   "D": "Vegetables",
-   "E": "Medicines"
+   "D": "Medicines",
+   "E": "Vegetables"
   },
   "why": {
-   "A": "are eaten fresh; these are dried",
-   "B": "fits turmeric only",
-   "D": "are cooked as a dish, not used in small amounts for taste",
-   "E": "is a use of some of them, not the common class"
+   "A": "fits turmeric only",
+   "B": "are eaten fresh; these are dried",
+   "D": "is a use of some of them, not the common class",
+   "E": "are cooked as a dish, not used in small amounts for taste"
   }
  },
  {
@@ -489,20 +489,20 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "MUG",
-   "B": "HWP",
-   "C": "PWH",
-   "D": "HWQ",
-   "E": "GWP"
+   "A": "HWQ",
+   "B": "GWP",
+   "C": "MUG",
+   "D": "HWP",
+   "E": "PWH"
   },
   "why": {
-   "A": "uses 'letters reversed'",
-   "C": "right letters in the reverse order",
-   "D": "last letter one step too far",
-   "E": "first letter one step too low"
+   "A": "last letter one step too far",
+   "B": "first letter one step too low",
+   "C": "uses 'letters reversed'",
+   "E": "right letters in the reverse order"
   }
  },
  {
@@ -535,20 +535,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "255",
-   "B": "195",
-   "C": "225",
+   "A": "225",
+   "B": "224",
+   "C": "255",
    "D": "124",
-   "E": "224"
+   "E": "195"
   },
   "why": {
-   "A": "applies the rule to 16",
-   "B": "applies the rule to 14",
-   "C": "calculation slip of 1",
-   "D": "uses the difference +109 of the first pair"
+   "A": "calculation slip of 1",
+   "C": "applies the rule to 16",
+   "D": "uses the difference +109 of the first pair",
+   "E": "applies the rule to 14"
   }
  },
  {
@@ -581,19 +581,19 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Nest",
-   "B": "Coo",
-   "C": "Hoot",
-   "D": "Caw",
+   "A": "Caw",
+   "B": "Nest",
+   "C": "Coo",
+   "D": "Hoot",
    "E": "Quack"
   },
   "why": {
-   "A": "is the home of the pigeon, not its cry",
-   "C": "goes with Owl (animal and its cry), not with Pigeon",
-   "D": "goes with Crow (animal and its cry), not with Pigeon",
+   "A": "goes with Crow (animal and its cry), not with Pigeon",
+   "B": "is the home of the pigeon, not its cry",
+   "D": "goes with Owl (animal and its cry), not with Pigeon",
    "E": "goes with Duck (animal and its cry), not with Pigeon"
   }
  },
@@ -627,20 +627,20 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "99",
-   "B": "820",
-   "C": "110",
-   "D": "100",
-   "E": "101"
+   "A": "820",
+   "B": "99",
+   "C": "101",
+   "D": "110",
+   "E": "100"
   },
   "why": {
-   "A": "calculation slip of 1",
-   "B": "uses the difference −180 of the first pair",
-   "C": "carrying slip of 10",
-   "E": "calculation slip of 1"
+   "A": "uses the difference −180 of the first pair",
+   "B": "calculation slip of 1",
+   "C": "calculation slip of 1",
+   "D": "carrying slip of 10"
   }
  },
  {
@@ -673,18 +673,18 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Paintings",
-   "B": "Festivals",
-   "C": "Dances",
+   "A": "Festivals",
+   "B": "Dances",
+   "C": "Paintings",
    "D": "Languages",
    "E": "States"
   },
   "why": {
-   "A": "Madhubani is one; these are not",
-   "B": "are occasions, not these arts",
+   "A": "are occasions, not these arts",
+   "C": "Madhubani is one; these are not",
    "D": "Odia, not Odissi, is a language",
    "E": "Kuchipudi and Kathak are not states"
   }
@@ -719,20 +719,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "65",
-   "B": "64",
-   "C": "67",
-   "D": "46",
-   "E": "61"
+   "A": "46",
+   "B": "61",
+   "C": "65",
+   "D": "67",
+   "E": "64"
   },
   "why": {
-   "A": "calculation slip of 1",
-   "C": "applies the rule to 24",
-   "D": "uses the difference +23 of the first pair",
-   "E": "applies the rule to 22"
+   "A": "uses the difference +23 of the first pair",
+   "B": "applies the rule to 22",
+   "C": "calculation slip of 1",
+   "D": "applies the rule to 24"
   }
  },
  {
@@ -765,20 +765,20 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Hot",
-   "B": "Downpour",
-   "C": "Cloud",
-   "D": "Wet",
-   "E": "Rain"
+   "A": "Downpour",
+   "B": "Rain",
+   "C": "Hot",
+   "D": "Cloud",
+   "E": "Wet"
   },
   "why": {
-   "A": "goes with Warm (strong form of the first word), not with Drizzle",
-   "C": "brings the drizzle; it is not a stronger form",
-   "D": "is the effect of the drizzle",
-   "E": "is the general word, not the strong form"
+   "B": "is the general word, not the strong form",
+   "C": "goes with Warm (strong form of the first word), not with Drizzle",
+   "D": "brings the drizzle; it is not a stronger form",
+   "E": "is the effect of the drizzle"
   }
  },
  {
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Star",
+   "A": "Water",
    "B": "Sea",
-   "C": "Water",
-   "D": "Island",
-   "E": "Ship"
+   "C": "Island",
+   "D": "Ship",
+   "E": "Star"
   },
   "why": {
-   "A": "goes with Constellation (group and its member), not with Archipelago",
+   "A": "lies round the islands; it is not a member of the group",
    "B": "lies round the islands; it is not a member of the group",
-   "C": "lies round the islands; it is not a member of the group",
-   "E": "goes with Sailor (worker and place of work), not with Archipelago"
+   "D": "goes with Sailor (worker and place of work), not with Archipelago",
+   "E": "goes with Constellation (group and its member), not with Archipelago"
   }
  },
  {
@@ -857,20 +857,20 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Wind",
+   "A": "Water",
    "B": "Height",
-   "C": "Humidity",
-   "D": "Water",
-   "E": "Temperature"
+   "C": "Temperature",
+   "D": "Humidity",
+   "E": "Wind"
   },
   "why": {
-   "A": "goes with Anemometer (instrument and what it measures), not with Hygrometer",
+   "A": "a hygrometer measures water vapour in the air, not water",
    "B": "goes with Altimeter (instrument and what it measures), not with Hygrometer",
-   "D": "a hygrometer measures water vapour in the air, not water",
-   "E": "goes with Thermometer (instrument and what it measures), not with Hygrometer"
+   "C": "goes with Thermometer (instrument and what it measures), not with Hygrometer",
+   "E": "goes with Anemometer (instrument and what it measures), not with Hygrometer"
   }
  },
  {
@@ -907,16 +907,16 @@
   "time": 45,
   "options": {
    "A": "PHV",
-   "B": "VHP",
-   "C": "PHW",
+   "B": "OHV",
+   "C": "VHP",
    "D": "TMB",
-   "E": "OHV"
+   "E": "PHW"
   },
   "why": {
-   "B": "right letters in the reverse order",
-   "C": "last letter one step too far",
+   "B": "first letter one step too low",
+   "C": "right letters in the reverse order",
    "D": "uses 'letters +1, +2, +3 …'",
-   "E": "first letter one step too low"
+   "E": "last letter one step too far"
   }
  },
  {
@@ -949,20 +949,20 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Children",
-   "B": "Bones",
-   "C": "Vitamin",
-   "D": "Joints",
-   "E": "Skin"
+   "A": "Bones",
+   "B": "Skin",
+   "C": "Joints",
+   "D": "Children",
+   "E": "Vitamin"
   },
   "why": {
-   "A": "are the patients, not the part of the body",
-   "C": "is what is missing in rickets, not the part of the body",
-   "D": "goes with Arthritis (disease and the part it attacks), not with Rickets",
-   "E": "goes with Dermatology (study and its subject), not with Rickets"
+   "B": "goes with Dermatology (study and its subject), not with Rickets",
+   "C": "goes with Arthritis (disease and the part it attacks), not with Rickets",
+   "D": "are the patients, not the part of the body",
+   "E": "is what is missing in rickets, not the part of the body"
   }
  },
  {
@@ -995,20 +995,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "1001",
-   "B": "220",
-   "C": "731",
-   "D": "730",
-   "E": "513"
+   "A": "731",
+   "B": "513",
+   "C": "220",
+   "D": "1001",
+   "E": "730"
   },
   "why": {
-   "A": "applies the rule to 10",
-   "B": "uses the difference +211 of the first pair",
-   "C": "calculation slip of 1",
-   "E": "applies the rule to 8"
+   "A": "calculation slip of 1",
+   "B": "applies the rule to 8",
+   "C": "uses the difference +211 of the first pair",
+   "D": "applies the rule to 10"
   }
  },
  {
@@ -1044,16 +1044,16 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "Birds",
+   "A": "Animals",
    "B": "Insects",
-   "C": "Animals",
-   "D": "Words",
+   "C": "Words",
+   "D": "Birds",
    "E": "Skin"
   },
   "why": {
-   "A": "goes with Ornithology (study and its subject), not with Entomology",
-   "C": "goes with Zoology (study and its subject), not with Entomology",
-   "D": "belongs to etymology, a word that looks similar",
+   "A": "goes with Zoology (study and its subject), not with Entomology",
+   "C": "belongs to etymology, a word that looks similar",
+   "D": "goes with Ornithology (study and its subject), not with Entomology",
    "E": "goes with Dermatology (study and its subject), not with Entomology"
   }
  },
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "103",
-   "B": "80",
-   "C": "111",
+   "A": "107",
+   "B": "103",
+   "C": "80",
    "D": "108",
-   "E": "107"
+   "E": "111"
   },
   "why": {
-   "A": "applies the rule to 25",
-   "B": "uses the difference +54 of the first pair",
-   "C": "applies the rule to 27",
-   "D": "calculation slip of 1"
+   "B": "applies the rule to 25",
+   "C": "uses the difference +54 of the first pair",
+   "D": "calculation slip of 1",
+   "E": "applies the rule to 27"
   }
  },
  {
@@ -1133,20 +1133,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "DMTB",
-   "B": "EMTC",
-   "C": "EMTB",
-   "D": "BTME",
-   "E": "AKLV"
+   "A": "BTME",
+   "B": "AKLV",
+   "C": "DMTB",
+   "D": "EMTC",
+   "E": "EMTB"
   },
   "why": {
-   "A": "first letter one step too low",
-   "B": "last letter one step too far",
-   "D": "right letters in the reverse order",
-   "E": "uses 'letters −2, −4, −6 …'"
+   "A": "right letters in the reverse order",
+   "B": "uses 'letters −2, −4, −6 …'",
+   "C": "first letter one step too low",
+   "D": "last letter one step too far"
   }
  },
  {
@@ -1179,20 +1179,20 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Curd : Milk",
-   "B": "Clay : Pottery",
+   "A": "Clay : Pottery",
+   "B": "Curd : Milk",
    "C": "Baker : Bread",
-   "D": "Petal : Flower",
-   "E": "Wood : Forest"
+   "D": "Wood : Forest",
+   "E": "Petal : Flower"
   },
   "why": {
-   "A": "has the relation the wrong way round",
+   "B": "has the relation the wrong way round",
    "C": "is a worker and the product",
-   "D": "is a part and the whole",
-   "E": "is a thing and the place where it is found"
+   "D": "is a thing and the place where it is found",
+   "E": "is a part and the whole"
   }
  },
  {
@@ -1225,19 +1225,19 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "LMQD",
-   "B": "LPSI",
+   "A": "LMQE",
+   "B": "LMQD",
    "C": "KMQD",
-   "D": "LMQE",
+   "D": "LPSI",
    "E": "DQML"
   },
   "why": {
-   "B": "uses 'letters −1, +1, −1 …'",
+   "A": "last letter one step too far",
    "C": "first letter one step too low",
-   "D": "last letter one step too far",
+   "D": "uses 'letters −1, +1, −1 …'",
    "E": "right letters in the reverse order"
   }
  },
@@ -1271,19 +1271,19 @@
   "img": null,
   "width": 60,
   "no": 28,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "JL : QO",
-   "B": "FH : US",
-   "C": "MP : NL",
-   "D": "BD : YW",
-   "E": "CE : XV"
+   "A": "FH : US",
+   "B": "JL : QO",
+   "C": "CE : XV",
+   "D": "MP : NL",
+   "E": "BD : YW"
   },
   "why": {
    "A": "follows the rule opposite letters",
    "B": "follows the rule opposite letters",
-   "D": "follows the rule opposite letters",
+   "C": "follows the rule opposite letters",
    "E": "follows the rule opposite letters"
   }
  },
@@ -1317,20 +1317,20 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "Steel",
-   "B": "Milk",
-   "C": "Rubber",
-   "D": "Tree",
-   "E": "Paper"
+   "B": "Rubber",
+   "C": "Paper",
+   "D": "Milk",
+   "E": "Tree"
   },
   "why": {
    "A": "goes with Iron (raw material and product), not with Latex",
-   "B": "only looks like latex",
-   "D": "gives the latex; it is not made from it",
-   "E": "goes with Pulp (raw material and product), not with Latex"
+   "C": "goes with Pulp (raw material and product), not with Latex",
+   "D": "only looks like latex",
+   "E": "gives the latex; it is not made from it"
   }
  },
  {
@@ -1363,20 +1363,20 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "GRP",
    "B": "ORG",
-   "C": "IKT",
-   "D": "PRG",
-   "E": "PRH"
+   "C": "PRH",
+   "D": "IKT",
+   "E": "PRG"
   },
   "why": {
    "A": "right letters in the reverse order",
    "B": "first letter one step too low",
-   "C": "uses 'neighbours exchanged'",
-   "E": "last letter one step too far"
+   "C": "last letter one step too far",
+   "D": "uses 'neighbours exchanged'"
   }
  },
  {
@@ -1409,20 +1409,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "GQX",
+   "A": "HQX",
    "B": "XQH",
    "C": "HQY",
-   "D": "AGK",
-   "E": "HQX"
+   "D": "GQX",
+   "E": "AGK"
   },
   "why": {
-   "A": "first letter one step too low",
    "B": "right letters in the reverse order",
    "C": "last letter one step too far",
-   "D": "uses 'letters −3, −6, −9 …'"
+   "D": "first letter one step too low",
+   "E": "uses 'letters −3, −6, −9 …'"
   }
  },
  {
@@ -1455,20 +1455,20 @@
   "img": null,
   "width": 60,
   "no": 32,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Anvil",
-   "B": "Cloth",
-   "C": "Shoes",
-   "D": "Needle",
-   "E": "Leather"
+   "A": "Cloth",
+   "B": "Shoes",
+   "C": "Needle",
+   "D": "Leather",
+   "E": "Anvil"
   },
   "why": {
-   "A": "goes with Blacksmith (worker and tool), not with Cobbler",
-   "B": "goes with Weaver (worker and product), not with Cobbler",
-   "D": "goes with Tailor (worker and tool), not with Cobbler",
-   "E": "is the material of the cobbler, not the product"
+   "A": "goes with Weaver (worker and product), not with Cobbler",
+   "C": "goes with Tailor (worker and tool), not with Cobbler",
+   "D": "is the material of the cobbler, not the product",
+   "E": "goes with Blacksmith (worker and tool), not with Cobbler"
   }
  },
  {
@@ -1504,17 +1504,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "306",
+   "A": "54",
    "B": "343",
    "C": "380",
-   "D": "54",
+   "D": "306",
    "E": "342"
   },
   "why": {
-   "A": "applies the rule to 18",
+   "A": "uses the difference +35 of the first pair",
    "B": "calculation slip of 1",
    "C": "applies the rule to 20",
-   "D": "uses the difference +35 of the first pair"
+   "D": "applies the rule to 18"
   }
  },
  {
@@ -1551,16 +1551,16 @@
   "time": 45,
   "options": {
    "A": "ABBL",
-   "B": "ZBBL",
+   "B": "ZYAI",
    "C": "LBBA",
-   "D": "ZYAI",
-   "E": "ABBM"
+   "D": "ABBM",
+   "E": "ZBBL"
   },
   "why": {
-   "B": "first letter one step too low",
+   "B": "uses 'each letter −2'",
    "C": "right letters in the reverse order",
-   "D": "uses 'each letter −2'",
-   "E": "last letter one step too far"
+   "D": "last letter one step too far",
+   "E": "first letter one step too low"
   }
  },
  {
@@ -1593,20 +1593,20 @@
   "img": null,
   "width": 60,
   "no": 35,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "728",
-   "B": "739",
-   "C": "729",
-   "D": "730",
-   "E": "375"
+   "A": "730",
+   "B": "729",
+   "C": "728",
+   "D": "375",
+   "E": "739"
   },
   "why": {
    "A": "calculation slip of 1",
-   "B": "carrying slip of 10",
-   "D": "calculation slip of 1",
-   "E": "uses the difference +294 of the first pair"
+   "C": "calculation slip of 1",
+   "D": "uses the difference +294 of the first pair",
+   "E": "carrying slip of 10"
   }
  },
  {
@@ -1639,19 +1639,19 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "53",
-   "B": "58",
-   "C": "54",
-   "D": "50",
-   "E": "52"
+   "A": "58",
+   "B": "52",
+   "C": "50",
+   "D": "53",
+   "E": "54"
   },
   "why": {
-   "B": "applies the rule to 73",
-   "C": "calculation slip of 1",
-   "D": "applies the rule to 71",
+   "A": "applies the rule to 73",
+   "B": "calculation slip of 1",
+   "C": "applies the rule to 71",
    "E": "calculation slip of 1"
   }
  },
@@ -1685,20 +1685,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "156",
-   "B": "210",
-   "C": "77",
-   "D": "183",
-   "E": "182"
+   "A": "183",
+   "B": "156",
+   "C": "182",
+   "D": "77",
+   "E": "210"
   },
   "why": {
-   "A": "applies the rule to 12",
-   "B": "applies the rule to 14",
-   "C": "uses the difference +64 of the first pair",
-   "D": "calculation slip of 1"
+   "A": "calculation slip of 1",
+   "B": "applies the rule to 12",
+   "D": "uses the difference +64 of the first pair",
+   "E": "applies the rule to 14"
   }
  },
  {
@@ -1731,19 +1731,19 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "95",
-   "B": "96",
-   "C": "94",
-   "D": "93",
+   "B": "93",
+   "C": "96",
+   "D": "94",
    "E": "92"
   },
   "why": {
    "A": "calculation slip of 1",
-   "B": "applies the rule to 84",
-   "D": "calculation slip of 1",
+   "B": "calculation slip of 1",
+   "C": "applies the rule to 84",
    "E": "applies the rule to 82"
   }
  },
@@ -1777,20 +1777,20 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Numismatics : Coins",
-   "B": "Geology : Geologist",
-   "C": "Doctor : Medicine",
-   "D": "Skin : Dermatology",
-   "E": "Telescope : Stars"
+   "A": "Doctor : Medicine",
+   "B": "Skin : Dermatology",
+   "C": "Numismatics : Coins",
+   "D": "Telescope : Stars",
+   "E": "Geology : Geologist"
   },
   "why": {
-   "B": "is a study and the person who studies",
-   "C": "is a person and the subject",
-   "D": "has the relation the wrong way round",
-   "E": "is an instrument and what is seen with it"
+   "A": "is a person and the subject",
+   "B": "has the relation the wrong way round",
+   "D": "is an instrument and what is seen with it",
+   "E": "is a study and the person who studies"
   }
  },
  {
@@ -1823,20 +1823,20 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "TLIV",
    "B": "HVUO",
-   "C": "SLIU",
-   "D": "TLIU",
-   "E": "UILT"
+   "C": "TLIU",
+   "D": "UILT",
+   "E": "SLIU"
   },
   "why": {
    "A": "last letter one step too far",
    "B": "uses 'letters +2, +4, +6 …'",
-   "C": "first letter one step too low",
-   "E": "right letters in the reverse order"
+   "D": "right letters in the reverse order",
+   "E": "first letter one step too low"
   }
  },
  {
@@ -1869,20 +1869,20 @@
   "img": null,
   "width": 60,
   "no": 41,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "171",
-   "B": "169",
-   "C": "180",
-   "D": "170",
-   "E": "162"
+   "A": "162",
+   "B": "180",
+   "C": "169",
+   "D": "171",
+   "E": "170"
   },
   "why": {
-   "A": "calculation slip of 1",
-   "B": "calculation slip of 1",
-   "C": "carrying slip of 10",
-   "E": "uses the difference +17 of the first pair"
+   "A": "uses the difference +17 of the first pair",
+   "B": "carrying slip of 10",
+   "C": "calculation slip of 1",
+   "D": "calculation slip of 1"
   }
  },
  {
@@ -1915,19 +1915,19 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "512",
-   "B": "511",
-   "C": "728",
-   "D": "127",
+   "A": "728",
+   "B": "512",
+   "C": "127",
+   "D": "511",
    "E": "342"
   },
   "why": {
-   "A": "calculation slip of 1",
-   "C": "applies the rule to 9",
-   "D": "uses the difference +119 of the first pair",
+   "A": "applies the rule to 9",
+   "B": "calculation slip of 1",
+   "C": "uses the difference +119 of the first pair",
    "E": "applies the rule to 7"
   }
  },
@@ -1961,20 +1961,20 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Burrow",
+   "A": "Stable",
    "B": "Hare",
-   "C": "Stable",
-   "D": "Kennel",
-   "E": "Sty"
+   "C": "Kennel",
+   "D": "Sty",
+   "E": "Burrow"
   },
   "why": {
+   "A": "goes with Horse (animal and its home), not with Rabbit",
    "B": "is a similar animal, not a home",
-   "C": "goes with Horse (animal and its home), not with Rabbit",
-   "D": "goes with Dog (animal and its home), not with Rabbit",
-   "E": "goes with Pig (animal and its home), not with Rabbit"
+   "C": "goes with Dog (animal and its home), not with Rabbit",
+   "D": "goes with Pig (animal and its home), not with Rabbit"
   }
  },
  {
@@ -2007,20 +2007,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "30",
+   "A": "27",
    "B": "78",
-   "C": "27",
+   "C": "81",
    "D": "84",
-   "E": "81"
+   "E": "30"
   },
   "why": {
-   "A": "adds the number of letters",
+   "A": "gives only the sum of the places",
    "B": "takes 26 as the sum",
-   "C": "gives only the sum of the places",
-   "D": "takes 28 as the sum"
+   "D": "takes 28 as the sum",
+   "E": "adds the number of letters"
   }
  },
  {
@@ -2053,19 +2053,19 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Scalpel",
-   "B": "Operation",
-   "C": "Chisel",
-   "D": "Hospital",
+   "A": "Hospital",
+   "B": "Scalpel",
+   "C": "Operation",
+   "D": "Chisel",
    "E": "Needle"
   },
   "why": {
-   "B": "is the work of a surgeon, not the tool",
-   "C": "goes with Sculptor (worker and tool), not with Surgeon",
-   "D": "goes with Doctor (worker and place of work), not with Surgeon",
+   "A": "goes with Doctor (worker and place of work), not with Surgeon",
+   "C": "is the work of a surgeon, not the tool",
+   "D": "goes with Sculptor (worker and tool), not with Surgeon",
    "E": "goes with Tailor (worker and tool), not with Surgeon"
   }
  },
@@ -2099,20 +2099,20 @@
   "img": null,
   "width": 60,
   "no": 46,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "120",
-   "B": "654",
-   "C": "14",
-   "D": "15",
-   "E": "16"
+   "A": "15",
+   "B": "120",
+   "C": "16",
+   "D": "654",
+   "E": "14"
   },
   "why": {
-   "A": "multiplies the places",
-   "B": "writes the places side by side",
-   "C": "adds 1 too little",
-   "E": "adds 1 too much"
+   "B": "multiplies the places",
+   "C": "adds 1 too much",
+   "D": "writes the places side by side",
+   "E": "adds 1 too little"
   }
  },
  {
@@ -2148,17 +2148,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "88",
+   "A": "171",
    "B": "199",
    "C": "198",
    "D": "227",
-   "E": "171"
+   "E": "88"
   },
   "why": {
-   "A": "uses the difference +74 of the first pair",
+   "A": "applies the rule to 13",
    "B": "calculation slip of 1",
    "D": "applies the rule to 15",
-   "E": "applies the rule to 13"
+   "E": "uses the difference +74 of the first pair"
   }
  },
  {
@@ -2191,19 +2191,19 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "130",
-   "B": "120",
-   "C": "121",
-   "D": "114",
-   "E": "119"
+   "A": "119",
+   "B": "114",
+   "C": "130",
+   "D": "120",
+   "E": "121"
   },
   "why": {
-   "A": "carrying slip of 10",
-   "C": "calculation slip of 1",
-   "D": "uses the difference +15 of the first pair",
+   "A": "calculation slip of 1",
+   "B": "uses the difference +15 of the first pair",
+   "C": "carrying slip of 10",
    "E": "calculation slip of 1"
   }
  },
@@ -2237,20 +2237,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Aquatic animals",
-   "B": "Mammals",
-   "C": "Amphibians",
-   "D": "Insects",
-   "E": "Reptiles"
+   "A": "Amphibians",
+   "B": "Aquatic animals",
+   "C": "Reptiles",
+   "D": "Mammals",
+   "E": "Insects"
   },
   "why": {
-   "A": "does not fit the lizard",
-   "B": "feed their young with milk; these do not",
-   "C": "are frogs and toads",
-   "D": "have six legs"
+   "A": "are frogs and toads",
+   "B": "does not fit the lizard",
+   "D": "feed their young with milk; these do not",
+   "E": "have six legs"
   }
  },
  {
@@ -2283,19 +2283,19 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "12 : 156",
-   "B": "11 : 132",
-   "C": "6 : 42",
-   "D": "8 : 70",
-   "E": "9 : 90"
+   "A": "11 : 132",
+   "B": "8 : 70",
+   "C": "9 : 90",
+   "D": "6 : 42",
+   "E": "12 : 156"
   },
   "why": {
    "A": "follows the rule n : n² + n",
-   "B": "follows the rule n : n² + n",
    "C": "follows the rule n : n² + n",
+   "D": "follows the rule n : n² + n",
    "E": "follows the rule n : n² + n"
   }
  },
@@ -2329,19 +2329,19 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "B",
   "time": 75,
   "options": {
    "A": "16125",
-   "B": "16149",
+   "B": "16136",
    "C": "16137",
-   "D": "16136",
+   "D": "16149",
    "E": "4422"
   },
   "why": {
    "A": "applies the rule to 415",
-   "B": "applies the rule to 417",
    "C": "calculation slip of 1",
+   "D": "applies the rule to 417",
    "E": "uses the difference +4006 of the first pair"
   }
  },
@@ -2377,20 +2377,20 @@
   "img": null,
   "width": 60,
   "no": 52,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "(6, 18, 36)",
-   "B": "(9, 12, 16)",
+   "A": "(9, 12, 16)",
+   "B": "(6, 18, 36)",
    "C": "(9, 15, 24)",
-   "D": "(8, 12, 16)",
-   "E": "(5, 10, 25)"
+   "D": "(5, 10, 25)",
+   "E": "(8, 12, 16)"
   },
   "why": {
-   "A": "18² is not 6 × 36",
+   "B": "18² is not 6 × 36",
    "C": "15² is not 9 × 24",
-   "D": "the middle is the average, 12² is not 8 × 16",
-   "E": "10² is not 5 × 25"
+   "D": "10² is not 5 × 25",
+   "E": "the middle is the average, 12² is not 8 × 16"
   }
  },
  {
@@ -2423,20 +2423,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "71",
-   "B": "74",
-   "C": "79",
+   "A": "79",
+   "B": "71",
+   "C": "73",
    "D": "49",
-   "E": "73"
+   "E": "74"
   },
   "why": {
-   "A": "applies the rule to 20",
-   "B": "calculation slip of 1",
-   "C": "applies the rule to 22",
-   "D": "uses the difference +28 of the first pair"
+   "A": "applies the rule to 22",
+   "B": "applies the rule to 20",
+   "D": "uses the difference +28 of the first pair",
+   "E": "calculation slip of 1"
   }
  },
  {
@@ -2469,20 +2469,20 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "143",
-   "B": "132",
+   "A": "144",
+   "B": "143",
    "C": "131",
    "D": "154",
-   "E": "144"
+   "E": "132"
   },
   "why": {
-   "B": "applies the rule to 57",
+   "A": "calculation slip of 1",
    "C": "uses the difference +73 of the first pair",
    "D": "applies the rule to 59",
-   "E": "calculation slip of 1"
+   "E": "applies the rule to 57"
   }
  },
  {
@@ -2515,20 +2515,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "Hot : Cold",
-   "B": "Cloud : Rain",
-   "C": "Huge : Big",
-   "D": "Quick : Fast",
-   "E": "Tired : Exhausted"
+   "A": "Cloud : Rain",
+   "B": "Huge : Big",
+   "C": "Hot : Cold",
+   "D": "Tired : Exhausted",
+   "E": "Quick : Fast"
   },
   "why": {
-   "A": "is a pair of opposites",
-   "B": "is a cause and its effect",
-   "C": "has the stronger word first",
-   "D": "has two words of the same strength"
+   "A": "is a cause and its effect",
+   "B": "has the stronger word first",
+   "C": "is a pair of opposites",
+   "E": "has two words of the same strength"
   }
  },
  {
@@ -2561,17 +2561,17 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "ENQI",
-   "B": "FNQI",
+   "A": "FNQI",
+   "B": "ENQI",
    "C": "FNQJ",
    "D": "IQNF",
    "E": "FNKC"
   },
   "why": {
-   "A": "first letter one step too low",
+   "B": "first letter one step too low",
    "C": "last letter one step too far",
    "D": "right letters in the reverse order",
    "E": "uses 'each letter −1'"
@@ -2607,20 +2607,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "Wolf : Pack",
-   "B": "Book : Page",
+   "A": "Captain : Team",
+   "B": "Wolf : Pack",
    "C": "Library : Reader",
-   "D": "Captain : Team",
-   "E": "Fleet : Ship"
+   "D": "Fleet : Ship",
+   "E": "Book : Page"
   },
   "why": {
-   "A": "has the member first",
-   "B": "is a whole and its part; a page is not a member of a group",
+   "A": "is a leader and the group",
+   "B": "has the member first",
    "C": "is a place and its visitor",
-   "D": "is a leader and the group"
+   "E": "is a whole and its part; a page is not a member of a group"
   }
  },
  {
@@ -2656,17 +2656,17 @@
   "key": "C",
   "time": 75,
   "options": {
-   "A": "54",
-   "B": "51",
+   "A": "52",
+   "B": "63",
    "C": "53",
-   "D": "52",
-   "E": "63"
+   "D": "51",
+   "E": "54"
   },
   "why": {
    "A": "calculation slip of 1",
-   "B": "uses the difference +8 of the first pair",
-   "D": "calculation slip of 1",
-   "E": "carrying slip of 10"
+   "B": "carrying slip of 10",
+   "D": "uses the difference +8 of the first pair",
+   "E": "calculation slip of 1"
   }
  },
  {
@@ -2699,20 +2699,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "QDUKHS",
-   "B": "QDUKHR",
-   "C": "YORBKX",
-   "D": "RHKUDQ",
-   "E": "PDUKHR"
+   "A": "YORBKX",
+   "B": "PDUKHR",
+   "C": "QDUKHR",
+   "D": "QDUKHS",
+   "E": "RHKUDQ"
   },
   "why": {
-   "A": "last letter one step too far",
-   "C": "uses 'each letter +6'",
-   "D": "right letters in the reverse order",
-   "E": "first letter one step too low"
+   "A": "uses 'each letter +6'",
+   "B": "first letter one step too low",
+   "D": "last letter one step too far",
+   "E": "right letters in the reverse order"
   }
  },
  {
@@ -2747,20 +2747,20 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "(7, 6, 55)",
-   "B": "(8, 3, 61)",
-   "C": "(4, 7, 53)",
+   "A": "(4, 7, 53)",
+   "B": "(9, 4, 84)",
+   "C": "(8, 3, 61)",
    "D": "(6, 9, 54)",
-   "E": "(9, 4, 84)"
+   "E": "(7, 6, 55)"
   },
   "why": {
-   "B": "here the second number is subtracted",
-   "C": "second² + first is used",
-   "D": "third is the product of the two",
-   "E": "the sum is 1 too small"
+   "A": "second² + first is used",
+   "B": "the sum is 1 too small",
+   "C": "here the second number is subtracted",
+   "D": "third is the product of the two"
   }
  }
 ]

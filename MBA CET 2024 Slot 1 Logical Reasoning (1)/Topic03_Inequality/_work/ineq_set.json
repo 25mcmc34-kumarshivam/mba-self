@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "E > R",
+   "A": "E = R",
    "B": "E < R",
-   "C": "Nothing is certain",
-   "D": "E = R",
-   "E": "E ≥ R"
+   "C": "E ≥ R",
+   "D": "Nothing is certain",
+   "E": "E > R"
   },
   "why": {
+   "A": "looks only at the equal pair",
    "B": "reads the relation in the wrong direction",
-   "C": "does not put the equal value in",
-   "D": "looks only at the equal pair",
-   "E": "keeps an 'or equal' that is not there"
+   "C": "keeps an 'or equal' that is not there",
+   "D": "does not put the equal value in"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "N",
-   "B": "D",
+   "A": "J",
+   "B": "B",
    "C": "M",
-   "D": "B",
-   "E": "J"
+   "D": "D",
+   "E": "N"
   },
   "why": {
-   "A": "J < N",
-   "B": "M is smaller than D",
+   "B": "is the largest",
    "C": "N is smaller than M",
-   "D": "is the largest"
+   "D": "M is smaller than D",
+   "E": "J < N"
   }
  },
  {
@@ -121,20 +121,20 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "D > L",
-   "B": "D < L",
-   "C": "D ≤ L",
-   "D": "No relation is certain",
-   "E": "D = L"
+   "A": "D = L",
+   "B": "D > L",
+   "C": "D < L",
+   "D": "D ≤ L",
+   "E": "No relation is certain"
   },
   "why": {
-   "A": "reads the chain in the wrong direction",
-   "B": "takes a strict sign, although all letters may be equal",
-   "D": "gives up, although all signs point the same way",
-   "E": "looks only at the equal signs"
+   "A": "looks only at the equal signs",
+   "B": "reads the chain in the wrong direction",
+   "C": "takes a strict sign, although all letters may be equal",
+   "E": "gives up, although all signs point the same way"
   }
  },
  {
@@ -167,20 +167,20 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "N # C",
-   "B": "N @ C",
-   "C": "T & N",
-   "D": "N & C",
-   "E": "C & Q"
+   "A": "C & Q",
+   "B": "T & N",
+   "C": "N # C",
+   "D": "N @ C",
+   "E": "N & C"
   },
   "why": {
-   "A": "decodes the sign the wrong way round",
-   "B": "looks only at the equal pair",
-   "C": "takes the two letters in the wrong order",
-   "E": "takes the last letter first"
+   "A": "takes the last letter first",
+   "B": "takes the two letters in the wrong order",
+   "C": "decodes the sign the wrong way round",
+   "D": "looks only at the equal pair"
   }
  },
  {
@@ -213,20 +213,20 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "S < H",
-   "B": "S > H",
-   "C": "Nothing is certain",
-   "D": "S = H",
-   "E": "S ≤ H"
+   "A": "S > H",
+   "B": "Nothing is certain",
+   "C": "S < H",
+   "D": "S ≤ H",
+   "E": "S = H"
   },
   "why": {
-   "B": "reads the relation in the wrong direction",
-   "C": "does not put the equal value in",
-   "D": "looks only at the equal pair",
-   "E": "keeps an 'or equal' that is not there"
+   "A": "reads the relation in the wrong direction",
+   "B": "does not put the equal value in",
+   "D": "keeps an 'or equal' that is not there",
+   "E": "looks only at the equal pair"
   }
  },
  {
@@ -259,20 +259,20 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "Both I and II follow",
-   "B": "Only conclusion I follows",
+   "A": "Only conclusion I follows",
+   "B": "Both I and II follow",
    "C": "Only conclusion II follows",
-   "D": "Either I or II follows",
-   "E": "Neither I nor II follows"
+   "D": "Neither I nor II follows",
+   "E": "Either I or II follows"
   },
   "why": {
    "A": "takes a possible case as certain",
    "B": "takes a possible case as certain",
    "C": "takes a possible case as certain",
-   "E": "misses that one of the two must be true: together they cover every case"
+   "D": "misses that one of the two must be true: together they cover every case"
   }
  },
  {
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "Y $ L",
-   "B": "Y # L",
-   "C": "L @ S",
-   "D": "M @ Y",
-   "E": "Y @ L"
+   "A": "L @ S",
+   "B": "Y $ L",
+   "C": "M @ Y",
+   "D": "Y @ L",
+   "E": "Y # L"
   },
   "why": {
-   "A": "decodes the sign the wrong way round",
-   "B": "looks only at the equal pair",
-   "C": "takes the last letter first",
-   "D": "takes the two letters in the wrong order"
+   "A": "takes the last letter first",
+   "B": "decodes the sign the wrong way round",
+   "C": "takes the two letters in the wrong order",
+   "E": "looks only at the equal pair"
   }
  },
  {
@@ -351,20 +351,20 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "No relation is certain",
+   "A": "U = K",
    "B": "U < K",
-   "C": "U = K",
-   "D": "U > K",
-   "E": "U ≥ K"
+   "C": "No relation is certain",
+   "D": "U ≥ K",
+   "E": "U > K"
   },
   "why": {
-   "A": "gives up, although all signs point the same way",
+   "A": "looks only at the equal signs",
    "B": "reads the chain in the wrong direction",
-   "C": "looks only at the equal signs",
-   "E": "keeps the 'or equal', although the chain has a strict sign"
+   "C": "gives up, although all signs point the same way",
+   "D": "keeps the 'or equal', although the chain has a strict sign"
   }
  },
  {
@@ -401,16 +401,16 @@
   "time": 25,
   "options": {
    "A": "Only conclusion I follows",
-   "B": "Neither I nor II follows",
-   "C": "Both I and II follow",
+   "B": "Both I and II follow",
+   "C": "Either I or II follows",
    "D": "Only conclusion II follows",
-   "E": "Either I or II follows"
+   "E": "Neither I nor II follows"
   },
   "why": {
-   "B": "misses I",
-   "C": "takes II as certain",
+   "B": "takes II as certain",
+   "C": "one of them follows for certain, so this is not an either-or case",
    "D": "misses I and takes II as certain",
-   "E": "one of them follows for certain, so this is not an either-or case"
+   "E": "misses I"
   }
  },
  {
@@ -443,20 +443,20 @@
   "img": null,
   "width": 60,
   "no": 10,
-  "key": "C",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "Y",
+   "A": "F",
    "B": "T",
-   "C": "U",
-   "D": "Z",
-   "E": "F"
+   "C": "Y",
+   "D": "U",
+   "E": "Z"
   },
   "why": {
-   "A": "U > Y",
+   "A": "Y is larger than F",
    "B": "F is larger than T",
-   "D": "is the smallest",
-   "E": "Y is larger than F"
+   "C": "U > Y",
+   "E": "is the smallest"
   }
  },
  {
@@ -489,18 +489,18 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Hari is taller than Dev",
-   "B": "Dev is taller than Hari",
-   "C": "Bimal is taller than Indu",
+   "A": "Dev is taller than Hari",
+   "B": "Bimal is taller than Indu",
+   "C": "Hari is taller than Dev",
    "D": "Indu is as tall as Dev",
    "E": "Indu is as tall as Bimal"
   },
   "why": {
-   "A": "turns the relation round",
-   "C": "'not shorter than' also allows an equal value",
+   "B": "'not shorter than' also allows an equal value",
+   "C": "turns the relation round",
    "D": "ignores the strict sign",
    "E": "equal is possible but not certain"
   }
@@ -535,20 +535,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Only conclusion II follows",
-   "B": "Neither I nor II follows",
+   "A": "Neither I nor II follows",
+   "B": "Either I or II follows",
    "C": "Both I and II follow",
-   "D": "Only conclusion I follows",
-   "E": "Either I or II follows"
+   "D": "Only conclusion II follows",
+   "E": "Only conclusion I follows"
   },
   "why": {
-   "A": "takes a possible case as certain",
-   "B": "misses that one of the two must be true: together they cover every case",
+   "A": "misses that one of the two must be true: together they cover every case",
    "C": "takes a possible case as certain",
-   "D": "takes a possible case as certain"
+   "D": "takes a possible case as certain",
+   "E": "takes a possible case as certain"
   }
  },
  {
@@ -581,20 +581,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Either I or II follows",
-   "B": "Both I and II follow",
-   "C": "Only conclusion I follows",
-   "D": "Only conclusion II follows",
-   "E": "Neither I nor II follows"
+   "A": "Both I and II follow",
+   "B": "Only conclusion I follows",
+   "C": "Neither I nor II follows",
+   "D": "Either I or II follows",
+   "E": "Only conclusion II follows"
   },
   "why": {
-   "A": "one of them follows for certain, so this is not an either-or case",
-   "C": "misses II",
-   "D": "misses I",
-   "E": "misses I and misses II"
+   "B": "misses II",
+   "C": "misses I and misses II",
+   "D": "one of them follows for certain, so this is not an either-or case",
+   "E": "misses I"
   }
  },
  {
@@ -627,20 +627,20 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "T = H",
-   "B": "T > U",
-   "C": "Z = W",
-   "D": "Z ≤ H",
-   "E": "W = H"
+   "A": "W = H",
+   "B": "Z ≤ H",
+   "C": "T = H",
+   "D": "Z = W",
+   "E": "T > U"
   },
   "why": {
-   "A": "T = H is false: the statements give T < H",
-   "B": "T > U is false: the statements give T = U",
-   "C": "Z = W is false: the statements give Z < W",
-   "E": "W = H is false: the statements give W < H"
+   "A": "W = H is false: the statements give W < H",
+   "C": "T = H is false: the statements give T < H",
+   "D": "Z = W is false: the statements give Z < W",
+   "E": "T > U is false: the statements give T = U"
   }
  },
  {
@@ -676,17 +676,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "Both I and II follow",
-   "B": "Neither I nor II follows",
+   "A": "Only conclusion I follows",
+   "B": "Only conclusion II follows",
    "C": "Either I or II follows",
-   "D": "Only conclusion II follows",
-   "E": "Only conclusion I follows"
+   "D": "Both I and II follow",
+   "E": "Neither I nor II follows"
   },
   "why": {
    "A": "takes a possible case as certain",
-   "B": "misses that one of the two must be true: together they cover every case",
+   "B": "takes a possible case as certain",
    "D": "takes a possible case as certain",
-   "E": "takes a possible case as certain"
+   "E": "misses that one of the two must be true: together they cover every case"
   }
  },
  {
@@ -719,20 +719,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "V > M",
-   "B": "H = K",
-   "C": "W < T",
+   "B": "W < T",
+   "C": "T > K",
    "D": "M ≥ K",
-   "E": "T > K"
+   "E": "H = K"
   },
   "why": {
    "A": "V > M is true, because the statements give V > M",
-   "C": "W < T is true, because the statements give W < T",
-   "D": "M ≥ K is true, because the statements give M > K",
-   "E": "T > K is true, because the statements give T > K"
+   "B": "W < T is true, because the statements give W < T",
+   "C": "T > K is true, because the statements give T > K",
+   "D": "M ≥ K is true, because the statements give M > K"
   }
  },
  {
@@ -765,20 +765,20 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Either I or II follows",
-   "B": "Neither I nor II follows",
-   "C": "Only conclusion II follows",
-   "D": "Both I and II follow",
-   "E": "Only conclusion I follows"
+   "A": "Only conclusion II follows",
+   "B": "Only conclusion I follows",
+   "C": "Either I or II follows",
+   "D": "Neither I nor II follows",
+   "E": "Both I and II follow"
   },
   "why": {
-   "A": "the two conclusions are about different letters, so they are no pair",
-   "C": "takes II as certain",
-   "D": "takes I as certain and takes II as certain",
-   "E": "takes I as certain"
+   "A": "takes II as certain",
+   "B": "takes I as certain",
+   "C": "the two conclusions are about different letters, so they are no pair",
+   "E": "takes I as certain and takes II as certain"
   }
  },
  {
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Both I and II follow",
-   "B": "Only conclusion II follows",
-   "C": "Neither I nor II follows",
-   "D": "Only conclusion I follows",
-   "E": "Either I or II follows"
+   "A": "Neither I nor II follows",
+   "B": "Both I and II follow",
+   "C": "Only conclusion II follows",
+   "D": "Either I or II follows",
+   "E": "Only conclusion I follows"
   },
   "why": {
-   "A": "takes II as certain",
-   "B": "misses I and takes II as certain",
-   "C": "misses I",
-   "E": "one of them follows for certain, so this is not an either-or case"
+   "A": "misses I",
+   "B": "takes II as certain",
+   "C": "misses I and takes II as certain",
+   "D": "one of them follows for certain, so this is not an either-or case"
   }
  },
  {
@@ -857,20 +857,20 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "Neither I nor II follows",
-   "B": "Only conclusion II follows",
-   "C": "Both I and II follow",
-   "D": "Either I or II follows",
-   "E": "Only conclusion I follows"
+   "B": "Only conclusion I follows",
+   "C": "Either I or II follows",
+   "D": "Both I and II follow",
+   "E": "Only conclusion II follows"
   },
   "why": {
    "A": "misses I and misses II",
-   "B": "misses I",
-   "D": "one of them follows for certain, so this is not an either-or case",
-   "E": "misses II"
+   "B": "misses II",
+   "C": "one of them follows for certain, so this is not an either-or case",
+   "E": "misses I"
   }
  },
  {
@@ -907,10 +907,10 @@
   "time": 45,
   "options": {
    "A": "No relation is certain",
-   "B": "K < F",
-   "C": "K = F",
-   "D": "K ≤ F",
-   "E": "K > F"
+   "B": "K ≤ F",
+   "C": "K < F",
+   "D": "K > F",
+   "E": "K = F"
   },
   "why": {
    "B": "two signs of the chain point in opposite directions, so this is not certain",
@@ -949,20 +949,20 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Only conclusion II follows",
-   "B": "Both I and II follow",
-   "C": "Neither I nor II follows",
-   "D": "Only conclusion I follows",
-   "E": "Either I or II follows"
+   "A": "Either I or II follows",
+   "B": "Only conclusion I follows",
+   "C": "Both I and II follow",
+   "D": "Neither I nor II follows",
+   "E": "Only conclusion II follows"
   },
   "why": {
-   "A": "misses I",
-   "C": "misses I and misses II",
-   "D": "misses II",
-   "E": "one of them follows for certain, so this is not an either-or case"
+   "A": "one of them follows for certain, so this is not an either-or case",
+   "B": "misses II",
+   "D": "misses I and misses II",
+   "E": "misses I"
   }
  },
  {
@@ -995,20 +995,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "≥",
-   "B": ">",
+   "A": "<",
+   "B": "≥",
    "C": "≤",
-   "D": "<",
-   "E": "="
+   "D": "=",
+   "E": ">"
   },
   "why": {
-   "A": "with ≥ the chain gives no certain relation between U and M",
-   "B": "with > the chain gives no certain relation between U and M",
+   "B": "with ≥ the chain gives no certain relation between U and M",
    "C": "with ≤ the chain gives only U ≤ M",
-   "E": "with = the chain gives only U ≤ M"
+   "D": "with = the chain gives only U ≤ M",
+   "E": "with > the chain gives no certain relation between U and M"
   }
  },
  {
@@ -1041,19 +1041,19 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Only conclusion I follows",
-   "B": "Either I or II follows",
-   "C": "Both I and II follow",
-   "D": "Only conclusion II follows",
+   "A": "Both I and II follow",
+   "B": "Only conclusion II follows",
+   "C": "Only conclusion I follows",
+   "D": "Either I or II follows",
    "E": "Neither I nor II follows"
   },
   "why": {
    "A": "takes a possible case as certain",
+   "B": "takes a possible case as certain",
    "C": "takes a possible case as certain",
-   "D": "takes a possible case as certain",
    "E": "misses that one of the two must be true: together they cover every case"
   }
  },
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Y < C",
+   "A": "C ≥ N",
    "B": "Q ≥ N",
-   "C": "C > A",
-   "D": "C ≥ N",
-   "E": "Q < C"
+   "C": "Q < C",
+   "D": "Y < C",
+   "E": "C > A"
   },
   "why": {
-   "A": "Y < C is true, because the statements give Y < C",
+   "A": "C ≥ N is true, because the statements give C > N",
    "B": "Q ≥ N is true, because the statements give Q > N",
-   "C": "C > A is true, because the statements give C > A",
-   "D": "C ≥ N is true, because the statements give C > N"
+   "D": "Y < C is true, because the statements give Y < C",
+   "E": "C > A is true, because the statements give C > A"
   }
  },
  {
@@ -1133,18 +1133,18 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "D = R",
-   "B": "D = M",
-   "C": "H < R",
+   "A": "D = M",
+   "B": "H < R",
+   "C": "D = R",
    "D": "T < H",
    "E": "T = R"
   },
   "why": {
    "A": "is possible, although it is not certain",
-   "B": "is possible, although it is not certain",
+   "C": "is possible, although it is not certain",
    "D": "is possible, although it is not certain",
    "E": "is possible, although it is not certain"
   }
@@ -1182,17 +1182,17 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "Only conclusion I follows",
+   "A": "Both I and II follow",
    "B": "Only conclusion II follows",
    "C": "Either I or II follows",
    "D": "Neither I nor II follows",
-   "E": "Both I and II follow"
+   "E": "Only conclusion I follows"
   },
   "why": {
-   "A": "takes I as certain and misses II",
+   "A": "takes I as certain",
    "C": "one of them follows for certain, so this is not an either-or case",
    "D": "misses II",
-   "E": "takes I as certain"
+   "E": "takes I as certain and misses II"
   }
  },
  {
@@ -1229,14 +1229,14 @@
   "time": 45,
   "options": {
    "A": "Esha is younger than Hari",
-   "B": "Hari is younger than Esha",
-   "C": "Dev is as old as Gita",
+   "B": "Dev is as old as Gita",
+   "C": "Hari is younger than Esha",
    "D": "Dev is as old as Esha",
    "E": "Gita is younger than Dev"
   },
   "why": {
-   "B": "turns the relation round",
-   "C": "equal is possible but not certain",
+   "B": "equal is possible but not certain",
+   "C": "turns the relation round",
    "D": "ignores the strict sign",
    "E": "'not older than' also allows an equal value"
   }
@@ -1271,20 +1271,20 @@
   "img": null,
   "width": 60,
   "no": 28,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "F, Y, K, R, D",
-   "B": "K, F, Y, R, D",
-   "C": "F, K, Y, R, D",
-   "D": "D, R, Y, K, F",
-   "E": "F, K, Y, D, R"
+   "A": "K, F, Y, R, D",
+   "B": "F, Y, K, R, D",
+   "C": "D, R, Y, K, F",
+   "D": "F, K, Y, D, R",
+   "E": "F, K, Y, R, D"
   },
   "why": {
-   "A": "K and Y are exchanged",
-   "B": "F and K are exchanged",
-   "D": "gives the opposite order",
-   "E": "R and D are exchanged"
+   "A": "F and K are exchanged",
+   "B": "K and Y are exchanged",
+   "C": "gives the opposite order",
+   "D": "R and D are exchanged"
   }
  },
  {
@@ -1317,20 +1317,20 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Either I or II follows",
-   "B": "Both I and II follow",
-   "C": "Neither I nor II follows",
-   "D": "Only conclusion I follows",
-   "E": "Only conclusion II follows"
+   "A": "Both I and II follow",
+   "B": "Either I or II follows",
+   "C": "Only conclusion II follows",
+   "D": "Neither I nor II follows",
+   "E": "Only conclusion I follows"
   },
   "why": {
-   "A": "the two conclusions are about different letters, so they are no pair",
-   "B": "takes I as certain and takes II as certain",
-   "D": "takes I as certain",
-   "E": "takes II as certain"
+   "A": "takes I as certain and takes II as certain",
+   "B": "the two conclusions are about different letters, so they are no pair",
+   "C": "takes II as certain",
+   "E": "takes I as certain"
   }
  },
  {
@@ -1363,20 +1363,20 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Three",
-   "B": "Four",
-   "C": "One",
-   "D": "Two",
-   "E": "None"
+   "A": "Four",
+   "B": "One",
+   "C": "Three",
+   "D": "None",
+   "E": "Two"
   },
   "why": {
    "A": "counts too many",
-   "B": "counts too many",
-   "C": "misses at least one that is certain",
-   "E": "misses at least one that is certain"
+   "B": "misses at least one that is certain",
+   "C": "counts too many",
+   "D": "misses at least one that is certain"
   }
  },
  {
@@ -1409,20 +1409,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "J > X",
-   "B": "J ≥ X",
-   "C": "J ≤ X",
-   "D": "No relation is certain",
-   "E": "J < X"
+   "A": "J ≤ X",
+   "B": "J < X",
+   "C": "No relation is certain",
+   "D": "J ≥ X",
+   "E": "J > X"
   },
   "why": {
-   "A": "reads the chain in the wrong direction",
-   "B": "keeps the 'or equal' in the wrong direction",
-   "C": "keeps the 'or equal', although the chain has a strict sign",
-   "D": "gives up, although all signs point the same way"
+   "A": "keeps the 'or equal', although the chain has a strict sign",
+   "C": "gives up, although all signs point the same way",
+   "D": "keeps the 'or equal' in the wrong direction",
+   "E": "reads the chain in the wrong direction"
   }
  },
  {
@@ -1458,15 +1458,15 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "Either I or II follows",
-   "B": "Neither I nor II follows",
+   "A": "Neither I nor II follows",
+   "B": "Either I or II follows",
    "C": "Only conclusion II follows",
    "D": "Both I and II follow",
    "E": "Only conclusion I follows"
   },
   "why": {
-   "A": "one of them follows for certain, so this is not an either-or case",
-   "B": "misses II",
+   "A": "misses II",
+   "B": "one of them follows for certain, so this is not an either-or case",
    "D": "takes I as certain",
    "E": "takes I as certain and misses II"
   }
@@ -1501,20 +1501,20 @@
   "img": null,
   "width": 60,
   "no": 33,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "L ≥ P",
+   "A": "T > F",
    "B": "M ≤ F",
-   "C": "T > F",
-   "D": "L = M",
-   "E": "T < M"
+   "C": "L ≥ P",
+   "D": "T < M",
+   "E": "L = M"
   },
   "why": {
-   "A": "L ≥ P is not certain: the signs between L and P do not all point the same way",
+   "A": "T > F is not certain: the signs between T and F do not all point the same way",
    "B": "M ≤ F is not certain: the signs between M and F do not all point the same way",
-   "C": "T > F is not certain: the signs between T and F do not all point the same way",
-   "D": "L = M is not certain: the signs between L and M do not all point the same way"
+   "C": "L ≥ P is not certain: the signs between L and P do not all point the same way",
+   "E": "L = M is not certain: the signs between L and M do not all point the same way"
   }
  },
  {
@@ -1547,20 +1547,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "U = J",
-   "B": "U < R",
-   "C": "R = K",
+   "A": "U < R",
+   "B": "U = J",
+   "C": "N < J",
    "D": "N > K",
-   "E": "N < J"
+   "E": "R = K"
   },
   "why": {
-   "B": "is possible, although it is not certain",
-   "C": "is possible, although it is not certain",
+   "A": "is possible, although it is not certain",
+   "C": "is certain",
    "D": "is possible, although it is not certain",
-   "E": "is certain"
+   "E": "is possible, although it is not certain"
   }
  },
  {
@@ -1593,20 +1593,20 @@
   "img": null,
   "width": 60,
   "no": 35,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "R = P",
-   "B": "R > X",
-   "C": "G < B",
-   "D": "P > X",
-   "E": "R < G"
+   "A": "G < B",
+   "B": "R = P",
+   "C": "R < G",
+   "D": "R > X",
+   "E": "P > X"
   },
   "why": {
-   "A": "R = P is not certain: the signs between R and P do not all point the same way",
-   "B": "R > X is not certain: the signs between R and X do not all point the same way",
-   "D": "P > X is not certain: the signs between P and X do not all point the same way",
-   "E": "R < G is not certain: the signs between R and G do not all point the same way"
+   "B": "R = P is not certain: the signs between R and P do not all point the same way",
+   "C": "R < G is not certain: the signs between R and G do not all point the same way",
+   "D": "R > X is not certain: the signs between R and X do not all point the same way",
+   "E": "P > X is not certain: the signs between P and X do not all point the same way"
   }
  },
  {
@@ -1639,17 +1639,17 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "A ≥ F > B = Q",
-   "B": "A > F ≥ B < Q",
-   "C": "A < F > B < Q",
+   "A": "A < F > B < Q",
+   "B": "A ≥ F > B = Q",
+   "C": "A > F < B > Q",
    "D": "A = F < B ≥ Q",
-   "E": "A > F < B > Q"
+   "E": "A > F ≥ B < Q"
   },
   "why": {
-   "B": "has signs in both directions between A and Q",
+   "A": "has signs in both directions between A and Q",
    "C": "has signs in both directions between A and Q",
    "D": "has signs in both directions between A and Q",
    "E": "has signs in both directions between A and Q"
@@ -1685,20 +1685,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "K > W",
-   "B": "C ≥ Z",
-   "C": "L ≤ C",
-   "D": "W > C",
-   "E": "Z ≤ L"
+   "A": "W > C",
+   "B": "L ≤ C",
+   "C": "C ≥ Z",
+   "D": "Z ≤ L",
+   "E": "K > W"
   },
   "why": {
-   "A": "K > W is not certain: the signs between K and W do not all point the same way",
-   "B": "C ≥ Z is not certain: the signs between C and Z do not all point the same way",
-   "C": "L ≤ C is not certain: the signs between L and C do not all point the same way",
-   "D": "W > C is not certain: the signs between W and C do not all point the same way"
+   "A": "W > C is not certain: the signs between W and C do not all point the same way",
+   "B": "L ≤ C is not certain: the signs between L and C do not all point the same way",
+   "C": "C ≥ Z is not certain: the signs between C and Z do not all point the same way",
+   "E": "K > W is not certain: the signs between K and W do not all point the same way"
   }
  },
  {
@@ -1731,19 +1731,19 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "E ≥ X = U ≤ J",
    "B": "E > X > U = J",
-   "C": "E < X = U ≤ J",
-   "D": "E ≥ X ≤ U ≤ J",
+   "C": "E ≥ X ≤ U ≤ J",
+   "D": "E < X = U ≤ J",
    "E": "E = X = U ≥ J"
   },
   "why": {
    "A": "has signs in both directions between E and J",
    "B": "gives E > J",
-   "D": "has signs in both directions between E and J",
+   "C": "has signs in both directions between E and J",
    "E": "gives E ≥ J"
   }
  },
@@ -1777,20 +1777,20 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Only conclusion I follows",
-   "B": "Neither I nor II follows",
-   "C": "Either I or II follows",
-   "D": "Only conclusion II follows",
-   "E": "Both I and II follow"
+   "A": "Both I and II follow",
+   "B": "Only conclusion I follows",
+   "C": "Neither I nor II follows",
+   "D": "Either I or II follows",
+   "E": "Only conclusion II follows"
   },
   "why": {
-   "B": "misses I",
-   "C": "one of them follows for certain, so this is not an either-or case",
-   "D": "misses I and takes II as certain",
-   "E": "takes II as certain"
+   "A": "takes II as certain",
+   "C": "misses I",
+   "D": "one of them follows for certain, so this is not an either-or case",
+   "E": "misses I and takes II as certain"
   }
  },
  {
@@ -1823,20 +1823,20 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "One",
    "B": "Two",
-   "C": "None",
-   "D": "Three",
-   "E": "Four"
+   "C": "Three",
+   "D": "Four",
+   "E": "None"
   },
   "why": {
    "A": "misses at least one that is certain",
    "B": "misses at least one that is certain",
-   "C": "misses at least one that is certain",
-   "E": "counts too many"
+   "D": "counts too many",
+   "E": "misses at least one that is certain"
   }
  },
  {
@@ -1872,11 +1872,11 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "M ≥ P > N ≥ X",
-   "B": "M = P = N > X",
-   "C": "M > P = N = X",
+   "A": "M > P = N = X",
+   "B": "M ≥ P > N ≥ X",
+   "C": "M > P = N ≥ X",
    "D": "M ≥ P ≤ N ≤ X",
-   "E": "M > P = N ≥ X"
+   "E": "M = P = N > X"
   },
   "why": {
    "A": "gives M > X",
@@ -1915,19 +1915,19 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "<",
-   "B": ">",
-   "C": "=",
-   "D": "≥",
+   "A": "≥",
+   "B": "=",
+   "C": ">",
+   "D": "<",
    "E": "≤"
   },
   "why": {
-   "A": "with < the chain gives no certain relation between Z and K",
-   "C": "with = the chain gives only Z ≥ K",
-   "D": "with ≥ the chain gives only Z ≥ K",
+   "A": "with ≥ the chain gives only Z ≥ K",
+   "B": "with = the chain gives only Z ≥ K",
+   "D": "with < the chain gives no certain relation between Z and K",
    "E": "with ≤ the chain gives no certain relation between Z and K"
   }
  },
@@ -1961,20 +1961,20 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Neither I nor II follows",
-   "B": "Both I and II follow",
-   "C": "Only conclusion I follows",
-   "D": "Only conclusion II follows",
-   "E": "Either I or II follows"
+   "A": "Only conclusion II follows",
+   "B": "Only conclusion I follows",
+   "C": "Neither I nor II follows",
+   "D": "Either I or II follows",
+   "E": "Both I and II follow"
   },
   "why": {
-   "B": "takes I as certain and takes II as certain",
-   "C": "takes I as certain",
-   "D": "takes II as certain",
-   "E": "the two conclusions are about different letters, so they are no pair"
+   "A": "takes II as certain",
+   "B": "takes I as certain",
+   "D": "the two conclusions are about different letters, so they are no pair",
+   "E": "takes I as certain and takes II as certain"
   }
  },
  {
@@ -2007,20 +2007,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "S ≥ R ≤ H > T",
-   "B": "T > H ≥ R ≥ S",
-   "C": "T < H ≥ R ≤ S",
-   "D": "T ≥ H ≤ R ≥ S",
-   "E": "T > H ≤ R ≥ S"
+   "A": "T > H ≤ R ≥ S",
+   "B": "T < H ≥ R ≤ S",
+   "C": "T ≥ H ≤ R ≥ S",
+   "D": "T > H ≥ R ≥ S",
+   "E": "S ≥ R ≤ H > T"
   },
   "why": {
-   "A": "turns the signs but not the letters",
-   "B": "forgets to turn the middle sign",
-   "C": "turns the letters round but not the signs",
-   "D": "changes a strict sign and an 'or equal' sign"
+   "B": "turns the letters round but not the signs",
+   "C": "changes a strict sign and an 'or equal' sign",
+   "D": "forgets to turn the middle sign",
+   "E": "turns the signs but not the letters"
   }
  },
  {
@@ -2053,20 +2053,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Only conclusion II follows",
-   "B": "Neither I nor II follows",
-   "C": "Both I and II follow",
-   "D": "Only conclusion I follows",
-   "E": "Either I or II follows"
+   "A": "Only conclusion I follows",
+   "B": "Both I and II follow",
+   "C": "Neither I nor II follows",
+   "D": "Either I or II follows",
+   "E": "Only conclusion II follows"
   },
   "why": {
-   "B": "misses II",
-   "C": "takes I as certain",
-   "D": "takes I as certain and misses II",
-   "E": "one of them follows for certain, so this is not an either-or case"
+   "A": "takes I as certain and misses II",
+   "B": "takes I as certain",
+   "C": "misses II",
+   "D": "one of them follows for certain, so this is not an either-or case"
   }
  },
  {
@@ -2145,20 +2145,20 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Only conclusion I follows",
-   "B": "Both I and II follow",
-   "C": "Neither I nor II follows",
-   "D": "Only conclusion II follows",
-   "E": "Either I or II follows"
+   "A": "Both I and II follow",
+   "B": "Only conclusion II follows",
+   "C": "Either I or II follows",
+   "D": "Only conclusion I follows",
+   "E": "Neither I nor II follows"
   },
   "why": {
-   "A": "takes I as certain",
-   "B": "takes I as certain and takes II as certain",
-   "D": "takes II as certain",
-   "E": "the two conclusions leave a third case open"
+   "A": "takes I as certain and takes II as certain",
+   "B": "takes II as certain",
+   "C": "the two conclusions leave a third case open",
+   "D": "takes I as certain"
   }
  },
  {
@@ -2194,10 +2194,10 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "C = L < R < K",
+   "A": "C < L = R = K",
    "B": "C > L > R ≤ K",
-   "C": "C < L = R = K",
-   "D": "C < L ≤ R < K",
+   "C": "C < L ≤ R < K",
+   "D": "C = L < R < K",
    "E": "C < L ≤ R ≤ K"
   },
   "why": {
@@ -2241,16 +2241,16 @@
   "time": 45,
   "options": {
    "A": "Both I and II follow",
-   "B": "Either I or II follows",
-   "C": "Only conclusion II follows",
-   "D": "Neither I nor II follows",
+   "B": "Neither I nor II follows",
+   "C": "Either I or II follows",
+   "D": "Only conclusion II follows",
    "E": "Only conclusion I follows"
   },
   "why": {
    "A": "takes II as certain",
-   "B": "one of them follows for certain, so this is not an either-or case",
-   "C": "misses I and takes II as certain",
-   "D": "misses I"
+   "B": "misses I",
+   "C": "one of them follows for certain, so this is not an either-or case",
+   "D": "misses I and takes II as certain"
   }
  },
  {
@@ -2283,20 +2283,20 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "V, P, K, E, F",
-   "B": "V, K, P, F, E",
-   "C": "E, F, K, P, V",
-   "D": "V, P, K, F, E",
-   "E": "P, V, K, F, E"
+   "A": "V, K, P, F, E",
+   "B": "E, F, K, P, V",
+   "C": "V, P, K, F, E",
+   "D": "P, V, K, F, E",
+   "E": "V, P, K, E, F"
   },
   "why": {
-   "A": "F and E are exchanged",
-   "B": "P and K are exchanged",
-   "C": "gives the opposite order",
-   "E": "V and P are exchanged"
+   "A": "P and K are exchanged",
+   "B": "gives the opposite order",
+   "D": "V and P are exchanged",
+   "E": "F and E are exchanged"
   }
  },
  {
@@ -2329,20 +2329,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "Neither I nor II follows",
-   "B": "Either I or II follows",
-   "C": "Both I and II follow",
-   "D": "Only conclusion II follows",
-   "E": "Only conclusion I follows"
+   "A": "Either I or II follows",
+   "B": "Only conclusion I follows",
+   "C": "Only conclusion II follows",
+   "D": "Neither I nor II follows",
+   "E": "Both I and II follow"
   },
   "why": {
-   "A": "misses II",
-   "B": "one of them follows for certain, so this is not an either-or case",
-   "C": "takes I as certain",
-   "E": "takes I as certain and misses II"
+   "A": "one of them follows for certain, so this is not an either-or case",
+   "B": "takes I as certain and misses II",
+   "D": "misses II",
+   "E": "takes I as certain"
   }
  },
  {
@@ -2375,20 +2375,20 @@
   "img": null,
   "width": 60,
   "no": 52,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "None",
-   "B": "Two",
+   "A": "Two",
+   "B": "Three",
    "C": "Four",
    "D": "One",
-   "E": "Three"
+   "E": "None"
   },
   "why": {
-   "A": "misses at least one that is certain",
+   "B": "counts too many",
    "C": "counts too many",
    "D": "misses at least one that is certain",
-   "E": "counts too many"
+   "E": "misses at least one that is certain"
   }
  },
  {
@@ -2421,20 +2421,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "C",
   "time": 75,
   "options": {
    "A": "N ≥ U",
-   "B": "N < Q",
-   "C": "B ≤ U",
-   "D": "B ≥ U",
-   "E": "B < U"
+   "B": "B ≥ U",
+   "C": "B < U",
+   "D": "N < Q",
+   "E": "B ≤ U"
   },
   "why": {
    "A": "leaves B and Q without a certain relation",
    "B": "leaves B and Q without a certain relation",
-   "C": "gives only B ≤ Q",
-   "D": "leaves B and Q without a certain relation"
+   "D": "leaves B and Q without a certain relation",
+   "E": "gives only B ≤ Q"
   }
  },
  {
@@ -2467,20 +2467,20 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "Neither I nor II follows",
-   "B": "Either I or II follows",
-   "C": "Only conclusion I follows",
-   "D": "Only conclusion II follows",
-   "E": "Both I and II follow"
+   "A": "Only conclusion II follows",
+   "B": "Only conclusion I follows",
+   "C": "Either I or II follows",
+   "D": "Both I and II follow",
+   "E": "Neither I nor II follows"
   },
   "why": {
-   "B": "the two conclusions are about different letters, so they are no pair",
-   "C": "takes I as certain",
-   "D": "takes II as certain",
-   "E": "takes I as certain and takes II as certain"
+   "A": "takes II as certain",
+   "B": "takes I as certain",
+   "C": "the two conclusions are about different letters, so they are no pair",
+   "D": "takes I as certain and takes II as certain"
   }
  },
  {
@@ -2513,20 +2513,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "Either I or II follows",
-   "B": "Neither I nor II follows",
-   "C": "Only conclusion I follows",
-   "D": "Only conclusion II follows",
-   "E": "Both I and II follow"
+   "A": "Only conclusion II follows",
+   "B": "Both I and II follow",
+   "C": "Neither I nor II follows",
+   "D": "Only conclusion I follows",
+   "E": "Either I or II follows"
   },
   "why": {
-   "A": "one of them follows for certain, so this is not an either-or case",
-   "B": "misses I and misses II",
-   "C": "misses II",
-   "D": "misses I"
+   "A": "misses I",
+   "C": "misses I and misses II",
+   "D": "misses II",
+   "E": "one of them follows for certain, so this is not an either-or case"
   }
  },
  {
@@ -2559,20 +2559,20 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "= and <",
-   "B": "< and <",
-   "C": "≤ and <",
-   "D": "≥ and <",
-   "E": "< and ≥"
+   "A": "< and <",
+   "B": "≤ and <",
+   "C": "= and <",
+   "D": "< and ≥",
+   "E": "≥ and <"
   },
   "why": {
-   "A": "G < B is not certain with these signs",
+   "B": "G < B is not certain with these signs",
    "C": "G < B is not certain with these signs",
-   "D": "G < B is not certain with these signs",
-   "E": "W > M is not certain with these signs"
+   "D": "W > M is not certain with these signs",
+   "E": "G < B is not certain with these signs"
   }
  },
  {
@@ -2605,20 +2605,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "Only conclusion I follows",
-   "B": "Both I and II follow",
-   "C": "Neither I nor II follows",
-   "D": "Only conclusion II follows",
-   "E": "Either I or II follows"
+   "A": "Only conclusion II follows",
+   "B": "Either I or II follows",
+   "C": "Only conclusion I follows",
+   "D": "Both I and II follow",
+   "E": "Neither I nor II follows"
   },
   "why": {
    "A": "takes a possible case as certain",
-   "B": "takes a possible case as certain",
-   "C": "misses that one of the two must be true: together they cover every case",
-   "D": "takes a possible case as certain"
+   "C": "takes a possible case as certain",
+   "D": "takes a possible case as certain",
+   "E": "misses that one of the two must be true: together they cover every case"
   }
  },
  {
@@ -2654,17 +2654,17 @@
   "key": "C",
   "time": 75,
   "options": {
-   "A": "K = C",
-   "B": "M ≥ Y",
+   "A": "M ≥ Y",
+   "B": "M = Y",
    "C": "M < Y",
-   "D": "K > C",
-   "E": "M = Y"
+   "D": "K = C",
+   "E": "K > C"
   },
   "why": {
-   "A": "gives only M ≥ C",
-   "B": "leaves M and C without a certain relation",
-   "D": "gives only M > C",
-   "E": "gives only M ≤ C"
+   "A": "leaves M and C without a certain relation",
+   "B": "gives only M ≤ C",
+   "D": "gives only M ≥ C",
+   "E": "gives only M > C"
   }
  },
  {
@@ -2700,17 +2700,17 @@
   "key": "B",
   "time": 75,
   "options": {
-   "A": "< and >",
+   "A": "< and ≥",
    "B": "< and <",
-   "C": "≤ and <",
+   "C": "< and >",
    "D": "= and <",
-   "E": "< and ≥"
+   "E": "≤ and <"
   },
   "why": {
    "A": "G ≥ H is not certain with these signs",
-   "C": "Y < B is not certain with these signs",
+   "C": "G ≥ H is not certain with these signs",
    "D": "Y < B is not certain with these signs",
-   "E": "G ≥ H is not certain with these signs"
+   "E": "Y < B is not certain with these signs"
   }
  },
  {
@@ -2748,15 +2748,15 @@
   "options": {
    "A": "Three",
    "B": "Four",
-   "C": "One",
+   "C": "Five",
    "D": "Two",
-   "E": "Five"
+   "E": "One"
   },
   "why": {
    "B": "counts too many",
-   "C": "misses at least one that is certain",
+   "C": "counts too many",
    "D": "misses at least one that is certain",
-   "E": "counts too many"
+   "E": "misses at least one that is certain"
   }
  }
 ]

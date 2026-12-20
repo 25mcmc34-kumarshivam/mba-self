@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "C",
   "time": 30,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Statement I alone is sufficient, but Statement II alone is not",
-   "C": "Both statements together are not sufficient",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Each statement alone is sufficient"
+   "A": "Statement I alone is sufficient, but Statement II alone is not",
+   "B": "Each statement alone is sufficient",
+   "C": "Both statements together are sufficient, but neither alone is",
+   "D": "Both statements together are not sufficient",
+   "E": "Statement II alone is sufficient, but Statement I alone is not"
   },
   "why": {
+   "A": "Statement I alone still allows B or C",
    "B": "Statement I alone still allows B or C",
-   "C": "together they give C",
-   "D": "Statement II alone still allows A or C",
-   "E": "Statement I alone still allows B or C"
+   "D": "together they give C",
+   "E": "Statement II alone still allows A or C"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "B",
   "time": 30,
   "options": {
    "A": "Each statement alone is sufficient",
-   "B": "Both statements together are not sufficient",
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
    "C": "Both statements together are sufficient, but neither alone is",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Statement II alone is sufficient, but Statement I alone is not"
+   "D": "Both statements together are not sufficient",
+   "E": "Statement I alone is sufficient, but Statement II alone is not"
   },
   "why": {
    "A": "Statement I alone still allows sister or brother",
-   "B": "Statement II alone already gives sister",
    "C": "Statement II alone already gives sister",
-   "D": "Statement I alone still allows sister or brother"
+   "D": "Statement II alone already gives sister",
+   "E": "Statement I alone still allows sister or brother"
   }
  },
  {
@@ -121,20 +121,20 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "D",
   "time": 30,
   "options": {
-   "A": "Both statements together are not sufficient",
+   "A": "Statement I alone is sufficient, but Statement II alone is not",
    "B": "Statement II alone is sufficient, but Statement I alone is not",
-   "C": "Both statements together are sufficient, but neither alone is",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Each statement alone is sufficient"
+   "C": "Each statement alone is sufficient",
+   "D": "Both statements together are sufficient, but neither alone is",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
-   "A": "together they give north",
+   "A": "Statement I alone still allows east, west and other answers",
    "B": "Statement II alone still allows east, west and other answers",
-   "D": "Statement I alone still allows east, west and other answers",
-   "E": "Statement I alone still allows east, west and other answers"
+   "C": "Statement I alone still allows east, west and other answers",
+   "E": "together they give north"
   }
  },
  {
@@ -167,20 +167,20 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "E",
   "time": 30,
   "options": {
-   "A": "Statement I alone is sufficient, but Statement II alone is not",
+   "A": "Each statement alone is sufficient",
    "B": "Statement II alone is sufficient, but Statement I alone is not",
-   "C": "Each statement alone is sufficient",
-   "D": "Both statements together are not sufficient",
-   "E": "Both statements together are sufficient, but neither alone is"
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
+   "D": "Both statements together are sufficient, but neither alone is",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
    "A": "Statement I alone still allows 1, 2 and other answers",
    "B": "Statement II alone still allows 2, 4 and other answers",
    "C": "Statement I alone still allows 1, 2 and other answers",
-   "E": "even together they allow 2, 4 and other answers"
+   "D": "even together they allow 2, 4 and other answers"
   }
  },
  {
@@ -213,19 +213,19 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "D",
   "time": 30,
   "options": {
-   "A": "Each statement alone is sufficient",
-   "B": "Statement I alone is sufficient, but Statement II alone is not",
-   "C": "Both statements together are not sufficient",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Both statements together are sufficient, but neither alone is"
+   "A": "Both statements together are sufficient, but neither alone is",
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
+   "D": "Each statement alone is sufficient",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
-   "B": "Statement II alone already gives J",
-   "C": "Statement I alone already gives J",
-   "D": "Statement I alone already gives J",
+   "A": "Statement I alone already gives J",
+   "B": "Statement I alone already gives J",
+   "C": "Statement II alone already gives J",
    "E": "Statement I alone already gives J"
   }
  },
@@ -259,20 +259,20 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "A",
   "time": 30,
   "options": {
-   "A": "Both statements together are not sufficient",
-   "B": "Statement I alone is sufficient, but Statement II alone is not",
+   "A": "Statement II alone is sufficient, but Statement I alone is not",
+   "B": "Both statements together are sufficient, but neither alone is",
    "C": "Each statement alone is sufficient",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Both statements together are sufficient, but neither alone is"
+   "D": "Both statements together are not sufficient",
+   "E": "Statement I alone is sufficient, but Statement II alone is not"
   },
   "why": {
-   "A": "Statement II alone already gives D",
-   "B": "Statement I alone still allows A, C and other answers",
+   "B": "Statement II alone already gives D",
    "C": "Statement I alone still allows A, C and other answers",
-   "E": "Statement II alone already gives D"
+   "D": "Statement II alone already gives D",
+   "E": "Statement I alone still allows A, C and other answers"
   }
  },
  {
@@ -309,16 +309,16 @@
   "time": 30,
   "options": {
    "A": "Statement II alone is sufficient, but Statement I alone is not",
-   "B": "Each statement alone is sufficient",
+   "B": "Both statements together are sufficient, but neither alone is",
    "C": "Both statements together are not sufficient",
-   "D": "Both statements together are sufficient, but neither alone is",
+   "D": "Each statement alone is sufficient",
    "E": "Statement I alone is sufficient, but Statement II alone is not"
   },
   "why": {
    "A": "Statement II alone still allows 1, 3 and other answers",
-   "B": "Statement II alone still allows 1, 3 and other answers",
+   "B": "Statement I alone already gives 15",
    "C": "Statement I alone already gives 15",
-   "D": "Statement I alone already gives 15"
+   "D": "Statement II alone still allows 1, 3 and other answers"
   }
  },
  {
@@ -354,17 +354,17 @@
   "key": "D",
   "time": 30,
   "options": {
-   "A": "Statement II alone is sufficient, but Statement I alone is not",
-   "B": "Each statement alone is sufficient",
-   "C": "Both statements together are sufficient, but neither alone is",
+   "A": "Both statements together are sufficient, but neither alone is",
+   "B": "Both statements together are not sufficient",
+   "C": "Statement II alone is sufficient, but Statement I alone is not",
    "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Both statements together are not sufficient"
+   "E": "Each statement alone is sufficient"
   },
   "why": {
-   "A": "Statement II alone still allows east, west and other answers",
-   "B": "Statement II alone still allows east, west and other answers",
-   "C": "Statement I alone already gives west",
-   "E": "Statement I alone already gives west"
+   "A": "Statement I alone already gives west",
+   "B": "Statement I alone already gives west",
+   "C": "Statement II alone still allows east, west and other answers",
+   "E": "Statement II alone still allows east, west and other answers"
   }
  },
  {
@@ -397,20 +397,20 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "B",
   "time": 30,
   "options": {
-   "A": "Statement I alone is sufficient, but Statement II alone is not",
-   "B": "Both statements together are sufficient, but neither alone is",
-   "C": "Both statements together are not sufficient",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Each statement alone is sufficient"
+   "A": "Statement II alone is sufficient, but Statement I alone is not",
+   "B": "Statement I alone is sufficient, but Statement II alone is not",
+   "C": "Both statements together are sufficient, but neither alone is",
+   "D": "Each statement alone is sufficient",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
-   "B": "Statement I alone already gives P",
+   "A": "Statement II alone still allows P or Q",
    "C": "Statement I alone already gives P",
    "D": "Statement II alone still allows P or Q",
-   "E": "Statement II alone still allows P or Q"
+   "E": "Statement I alone already gives P"
   }
  },
  {
@@ -443,18 +443,18 @@
   "img": null,
   "width": 60,
   "no": 10,
-  "key": "C",
+  "key": "B",
   "time": 30,
   "options": {
    "A": "Statement II alone is sufficient, but Statement I alone is not",
-   "B": "Both statements together are not sufficient",
-   "C": "Both statements together are sufficient, but neither alone is",
+   "B": "Both statements together are sufficient, but neither alone is",
+   "C": "Both statements together are not sufficient",
    "D": "Statement I alone is sufficient, but Statement II alone is not",
    "E": "Each statement alone is sufficient"
   },
   "why": {
    "A": "Statement II alone still allows aunt, wife and other answers",
-   "B": "together they give mother",
+   "C": "together they give mother",
    "D": "Statement I alone still allows father or mother",
    "E": "Statement I alone still allows father or mother"
   }
@@ -489,20 +489,20 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "C",
   "time": 50,
   "options": {
    "A": "Statement I alone is sufficient, but Statement II alone is not",
-   "B": "Both statements together are sufficient, but neither alone is",
-   "C": "Statement II alone is sufficient, but Statement I alone is not",
-   "D": "Each statement alone is sufficient",
-   "E": "Both statements together are not sufficient"
+   "B": "Each statement alone is sufficient",
+   "C": "Both statements together are sufficient, but neither alone is",
+   "D": "Both statements together are not sufficient",
+   "E": "Statement II alone is sufficient, but Statement I alone is not"
   },
   "why": {
    "A": "Statement I alone still allows 11, 12 and other answers",
-   "C": "Statement II alone still allows 14, 15 and other answers",
-   "D": "Statement I alone still allows 11, 12 and other answers",
-   "E": "together they give 14"
+   "B": "Statement I alone still allows 11, 12 and other answers",
+   "D": "together they give 14",
+   "E": "Statement II alone still allows 14, 15 and other answers"
   }
  },
  {
@@ -538,17 +538,17 @@
   "key": "E",
   "time": 50,
   "options": {
-   "A": "Statement II alone is sufficient, but Statement I alone is not",
+   "A": "Statement I alone is sufficient, but Statement II alone is not",
    "B": "Both statements together are sufficient, but neither alone is",
-   "C": "Both statements together are not sufficient",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
+   "C": "Statement II alone is sufficient, but Statement I alone is not",
+   "D": "Both statements together are not sufficient",
    "E": "Each statement alone is sufficient"
   },
   "why": {
-   "A": "Statement I alone already gives ru",
+   "A": "Statement II alone already gives ru",
    "B": "Statement I alone already gives ru",
    "C": "Statement I alone already gives ru",
-   "D": "Statement II alone already gives ru"
+   "D": "Statement I alone already gives ru"
   }
  },
  {
@@ -581,20 +581,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "C",
   "time": 50,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Statement I alone is sufficient, but Statement II alone is not",
-   "C": "Statement II alone is sufficient, but Statement I alone is not",
-   "D": "Each statement alone is sufficient",
-   "E": "Both statements together are not sufficient"
+   "A": "Statement II alone is sufficient, but Statement I alone is not",
+   "B": "Both statements together are sufficient, but neither alone is",
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
+   "D": "Both statements together are not sufficient",
+   "E": "Each statement alone is sufficient"
   },
   "why": {
-   "A": "Statement I alone already gives P",
-   "C": "Statement II alone still allows P, Q and other answers",
-   "D": "Statement II alone still allows P, Q and other answers",
-   "E": "Statement I alone already gives P"
+   "A": "Statement II alone still allows P, Q and other answers",
+   "B": "Statement I alone already gives P",
+   "D": "Statement I alone already gives P",
+   "E": "Statement II alone still allows P, Q and other answers"
   }
  },
  {
@@ -627,19 +627,19 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "A",
   "time": 50,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
+   "A": "Each statement alone is sufficient",
    "B": "Statement I alone is sufficient, but Statement II alone is not",
-   "C": "Both statements together are not sufficient",
-   "D": "Each statement alone is sufficient",
-   "E": "Statement II alone is sufficient, but Statement I alone is not"
+   "C": "Statement II alone is sufficient, but Statement I alone is not",
+   "D": "Both statements together are sufficient, but neither alone is",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
-   "A": "Statement I alone already gives west",
    "B": "Statement II alone already gives west",
    "C": "Statement I alone already gives west",
+   "D": "Statement I alone already gives west",
    "E": "Statement I alone already gives west"
   }
  },
@@ -673,19 +673,19 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "D",
   "time": 50,
   "options": {
-   "A": "Both statements together are not sufficient",
-   "B": "Each statement alone is sufficient",
-   "C": "Both statements together are sufficient, but neither alone is",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
+   "A": "Each statement alone is sufficient",
+   "B": "Both statements together are not sufficient",
+   "C": "Statement II alone is sufficient, but Statement I alone is not",
+   "D": "Both statements together are sufficient, but neither alone is",
    "E": "Statement I alone is sufficient, but Statement II alone is not"
   },
   "why": {
-   "A": "together they give mi",
-   "B": "Statement I alone still allows ka, mi and other answers",
-   "D": "Statement II alone still allows mi, ro and other answers",
+   "A": "Statement I alone still allows ka, mi and other answers",
+   "B": "together they give mi",
+   "C": "Statement II alone still allows mi, ro and other answers",
    "E": "Statement I alone still allows ka, mi and other answers"
   }
  },
@@ -719,20 +719,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "A",
   "time": 50,
   "options": {
-   "A": "Both statements together are not sufficient",
-   "B": "Both statements together are sufficient, but neither alone is",
-   "C": "Statement II alone is sufficient, but Statement I alone is not",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Each statement alone is sufficient"
+   "A": "Both statements together are sufficient, but neither alone is",
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
+   "D": "Each statement alone is sufficient",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
-   "A": "together they give 5",
-   "C": "Statement II alone still allows 1, 2 and other answers",
+   "B": "Statement II alone still allows 1, 2 and other answers",
+   "C": "Statement I alone still allows 1, 2 and other answers",
    "D": "Statement I alone still allows 1, 2 and other answers",
-   "E": "Statement I alone still allows 1, 2 and other answers"
+   "E": "together they give 5"
   }
  },
  {
@@ -765,19 +765,19 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "D",
   "time": 50,
   "options": {
-   "A": "Each statement alone is sufficient",
-   "B": "Both statements together are sufficient, but neither alone is",
+   "A": "Both statements together are not sufficient",
+   "B": "Each statement alone is sufficient",
    "C": "Statement II alone is sufficient, but Statement I alone is not",
-   "D": "Both statements together are not sufficient",
+   "D": "Both statements together are sufficient, but neither alone is",
    "E": "Statement I alone is sufficient, but Statement II alone is not"
   },
   "why": {
-   "A": "Statement I alone still allows B or D",
+   "A": "together they give B",
+   "B": "Statement I alone still allows B or D",
    "C": "Statement II alone still allows A, B and other answers",
-   "D": "together they give B",
    "E": "Statement I alone still allows B or D"
   }
  },
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "B",
   "time": 50,
   "options": {
-   "A": "Both statements together are not sufficient",
-   "B": "Statement II alone is sufficient, but Statement I alone is not",
-   "C": "Both statements together are sufficient, but neither alone is",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Each statement alone is sufficient"
+   "A": "Statement II alone is sufficient, but Statement I alone is not",
+   "B": "Statement I alone is sufficient, but Statement II alone is not",
+   "C": "Each statement alone is sufficient",
+   "D": "Both statements together are sufficient, but neither alone is",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
-   "A": "Statement I alone already gives C",
-   "B": "Statement II alone still allows B, C and other answers",
-   "C": "Statement I alone already gives C",
-   "E": "Statement II alone still allows B, C and other answers"
+   "A": "Statement II alone still allows B, C and other answers",
+   "C": "Statement II alone still allows B, C and other answers",
+   "D": "Statement I alone already gives C",
+   "E": "Statement I alone already gives C"
   }
  },
  {
@@ -857,19 +857,19 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "B",
   "time": 50,
   "options": {
-   "A": "Both statements together are not sufficient",
-   "B": "Statement II alone is sufficient, but Statement I alone is not",
-   "C": "Both statements together are sufficient, but neither alone is",
-   "D": "Each statement alone is sufficient",
+   "A": "Each statement alone is sufficient",
+   "B": "Both statements together are sufficient, but neither alone is",
+   "C": "Statement II alone is sufficient, but Statement I alone is not",
+   "D": "Both statements together are not sufficient",
    "E": "Statement I alone is sufficient, but Statement II alone is not"
   },
   "why": {
-   "A": "together they give E",
-   "B": "Statement II alone still allows A, B and other answers",
-   "D": "Statement I alone still allows C, D and other answers",
+   "A": "Statement I alone still allows C, D and other answers",
+   "C": "Statement II alone still allows A, B and other answers",
+   "D": "together they give E",
    "E": "Statement I alone still allows C, D and other answers"
   }
  },
@@ -903,20 +903,20 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "C",
   "time": 50,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Statement II alone is sufficient, but Statement I alone is not",
-   "C": "Each statement alone is sufficient",
+   "A": "Each statement alone is sufficient",
+   "B": "Both statements together are not sufficient",
+   "C": "Both statements together are sufficient, but neither alone is",
    "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Both statements together are not sufficient"
+   "E": "Statement II alone is sufficient, but Statement I alone is not"
   },
   "why": {
-   "B": "Statement II alone still allows Friday, Monday and other answers",
-   "C": "Statement I alone still allows Friday or Thursday",
+   "A": "Statement I alone still allows Friday or Thursday",
+   "B": "together they give Thursday",
    "D": "Statement I alone still allows Friday or Thursday",
-   "E": "together they give Thursday"
+   "E": "Statement II alone still allows Friday, Monday and other answers"
   }
  },
  {
@@ -949,19 +949,19 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "C",
   "time": 50,
   "options": {
-   "A": "Statement II alone is sufficient, but Statement I alone is not",
-   "B": "Each statement alone is sufficient",
-   "C": "Both statements together are not sufficient",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
+   "A": "Statement I alone is sufficient, but Statement II alone is not",
+   "B": "Both statements together are not sufficient",
+   "C": "Each statement alone is sufficient",
+   "D": "Statement II alone is sufficient, but Statement I alone is not",
    "E": "Both statements together are sufficient, but neither alone is"
   },
   "why": {
-   "A": "Statement I alone already gives floor 3",
-   "C": "Statement I alone already gives floor 3",
-   "D": "Statement II alone already gives floor 3",
+   "A": "Statement II alone already gives floor 3",
+   "B": "Statement I alone already gives floor 3",
+   "D": "Statement I alone already gives floor 3",
    "E": "Statement I alone already gives floor 3"
   }
  },
@@ -995,20 +995,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "B",
   "time": 50,
   "options": {
-   "A": "Statement II alone is sufficient, but Statement I alone is not",
-   "B": "Statement I alone is sufficient, but Statement II alone is not",
-   "C": "Both statements together are sufficient, but neither alone is",
-   "D": "Both statements together are not sufficient",
-   "E": "Each statement alone is sufficient"
+   "A": "Both statements together are sufficient, but neither alone is",
+   "B": "Both statements together are not sufficient",
+   "C": "Each statement alone is sufficient",
+   "D": "Statement I alone is sufficient, but Statement II alone is not",
+   "E": "Statement II alone is sufficient, but Statement I alone is not"
   },
   "why": {
-   "A": "Statement II alone still allows son, aunt and other answers",
-   "B": "Statement I alone still allows niece or nephew",
-   "C": "even together they allow niece or nephew",
-   "E": "Statement I alone still allows niece or nephew"
+   "A": "even together they allow niece or nephew",
+   "C": "Statement I alone still allows niece or nephew",
+   "D": "Statement I alone still allows niece or nephew",
+   "E": "Statement II alone still allows son, aunt and other answers"
   }
  },
  {
@@ -1041,20 +1041,20 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "A",
   "time": 50,
   "options": {
-   "A": "Statement I alone is sufficient, but Statement II alone is not",
-   "B": "Both statements together are not sufficient",
-   "C": "Both statements together are sufficient, but neither alone is",
+   "A": "Both statements together are not sufficient",
+   "B": "Each statement alone is sufficient",
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
    "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Each statement alone is sufficient"
+   "E": "Both statements together are sufficient, but neither alone is"
   },
   "why": {
-   "A": "Statement I alone still allows Q, R and other answers",
-   "C": "even together they allow Q, R and other answers",
+   "B": "Statement I alone still allows Q, R and other answers",
+   "C": "Statement I alone still allows Q, R and other answers",
    "D": "Statement II alone still allows P, Q and other answers",
-   "E": "Statement I alone still allows Q, R and other answers"
+   "E": "even together they allow Q, R and other answers"
   }
  },
  {
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "C",
   "time": 50,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
+   "A": "Each statement alone is sufficient",
    "B": "Statement II alone is sufficient, but Statement I alone is not",
-   "C": "Each statement alone is sufficient",
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
    "D": "Both statements together are not sufficient",
-   "E": "Statement I alone is sufficient, but Statement II alone is not"
+   "E": "Both statements together are sufficient, but neither alone is"
   },
   "why": {
-   "A": "Statement I alone already gives 10",
+   "A": "Statement II alone still allows 10, 7.81 and other answers",
    "B": "Statement II alone still allows 10, 7.81 and other answers",
-   "C": "Statement II alone still allows 10, 7.81 and other answers",
-   "D": "Statement I alone already gives 10"
+   "D": "Statement I alone already gives 10",
+   "E": "Statement I alone already gives 10"
   }
  },
  {
@@ -1133,20 +1133,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "D",
   "time": 50,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
+   "A": "Statement II alone is sufficient, but Statement I alone is not",
    "B": "Each statement alone is sufficient",
-   "C": "Both statements together are not sufficient",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Statement I alone is sufficient, but Statement II alone is not"
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
+   "D": "Both statements together are not sufficient",
+   "E": "Both statements together are sufficient, but neither alone is"
   },
   "why": {
-   "A": "even together they allow no or yes",
+   "A": "Statement II alone still allows no or yes",
    "B": "Statement I alone still allows no or yes",
-   "D": "Statement II alone still allows no or yes",
-   "E": "Statement I alone still allows no or yes"
+   "C": "Statement I alone still allows no or yes",
+   "E": "even together they allow no or yes"
   }
  },
  {
@@ -1182,16 +1182,16 @@
   "key": "B",
   "time": 50,
   "options": {
-   "A": "Statement I alone is sufficient, but Statement II alone is not",
+   "A": "Each statement alone is sufficient",
    "B": "Statement II alone is sufficient, but Statement I alone is not",
-   "C": "Each statement alone is sufficient",
-   "D": "Both statements together are sufficient, but neither alone is",
+   "C": "Both statements together are sufficient, but neither alone is",
+   "D": "Statement I alone is sufficient, but Statement II alone is not",
    "E": "Both statements together are not sufficient"
   },
   "why": {
    "A": "Statement I alone still allows Friday, Tuesday and other answers",
-   "C": "Statement I alone still allows Friday, Tuesday and other answers",
-   "D": "Statement II alone already gives Thursday",
+   "C": "Statement II alone already gives Thursday",
+   "D": "Statement I alone still allows Friday, Tuesday and other answers",
    "E": "Statement II alone already gives Thursday"
   }
  },
@@ -1225,19 +1225,19 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "D",
   "time": 50,
   "options": {
-   "A": "Statement I alone is sufficient, but Statement II alone is not",
-   "B": "Statement II alone is sufficient, but Statement I alone is not",
-   "C": "Both statements together are not sufficient",
-   "D": "Both statements together are sufficient, but neither alone is",
-   "E": "Each statement alone is sufficient"
+   "A": "Each statement alone is sufficient",
+   "B": "Both statements together are not sufficient",
+   "C": "Both statements together are sufficient, but neither alone is",
+   "D": "Statement I alone is sufficient, but Statement II alone is not",
+   "E": "Statement II alone is sufficient, but Statement I alone is not"
   },
   "why": {
-   "B": "Statement II alone still allows 1, 3 and other answers",
+   "A": "Statement II alone still allows 1, 3 and other answers",
+   "B": "Statement I alone already gives 27",
    "C": "Statement I alone already gives 27",
-   "D": "Statement I alone already gives 27",
    "E": "Statement II alone still allows 1, 3 and other answers"
   }
  },
@@ -1275,16 +1275,16 @@
   "time": 50,
   "options": {
    "A": "Each statement alone is sufficient",
-   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "B": "Both statements together are sufficient, but neither alone is",
    "C": "Both statements together are not sufficient",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Both statements together are sufficient, but neither alone is"
+   "D": "Statement II alone is sufficient, but Statement I alone is not",
+   "E": "Statement I alone is sufficient, but Statement II alone is not"
   },
   "why": {
    "A": "Statement I alone still allows no or yes",
-   "B": "Statement II alone still allows no or yes",
-   "D": "Statement I alone still allows no or yes",
-   "E": "even together they allow no or yes"
+   "B": "even together they allow no or yes",
+   "D": "Statement II alone still allows no or yes",
+   "E": "Statement I alone still allows no or yes"
   }
  },
  {
@@ -1317,19 +1317,19 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "B",
   "time": 50,
   "options": {
    "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Both statements together are not sufficient",
-   "C": "Statement II alone is sufficient, but Statement I alone is not",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Each statement alone is sufficient"
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "C": "Each statement alone is sufficient",
+   "D": "Both statements together are not sufficient",
+   "E": "Statement I alone is sufficient, but Statement II alone is not"
   },
   "why": {
    "A": "Statement II alone already gives O",
-   "B": "Statement II alone already gives O",
-   "D": "Statement I alone still allows M, N and other answers",
+   "C": "Statement I alone still allows M, N and other answers",
+   "D": "Statement II alone already gives O",
    "E": "Statement I alone still allows M, N and other answers"
   }
  },
@@ -1363,19 +1363,19 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "A",
   "time": 50,
   "options": {
-   "A": "Statement II alone is sufficient, but Statement I alone is not",
-   "B": "Both statements together are not sufficient",
-   "C": "Statement I alone is sufficient, but Statement II alone is not",
-   "D": "Each statement alone is sufficient",
-   "E": "Both statements together are sufficient, but neither alone is"
+   "A": "Each statement alone is sufficient",
+   "B": "Statement I alone is sufficient, but Statement II alone is not",
+   "C": "Both statements together are sufficient, but neither alone is",
+   "D": "Both statements together are not sufficient",
+   "E": "Statement II alone is sufficient, but Statement I alone is not"
   },
   "why": {
-   "A": "Statement I alone already gives Friday",
-   "B": "Statement I alone already gives Friday",
-   "C": "Statement II alone already gives Friday",
+   "B": "Statement II alone already gives Friday",
+   "C": "Statement I alone already gives Friday",
+   "D": "Statement I alone already gives Friday",
    "E": "Statement I alone already gives Friday"
   }
  },
@@ -1409,20 +1409,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "B",
   "time": 50,
   "options": {
-   "A": "Both statements together are not sufficient",
-   "B": "Each statement alone is sufficient",
+   "A": "Each statement alone is sufficient",
+   "B": "Statement I alone is sufficient, but Statement II alone is not",
    "C": "Both statements together are sufficient, but neither alone is",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Statement I alone is sufficient, but Statement II alone is not"
+   "D": "Both statements together are not sufficient",
+   "E": "Statement II alone is sufficient, but Statement I alone is not"
   },
   "why": {
-   "A": "Statement I alone already gives Tuesday",
-   "B": "Statement II alone still allows Friday, Monday and other answers",
+   "A": "Statement II alone still allows Friday, Monday and other answers",
    "C": "Statement I alone already gives Tuesday",
-   "D": "Statement II alone still allows Friday, Monday and other answers"
+   "D": "Statement I alone already gives Tuesday",
+   "E": "Statement II alone still allows Friday, Monday and other answers"
   }
  },
  {
@@ -1461,14 +1461,14 @@
    "A": "Statement II alone is sufficient, but Statement I alone is not",
    "B": "Both statements together are sufficient, but neither alone is",
    "C": "Each statement alone is sufficient",
-   "D": "Both statements together are not sufficient",
-   "E": "Statement I alone is sufficient, but Statement II alone is not"
+   "D": "Statement I alone is sufficient, but Statement II alone is not",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
    "A": "Statement I alone already gives 3",
    "B": "Statement I alone already gives 3",
-   "D": "Statement I alone already gives 3",
-   "E": "Statement II alone already gives 3"
+   "D": "Statement II alone already gives 3",
+   "E": "Statement I alone already gives 3"
   }
  },
  {
@@ -1501,20 +1501,20 @@
   "img": null,
   "width": 60,
   "no": 33,
-  "key": "E",
+  "key": "A",
   "time": 50,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Both statements together are not sufficient",
+   "A": "Statement II alone is sufficient, but Statement I alone is not",
+   "B": "Both statements together are sufficient, but neither alone is",
    "C": "Each statement alone is sufficient",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Statement II alone is sufficient, but Statement I alone is not"
+   "D": "Both statements together are not sufficient",
+   "E": "Statement I alone is sufficient, but Statement II alone is not"
   },
   "why": {
-   "A": "Statement II alone already gives yes",
    "B": "Statement II alone already gives yes",
    "C": "Statement I alone still allows no or yes",
-   "D": "Statement I alone still allows no or yes"
+   "D": "Statement II alone already gives yes",
+   "E": "Statement I alone still allows no or yes"
   }
  },
  {
@@ -1547,19 +1547,19 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "D",
   "time": 50,
   "options": {
-   "A": "Each statement alone is sufficient",
-   "B": "Both statements together are not sufficient",
+   "A": "Both statements together are sufficient, but neither alone is",
+   "B": "Statement I alone is sufficient, but Statement II alone is not",
    "C": "Statement II alone is sufficient, but Statement I alone is not",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Both statements together are sufficient, but neither alone is"
+   "D": "Each statement alone is sufficient",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
-   "B": "Statement I alone already gives yes",
+   "A": "Statement I alone already gives yes",
+   "B": "Statement II alone already gives yes",
    "C": "Statement I alone already gives yes",
-   "D": "Statement II alone already gives yes",
    "E": "Statement I alone already gives yes"
   }
  },
@@ -1597,16 +1597,16 @@
   "time": 50,
   "options": {
    "A": "Each statement alone is sufficient",
-   "B": "Both statements together are not sufficient",
+   "B": "Statement I alone is sufficient, but Statement II alone is not",
    "C": "Both statements together are sufficient, but neither alone is",
    "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Statement I alone is sufficient, but Statement II alone is not"
+   "E": "Both statements together are not sufficient"
   },
   "why": {
    "A": "Statement I alone still allows east, west and other answers",
-   "B": "together they give west",
+   "B": "Statement I alone still allows east, west and other answers",
    "D": "Statement II alone still allows east, west and other answers",
-   "E": "Statement I alone still allows east, west and other answers"
+   "E": "together they give west"
   }
  },
  {
@@ -1639,20 +1639,20 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "E",
   "time": 50,
   "options": {
-   "A": "Both statements together are not sufficient",
-   "B": "Statement I alone is sufficient, but Statement II alone is not",
-   "C": "Each statement alone is sufficient",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Both statements together are sufficient, but neither alone is"
+   "A": "Both statements together are sufficient, but neither alone is",
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
+   "D": "Each statement alone is sufficient",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
-   "B": "Statement I alone still allows 12, 13 and other answers",
+   "A": "even together they allow 16 or 24",
+   "B": "Statement II alone still allows 5, 6 and other answers",
    "C": "Statement I alone still allows 12, 13 and other answers",
-   "D": "Statement II alone still allows 5, 6 and other answers",
-   "E": "even together they allow 16 or 24"
+   "D": "Statement I alone still allows 12, 13 and other answers"
   }
  },
  {
@@ -1685,20 +1685,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "D",
   "time": 50,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "A": "Statement II alone is sufficient, but Statement I alone is not",
+   "B": "Both statements together are sufficient, but neither alone is",
    "C": "Statement I alone is sufficient, but Statement II alone is not",
-   "D": "Both statements together are not sufficient",
-   "E": "Each statement alone is sufficient"
+   "D": "Each statement alone is sufficient",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
    "A": "Statement I alone already gives yes",
    "B": "Statement I alone already gives yes",
    "C": "Statement II alone already gives yes",
-   "D": "Statement I alone already gives yes"
+   "E": "Statement I alone already gives yes"
   }
  },
  {
@@ -1731,20 +1731,20 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "A",
   "time": 50,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Statement II alone is sufficient, but Statement I alone is not",
-   "C": "Statement I alone is sufficient, but Statement II alone is not",
+   "A": "Statement I alone is sufficient, but Statement II alone is not",
+   "B": "Each statement alone is sufficient",
+   "C": "Statement II alone is sufficient, but Statement I alone is not",
    "D": "Both statements together are not sufficient",
-   "E": "Each statement alone is sufficient"
+   "E": "Both statements together are sufficient, but neither alone is"
   },
   "why": {
-   "A": "Statement I alone already gives 22",
    "B": "Statement II alone still allows 10, 11 and other answers",
+   "C": "Statement II alone still allows 10, 11 and other answers",
    "D": "Statement I alone already gives 22",
-   "E": "Statement II alone still allows 10, 11 and other answers"
+   "E": "Statement I alone already gives 22"
   }
  },
  {
@@ -1777,20 +1777,20 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "B",
   "time": 50,
   "options": {
-   "A": "Statement I alone is sufficient, but Statement II alone is not",
-   "B": "Both statements together are sufficient, but neither alone is",
-   "C": "Each statement alone is sufficient",
+   "A": "Both statements together are not sufficient",
+   "B": "Statement I alone is sufficient, but Statement II alone is not",
+   "C": "Both statements together are sufficient, but neither alone is",
    "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Both statements together are not sufficient"
+   "E": "Each statement alone is sufficient"
   },
   "why": {
-   "B": "Statement I alone already gives Wednesday",
-   "C": "Statement II alone still allows Tuesday, Thursday and other answers",
+   "A": "Statement I alone already gives Wednesday",
+   "C": "Statement I alone already gives Wednesday",
    "D": "Statement II alone still allows Tuesday, Thursday and other answers",
-   "E": "Statement I alone already gives Wednesday"
+   "E": "Statement II alone still allows Tuesday, Thursday and other answers"
   }
  },
  {
@@ -1823,20 +1823,20 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "E",
   "time": 50,
   "options": {
-   "A": "Each statement alone is sufficient",
+   "A": "Both statements together are sufficient, but neither alone is",
    "B": "Statement I alone is sufficient, but Statement II alone is not",
-   "C": "Both statements together are sufficient, but neither alone is",
-   "D": "Both statements together are not sufficient",
-   "E": "Statement II alone is sufficient, but Statement I alone is not"
+   "C": "Statement II alone is sufficient, but Statement I alone is not",
+   "D": "Each statement alone is sufficient",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
-   "A": "Statement I alone still allows Sunday or Saturday",
+   "A": "even together they allow Sunday or Saturday",
    "B": "Statement I alone still allows Sunday or Saturday",
-   "C": "even together they allow Sunday or Saturday",
-   "E": "Statement II alone still allows Sunday or Saturday"
+   "C": "Statement II alone still allows Sunday or Saturday",
+   "D": "Statement I alone still allows Sunday or Saturday"
   }
  },
  {
@@ -1869,20 +1869,20 @@
   "img": null,
   "width": 60,
   "no": 41,
-  "key": "D",
+  "key": "A",
   "time": 50,
   "options": {
-   "A": "Statement II alone is sufficient, but Statement I alone is not",
-   "B": "Each statement alone is sufficient",
-   "C": "Both statements together are not sufficient",
-   "D": "Both statements together are sufficient, but neither alone is",
-   "E": "Statement I alone is sufficient, but Statement II alone is not"
+   "A": "Both statements together are sufficient, but neither alone is",
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "C": "Each statement alone is sufficient",
+   "D": "Statement I alone is sufficient, but Statement II alone is not",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
-   "A": "Statement II alone still allows 0, 1 and other answers",
-   "B": "Statement I alone still allows 0, 1 and other answers",
-   "C": "together they give 16",
-   "E": "Statement I alone still allows 0, 1 and other answers"
+   "B": "Statement II alone still allows 0, 1 and other answers",
+   "C": "Statement I alone still allows 0, 1 and other answers",
+   "D": "Statement I alone still allows 0, 1 and other answers",
+   "E": "together they give 16"
   }
  },
  {
@@ -1915,20 +1915,20 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "D",
   "time": 50,
   "options": {
-   "A": "Both statements together are not sufficient",
-   "B": "Statement I alone is sufficient, but Statement II alone is not",
-   "C": "Each statement alone is sufficient",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Both statements together are sufficient, but neither alone is"
+   "A": "Both statements together are sufficient, but neither alone is",
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "C": "Both statements together are not sufficient",
+   "D": "Statement I alone is sufficient, but Statement II alone is not",
+   "E": "Each statement alone is sufficient"
   },
   "why": {
    "A": "Statement I alone already gives uncle",
-   "C": "Statement II alone still allows son, uncle and other answers",
-   "D": "Statement II alone still allows son, uncle and other answers",
-   "E": "Statement I alone already gives uncle"
+   "B": "Statement II alone still allows son, uncle and other answers",
+   "C": "Statement I alone already gives uncle",
+   "E": "Statement II alone still allows son, uncle and other answers"
   }
  },
  {
@@ -1961,20 +1961,20 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "E",
   "time": 50,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Both statements together are not sufficient",
-   "C": "Statement I alone is sufficient, but Statement II alone is not",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Each statement alone is sufficient"
+   "A": "Both statements together are not sufficient",
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "C": "Each statement alone is sufficient",
+   "D": "Statement I alone is sufficient, but Statement II alone is not",
+   "E": "Both statements together are sufficient, but neither alone is"
   },
   "why": {
-   "B": "together they give V",
+   "A": "together they give V",
+   "B": "Statement II alone still allows V, W and other answers",
    "C": "Statement I alone still allows V, X and other answers",
-   "D": "Statement II alone still allows V, W and other answers",
-   "E": "Statement I alone still allows V, X and other answers"
+   "D": "Statement I alone still allows V, X and other answers"
   }
  },
  {
@@ -2007,20 +2007,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "D",
   "time": 50,
   "options": {
-   "A": "Statement II alone is sufficient, but Statement I alone is not",
-   "B": "Each statement alone is sufficient",
+   "A": "Each statement alone is sufficient",
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
    "C": "Statement I alone is sufficient, but Statement II alone is not",
-   "D": "Both statements together are sufficient, but neither alone is",
-   "E": "Both statements together are not sufficient"
+   "D": "Both statements together are not sufficient",
+   "E": "Both statements together are sufficient, but neither alone is"
   },
   "why": {
-   "A": "Statement II alone still allows E, F and other answers",
-   "B": "Statement I alone still allows G or H",
+   "A": "Statement I alone still allows G or H",
+   "B": "Statement II alone still allows E, F and other answers",
    "C": "Statement I alone still allows G or H",
-   "D": "even together they allow G or H"
+   "E": "even together they allow G or H"
   }
  },
  {
@@ -2053,20 +2053,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "C",
   "time": 50,
   "options": {
-   "A": "Statement II alone is sufficient, but Statement I alone is not",
-   "B": "Both statements together are sufficient, but neither alone is",
-   "C": "Both statements together are not sufficient",
+   "A": "Each statement alone is sufficient",
+   "B": "Both statements together are not sufficient",
+   "C": "Statement II alone is sufficient, but Statement I alone is not",
    "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Each statement alone is sufficient"
+   "E": "Both statements together are sufficient, but neither alone is"
   },
   "why": {
+   "A": "Statement I alone still allows B or D",
    "B": "Statement II alone already gives D",
-   "C": "Statement II alone already gives D",
    "D": "Statement I alone still allows B or D",
-   "E": "Statement I alone still allows B or D"
+   "E": "Statement II alone already gives D"
   }
  },
  {
@@ -2099,20 +2099,20 @@
   "img": null,
   "width": 60,
   "no": 46,
-  "key": "D",
+  "key": "B",
   "time": 50,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Both statements together are not sufficient",
-   "C": "Each statement alone is sufficient",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Statement I alone is sufficient, but Statement II alone is not"
+   "A": "Each statement alone is sufficient",
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
+   "D": "Both statements together are sufficient, but neither alone is",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
-   "A": "Statement II alone already gives C",
-   "B": "Statement II alone already gives C",
+   "A": "Statement I alone still allows C or D",
    "C": "Statement I alone still allows C or D",
-   "E": "Statement I alone still allows C or D"
+   "D": "Statement II alone already gives C",
+   "E": "Statement II alone already gives C"
   }
  },
  {
@@ -2145,20 +2145,20 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "E",
   "time": 50,
   "options": {
-   "A": "Statement II alone is sufficient, but Statement I alone is not",
-   "B": "Both statements together are not sufficient",
-   "C": "Statement I alone is sufficient, but Statement II alone is not",
-   "D": "Each statement alone is sufficient",
-   "E": "Both statements together are sufficient, but neither alone is"
+   "A": "Both statements together are sufficient, but neither alone is",
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "C": "Each statement alone is sufficient",
+   "D": "Both statements together are not sufficient",
+   "E": "Statement I alone is sufficient, but Statement II alone is not"
   },
   "why": {
-   "A": "Statement II alone still allows da, pe and other answers",
-   "B": "Statement I alone already gives pe",
-   "D": "Statement II alone still allows da, pe and other answers",
-   "E": "Statement I alone already gives pe"
+   "A": "Statement I alone already gives pe",
+   "B": "Statement II alone still allows da, pe and other answers",
+   "C": "Statement II alone still allows da, pe and other answers",
+   "D": "Statement I alone already gives pe"
   }
  },
  {
@@ -2191,18 +2191,18 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "A",
   "time": 50,
   "options": {
-   "A": "Both statements together are not sufficient",
-   "B": "Statement II alone is sufficient, but Statement I alone is not",
-   "C": "Each statement alone is sufficient",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
+   "A": "Statement II alone is sufficient, but Statement I alone is not",
+   "B": "Statement I alone is sufficient, but Statement II alone is not",
+   "C": "Both statements together are not sufficient",
+   "D": "Each statement alone is sufficient",
    "E": "Both statements together are sufficient, but neither alone is"
   },
   "why": {
-   "A": "Statement II alone already gives 13",
-   "C": "Statement I alone still allows 0, 1 and other answers",
+   "B": "Statement I alone still allows 0, 1 and other answers",
+   "C": "Statement II alone already gives 13",
    "D": "Statement I alone still allows 0, 1 and other answers",
    "E": "Statement II alone already gives 13"
   }
@@ -2240,17 +2240,17 @@
   "key": "E",
   "time": 50,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Statement II alone is sufficient, but Statement I alone is not",
-   "C": "Statement I alone is sufficient, but Statement II alone is not",
-   "D": "Each statement alone is sufficient",
+   "A": "Each statement alone is sufficient",
+   "B": "Statement I alone is sufficient, but Statement II alone is not",
+   "C": "Both statements together are sufficient, but neither alone is",
+   "D": "Statement II alone is sufficient, but Statement I alone is not",
    "E": "Both statements together are not sufficient"
   },
   "why": {
-   "A": "even together they allow fa or lo",
-   "B": "Statement II alone still allows fa, lo and other answers",
-   "C": "Statement I alone still allows fa, lo and other answers",
-   "D": "Statement I alone still allows fa, lo and other answers"
+   "A": "Statement I alone still allows fa, lo and other answers",
+   "B": "Statement I alone still allows fa, lo and other answers",
+   "C": "even together they allow fa or lo",
+   "D": "Statement II alone still allows fa, lo and other answers"
   }
  },
  {
@@ -2283,20 +2283,20 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "C",
   "time": 50,
   "options": {
-   "A": "Both statements together are not sufficient",
-   "B": "Both statements together are sufficient, but neither alone is",
-   "C": "Statement I alone is sufficient, but Statement II alone is not",
-   "D": "Each statement alone is sufficient",
-   "E": "Statement II alone is sufficient, but Statement I alone is not"
+   "A": "Both statements together are sufficient, but neither alone is",
+   "B": "Both statements together are not sufficient",
+   "C": "Each statement alone is sufficient",
+   "D": "Statement II alone is sufficient, but Statement I alone is not",
+   "E": "Statement I alone is sufficient, but Statement II alone is not"
   },
   "why": {
    "A": "Statement I alone already gives yes",
    "B": "Statement I alone already gives yes",
-   "C": "Statement II alone already gives yes",
-   "E": "Statement I alone already gives yes"
+   "D": "Statement I alone already gives yes",
+   "E": "Statement II alone already gives yes"
   }
  },
  {
@@ -2329,19 +2329,19 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "A",
   "time": 80,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Each statement alone is sufficient",
-   "C": "Both statements together are not sufficient",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Statement I alone is sufficient, but Statement II alone is not"
+   "A": "Statement II alone is sufficient, but Statement I alone is not",
+   "B": "Both statements together are not sufficient",
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
+   "D": "Both statements together are sufficient, but neither alone is",
+   "E": "Each statement alone is sufficient"
   },
   "why": {
-   "A": "Statement II alone already gives A",
-   "B": "Statement I alone still allows A or C",
-   "C": "Statement II alone already gives A",
+   "B": "Statement II alone already gives A",
+   "C": "Statement I alone still allows A or C",
+   "D": "Statement II alone already gives A",
    "E": "Statement I alone still allows A or C"
   }
  },
@@ -2375,20 +2375,20 @@
   "img": null,
   "width": 60,
   "no": 52,
-  "key": "B",
+  "key": "E",
   "time": 80,
   "options": {
-   "A": "Each statement alone is sufficient",
-   "B": "Both statements together are not sufficient",
-   "C": "Both statements together are sufficient, but neither alone is",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Statement II alone is sufficient, but Statement I alone is not"
+   "A": "Both statements together are sufficient, but neither alone is",
+   "B": "Each statement alone is sufficient",
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
+   "D": "Statement II alone is sufficient, but Statement I alone is not",
+   "E": "Both statements together are not sufficient"
   },
   "why": {
-   "A": "Statement I alone still allows D, E and other answers",
-   "C": "even together they allow D or F",
-   "D": "Statement I alone still allows D, E and other answers",
-   "E": "Statement II alone still allows B, C and other answers"
+   "A": "even together they allow D or F",
+   "B": "Statement I alone still allows D, E and other answers",
+   "C": "Statement I alone still allows D, E and other answers",
+   "D": "Statement II alone still allows B, C and other answers"
   }
  },
  {
@@ -2424,17 +2424,17 @@
   "key": "E",
   "time": 80,
   "options": {
-   "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Both statements together are not sufficient",
-   "C": "Each statement alone is sufficient",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
+   "A": "Both statements together are not sufficient",
+   "B": "Each statement alone is sufficient",
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
+   "D": "Both statements together are sufficient, but neither alone is",
    "E": "Statement II alone is sufficient, but Statement I alone is not"
   },
   "why": {
    "A": "Statement II alone already gives yes",
-   "B": "Statement II alone already gives yes",
+   "B": "Statement I alone still allows no or yes",
    "C": "Statement I alone still allows no or yes",
-   "D": "Statement I alone still allows no or yes"
+   "D": "Statement II alone already gives yes"
   }
  },
  {
@@ -2471,14 +2471,14 @@
   "time": 80,
   "options": {
    "A": "Each statement alone is sufficient",
-   "B": "Both statements together are sufficient, but neither alone is",
-   "C": "Statement I alone is sufficient, but Statement II alone is not",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Both statements together are not sufficient"
+   "B": "Statement I alone is sufficient, but Statement II alone is not",
+   "C": "Both statements together are sufficient, but neither alone is",
+   "D": "Both statements together are not sufficient",
+   "E": "Statement II alone is sufficient, but Statement I alone is not"
   },
   "why": {
-   "B": "Statement I alone already gives Q",
-   "C": "Statement II alone already gives Q",
+   "B": "Statement II alone already gives Q",
+   "C": "Statement I alone already gives Q",
    "D": "Statement I alone already gives Q",
    "E": "Statement I alone already gives Q"
   }
@@ -2513,20 +2513,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "C",
   "time": 80,
   "options": {
    "A": "Both statements together are sufficient, but neither alone is",
-   "B": "Both statements together are not sufficient",
-   "C": "Statement I alone is sufficient, but Statement II alone is not",
-   "D": "Each statement alone is sufficient",
-   "E": "Statement II alone is sufficient, but Statement I alone is not"
+   "B": "Statement I alone is sufficient, but Statement II alone is not",
+   "C": "Statement II alone is sufficient, but Statement I alone is not",
+   "D": "Both statements together are not sufficient",
+   "E": "Each statement alone is sufficient"
   },
   "why": {
    "A": "Statement II alone already gives yes",
-   "B": "Statement II alone already gives yes",
-   "C": "Statement I alone still allows no or yes",
-   "D": "Statement I alone still allows no or yes"
+   "B": "Statement I alone still allows no or yes",
+   "D": "Statement II alone already gives yes",
+   "E": "Statement I alone still allows no or yes"
   }
  },
  {
@@ -2559,20 +2559,20 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "E",
   "time": 80,
   "options": {
-   "A": "Both statements together are not sufficient",
-   "B": "Each statement alone is sufficient",
-   "C": "Both statements together are sufficient, but neither alone is",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Statement I alone is sufficient, but Statement II alone is not"
+   "A": "Statement I alone is sufficient, but Statement II alone is not",
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "C": "Both statements together are not sufficient",
+   "D": "Both statements together are sufficient, but neither alone is",
+   "E": "Each statement alone is sufficient"
   },
   "why": {
-   "A": "Statement I alone already gives 2",
+   "A": "Statement II alone already gives 2",
+   "B": "Statement I alone already gives 2",
    "C": "Statement I alone already gives 2",
-   "D": "Statement I alone already gives 2",
-   "E": "Statement II alone already gives 2"
+   "D": "Statement I alone already gives 2"
   }
  },
  {
@@ -2605,20 +2605,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "D",
   "time": 80,
   "options": {
-   "A": "Statement I alone is sufficient, but Statement II alone is not",
-   "B": "Both statements together are sufficient, but neither alone is",
-   "C": "Each statement alone is sufficient",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Both statements together are not sufficient"
+   "A": "Each statement alone is sufficient",
+   "B": "Statement I alone is sufficient, but Statement II alone is not",
+   "C": "Both statements together are sufficient, but neither alone is",
+   "D": "Both statements together are not sufficient",
+   "E": "Statement II alone is sufficient, but Statement I alone is not"
   },
   "why": {
    "A": "Statement I alone still allows no or yes",
-   "B": "even together they allow no or yes",
-   "C": "Statement I alone still allows no or yes",
-   "D": "Statement II alone still allows no or yes"
+   "B": "Statement I alone still allows no or yes",
+   "C": "even together they allow no or yes",
+   "E": "Statement II alone still allows no or yes"
   }
  },
  {
@@ -2651,20 +2651,20 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "A",
   "time": 80,
   "options": {
-   "A": "Statement II alone is sufficient, but Statement I alone is not",
-   "B": "Statement I alone is sufficient, but Statement II alone is not",
-   "C": "Each statement alone is sufficient",
-   "D": "Both statements together are sufficient, but neither alone is",
-   "E": "Both statements together are not sufficient"
+   "A": "Each statement alone is sufficient",
+   "B": "Statement II alone is sufficient, but Statement I alone is not",
+   "C": "Both statements together are sufficient, but neither alone is",
+   "D": "Both statements together are not sufficient",
+   "E": "Statement I alone is sufficient, but Statement II alone is not"
   },
   "why": {
-   "A": "Statement I alone already gives uncle",
-   "B": "Statement II alone already gives uncle",
+   "B": "Statement I alone already gives uncle",
+   "C": "Statement I alone already gives uncle",
    "D": "Statement I alone already gives uncle",
-   "E": "Statement I alone already gives uncle"
+   "E": "Statement II alone already gives uncle"
   }
  },
  {
@@ -2700,17 +2700,17 @@
   "key": "B",
   "time": 80,
   "options": {
-   "A": "Each statement alone is sufficient",
+   "A": "Statement II alone is sufficient, but Statement I alone is not",
    "B": "Both statements together are not sufficient",
    "C": "Statement I alone is sufficient, but Statement II alone is not",
-   "D": "Statement II alone is sufficient, but Statement I alone is not",
-   "E": "Both statements together are sufficient, but neither alone is"
+   "D": "Both statements together are sufficient, but neither alone is",
+   "E": "Each statement alone is sufficient"
   },
   "why": {
-   "A": "Statement I alone still allows A, B and other answers",
+   "A": "Statement II alone still allows A, B and other answers",
    "C": "Statement I alone still allows A, B and other answers",
-   "D": "Statement II alone still allows A, B and other answers",
-   "E": "even together they allow B or D"
+   "D": "even together they allow B or D",
+   "E": "Statement I alone still allows A, B and other answers"
   }
  },
  {
@@ -2743,20 +2743,20 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "E",
   "time": 80,
   "options": {
-   "A": "Statement II alone is sufficient, but Statement I alone is not",
-   "B": "Each statement alone is sufficient",
-   "C": "Both statements together are sufficient, but neither alone is",
-   "D": "Statement I alone is sufficient, but Statement II alone is not",
-   "E": "Both statements together are not sufficient"
+   "A": "Each statement alone is sufficient",
+   "B": "Both statements together are not sufficient",
+   "C": "Statement I alone is sufficient, but Statement II alone is not",
+   "D": "Both statements together are sufficient, but neither alone is",
+   "E": "Statement II alone is sufficient, but Statement I alone is not"
   },
   "why": {
-   "B": "Statement I alone still allows Q, R and other answers",
-   "C": "Statement II alone already gives Q",
-   "D": "Statement I alone still allows Q, R and other answers",
-   "E": "Statement II alone already gives Q"
+   "A": "Statement I alone still allows Q, R and other answers",
+   "B": "Statement II alone already gives Q",
+   "C": "Statement I alone still allows Q, R and other answers",
+   "D": "Statement II alone already gives Q"
   }
  }
 ]

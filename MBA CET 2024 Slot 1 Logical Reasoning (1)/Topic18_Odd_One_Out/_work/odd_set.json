@@ -33,16 +33,16 @@
   "time": 25,
   "options": {
    "A": "266",
-   "B": "81",
-   "C": "36",
-   "D": "49",
-   "E": "256"
+   "B": "49",
+   "C": "256",
+   "D": "36",
+   "E": "81"
   },
   "why": {
-   "B": "fits: 81 = 9²",
-   "C": "fits: 36 = 6²",
-   "D": "fits: 49 = 7²",
-   "E": "fits: 256 = 16²"
+   "B": "fits: 49 = 7²",
+   "C": "fits: 256 = 16²",
+   "D": "fits: 36 = 6²",
+   "E": "fits: 81 = 9²"
   }
  },
  {
@@ -80,8 +80,8 @@
   "options": {
    "A": "119",
    "B": "63",
-   "C": "126",
-   "D": "70",
+   "C": "70",
+   "D": "126",
    "E": "110"
   },
   "why": {
@@ -125,9 +125,9 @@
   "time": 25,
   "options": {
    "A": "Narmada",
-   "B": "Ganga",
+   "B": "Godavari",
    "C": "Chilika",
-   "D": "Godavari",
+   "D": "Ganga",
    "E": "Krishna"
   },
   "why": {
@@ -167,19 +167,19 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "ONM",
-   "B": "SRQ",
-   "C": "JIH",
-   "D": "RQO",
-   "E": "TSR"
+   "A": "SRQ",
+   "B": "RQO",
+   "C": "TSR",
+   "D": "ONM",
+   "E": "JIH"
   },
   "why": {
    "A": "steps −1, −1",
-   "B": "steps −1, −1",
    "C": "steps −1, −1",
+   "D": "steps −1, −1",
    "E": "steps −1, −1"
   }
  },
@@ -213,20 +213,20 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "225",
-   "B": "729",
+   "A": "216",
+   "B": "512",
    "C": "125",
-   "D": "512",
-   "E": "216"
+   "D": "729",
+   "E": "225"
   },
   "why": {
-   "B": "fits: 729 = 9³",
+   "A": "fits: 216 = 6³",
+   "B": "fits: 512 = 8³",
    "C": "fits: 125 = 5³",
-   "D": "fits: 512 = 8³",
-   "E": "fits: 216 = 6³"
+   "D": "fits: 729 = 9³"
   }
  },
  {
@@ -259,19 +259,19 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "Trumpet",
-   "B": "Clarinet",
-   "C": "Flute",
-   "D": "Sitar",
-   "E": "Shehnai"
+   "A": "Sitar",
+   "B": "Flute",
+   "C": "Shehnai",
+   "D": "Clarinet",
+   "E": "Trumpet"
   },
   "why": {
-   "A": "belongs to the four wind instruments",
    "B": "belongs to the four wind instruments",
    "C": "belongs to the four wind instruments",
+   "D": "belongs to the four wind instruments",
    "E": "belongs to the four wind instruments"
   }
  },
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "LNP",
-   "B": "UWY",
-   "C": "TVX",
-   "D": "CEG",
-   "E": "DFI"
+   "A": "DFI",
+   "B": "TVX",
+   "C": "CEG",
+   "D": "LNP",
+   "E": "UWY"
   },
   "why": {
-   "A": "steps +2, +2",
    "B": "steps +2, +2",
    "C": "steps +2, +2",
-   "D": "steps +2, +2"
+   "D": "steps +2, +2",
+   "E": "steps +2, +2"
   }
  },
  {
@@ -351,19 +351,19 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "Root",
+   "A": "Flower",
    "B": "Leaf",
-   "C": "Stem",
-   "D": "Soil",
-   "E": "Flower"
+   "C": "Soil",
+   "D": "Stem",
+   "E": "Root"
   },
   "why": {
    "A": "belongs to the four parts of a plant",
    "B": "belongs to the four parts of a plant",
-   "C": "belongs to the four parts of a plant",
+   "D": "belongs to the four parts of a plant",
    "E": "belongs to the four parts of a plant"
   }
  },
@@ -401,9 +401,9 @@
   "time": 25,
   "options": {
    "A": "Mustard",
-   "B": "Wheat",
+   "B": "Barley",
    "C": "Rice",
-   "D": "Barley",
+   "D": "Wheat",
    "E": "Maize"
   },
   "why": {
@@ -443,19 +443,19 @@
   "img": null,
   "width": 60,
   "no": 10,
-  "key": "C",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "79",
+   "A": "73",
    "B": "83",
-   "C": "21",
-   "D": "73",
-   "E": "59"
+   "C": "59",
+   "D": "21",
+   "E": "79"
   },
   "why": {
    "A": "fits: prime",
    "B": "fits: prime",
-   "D": "fits: prime",
+   "C": "fits: prime",
    "E": "fits: prime"
   }
  },
@@ -489,20 +489,20 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "11 – 122",
-   "B": "12 – 143",
-   "C": "6 – 37",
-   "D": "9 – 82",
-   "E": "14 – 197"
+   "A": "9 – 82",
+   "B": "14 – 197",
+   "C": "11 – 122",
+   "D": "6 – 37",
+   "E": "12 – 143"
   },
   "why": {
    "A": "fits: b = a² + 1",
+   "B": "fits: b = a² + 1",
    "C": "fits: b = a² + 1",
-   "D": "fits: b = a² + 1",
-   "E": "fits: b = a² + 1"
+   "D": "fits: b = a² + 1"
   }
  },
  {
@@ -535,20 +535,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "730",
-   "B": "1332",
-   "C": "513",
-   "D": "344",
-   "E": "1025"
+   "B": "1025",
+   "C": "1332",
+   "D": "513",
+   "E": "344"
   },
   "why": {
    "A": "fits: 730 = 9³ + 1",
-   "B": "fits: 1332 = 11³ + 1",
-   "C": "fits: 513 = 8³ + 1",
-   "D": "fits: 344 = 7³ + 1"
+   "C": "fits: 1332 = 11³ + 1",
+   "D": "fits: 513 = 8³ + 1",
+   "E": "fits: 344 = 7³ + 1"
   }
  },
  {
@@ -581,18 +581,18 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Emu",
-   "B": "Peacock",
-   "C": "Penguin",
-   "D": "Kiwi",
+   "A": "Penguin",
+   "B": "Kiwi",
+   "C": "Peacock",
+   "D": "Emu",
    "E": "Ostrich"
   },
   "why": {
    "A": "belongs to the four birds that cannot fly",
-   "C": "belongs to the four birds that cannot fly",
+   "B": "belongs to the four birds that cannot fly",
    "D": "belongs to the four birds that cannot fly",
    "E": "belongs to the four birds that cannot fly"
   }
@@ -627,20 +627,20 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "9819",
-   "B": "5408",
-   "C": "4041",
-   "D": "7132",
-   "E": "6488"
+   "A": "4041",
+   "B": "7132",
+   "C": "6488",
+   "D": "5408",
+   "E": "9819"
   },
   "why": {
-   "A": "fits: 9819: 9 × 9 = 81",
-   "B": "fits: 5408: 5 × 8 = 40",
-   "C": "fits: 4041: 4 × 1 = 04",
-   "E": "fits: 6488: 6 × 8 = 48"
+   "A": "fits: 4041: 4 × 1 = 04",
+   "C": "fits: 6488: 6 × 8 = 48",
+   "D": "fits: 5408: 5 × 8 = 40",
+   "E": "fits: 9819: 9 × 9 = 81"
   }
  },
  {
@@ -673,20 +673,20 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "35",
-   "B": "143",
-   "C": "98",
-   "D": "195",
-   "E": "528"
+   "B": "98",
+   "C": "528",
+   "D": "143",
+   "E": "195"
   },
   "why": {
    "A": "fits: 35 = 6² − 1",
-   "B": "fits: 143 = 12² − 1",
-   "D": "fits: 195 = 14² − 1",
-   "E": "fits: 528 = 23² − 1"
+   "C": "fits: 528 = 23² − 1",
+   "D": "fits: 143 = 12² − 1",
+   "E": "fits: 195 = 14² − 1"
   }
  },
  {
@@ -719,20 +719,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "608",
-   "B": "891",
+   "B": "716",
    "C": "185",
-   "D": "950",
-   "E": "716"
+   "D": "891",
+   "E": "950"
   },
   "why": {
    "A": "fits: 6 + 0 + 8 = 14",
+   "B": "fits: 7 + 1 + 6 = 14",
    "C": "fits: 1 + 8 + 5 = 14",
-   "D": "fits: 9 + 5 + 0 = 14",
-   "E": "fits: 7 + 1 + 6 = 14"
+   "E": "fits: 9 + 5 + 0 = 14"
   }
  },
  {
@@ -765,17 +765,17 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Goat – Kid",
-   "B": "Horse – Mare",
-   "C": "Deer – Fawn",
+   "A": "Horse – Mare",
+   "B": "Goat – Kid",
+   "C": "Sheep – Lamb",
    "D": "Cow – Calf",
-   "E": "Sheep – Lamb"
+   "E": "Deer – Fawn"
   },
   "why": {
-   "A": "has the relation 'animal and its young one'",
+   "B": "has the relation 'animal and its young one'",
    "C": "has the relation 'animal and its young one'",
    "D": "has the relation 'animal and its young one'",
    "E": "has the relation 'animal and its young one'"
@@ -811,19 +811,19 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Inch",
-   "B": "Mile",
+   "A": "Mile",
+   "B": "Acre",
    "C": "Yard",
-   "D": "Acre",
+   "D": "Inch",
    "E": "Metre"
   },
   "why": {
    "A": "belongs to the four units of length",
-   "B": "belongs to the four units of length",
    "C": "belongs to the four units of length",
+   "D": "belongs to the four units of length",
    "E": "belongs to the four units of length"
   }
  },
@@ -857,19 +857,19 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Kerala",
-   "B": "Gujarat",
-   "C": "Jharkhand",
-   "D": "Goa",
-   "E": "Odisha"
+   "A": "Odisha",
+   "B": "Kerala",
+   "C": "Goa",
+   "D": "Jharkhand",
+   "E": "Gujarat"
   },
   "why": {
    "A": "belongs to the four states with a sea coast",
    "B": "belongs to the four states with a sea coast",
-   "D": "belongs to the four states with a sea coast",
+   "C": "belongs to the four states with a sea coast",
    "E": "belongs to the four states with a sea coast"
   }
  },
@@ -903,18 +903,18 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "dIfK",
-   "B": "mRpU",
-   "C": "aFdI",
-   "D": "gLjO",
-   "E": "fKiN"
+   "A": "mRpU",
+   "B": "aFdI",
+   "C": "dIfK",
+   "D": "fKiN",
+   "E": "gLjO"
   },
   "why": {
+   "A": "steps +5, −2, +5",
    "B": "steps +5, −2, +5",
-   "C": "steps +5, −2, +5",
    "D": "steps +5, −2, +5",
    "E": "steps +5, −2, +5"
   }
@@ -949,19 +949,19 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Farmer – Plough",
-   "B": "Baker – Bread",
-   "C": "Painter – Brush",
-   "D": "Tailor – Needle",
-   "E": "Barber – Scissors"
+   "A": "Painter – Brush",
+   "B": "Tailor – Needle",
+   "C": "Barber – Scissors",
+   "D": "Baker – Bread",
+   "E": "Farmer – Plough"
   },
   "why": {
    "A": "has the relation 'worker and tool'",
+   "B": "has the relation 'worker and tool'",
    "C": "has the relation 'worker and tool'",
-   "D": "has the relation 'worker and tool'",
    "E": "has the relation 'worker and tool'"
   }
  },
@@ -995,20 +995,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "437",
-   "B": "1517",
+   "A": "391",
+   "B": "437",
    "C": "1763",
-   "D": "391",
-   "E": "899"
+   "D": "899",
+   "E": "1517"
   },
   "why": {
-   "A": "fits: 437 = 19 × 23, primes next to each other",
-   "B": "fits: 1517 = 37 × 41, primes next to each other",
+   "B": "fits: 437 = 19 × 23, primes next to each other",
    "C": "fits: 1763 = 41 × 43, primes next to each other",
-   "E": "fits: 899 = 29 × 31, primes next to each other"
+   "D": "fits: 899 = 29 × 31, primes next to each other",
+   "E": "fits: 1517 = 37 × 41, primes next to each other"
   }
  },
  {
@@ -1044,11 +1044,11 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "Cube",
+   "A": "Cylinder",
    "B": "Circle",
-   "C": "Cylinder",
-   "D": "Cone",
-   "E": "Sphere"
+   "C": "Cone",
+   "D": "Sphere",
+   "E": "Cube"
   },
   "why": {
    "A": "belongs to the four solid shapes",
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "440",
-   "B": "660",
-   "C": "770",
-   "D": "297",
-   "E": "189"
+   "A": "660",
+   "B": "297",
+   "C": "189",
+   "D": "770",
+   "E": "440"
   },
   "why": {
-   "A": "fits: 440: 4 + 0 = 4",
-   "B": "fits: 660: 6 + 0 = 6",
-   "C": "fits: 770: 7 + 0 = 7",
-   "D": "fits: 297: 2 + 7 = 9"
+   "A": "fits: 660: 6 + 0 = 6",
+   "B": "fits: 297: 2 + 7 = 9",
+   "D": "fits: 770: 7 + 0 = 7",
+   "E": "fits: 440: 4 + 0 = 4"
   }
  },
  {
@@ -1133,19 +1133,19 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "CF9",
-   "B": "HB10",
-   "C": "JD15",
-   "D": "EK16",
+   "A": "HB10",
+   "B": "EK16",
+   "C": "CF9",
+   "D": "JD15",
    "E": "GN21"
   },
   "why": {
    "A": "fits: the number is the sum of the places of the letters",
    "B": "fits: the number is the sum of the places of the letters",
-   "D": "fits: the number is the sum of the places of the letters",
+   "C": "fits: the number is the sum of the places of the letters",
    "E": "fits: the number is the sum of the places of the letters"
   }
  },
@@ -1179,20 +1179,20 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Arrive – Depart",
-   "B": "Vacant – Empty",
-   "C": "Victory – Defeat",
-   "D": "Praise – Blame",
-   "E": "Ancient – Modern"
+   "A": "Praise – Blame",
+   "B": "Victory – Defeat",
+   "C": "Ancient – Modern",
+   "D": "Arrive – Depart",
+   "E": "Vacant – Empty"
   },
   "why": {
    "A": "has the relation 'opposite words'",
+   "B": "has the relation 'opposite words'",
    "C": "has the relation 'opposite words'",
-   "D": "has the relation 'opposite words'",
-   "E": "has the relation 'opposite words'"
+   "D": "has the relation 'opposite words'"
   }
  },
  {
@@ -1225,17 +1225,17 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "24 – 72",
-   "B": "27 – 83",
-   "C": "18 – 56",
-   "D": "21 – 65",
-   "E": "13 – 41"
+   "A": "18 – 56",
+   "B": "24 – 72",
+   "C": "27 – 83",
+   "D": "13 – 41",
+   "E": "21 – 65"
   },
   "why": {
-   "B": "fits: b = 3a + 2",
+   "A": "fits: b = 3a + 2",
    "C": "fits: b = 3a + 2",
    "D": "fits: b = 3a + 2",
    "E": "fits: b = 3a + 2"
@@ -1271,19 +1271,19 @@
   "img": null,
   "width": 60,
   "no": 28,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "458",
-   "B": "589",
-   "C": "487",
-   "D": "128",
+   "B": "128",
+   "C": "589",
+   "D": "487",
    "E": "467"
   },
   "why": {
    "A": "fits: the digits of 458 grow from left to right",
-   "B": "fits: the digits of 589 grow from left to right",
-   "D": "fits: the digits of 128 grow from left to right",
+   "B": "fits: the digits of 128 grow from left to right",
+   "C": "fits: the digits of 589 grow from left to right",
    "E": "fits: the digits of 467 grow from left to right"
   }
  },
@@ -1317,20 +1317,20 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "August",
-   "B": "July",
-   "C": "June",
-   "D": "May",
-   "E": "March"
+   "A": "July",
+   "B": "August",
+   "C": "May",
+   "D": "March",
+   "E": "June"
   },
   "why": {
    "A": "belongs to the four months with 31 days",
    "B": "belongs to the four months with 31 days",
-   "D": "belongs to the four months with 31 days",
-   "E": "belongs to the four months with 31 days"
+   "C": "belongs to the four months with 31 days",
+   "D": "belongs to the four months with 31 days"
   }
  },
  {
@@ -1366,11 +1366,11 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "JQ",
-   "B": "MN",
-   "C": "OL",
+   "A": "OL",
+   "B": "JQ",
+   "C": "LO",
    "D": "NN",
-   "E": "LO"
+   "E": "MN"
   },
   "why": {
    "A": "the two letters are opposite (their places add up to 27)",
@@ -1412,10 +1412,10 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "BdGi",
-   "B": "OqTv",
-   "C": "AcFh",
-   "D": "FhKm",
+   "A": "AcFh",
+   "B": "FhKm",
+   "C": "BdGi",
+   "D": "OqTv",
    "E": "NpRt"
   },
   "why": {
@@ -1455,19 +1455,19 @@
   "img": null,
   "width": 60,
   "no": 32,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Liver",
-   "B": "Lung",
-   "C": "Nose",
-   "D": "Kidney",
-   "E": "Heart"
+   "A": "Heart",
+   "B": "Kidney",
+   "C": "Liver",
+   "D": "Nose",
+   "E": "Lung"
   },
   "why": {
    "A": "belongs to the four organs inside the body",
    "B": "belongs to the four organs inside the body",
-   "D": "belongs to the four organs inside the body",
+   "C": "belongs to the four organs inside the body",
    "E": "belongs to the four organs inside the body"
   }
  },
@@ -1501,20 +1501,20 @@
   "img": null,
   "width": 60,
   "no": 33,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "357",
-   "B": "255",
-   "C": "442",
-   "D": "136",
-   "E": "490"
+   "A": "442",
+   "B": "136",
+   "C": "490",
+   "D": "357",
+   "E": "255"
   },
   "why": {
-   "A": "fits: 357 = 17 × 21",
-   "B": "fits: 255 = 17 × 15",
-   "C": "fits: 442 = 17 × 26",
-   "D": "fits: 136 = 17 × 8"
+   "A": "fits: 442 = 17 × 26",
+   "B": "fits: 136 = 17 × 8",
+   "D": "fits: 357 = 17 × 21",
+   "E": "fits: 255 = 17 × 15"
   }
  },
  {
@@ -1547,20 +1547,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "K122",
+   "A": "E25",
    "B": "I81",
    "C": "N196",
-   "D": "E25",
-   "E": "L144"
+   "D": "L144",
+   "E": "K122"
   },
   "why": {
+   "A": "fits: the number is the square of the place of the letter",
    "B": "fits: the number is the square of the place of the letter",
    "C": "fits: the number is the square of the place of the letter",
-   "D": "fits: the number is the square of the place of the letter",
-   "E": "fits: the number is the square of the place of the letter"
+   "D": "fits: the number is the square of the place of the letter"
   }
  },
  {
@@ -1597,15 +1597,15 @@
   "time": 45,
   "options": {
    "A": "188",
-   "B": "326",
+   "B": "248",
    "C": "396",
-   "D": "248",
+   "D": "326",
    "E": "166"
   },
   "why": {
    "A": "fits: 188: 1 × 8 = 8",
-   "B": "fits: 326: 3 × 2 = 6",
-   "D": "fits: 248: 2 × 4 = 8",
+   "B": "fits: 248: 2 × 4 = 8",
+   "D": "fits: 326: 3 × 2 = 6",
    "E": "fits: 166: 1 × 6 = 6"
   }
  },
@@ -1643,9 +1643,9 @@
   "time": 45,
   "options": {
    "A": "ROS",
-   "B": "EBG",
-   "C": "IFK",
-   "D": "FCH",
+   "B": "IFK",
+   "C": "FCH",
+   "D": "EBG",
    "E": "WTY"
   },
   "why": {
@@ -1688,16 +1688,16 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "221",
-   "B": "351",
-   "C": "234",
+   "A": "351",
+   "B": "234",
+   "C": "221",
    "D": "338",
    "E": "107"
   },
   "why": {
-   "A": "fits: 221 = 13 × 17",
-   "B": "fits: 351 = 13 × 27",
-   "C": "fits: 234 = 13 × 18",
+   "A": "fits: 351 = 13 × 27",
+   "B": "fits: 234 = 13 × 18",
+   "C": "fits: 221 = 13 × 17",
    "D": "fits: 338 = 13 × 26"
   }
  },
@@ -1731,19 +1731,19 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "LPN",
    "B": "UYW",
-   "C": "NRQ",
-   "D": "CGE",
+   "C": "CGE",
+   "D": "NRQ",
    "E": "JNL"
   },
   "why": {
    "A": "steps +4, −2",
    "B": "steps +4, −2",
-   "D": "steps +4, −2",
+   "C": "steps +4, −2",
    "E": "steps +4, −2"
   }
  },
@@ -1777,20 +1777,20 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Tree – Branch",
-   "B": "Petal – Flower",
-   "C": "Page – Book",
+   "A": "Petal – Flower",
+   "B": "Page – Book",
+   "C": "Sole – Shoe",
    "D": "Toe – Foot",
-   "E": "Sole – Shoe"
+   "E": "Tree – Branch"
   },
   "why": {
+   "A": "has the relation 'part first, whole second'",
    "B": "has the relation 'part first, whole second'",
    "C": "has the relation 'part first, whole second'",
-   "D": "has the relation 'part first, whole second'",
-   "E": "has the relation 'part first, whole second'"
+   "D": "has the relation 'part first, whole second'"
   }
  },
  {
@@ -1823,19 +1823,19 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "LMO",
-   "B": "RSI",
-   "C": "IJR",
-   "D": "GHS",
-   "E": "VWE"
+   "A": "IJR",
+   "B": "GHS",
+   "C": "RSI",
+   "D": "VWE",
+   "E": "LMO"
   },
   "why": {
    "A": "a letter, the next letter and the opposite of the first",
-   "B": "a letter, the next letter and the opposite of the first",
    "C": "a letter, the next letter and the opposite of the first",
+   "D": "a letter, the next letter and the opposite of the first",
    "E": "a letter, the next letter and the opposite of the first"
   }
  },
@@ -1869,19 +1869,19 @@
   "img": null,
   "width": 60,
   "no": 41,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "CFEH",
    "B": "BEDG",
-   "C": "QTSV",
-   "D": "DGFH",
-   "E": "LONQ"
+   "C": "DGFH",
+   "D": "LONQ",
+   "E": "QTSV"
   },
   "why": {
    "A": "steps +3, −1, +3",
    "B": "steps +3, −1, +3",
-   "C": "steps +3, −1, +3",
+   "D": "steps +3, −1, +3",
    "E": "steps +3, −1, +3"
   }
  },
@@ -1915,20 +1915,20 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "30",
-   "B": "464",
-   "C": "240",
-   "D": "72",
-   "E": "90"
+   "A": "90",
+   "B": "30",
+   "C": "464",
+   "D": "240",
+   "E": "72"
   },
   "why": {
-   "A": "fits: 30 = 5 × 6",
-   "C": "fits: 240 = 15 × 16",
-   "D": "fits: 72 = 8 × 9",
-   "E": "fits: 90 = 9 × 10"
+   "A": "fits: 90 = 9 × 10",
+   "B": "fits: 30 = 5 × 6",
+   "D": "fits: 240 = 15 × 16",
+   "E": "fits: 72 = 8 × 9"
   }
  },
  {
@@ -1961,19 +1961,19 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Mare",
-   "B": "Bull",
+   "A": "Ram",
+   "B": "Stallion",
    "C": "Cock",
-   "D": "Ram",
-   "E": "Stallion"
+   "D": "Mare",
+   "E": "Bull"
   },
   "why": {
+   "A": "belongs to the four male animals",
    "B": "belongs to the four male animals",
    "C": "belongs to the four male animals",
-   "D": "belongs to the four male animals",
    "E": "belongs to the four male animals"
   }
  },
@@ -2007,20 +2007,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Herd",
-   "B": "Swarm",
-   "C": "Flock",
+   "A": "Swarm",
+   "B": "Flock",
+   "C": "Hoof",
    "D": "Pack",
-   "E": "Hoof"
+   "E": "Herd"
   },
   "why": {
    "A": "belongs to the four words for a group of animals",
    "B": "belongs to the four words for a group of animals",
-   "C": "belongs to the four words for a group of animals",
-   "D": "belongs to the four words for a group of animals"
+   "D": "belongs to the four words for a group of animals",
+   "E": "belongs to the four words for a group of animals"
   }
  },
  {
@@ -2057,10 +2057,10 @@
   "time": 45,
   "options": {
    "A": "Butterfly",
-   "B": "Snake",
+   "B": "Frog",
    "C": "Sparrow",
-   "D": "Frog",
-   "E": "Trout"
+   "D": "Trout",
+   "E": "Snake"
   },
   "why": {
    "B": "belongs to the four animals with a backbone",
@@ -2099,20 +2099,20 @@
   "img": null,
   "width": 60,
   "no": 46,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Scream",
+   "A": "Shout",
    "B": "Yell",
-   "C": "Shout",
-   "D": "Whisper",
-   "E": "Bawl"
+   "C": "Bawl",
+   "D": "Scream",
+   "E": "Whisper"
   },
   "why": {
    "A": "belongs to the four words that mean to say loudly",
    "B": "belongs to the four words that mean to say loudly",
    "C": "belongs to the four words that mean to say loudly",
-   "E": "belongs to the four words that mean to say loudly"
+   "D": "belongs to the four words that mean to say loudly"
   }
  },
  {
@@ -2145,20 +2145,20 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "728",
-   "B": "342",
-   "C": "575",
-   "D": "511",
-   "E": "999"
+   "A": "999",
+   "B": "575",
+   "C": "728",
+   "D": "342",
+   "E": "511"
   },
   "why": {
-   "A": "fits: 728 = 9³ − 1",
-   "B": "fits: 342 = 7³ − 1",
-   "D": "fits: 511 = 8³ − 1",
-   "E": "fits: 999 = 10³ − 1"
+   "A": "fits: 999 = 10³ − 1",
+   "C": "fits: 728 = 9³ − 1",
+   "D": "fits: 342 = 7³ − 1",
+   "E": "fits: 511 = 8³ − 1"
   }
  },
  {
@@ -2191,17 +2191,17 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "JKMN",
-   "B": "EFIJ",
-   "C": "HIKL",
+   "A": "EFIJ",
+   "B": "HIKL",
+   "C": "BCEF",
    "D": "GHJK",
-   "E": "BCEF"
+   "E": "JKMN"
   },
   "why": {
-   "A": "steps +1, +2, +1",
+   "B": "steps +1, +2, +1",
    "C": "steps +1, +2, +1",
    "D": "steps +1, +2, +1",
    "E": "steps +1, +2, +1"
@@ -2237,20 +2237,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "362",
+   "A": "530",
    "B": "145",
-   "C": "290",
-   "D": "530",
-   "E": "627"
+   "C": "627",
+   "D": "290",
+   "E": "362"
   },
   "why": {
-   "A": "fits: 362 = 19² + 1",
+   "A": "fits: 530 = 23² + 1",
    "B": "fits: 145 = 12² + 1",
-   "C": "fits: 290 = 17² + 1",
-   "D": "fits: 530 = 23² + 1"
+   "D": "fits: 290 = 17² + 1",
+   "E": "fits: 362 = 19² + 1"
   }
  },
  {
@@ -2283,20 +2283,20 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "202",
-   "B": "262",
+   "A": "262",
+   "B": "755",
    "C": "232",
-   "D": "755",
-   "E": "808"
+   "D": "808",
+   "E": "202"
   },
   "why": {
-   "A": "fits: 202 reads the same from both ends",
-   "B": "fits: 262 reads the same from both ends",
+   "A": "fits: 262 reads the same from both ends",
    "C": "fits: 232 reads the same from both ends",
-   "E": "fits: 808 reads the same from both ends"
+   "D": "fits: 808 reads the same from both ends",
+   "E": "fits: 202 reads the same from both ends"
   }
  },
  {
@@ -2329,20 +2329,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "961",
-   "B": "529",
-   "C": "1849",
-   "D": "1521",
-   "E": "841"
+   "A": "1521",
+   "B": "1849",
+   "C": "841",
+   "D": "961",
+   "E": "529"
   },
   "why": {
-   "A": "fits: 961 = 31², and 31 is prime",
-   "B": "fits: 529 = 23², and 23 is prime",
-   "C": "fits: 1849 = 43², and 43 is prime",
-   "E": "fits: 841 = 29², and 29 is prime"
+   "B": "fits: 1849 = 43², and 43 is prime",
+   "C": "fits: 841 = 29², and 29 is prime",
+   "D": "fits: 961 = 31², and 31 is prime",
+   "E": "fits: 529 = 23², and 23 is prime"
   }
  },
  {
@@ -2375,18 +2375,18 @@
   "img": null,
   "width": 60,
   "no": 52,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "8 – 504",
-   "B": "7 – 342",
-   "C": "3 – 24",
-   "D": "6 – 210",
-   "E": "5 – 120"
+   "A": "3 – 24",
+   "B": "6 – 210",
+   "C": "7 – 342",
+   "D": "5 – 120",
+   "E": "8 – 504"
   },
   "why": {
    "A": "fits: b = a³ − a",
-   "C": "fits: b = a³ − a",
+   "B": "fits: b = a³ − a",
    "D": "fits: b = a³ − a",
    "E": "fits: b = a³ − a"
   }
@@ -2421,20 +2421,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "BGCFD",
-   "B": "RWSVT",
-   "C": "MRNQO",
-   "D": "EJFIG",
-   "E": "QVRUT"
+   "A": "RWSVT",
+   "B": "QVRUT",
+   "C": "EJFIG",
+   "D": "BGCFD",
+   "E": "MRNQO"
   },
   "why": {
    "A": "steps +5, −4, +3, −2",
-   "B": "steps +5, −4, +3, −2",
    "C": "steps +5, −4, +3, −2",
-   "D": "steps +5, −4, +3, −2"
+   "D": "steps +5, −4, +3, −2",
+   "E": "steps +5, −4, +3, −2"
   }
  },
  {
@@ -2467,20 +2467,20 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "732",
-   "B": "578",
-   "C": "123",
-   "D": "843",
-   "E": "146"
+   "A": "123",
+   "B": "146",
+   "C": "843",
+   "D": "578",
+   "E": "732"
   },
   "why": {
-   "B": "fits: 578 = 24² + 2",
-   "C": "fits: 123 = 11² + 2",
-   "D": "fits: 843 = 29² + 2",
-   "E": "fits: 146 = 12² + 2"
+   "A": "fits: 123 = 11² + 2",
+   "B": "fits: 146 = 12² + 2",
+   "C": "fits: 843 = 29² + 2",
+   "D": "fits: 578 = 24² + 2"
   }
  },
  {
@@ -2513,20 +2513,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "March",
-   "B": "Trudge",
-   "C": "Stride",
-   "D": "Stroll",
-   "E": "Recline"
+   "A": "Trudge",
+   "B": "Stroll",
+   "C": "March",
+   "D": "Recline",
+   "E": "Stride"
   },
   "why": {
    "A": "belongs to the four words for walking",
    "B": "belongs to the four words for walking",
    "C": "belongs to the four words for walking",
-   "D": "belongs to the four words for walking"
+   "E": "belongs to the four words for walking"
   }
  },
  {
@@ -2562,11 +2562,11 @@
   "key": "B",
   "time": 75,
   "options": {
-   "A": "(8, 3, 73)",
+   "A": "(3, 5, 34)",
    "B": "(9, 5, 96)",
-   "C": "(3, 5, 34)",
-   "D": "(6, 2, 40)",
-   "E": "(7, 4, 65)"
+   "C": "(7, 4, 65)",
+   "D": "(8, 3, 73)",
+   "E": "(6, 2, 40)"
   },
   "why": {
    "A": "fits: c = a² + b²",
@@ -2608,10 +2608,10 @@
   "key": "E",
   "time": 75,
   "options": {
-   "A": "Nest",
-   "B": "Hive",
-   "C": "Burrow",
-   "D": "Web",
+   "A": "Web",
+   "B": "Burrow",
+   "C": "Hive",
+   "D": "Nest",
    "E": "Kennel"
   },
   "why": {
@@ -2651,18 +2651,18 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "CDFIM",
-   "B": "JKMPT",
-   "C": "DEGKN",
-   "D": "ABDGK",
-   "E": "GHJMQ"
+   "A": "DEGKN",
+   "B": "ABDGK",
+   "C": "GHJMQ",
+   "D": "CDFIM",
+   "E": "JKMPT"
   },
   "why": {
-   "A": "steps +1, +2, +3, +4",
    "B": "steps +1, +2, +3, +4",
+   "C": "steps +1, +2, +3, +4",
    "D": "steps +1, +2, +3, +4",
    "E": "steps +1, +2, +3, +4"
   }
@@ -2697,17 +2697,17 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "(6, 9, 60)",
-   "B": "(9, 6, 60)",
+   "A": "(9, 6, 60)",
+   "B": "(12, 3, 48)",
    "C": "(4, 7, 32)",
-   "D": "(8, 5, 48)",
-   "E": "(12, 3, 48)"
+   "D": "(6, 9, 60)",
+   "E": "(8, 5, 48)"
   },
   "why": {
-   "A": "fits: c = a × b + a",
+   "B": "fits: c = a × b + a",
    "C": "fits: c = a × b + a",
    "D": "fits: c = a × b + a",
    "E": "fits: c = a × b + a"
@@ -2743,19 +2743,19 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "14 – 196",
-   "B": "15 – 210",
-   "C": "12 – 132",
-   "D": "9 – 72",
-   "E": "21 – 420"
+   "A": "15 – 210",
+   "B": "12 – 132",
+   "C": "21 – 420",
+   "D": "14 – 196",
+   "E": "9 – 72"
   },
   "why": {
+   "A": "fits: b = a² − a",
    "B": "fits: b = a² − a",
    "C": "fits: b = a² − a",
-   "D": "fits: b = a² − a",
    "E": "fits: b = a² − a"
   }
  }

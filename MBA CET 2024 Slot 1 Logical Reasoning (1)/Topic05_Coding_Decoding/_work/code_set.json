@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "39641",
-   "B": "93641",
-   "C": "39642",
-   "D": "39614",
-   "E": "14693"
+   "A": "14693",
+   "B": "39641",
+   "C": "39614",
+   "D": "39642",
+   "E": "93641"
   },
   "why": {
-   "B": "first two digits exchanged",
-   "C": "last digit read wrongly",
-   "D": "last two digits exchanged",
-   "E": "written backwards"
+   "A": "written backwards",
+   "C": "last two digits exchanged",
+   "D": "last digit read wrongly",
+   "E": "first two digits exchanged"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "DZIO",
-   "B": "DYIN",
-   "C": "NIZD",
-   "D": "EAJO",
-   "E": "DZIN"
+   "A": "DZIN",
+   "B": "EAJO",
+   "C": "DZIO",
+   "D": "DYIN",
+   "E": "NIZD"
   },
   "why": {
-   "A": "last letter one step off",
-   "B": "second letter one step off",
-   "C": "right letters, written backwards",
-   "D": "uses the rule 'opposite letters, then each letter +1'"
+   "B": "uses the rule 'opposite letters, then each letter +1'",
+   "C": "last letter one step off",
+   "D": "second letter one step off",
+   "E": "right letters, written backwards"
   }
  },
  {
@@ -121,20 +121,20 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "SETSIS",
-   "B": "SISTER",
-   "C": "RETSIS",
-   "D": "RETSIT",
-   "E": "RDTSIS"
+   "A": "RDTSIS",
+   "B": "RETSIS",
+   "C": "RETSIT",
+   "D": "SISTER",
+   "E": "SETSIS"
   },
   "why": {
-   "A": "first letter one step off",
-   "B": "right letters, written backwards",
-   "D": "last letter one step off",
-   "E": "second letter one step off"
+   "A": "second letter one step off",
+   "C": "last letter one step off",
+   "D": "right letters, written backwards",
+   "E": "first letter one step off"
   }
  },
  {
@@ -167,20 +167,20 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "Pen",
-   "B": "Spoon",
-   "C": "Cup",
-   "D": "Knife",
-   "E": "Plate"
+   "A": "Spoon",
+   "B": "Pen",
+   "C": "Plate",
+   "D": "Cup",
+   "E": "Knife"
   },
   "why": {
-   "A": "is the real answer before the names are changed",
-   "B": "goes one step too far",
+   "A": "goes one step too far",
+   "B": "is the real answer before the names are changed",
    "C": "is not the new name of pen",
-   "E": "is not the new name of pen"
+   "D": "is not the new name of pen"
   }
  },
  {
@@ -213,18 +213,18 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "718025",
-   "B": "178025",
-   "C": "718026",
+   "A": "178025",
+   "B": "718026",
+   "C": "718025",
    "D": "718052",
    "E": "520817"
   },
   "why": {
-   "B": "first two digits exchanged",
-   "C": "last digit read wrongly",
+   "A": "first two digits exchanged",
+   "B": "last digit read wrongly",
    "D": "last two digits exchanged",
    "E": "written backwards"
   }
@@ -262,17 +262,17 @@
   "key": "D",
   "time": 25,
   "options": {
-   "A": "BFZHQ",
-   "B": "WBUCL",
-   "C": "BGZHR",
+   "A": "BGZHR",
+   "B": "BFZHQ",
+   "C": "QHZGB",
    "D": "BGZHQ",
-   "E": "QHZGB"
+   "E": "WBUCL"
   },
   "why": {
-   "A": "second letter one step off",
-   "B": "uses the rule 'each letter −6'",
-   "C": "last letter one step off",
-   "E": "right letters, written backwards"
+   "A": "last letter one step off",
+   "B": "second letter one step off",
+   "C": "right letters, written backwards",
+   "E": "uses the rule 'each letter −6'"
   }
  },
  {
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "B",
   "time": 25,
   "options": {
    "A": "White",
-   "B": "Black",
-   "C": "Yellow",
-   "D": "Red",
-   "E": "Blue"
+   "B": "Blue",
+   "C": "Red",
+   "D": "Black",
+   "E": "Yellow"
   },
   "why": {
    "A": "is the real answer before the names are changed",
-   "B": "goes one step too far",
    "C": "is not the new name of white",
-   "D": "is not the new name of white"
+   "D": "goes one step too far",
+   "E": "is not the new name of white"
   }
  },
  {
@@ -351,20 +351,20 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "TENALQ",
-   "B": "PLANET",
-   "C": "TDNALP",
-   "D": "TENALP",
-   "E": "UENALP"
+   "A": "TDNALP",
+   "B": "UENALP",
+   "C": "TENALP",
+   "D": "TENALQ",
+   "E": "PLANET"
   },
   "why": {
-   "A": "last letter one step off",
-   "B": "right letters, written backwards",
-   "C": "second letter one step off",
-   "E": "first letter one step off"
+   "A": "second letter one step off",
+   "B": "first letter one step off",
+   "D": "last letter one step off",
+   "E": "right letters, written backwards"
   }
  },
  {
@@ -397,20 +397,20 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "SPBE",
+   "A": "ZWIL",
    "B": "EBPS",
    "C": "SOBE",
-   "D": "ZWIL",
-   "E": "SPBF"
+   "D": "SPBF",
+   "E": "SPBE"
   },
   "why": {
+   "A": "uses the rule 'each letter +8'",
    "B": "right letters, written backwards",
    "C": "second letter one step off",
-   "D": "uses the rule 'each letter +8'",
-   "E": "last letter one step off"
+   "D": "last letter one step off"
   }
  },
  {
@@ -443,20 +443,20 @@
   "img": null,
   "width": 60,
   "no": 10,
-  "key": "C",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "URHT",
-   "B": "UQHS",
-   "C": "URHS",
+   "A": "SHRU",
+   "B": "URHS",
+   "C": "URHT",
    "D": "VSIT",
-   "E": "SHRU"
+   "E": "UQHS"
   },
   "why": {
-   "A": "last letter one step off",
-   "B": "second letter one step off",
+   "A": "right letters, written backwards",
+   "C": "last letter one step off",
    "D": "uses the rule 'opposite letters, then each letter +1'",
-   "E": "right letters, written backwards"
+   "E": "second letter one step off"
   }
  },
  {
@@ -492,17 +492,17 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "UIFRG",
+   "A": "HSGJV",
    "B": "VJGSH",
-   "C": "VJGSI",
-   "D": "HSGJV",
-   "E": "VIGSH"
+   "C": "VIGSH",
+   "D": "VJGSI",
+   "E": "UIFRG"
   },
   "why": {
-   "A": "uses the rule 'opposite letters'",
-   "C": "last letter one step off",
-   "D": "right letters, written backwards",
-   "E": "second letter one step off"
+   "A": "right letters, written backwards",
+   "C": "second letter one step off",
+   "D": "last letter one step off",
+   "E": "uses the rule 'opposite letters'"
   }
  },
  {
@@ -538,17 +538,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "SOMEUR",
+   "A": "SNMEUQ",
    "B": "QUEMOS",
-   "C": "SNMEUQ",
-   "D": "UWAYCM",
+   "C": "UWAYCM",
+   "D": "SOMEUR",
    "E": "SOMEUQ"
   },
   "why": {
-   "A": "last letter one step off",
+   "A": "second letter one step off",
    "B": "right letters, written backwards",
-   "C": "second letter one step off",
-   "D": "uses the rule 'each letter +8'"
+   "C": "uses the rule 'each letter +8'",
+   "D": "last letter one step off"
   }
  },
  {
@@ -581,20 +581,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "OHQQXW",
-   "B": "WXQQHO",
-   "C": "STMMDK",
+   "A": "WXQQHO",
+   "B": "WWQQHO",
+   "C": "OHQQXW",
    "D": "WXQQHP",
-   "E": "WWQQHO"
+   "E": "STMMDK"
   },
   "why": {
-   "A": "right letters, written backwards",
-   "C": "uses the rule 'each letter −1'",
+   "B": "second letter one step off",
+   "C": "right letters, written backwards",
    "D": "last letter one step off",
-   "E": "second letter one step off"
+   "E": "uses the rule 'each letter −1'"
   }
  },
  {
@@ -627,20 +627,20 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "43",
-   "B": "34",
-   "C": "41",
-   "D": "42",
-   "E": "67"
+   "A": "34",
+   "B": "42",
+   "C": "43",
+   "D": "67",
+   "E": "41"
   },
   "why": {
-   "A": "adding slip of 1",
-   "B": "uses 'place of the first letter + place of the last letter'",
+   "A": "uses 'place of the first letter + place of the last letter'",
    "C": "adding slip of 1",
-   "E": "uses 'sum of the places + number of letters'"
+   "D": "uses 'sum of the places + number of letters'",
+   "E": "adding slip of 1"
   }
  },
  {
@@ -676,17 +676,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "PLANT",
-   "B": "PLACE",
+   "A": "PLANE",
+   "B": "SLATE",
    "C": "PLATE",
-   "D": "SLATE",
-   "E": "PLANE"
+   "D": "PLACE",
+   "E": "PLANT"
   },
   "why": {
-   "A": "its code would be RNCPV",
-   "B": "its code would be RNCEG",
-   "D": "its code would be UNCVG",
-   "E": "its code would be RNCPG"
+   "A": "its code would be RNCPG",
+   "B": "its code would be UNCVG",
+   "D": "its code would be RNCEG",
+   "E": "its code would be RNCPV"
   }
  },
  {
@@ -724,14 +724,14 @@
   "options": {
    "A": "111",
    "B": "112",
-   "C": "54",
-   "D": "81",
+   "C": "81",
+   "D": "54",
    "E": "113"
   },
   "why": {
    "A": "adding slip of 1",
-   "C": "uses 'sum of the places from the end (Z = 1)'",
-   "D": "uses 'sum of the places × number of letters'",
+   "C": "uses 'sum of the places × number of letters'",
+   "D": "uses 'sum of the places from the end (Z = 1)'",
    "E": "adding slip of 1"
   }
  },
@@ -765,20 +765,20 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "EHOASO",
-   "B": "OSAOHE",
-   "C": "OSAOHF",
-   "D": "ORAOHE",
-   "E": "OYAUNE"
+   "A": "OSAOHE",
+   "B": "ORAOHE",
+   "C": "OYAUNE",
+   "D": "EHOASO",
+   "E": "OSAOHF"
   },
   "why": {
-   "A": "right letters, written backwards",
-   "C": "last letter one step off",
-   "D": "second letter one step off",
-   "E": "uses the rule 'consonants +7, vowels unchanged'"
+   "B": "second letter one step off",
+   "C": "uses the rule 'consonants +7, vowels unchanged'",
+   "D": "right letters, written backwards",
+   "E": "last letter one step off"
   }
  },
  {
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "SEQQPD",
-   "B": "ZMXXWK",
-   "C": "DPQQFS",
-   "D": "SFQQPD",
-   "E": "SFQQPE"
+   "A": "ZMXXWK",
+   "B": "DPQQFS",
+   "C": "SFQQPD",
+   "D": "SFQQPE",
+   "E": "SEQQPD"
   },
   "why": {
-   "A": "second letter one step off",
-   "B": "uses the rule 'reversed, then each letter +8'",
-   "C": "right letters, written backwards",
-   "E": "last letter one step off"
+   "A": "uses the rule 'reversed, then each letter +8'",
+   "B": "right letters, written backwards",
+   "D": "last letter one step off",
+   "E": "second letter one step off"
   }
  },
  {
@@ -857,19 +857,19 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "IPUWJ",
-   "B": "IQUWK",
-   "C": "IQUWJ",
-   "D": "JWUQI",
+   "A": "IQUWJ",
+   "B": "JWUQI",
+   "C": "IQUWK",
+   "D": "IPUWJ",
    "E": "GMOOZ"
   },
   "why": {
-   "A": "second letter one step off",
-   "B": "last letter one step off",
-   "D": "right letters, written backwards",
+   "B": "right letters, written backwards",
+   "C": "last letter one step off",
+   "D": "second letter one step off",
    "E": "uses the rule 'letters −1, −2, −3 and so on'"
   }
  },
@@ -907,14 +907,14 @@
   "time": 45,
   "options": {
    "A": "pi",
-   "B": "su",
-   "C": "to",
-   "D": "ne",
-   "E": "zu"
+   "B": "to",
+   "C": "ne",
+   "D": "zu",
+   "E": "su"
   },
   "why": {
-   "B": "does not stand in the same sentences",
-   "C": "is the code of 'rain'",
+   "B": "is the code of 'rain'",
+   "C": "does not stand in the same sentences",
    "D": "does not stand in the same sentences",
    "E": "does not stand in the same sentences"
   }
@@ -949,20 +949,20 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "RSPPL",
-   "B": "RSPPK",
-   "C": "RRPPK",
-   "D": "QRVVJ",
-   "E": "KPPSR"
+   "A": "QRVVJ",
+   "B": "KPPSR",
+   "C": "RSPPL",
+   "D": "RRPPK",
+   "E": "RSPPK"
   },
   "why": {
-   "A": "last letter one step off",
-   "C": "second letter one step off",
-   "D": "uses the rule 'vowels +7, consonants −2'",
-   "E": "right letters, written backwards"
+   "A": "uses the rule 'vowels +7, consonants −2'",
+   "B": "right letters, written backwards",
+   "C": "last letter one step off",
+   "D": "second letter one step off"
   }
  },
  {
@@ -995,19 +995,19 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "1838697",
-   "B": "8138679",
-   "C": "1838670",
-   "D": "1838679",
+   "A": "8138679",
+   "B": "1838679",
+   "C": "1838697",
+   "D": "1838670",
    "E": "9768381"
   },
   "why": {
-   "A": "last two digits exchanged",
-   "B": "first two digits exchanged",
-   "C": "last digit read wrongly",
+   "A": "first two digits exchanged",
+   "C": "last two digits exchanged",
+   "D": "last digit read wrongly",
    "E": "written backwards"
   }
  },
@@ -1041,20 +1041,20 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "WJIRB",
-   "B": "BJLPC",
-   "C": "BILPC",
+   "A": "BILPC",
+   "B": "CPLJB",
+   "C": "WJIRB",
    "D": "BJLPD",
-   "E": "CPLJB"
+   "E": "BJLPC"
   },
   "why": {
-   "A": "uses the rule 'letters at odd places −6, at even places −2'",
-   "C": "second letter one step off",
-   "D": "last letter one step off",
-   "E": "right letters, written backwards"
+   "A": "second letter one step off",
+   "B": "right letters, written backwards",
+   "C": "uses the rule 'letters at odd places −6, at even places −2'",
+   "D": "last letter one step off"
   }
  },
  {
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "26",
-   "B": "54",
-   "C": "60",
-   "D": "24",
-   "E": "25"
+   "A": "24",
+   "B": "60",
+   "C": "54",
+   "D": "25",
+   "E": "26"
   },
   "why": {
    "A": "adding slip of 1",
-   "B": "uses 'sum of the places − number of letters'",
-   "C": "uses 'sum of the places'",
-   "D": "adding slip of 1"
+   "B": "uses 'sum of the places'",
+   "C": "uses 'sum of the places − number of letters'",
+   "E": "adding slip of 1"
   }
  },
  {
@@ -1133,20 +1133,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "ORAIT",
-   "B": "NQAIT",
-   "C": "NRAIT",
-   "D": "TIARN",
-   "E": "NRAIU"
+   "A": "NRAIU",
+   "B": "TIARN",
+   "C": "ORAIT",
+   "D": "NRAIT",
+   "E": "NQAIT"
   },
   "why": {
-   "A": "first letter one step off",
-   "B": "second letter one step off",
-   "D": "right letters, written backwards",
-   "E": "last letter one step off"
+   "A": "last letter one step off",
+   "B": "right letters, written backwards",
+   "C": "first letter one step off",
+   "E": "second letter one step off"
   }
  },
  {
@@ -1185,14 +1185,14 @@
    "A": "THICKEN",
    "B": "KITCHEN",
    "C": "CHICKEN",
-   "D": "KITTENS",
-   "E": "KNITTED"
+   "D": "KNITTED",
+   "E": "KITTENS"
   },
   "why": {
    "A": "its code would be HTCIEKN",
    "C": "its code would be HCCIEKN",
-   "D": "its code would be IKTTNES",
-   "E": "its code would be NKTIETD"
+   "D": "its code would be NKTIETD",
+   "E": "its code would be IKTTNES"
   }
  },
  {
@@ -1225,20 +1225,20 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "XJWAO",
-   "B": "NZVIW",
+   "A": "NZVIW",
+   "B": "XJWAP",
    "C": "XIWAO",
    "D": "OAWJX",
-   "E": "XJWAP"
+   "E": "XJWAO"
   },
   "why": {
-   "B": "uses the rule 'opposite letters, written backwards'",
+   "A": "uses the rule 'opposite letters, written backwards'",
+   "B": "last letter one step off",
    "C": "second letter one step off",
-   "D": "right letters, written backwards",
-   "E": "last letter one step off"
+   "D": "right letters, written backwards"
   }
  },
  {
@@ -1274,16 +1274,16 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "PEAR",
-   "B": "ARES",
+   "A": "EARS",
+   "B": "PEAR",
    "C": "SEAR",
-   "D": "EARS",
+   "D": "ARES",
    "E": "SPAR"
   },
   "why": {
-   "A": "its code number would be 4907",
-   "B": "its code number would be 0792",
-   "D": "its code number would be 9072",
+   "A": "its code number would be 9072",
+   "B": "its code number would be 4907",
+   "D": "its code number would be 0792",
    "E": "its code number would be 2407"
   }
  },
@@ -1317,20 +1317,20 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "JYUWCP",
+   "A": "TGAYCN",
    "B": "PBWUYJ",
-   "C": "PCWUYJ",
-   "D": "TGAYCN",
-   "E": "PCWUYK"
+   "C": "PCWUYK",
+   "D": "PCWUYJ",
+   "E": "JYUWCP"
   },
   "why": {
-   "A": "right letters, written backwards",
+   "A": "uses the rule 'reversed, then each letter +2'",
    "B": "second letter one step off",
-   "D": "uses the rule 'reversed, then each letter +2'",
-   "E": "last letter one step off"
+   "C": "last letter one step off",
+   "E": "right letters, written backwards"
   }
  },
  {
@@ -1363,20 +1363,20 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "fly",
-   "B": "hills",
-   "C": "high",
-   "D": "birds",
-   "E": "look"
+   "A": "hills",
+   "B": "look",
+   "C": "birds",
+   "D": "fly",
+   "E": "high"
   },
   "why": {
    "A": "does not stand in the same sentences",
    "B": "does not stand in the same sentences",
-   "C": "has the code 'ta'",
-   "E": "does not stand in the same sentences"
+   "D": "does not stand in the same sentences",
+   "E": "has the code 'ta'"
   }
  },
  {
@@ -1409,20 +1409,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "ro",
-   "B": "pa",
-   "C": "no",
-   "D": "bi",
-   "E": "ke"
+   "A": "ke",
+   "B": "ro",
+   "C": "bi",
+   "D": "no",
+   "E": "pa"
   },
   "why": {
-   "A": "does not stand in the same sentences",
    "B": "does not stand in the same sentences",
    "C": "does not stand in the same sentences",
-   "D": "does not stand in the same sentences"
+   "D": "does not stand in the same sentences",
+   "E": "does not stand in the same sentences"
   }
  },
  {
@@ -1455,20 +1455,20 @@
   "img": null,
   "width": 60,
   "no": 32,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "MPZLBV",
-   "B": "UBLZPM",
-   "C": "MPZLBU",
-   "D": "MOZLBU",
-   "E": "TQGMIV"
+   "A": "TQGMIV",
+   "B": "MOZLBU",
+   "C": "UBLZPM",
+   "D": "MPZLBU",
+   "E": "MPZLBV"
   },
   "why": {
-   "A": "last letter one step off",
-   "B": "right letters, written backwards",
-   "D": "second letter one step off",
-   "E": "uses the rule 'letters at odd places +4, at even places +2'"
+   "A": "uses the rule 'letters at odd places +4, at even places +2'",
+   "B": "second letter one step off",
+   "C": "right letters, written backwards",
+   "E": "last letter one step off"
   }
  },
  {
@@ -1504,16 +1504,16 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "64",
-   "B": "62",
-   "C": "72",
+   "A": "62",
+   "B": "72",
+   "C": "64",
    "D": "67",
    "E": "63"
   },
   "why": {
    "A": "adding slip of 1",
-   "B": "adding slip of 1",
-   "C": "uses 'sum of the places'",
+   "B": "uses 'sum of the places'",
+   "C": "adding slip of 1",
    "D": "uses 'sum of the places − number of letters'"
   }
  },
@@ -1547,20 +1547,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "SUARDG",
-   "B": "TUARDG",
-   "C": "GDRAUS",
+   "A": "STARDG",
+   "B": "GDRAUS",
+   "C": "SUARDG",
    "D": "SUARDH",
-   "E": "STARDG"
+   "E": "TUARDG"
   },
   "why": {
-   "B": "first letter one step off",
-   "C": "right letters, written backwards",
+   "A": "second letter one step off",
+   "B": "right letters, written backwards",
    "D": "last letter one step off",
-   "E": "second letter one step off"
+   "E": "first letter one step off"
   }
  },
  {
@@ -1593,20 +1593,20 @@
   "img": null,
   "width": 60,
   "no": 35,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "62",
-   "B": "60",
-   "C": "61",
-   "D": "51",
-   "E": "34"
+   "A": "34",
+   "B": "62",
+   "C": "60",
+   "D": "61",
+   "E": "51"
   },
   "why": {
-   "A": "adding slip of 1",
+   "A": "uses 'place of the first letter + place of the last letter'",
    "B": "adding slip of 1",
-   "D": "uses 'sum of the places − number of letters'",
-   "E": "uses 'place of the first letter + place of the last letter'"
+   "C": "adding slip of 1",
+   "E": "uses 'sum of the places − number of letters'"
   }
  },
  {
@@ -1639,20 +1639,20 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Bank",
+   "A": "School",
    "B": "Hospital",
-   "C": "School",
-   "D": "Station",
-   "E": "Market"
+   "C": "Station",
+   "D": "Market",
+   "E": "Bank"
   },
   "why": {
+   "A": "is not the new name of hospital",
    "B": "is the real answer before the names are changed",
-   "C": "is not the new name of hospital",
-   "D": "goes one step too far",
-   "E": "is not the new name of hospital"
+   "C": "goes one step too far",
+   "D": "is not the new name of hospital"
   }
  },
  {
@@ -1685,20 +1685,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "40",
-   "B": "43",
-   "C": "16",
+   "A": "39",
+   "B": "16",
+   "C": "40",
    "D": "38",
-   "E": "39"
+   "E": "43"
   },
   "why": {
-   "A": "adding slip of 1",
-   "B": "uses 'sum of the places + number of letters'",
-   "C": "uses 'number of letters squared'",
-   "D": "adding slip of 1"
+   "B": "uses 'number of letters squared'",
+   "C": "adding slip of 1",
+   "D": "adding slip of 1",
+   "E": "uses 'sum of the places + number of letters'"
   }
  },
  {
@@ -1734,15 +1734,15 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "Snake",
-   "B": "Cow",
+   "A": "Cow",
+   "B": "Snake",
    "C": "Tiger",
    "D": "Camel",
    "E": "Parrot"
   },
   "why": {
-   "A": "is not the new name of cow",
-   "B": "is the real answer before the names are changed",
+   "A": "is the real answer before the names are changed",
+   "B": "is not the new name of cow",
    "D": "is not the new name of cow",
    "E": "goes one step too far"
   }
@@ -1777,20 +1777,20 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "BOTTLE",
+   "A": "BUTTER",
    "B": "KETTLE",
    "C": "BOTTOM",
-   "D": "BATTLE",
-   "E": "BUTTER"
+   "D": "BOTTLE",
+   "E": "BATTLE"
   },
   "why": {
+   "A": "its code would be VCUUSF",
    "B": "its code would be FLUUFM",
    "C": "its code would be PCUUNP",
-   "D": "its code would be BCUUFM",
-   "E": "its code would be VCUUSF"
+   "E": "its code would be BCUUFM"
   }
  },
  {
@@ -1823,19 +1823,19 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "stop",
+   "A": "trains",
    "B": "run",
-   "C": "trains",
-   "D": "never",
+   "C": "never",
+   "D": "stop",
    "E": "on"
   },
   "why": {
    "A": "does not stand in the same sentences",
    "B": "has the code 'be'",
-   "C": "does not stand in the same sentences",
+   "D": "does not stand in the same sentences",
    "E": "does not stand in the same sentences"
   }
  },
@@ -1869,20 +1869,20 @@
   "img": null,
   "width": 60,
   "no": 41,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Oil",
-   "B": "Milk",
-   "C": "Sugar",
-   "D": "Salt",
-   "E": "Honey"
+   "A": "Salt",
+   "B": "Honey",
+   "C": "Oil",
+   "D": "Sugar",
+   "E": "Milk"
   },
   "why": {
-   "A": "goes one step too far",
-   "B": "is the thing that is now called 'honey' (reads the code backwards)",
-   "C": "does not stand in the right place of the chain",
-   "E": "is the real answer, without any new name"
+   "B": "is the real answer, without any new name",
+   "C": "goes one step too far",
+   "D": "does not stand in the right place of the chain",
+   "E": "is the thing that is now called 'honey' (reads the code backwards)"
   }
  },
  {
@@ -1915,20 +1915,20 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "6140386",
-   "B": "6140385",
-   "C": "6140358",
-   "D": "1640385",
-   "E": "5830416"
+   "A": "1640385",
+   "B": "6140386",
+   "C": "5830416",
+   "D": "6140385",
+   "E": "6140358"
   },
   "why": {
-   "A": "last digit read wrongly",
-   "C": "last two digits exchanged",
-   "D": "first two digits exchanged",
-   "E": "written backwards"
+   "A": "first two digits exchanged",
+   "B": "last digit read wrongly",
+   "C": "written backwards",
+   "E": "last two digits exchanged"
   }
  },
  {
@@ -1965,16 +1965,16 @@
   "time": 45,
   "options": {
    "A": "OQIIAN",
-   "B": "OPIIAN",
+   "B": "NAIIQO",
    "C": "NPHHZM",
-   "D": "OQIIAO",
-   "E": "NAIIQO"
+   "D": "OPIIAN",
+   "E": "OQIIAO"
   },
   "why": {
-   "B": "second letter one step off",
+   "B": "right letters, written backwards",
    "C": "uses the rule 'each letter −5'",
-   "D": "last letter one step off",
-   "E": "right letters, written backwards"
+   "D": "second letter one step off",
+   "E": "last letter one step off"
   }
  },
  {
@@ -2007,20 +2007,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "25-12-4-15",
-   "B": "3-16-24-13",
-   "C": "2-15-23-12",
-   "D": "1-14-22-11",
-   "E": "12-23-15-2"
+   "B": "1-14-22-11",
+   "C": "3-16-24-13",
+   "D": "12-23-15-2",
+   "E": "2-15-23-12"
   },
   "why": {
    "A": "uses 'places counted from Z = 1'",
-   "B": "uses 'places of the letters, each + 1'",
-   "C": "uses 'places of the letters'",
-   "D": "uses 'places of the letters, each − 1'"
+   "B": "uses 'places of the letters, each − 1'",
+   "C": "uses 'places of the letters, each + 1'",
+   "E": "uses 'places of the letters'"
   }
  },
  {
@@ -2053,20 +2053,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "DQCMEG",
-   "B": "GEMCQD",
-   "C": "DPCMEG",
-   "D": "GQFMHG",
-   "E": "DQCMEH"
+   "A": "GQFMHG",
+   "B": "DPCMEG",
+   "C": "DQCMEG",
+   "D": "DQCMEH",
+   "E": "GEMCQD"
   },
   "why": {
-   "B": "right letters, written backwards",
-   "C": "second letter one step off",
-   "D": "uses the rule 'letters at odd places +5, at even places −1'",
-   "E": "last letter one step off"
+   "A": "uses the rule 'letters at odd places +5, at even places −1'",
+   "B": "second letter one step off",
+   "D": "last letter one step off",
+   "E": "right letters, written backwards"
   }
  },
  {
@@ -2099,20 +2099,20 @@
   "img": null,
   "width": 60,
   "no": 46,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "16-24-12-9",
-   "B": "18-15-3-11",
-   "C": "11-3-15-18",
-   "D": "9-12-24-16",
-   "E": "17-14-2-10"
+   "A": "17-14-2-10",
+   "B": "16-24-12-9",
+   "C": "9-12-24-16",
+   "D": "11-3-15-18",
+   "E": "18-15-3-11"
   },
   "why": {
-   "A": "uses 'places counted from Z = 1, from the last letter to the first'",
-   "B": "uses 'places of the letters'",
-   "C": "uses 'places of the letters, from the last letter to the first'",
-   "E": "uses 'places of the letters, each − 1'"
+   "A": "uses 'places of the letters, each − 1'",
+   "B": "uses 'places counted from Z = 1, from the last letter to the first'",
+   "D": "uses 'places of the letters, from the last letter to the first'",
+   "E": "uses 'places of the letters'"
   }
  },
  {
@@ -2145,20 +2145,20 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "URNREU",
-   "B": "VRNRET",
-   "C": "URNRET",
-   "D": "TERNRU",
-   "E": "UQNRET"
+   "A": "UQNRET",
+   "B": "URNREU",
+   "C": "TERNRU",
+   "D": "URNRET",
+   "E": "VRNRET"
   },
   "why": {
-   "A": "last letter one step off",
-   "B": "first letter one step off",
-   "D": "right letters, written backwards",
-   "E": "second letter one step off"
+   "A": "second letter one step off",
+   "B": "last letter one step off",
+   "C": "right letters, written backwards",
+   "E": "first letter one step off"
   }
  },
  {
@@ -2191,20 +2191,20 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Road",
-   "B": "Wings",
-   "C": "Wheels",
-   "D": "Rails",
-   "E": "Water"
+   "A": "Wings",
+   "B": "Water",
+   "C": "Rails",
+   "D": "Wheels",
+   "E": "Road"
   },
   "why": {
-   "A": "does not stand in the right place of the chain",
-   "C": "goes one step too far",
-   "D": "is the real answer, without any new name",
-   "E": "is the thing that is now called 'rails' (reads the code backwards)"
+   "B": "is the thing that is now called 'rails' (reads the code backwards)",
+   "C": "is the real answer, without any new name",
+   "D": "goes one step too far",
+   "E": "does not stand in the right place of the chain"
   }
  },
  {
@@ -2237,20 +2237,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "HONES",
    "B": "HOTEL",
-   "C": "MONEY",
-   "D": "PHONE",
-   "E": "HONEY"
+   "C": "PHONE",
+   "D": "HONEY",
+   "E": "MONEY"
   },
   "why": {
    "A": "its code would be INODT",
    "B": "its code would be INUDM",
-   "C": "its code would be NNODZ",
-   "D": "its code would be QGPMF"
+   "C": "its code would be QGPMF",
+   "E": "its code would be NNODZ"
   }
  },
  {
@@ -2283,20 +2283,20 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "LEAP",
-   "B": "SEAT",
-   "C": "TALE",
-   "D": "LATE",
-   "E": "TEAL"
+   "A": "TALE",
+   "B": "TEAL",
+   "C": "LEAP",
+   "D": "SEAT",
+   "E": "LATE"
   },
   "why": {
-   "A": "its code number would be 4271",
-   "B": "its code number would be 3276",
-   "C": "its code number would be 6742",
-   "E": "its code number would be 6274"
+   "A": "its code number would be 6742",
+   "B": "its code number would be 6274",
+   "C": "its code number would be 4271",
+   "D": "its code number would be 3276"
   }
  },
  {
@@ -2329,20 +2329,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "ZTKXGV",
-   "B": "VGXKTA",
-   "C": "VFXKTZ",
-   "D": "VGXKTZ",
-   "E": "UFWJSY"
+   "A": "UFWJSY",
+   "B": "ZTKXGV",
+   "C": "VGXKTZ",
+   "D": "VGXKTA",
+   "E": "VFXKTZ"
   },
   "why": {
-   "A": "right letters, written backwards",
-   "B": "last letter one step off",
-   "C": "second letter one step off",
-   "E": "uses the rule 'each letter +5'"
+   "A": "uses the rule 'each letter +5'",
+   "B": "right letters, written backwards",
+   "D": "last letter one step off",
+   "E": "second letter one step off"
   }
  },
  {
@@ -2378,17 +2378,17 @@
   "key": "B",
   "time": 75,
   "options": {
-   "A": "vi",
+   "A": "gu",
    "B": "si",
-   "C": "gu",
-   "D": "mo",
-   "E": "lu"
+   "C": "vi",
+   "D": "lu",
+   "E": "mo"
   },
   "why": {
-   "A": "is the code of 'watch'",
-   "C": "is the code of 'they'",
-   "D": "is the code of 'cards'",
-   "E": "is the code of 'films'"
+   "A": "is the code of 'they'",
+   "C": "is the code of 'watch'",
+   "D": "is the code of 'films'",
+   "E": "is the code of 'cards'"
   }
  },
  {
@@ -2425,16 +2425,16 @@
   "time": 75,
   "options": {
    "A": "Thread",
-   "B": "Button",
-   "C": "Needle",
-   "D": "Scissors",
+   "B": "Scissors",
+   "C": "Button",
+   "D": "Needle",
    "E": "Pen"
   },
   "why": {
    "A": "is the thing that is now called 'scissors' (reads the code backwards)",
-   "B": "does not stand in the right place of the chain",
-   "C": "stops after one change",
-   "D": "is the real answer, without any new name"
+   "B": "is the real answer, without any new name",
+   "C": "does not stand in the right place of the chain",
+   "D": "stops after one change"
   }
  },
  {
@@ -2467,20 +2467,20 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "FPYI",
-   "B": "IYPF",
+   "A": "IYPF",
+   "B": "FPYI",
    "C": "JTCM",
-   "D": "FPYJ",
-   "E": "FOYI"
+   "D": "FOYI",
+   "E": "FPYJ"
   },
   "why": {
-   "B": "right letters, written backwards",
+   "A": "right letters, written backwards",
    "C": "uses the rule 'each letter +8'",
-   "D": "last letter one step off",
-   "E": "second letter one step off"
+   "D": "second letter one step off",
+   "E": "last letter one step off"
   }
  },
  {
@@ -2516,16 +2516,16 @@
   "key": "E",
   "time": 75,
   "options": {
-   "A": "MYVXL",
-   "B": "NZVXL",
-   "C": "LXVZM",
+   "A": "NZVXL",
+   "B": "LXVZM",
+   "C": "MYVXL",
    "D": "MZVXM",
    "E": "MZVXL"
   },
   "why": {
-   "A": "second letter one step off",
-   "B": "first letter one step off",
-   "C": "uses the rule 'opposite letters'",
+   "A": "first letter one step off",
+   "B": "uses the rule 'opposite letters'",
+   "C": "second letter one step off",
    "D": "last letter one step off"
   }
  },
@@ -2562,17 +2562,17 @@
   "key": "B",
   "time": 75,
   "options": {
-   "A": "&5#72%3",
+   "A": "3%275#&",
    "B": "&#572%3",
-   "C": "3%275#&",
-   "D": "*#572%*",
-   "E": "3#572%&"
+   "C": "3#572%&",
+   "D": "&5#72%3",
+   "E": "*#572%*"
   },
   "why": {
-   "A": "second and third code exchanged",
-   "C": "written backwards",
-   "D": "puts * at both ends, a condition that is not for this group",
-   "E": "uses the table only and forgets the condition"
+   "A": "written backwards",
+   "C": "uses the table only and forgets the condition",
+   "D": "second and third code exchanged",
+   "E": "puts * at both ends, a condition that is not for this group"
   }
  },
  {
@@ -2608,17 +2608,17 @@
   "key": "E",
   "time": 75,
   "options": {
-   "A": "HOUXIS",
-   "B": "XOVHJM",
-   "C": "MJHVPX",
-   "D": "XPVHJN",
+   "A": "MJHVPX",
+   "B": "XPVHJN",
+   "C": "HOUXIS",
+   "D": "XOVHJM",
    "E": "XPVHJM"
   },
   "why": {
-   "A": "uses the rule 'consonants +5, vowels unchanged'",
-   "B": "second letter one step off",
-   "C": "right letters, written backwards",
-   "D": "last letter one step off"
+   "A": "right letters, written backwards",
+   "B": "last letter one step off",
+   "C": "uses the rule 'consonants +5, vowels unchanged'",
+   "D": "second letter one step off"
   }
  },
  {
@@ -2651,20 +2651,20 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "Moon",
-   "B": "Sun",
-   "C": "Star",
-   "D": "Rain",
-   "E": "Cloud"
+   "A": "Star",
+   "B": "Cloud",
+   "C": "Rain",
+   "D": "Moon",
+   "E": "Sun"
   },
   "why": {
-   "A": "stops after one change",
-   "B": "is the real answer, without any new name",
-   "D": "is the thing that is now called 'sun' (reads the code backwards)",
-   "E": "does not stand in the right place of the chain"
+   "B": "does not stand in the right place of the chain",
+   "C": "is the thing that is now called 'sun' (reads the code backwards)",
+   "D": "stops after one change",
+   "E": "is the real answer, without any new name"
   }
  },
  {
@@ -2697,20 +2697,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "*47%5*",
-   "B": "*5%74*",
-   "C": "@5%749",
-   "D": "95%74@",
-   "E": "*%574*"
+   "A": "*%574*",
+   "B": "@5%749",
+   "C": "*47%5*",
+   "D": "*5%74*",
+   "E": "95%74@"
   },
   "why": {
-   "A": "written backwards",
-   "C": "uses the table only and forgets the condition",
-   "D": "exchanges the end codes, a condition that is not for this group",
-   "E": "second and third code exchanged"
+   "A": "second and third code exchanged",
+   "B": "uses the table only and forgets the condition",
+   "C": "written backwards",
+   "E": "exchanges the end codes, a condition that is not for this group"
   }
  },
  {
@@ -2748,15 +2748,15 @@
   "options": {
    "A": "lo",
    "B": "si",
-   "C": "me",
-   "D": "ku",
-   "E": "ta"
+   "C": "ta",
+   "D": "me",
+   "E": "ku"
   },
   "why": {
    "B": "is the code of 'and'",
-   "C": "does not stand in the same sentences",
+   "C": "is the code of 'butter'",
    "D": "does not stand in the same sentences",
-   "E": "is the code of 'butter'"
+   "E": "does not stand in the same sentences"
   }
  }
 ]

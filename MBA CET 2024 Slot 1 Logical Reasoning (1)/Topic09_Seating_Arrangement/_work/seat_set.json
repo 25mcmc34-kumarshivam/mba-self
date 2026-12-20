@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "Bina",
-   "B": "Divya",
-   "C": "Anu",
-   "D": "Esha",
-   "E": "Chetan"
+   "A": "Anu",
+   "B": "Chetan",
+   "C": "Divya",
+   "D": "Bina",
+   "E": "Esha"
   },
   "why": {
-   "B": "takes left for right",
-   "C": "is the one named in the question",
-   "D": "goes one seat too far",
-   "E": "Chetan sits second to the right of Anu"
+   "A": "is the one named in the question",
+   "B": "Chetan sits second to the right of Anu",
+   "C": "takes left for right",
+   "E": "goes one seat too far"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "Divya",
-   "B": "Esha",
-   "C": "Anu",
-   "D": "Chetan",
-   "E": "Bina"
+   "A": "Bina",
+   "B": "Anu",
+   "C": "Esha",
+   "D": "Divya",
+   "E": "Chetan"
   },
   "why": {
-   "A": "Divya sits immediately to the right of Anu",
    "B": "is one of the two named",
    "C": "is one of the two named",
-   "D": "Chetan sits second to the right of Anu"
+   "D": "Divya sits immediately to the right of Anu",
+   "E": "Chetan sits second to the right of Anu"
   }
  },
  {
@@ -121,20 +121,20 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "B",
   "time": 25,
   "options": {
    "A": "Bina and Divya",
-   "B": "Anu and Chetan",
-   "C": "Chetan and Esha",
-   "D": "Bina and Chetan",
-   "E": "Divya and Esha"
+   "B": "Chetan and Esha",
+   "C": "Anu and Chetan",
+   "D": "Divya and Esha",
+   "E": "Bina and Chetan"
   },
   "why": {
    "A": "neither of them sits at an end",
-   "B": "Anu does not sit at an end",
-   "D": "Bina does not sit at an end",
-   "E": "Divya does not sit at an end"
+   "C": "Anu does not sit at an end",
+   "D": "Divya does not sit at an end",
+   "E": "Bina does not sit at an end"
   }
  },
  {
@@ -167,20 +167,20 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "3",
-   "B": "1",
-   "C": "4",
-   "D": "2",
-   "E": "5"
+   "A": "4",
+   "B": "5",
+   "C": "2",
+   "D": "1",
+   "E": "3"
   },
   "why": {
-   "A": "forgets to take 1 away",
-   "B": "counts one person too few",
-   "C": "counts both ends",
-   "E": "counts too many"
+   "A": "counts both ends",
+   "B": "counts too many",
+   "D": "counts one person too few",
+   "E": "forgets to take 1 away"
   }
  },
  {
@@ -213,18 +213,18 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "Divya sits next to both Anu and Chetan",
-   "B": "Anu sits next to both Chetan and Esha",
-   "C": "Chetan sits immediately to the right of Esha",
+   "A": "Chetan sits immediately to the right of Esha",
+   "B": "Divya sits next to both Anu and Chetan",
+   "C": "Anu sits next to both Chetan and Esha",
    "D": "Esha sits next to Divya",
    "E": "Exactly one person sits between Chetan and Bina"
   },
   "why": {
-   "B": "not true: Anu sits second to the left of Chetan",
-   "C": "not true: Chetan sits fourth to the right of Esha",
+   "A": "not true: Chetan sits fourth to the right of Esha",
+   "C": "not true: Anu sits second to the left of Chetan",
    "D": "not true: Esha sits third to the left of Divya",
    "E": "not true: Chetan sits third to the right of Bina"
   }
@@ -259,20 +259,20 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "Gopal",
-   "B": "Isha",
-   "C": "Farah",
-   "D": "Jatin",
-   "E": "Hari"
+   "A": "Hari",
+   "B": "Farah",
+   "C": "Jatin",
+   "D": "Isha",
+   "E": "Gopal"
   },
   "why": {
-   "A": "is the one named in the question",
-   "B": "takes left for right",
-   "C": "goes one seat too far",
-   "E": "Hari sits second to the right of Gopal"
+   "A": "Hari sits second to the right of Gopal",
+   "B": "goes one seat too far",
+   "D": "takes left for right",
+   "E": "is the one named in the question"
   }
  },
  {
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "Isha",
-   "B": "Jatin",
-   "C": "Farah",
+   "A": "Farah",
+   "B": "Gopal",
+   "C": "Jatin",
    "D": "Hari",
-   "E": "Gopal"
+   "E": "Isha"
   },
   "why": {
-   "A": "takes left for right",
-   "B": "stops one seat too early",
-   "C": "is the one named in the question",
-   "D": "Hari sits immediately to the left of Farah"
+   "A": "is the one named in the question",
+   "C": "stops one seat too early",
+   "D": "Hari sits immediately to the left of Farah",
+   "E": "takes left for right"
   }
  },
  {
@@ -351,20 +351,20 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "Gopal and Isha",
-   "B": "Hari and Isha",
-   "C": "Gopal and Hari",
-   "D": "Farah and Gopal",
-   "E": "Farah and Hari"
+   "A": "Gopal and Hari",
+   "B": "Gopal and Isha",
+   "C": "Hari and Isha",
+   "D": "Farah and Hari",
+   "E": "Farah and Gopal"
   },
   "why": {
    "A": "only Gopal sits next to Jatin",
-   "B": "neither of them sits next to Jatin",
-   "C": "only Gopal sits next to Jatin",
-   "E": "only Farah sits next to Jatin"
+   "B": "only Gopal sits next to Jatin",
+   "C": "neither of them sits next to Jatin",
+   "D": "only Farah sits next to Jatin"
   }
  },
  {
@@ -397,20 +397,20 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "Isha",
-   "B": "Gopal",
-   "C": "Hari",
-   "D": "Jatin",
-   "E": "Farah"
+   "A": "Hari",
+   "B": "Isha",
+   "C": "Farah",
+   "D": "Gopal",
+   "E": "Jatin"
   },
   "why": {
-   "B": "is one of the two named",
-   "C": "is one of the two named",
-   "D": "Jatin sits immediately to the left of Gopal",
-   "E": "Farah sits second to the left of Gopal"
+   "A": "is one of the two named",
+   "C": "Farah sits second to the left of Gopal",
+   "D": "is one of the two named",
+   "E": "Jatin sits immediately to the left of Gopal"
   }
  },
  {
@@ -447,16 +447,16 @@
   "time": 25,
   "options": {
    "A": "Hari",
-   "B": "Farah",
+   "B": "Gopal",
    "C": "Isha",
    "D": "Jatin",
-   "E": "Gopal"
+   "E": "Farah"
   },
   "why": {
    "A": "Hari sits second to the right of Farah after the change",
-   "B": "is the one named",
+   "B": "Gopal sits second to the left of Farah after the change",
    "D": "takes left for right",
-   "E": "Gopal sits second to the left of Farah after the change"
+   "E": "is the one named"
   }
  },
  {
@@ -489,20 +489,20 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Leela, Mohan, Nisha",
-   "B": "Kabir, Leela, Mohan",
-   "C": "Kabir, Leela, Pooja",
-   "D": "Kabir, Mohan, Om",
-   "E": "Kabir, Nisha, Pooja"
+   "A": "Kabir, Leela, Pooja",
+   "B": "Kabir, Mohan, Om",
+   "C": "Leela, Mohan, Nisha",
+   "D": "Kabir, Nisha, Pooja",
+   "E": "Kabir, Leela, Mohan"
   },
   "why": {
-   "A": "Nisha sits in the other row",
-   "C": "Pooja sits in the other row",
-   "D": "Om sits in the other row",
-   "E": "Kabir sits in the other row"
+   "A": "Pooja sits in the other row",
+   "B": "Om sits in the other row",
+   "C": "Nisha sits in the other row",
+   "D": "Kabir sits in the other row"
   }
  },
  {
@@ -535,20 +535,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Kabir and Nisha",
+   "A": "Kabir and Mohan",
    "B": "Mohan and Pooja",
-   "C": "Leela and Mohan",
-   "D": "Kabir and Mohan",
-   "E": "Kabir and Om"
+   "C": "Kabir and Om",
+   "D": "Kabir and Nisha",
+   "E": "Leela and Mohan"
   },
   "why": {
-   "A": "sit in two rows, but not in opposite corners",
+   "A": "sit in the same row",
    "B": "sit in two rows, but not in opposite corners",
-   "C": "sit in the same row",
-   "D": "sit in the same row"
+   "D": "sit in two rows, but not in opposite corners",
+   "E": "sit in the same row"
   }
  },
  {
@@ -581,20 +581,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "Leela",
-   "B": "Pooja",
-   "C": "Mohan",
-   "D": "Kabir",
-   "E": "Nisha"
+   "B": "Kabir",
+   "C": "Nisha",
+   "D": "Mohan",
+   "E": "Pooja"
   },
   "why": {
    "A": "Leela sits in the other row",
-   "C": "Mohan sits in the other row",
-   "D": "Kabir sits in the other row",
-   "E": "is one of the two named"
+   "B": "Kabir sits in the other row",
+   "C": "is one of the two named",
+   "D": "Mohan sits in the other row"
   }
  },
  {
@@ -632,15 +632,15 @@
   "options": {
    "A": "Mohan",
    "B": "Om",
-   "C": "Leela",
+   "C": "Kabir",
    "D": "Pooja",
-   "E": "Kabir"
+   "E": "Leela"
   },
   "why": {
    "A": "Mohan sits in the other row after the change",
    "B": "takes left for right",
-   "C": "Leela sits in the other row after the change",
-   "E": "Kabir sits in the other row after the change"
+   "C": "Kabir sits in the other row after the change",
+   "E": "Leela sits in the other row after the change"
   }
  },
  {
@@ -673,20 +673,20 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Nisha",
-   "B": "Leela",
-   "C": "Pooja",
-   "D": "Kabir",
-   "E": "Om"
+   "A": "Pooja",
+   "B": "Nisha",
+   "C": "Om",
+   "D": "Leela",
+   "E": "Kabir"
   },
   "why": {
-   "A": "Nisha sits in the other row",
-   "B": "Leela sits immediately to the right of Mohan",
-   "D": "Kabir sits immediately to the left of Mohan",
-   "E": "Om sits in the other row"
+   "B": "Nisha sits in the other row",
+   "C": "Om sits in the other row",
+   "D": "Leela sits immediately to the right of Mohan",
+   "E": "Kabir sits immediately to the left of Mohan"
   }
  },
  {
@@ -719,20 +719,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Dev",
-   "B": "Chirag",
-   "C": "Gita",
-   "D": "Eela",
-   "E": "Bela"
+   "A": "Eela",
+   "B": "Bela",
+   "C": "Dev",
+   "D": "Chirag",
+   "E": "Gita"
   },
   "why": {
-   "A": "Dev sits third to the left of Feroz",
-   "C": "stops one seat too early",
-   "D": "takes left for right",
-   "E": "Bela sits fourth to the left of Feroz"
+   "A": "takes left for right",
+   "B": "Bela sits fourth to the left of Feroz",
+   "C": "Dev sits third to the left of Feroz",
+   "E": "stops one seat too early"
   }
  },
  {
@@ -765,20 +765,20 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "7",
-   "B": "5",
-   "C": "4",
-   "D": "8",
-   "E": "6"
+   "A": "5",
+   "B": "8",
+   "C": "6",
+   "D": "7",
+   "E": "4"
   },
   "why": {
-   "A": "counts both ends",
-   "C": "counts one person too few",
-   "D": "counts too many",
-   "E": "forgets to take 1 away"
+   "B": "counts too many",
+   "C": "forgets to take 1 away",
+   "D": "counts both ends",
+   "E": "counts one person too few"
   }
  },
  {
@@ -814,17 +814,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "Immediate right",
+   "A": "Immediate left",
    "B": "Second to the right",
-   "C": "Immediate left",
+   "C": "Third to the left",
    "D": "Second to the left",
-   "E": "Third to the left"
+   "E": "Immediate right"
   },
   "why": {
-   "A": "nobody is there",
+   "A": "Gita is there",
    "B": "takes left for right",
-   "C": "Gita is there",
-   "E": "counts one seat too many"
+   "C": "counts one seat too many",
+   "E": "nobody is there"
   }
  },
  {
@@ -857,18 +857,18 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Bela sits at an end of the row",
-   "B": "Feroz sits next to both Aman and Gita",
-   "C": "Gita sits next to both Dev and Eela",
-   "D": "Aman sits next to Eela",
-   "E": "Exactly two persons sit between Dev and Feroz"
+   "A": "Gita sits next to both Dev and Eela",
+   "B": "Aman sits next to Eela",
+   "C": "Feroz sits next to both Aman and Gita",
+   "D": "Exactly two persons sit between Dev and Feroz",
+   "E": "Bela sits at an end of the row"
   },
   "why": {
-   "A": "true in this arrangement",
    "B": "true in this arrangement",
+   "C": "true in this arrangement",
    "D": "true in this arrangement",
    "E": "true in this arrangement"
   }
@@ -903,20 +903,20 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Bela and Eela",
-   "B": "Aman and Feroz",
-   "C": "Aman and Gita",
+   "A": "Aman and Feroz",
+   "B": "Aman and Gita",
+   "C": "Aman and Chirag",
    "D": "Bela and Feroz",
-   "E": "Aman and Chirag"
+   "E": "Bela and Eela"
   },
   "why": {
+   "A": "neither of them sits next to Dev",
    "B": "neither of them sits next to Dev",
    "C": "neither of them sits next to Dev",
-   "D": "only Bela sits next to Dev",
-   "E": "neither of them sits next to Dev"
+   "D": "only Bela sits next to Dev"
   }
  },
  {
@@ -949,20 +949,20 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "Meera",
-   "B": "Omkar",
-   "C": "Lalit",
-   "D": "Jaya",
-   "E": "Harsh"
+   "B": "Lalit",
+   "C": "Harsh",
+   "D": "Omkar",
+   "E": "Jaya"
   },
   "why": {
    "A": "goes one seat too far",
-   "C": "Lalit sits immediately to the right of Nitin",
-   "D": "takes left for right",
-   "E": "stops one seat too early"
+   "B": "Lalit sits immediately to the right of Nitin",
+   "C": "stops one seat too early",
+   "E": "takes left for right"
   }
  },
  {
@@ -995,20 +995,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Meera",
-   "B": "Jaya",
-   "C": "Omkar",
-   "D": "Indu",
-   "E": "Lalit"
+   "A": "Indu",
+   "B": "Lalit",
+   "C": "Jaya",
+   "D": "Meera",
+   "E": "Omkar"
   },
   "why": {
-   "A": "Meera sits second to the left of Harsh",
-   "B": "Jaya sits third to the left of Harsh",
-   "C": "Omkar sits immediately to the left of Harsh",
-   "E": "Lalit sits third to the right of Harsh"
+   "B": "Lalit sits third to the right of Harsh",
+   "C": "Jaya sits third to the left of Harsh",
+   "D": "Meera sits second to the left of Harsh",
+   "E": "Omkar sits immediately to the left of Harsh"
   }
  },
  {
@@ -1041,19 +1041,19 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "1",
-   "B": "5",
-   "C": "7",
-   "D": "6",
+   "A": "6",
+   "B": "7",
+   "C": "1",
+   "D": "5",
    "E": "4"
   },
   "why": {
-   "A": "goes anticlockwise",
-   "C": "counts both ends",
-   "D": "counts Indu as well",
+   "A": "counts Indu as well",
+   "B": "counts both ends",
+   "C": "goes anticlockwise",
    "E": "counts one seat wrongly"
   }
  },
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Three",
-   "B": "Two",
-   "C": "None",
-   "D": "Four",
-   "E": "One"
+   "A": "None",
+   "B": "One",
+   "C": "Four",
+   "D": "Two",
+   "E": "Three"
   },
   "why": {
-   "A": "counts 2 too many",
-   "B": "also counts Harsh",
-   "C": "counts 1 too few",
-   "D": "counts 3 too many"
+   "A": "counts 1 too few",
+   "C": "counts 3 too many",
+   "D": "also counts Harsh",
+   "E": "counts 2 too many"
   }
  },
  {
@@ -1133,20 +1133,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Indu sits second to the left of Nitin",
-   "B": "Lalit sits next to Omkar",
-   "C": "Jaya sits next to both Indu and Meera",
-   "D": "Lalit sits immediately to the right of Harsh",
-   "E": "Kiran sits next to both Harsh and Jaya"
+   "A": "Lalit sits next to Omkar",
+   "B": "Lalit sits immediately to the right of Harsh",
+   "C": "Kiran sits next to both Harsh and Jaya",
+   "D": "Jaya sits next to both Indu and Meera",
+   "E": "Indu sits second to the left of Nitin"
   },
   "why": {
-   "A": "not true: Indu sits second to the right of Nitin",
-   "B": "not true: Lalit sits fourth to the left of Omkar",
-   "D": "not true: Lalit sits third to the right of Harsh",
-   "E": "not true: Kiran sits fourth to the left of Jaya"
+   "A": "not true: Lalit sits fourth to the left of Omkar",
+   "B": "not true: Lalit sits third to the right of Harsh",
+   "C": "not true: Kiran sits fourth to the left of Jaya",
+   "E": "not true: Indu sits second to the right of Nitin"
   }
  },
  {
@@ -1179,20 +1179,20 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "Charu",
-   "B": "Hema",
-   "C": "Dinesh",
-   "D": "Bhavna",
-   "E": "Ekta"
+   "B": "Dinesh",
+   "C": "Bhavna",
+   "D": "Ekta",
+   "E": "Hema"
   },
   "why": {
    "A": "Charu sits in the other row",
-   "C": "Dinesh sits second to the left of Firoz",
-   "D": "Bhavna sits immediately to the left of Firoz",
-   "E": "Ekta sits immediately to the right of Firoz"
+   "B": "Dinesh sits second to the left of Firoz",
+   "C": "Bhavna sits immediately to the left of Firoz",
+   "D": "Ekta sits immediately to the right of Firoz"
   }
  },
  {
@@ -1225,19 +1225,19 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Firoz",
-   "B": "Bhavna",
-   "C": "Hema",
-   "D": "Charu",
+   "A": "Charu",
+   "B": "Firoz",
+   "C": "Bhavna",
+   "D": "Hema",
    "E": "Dinesh"
   },
   "why": {
-   "B": "goes one seat too far",
-   "C": "Hema sits in the other row",
-   "D": "Charu sits in the other row",
+   "A": "Charu sits in the other row",
+   "C": "goes one seat too far",
+   "D": "Hema sits in the other row",
    "E": "Dinesh sits third to the left of Ekta"
   }
  },
@@ -1271,20 +1271,20 @@
   "img": null,
   "width": 60,
   "no": 28,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Arun, Bhavna, Charu, Hema",
+   "A": "Arun, Dinesh, Girish, Hema",
    "B": "Arun, Charu, Ekta, Girish",
-   "C": "Arun, Charu, Girish, Hema",
-   "D": "Charu, Firoz, Girish, Hema",
-   "E": "Arun, Dinesh, Girish, Hema"
+   "C": "Charu, Firoz, Girish, Hema",
+   "D": "Arun, Bhavna, Charu, Hema",
+   "E": "Arun, Charu, Girish, Hema"
   },
   "why": {
-   "A": "Bhavna sits in the other row",
+   "A": "Dinesh sits in the other row",
    "B": "Ekta sits in the other row",
-   "D": "Firoz sits in the other row",
-   "E": "Dinesh sits in the other row"
+   "C": "Firoz sits in the other row",
+   "D": "Bhavna sits in the other row"
   }
  },
  {
@@ -1317,18 +1317,18 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Charu and Arun sit in the same row",
-   "B": "Bhavna sits next to both Dinesh and Firoz",
-   "C": "Girish sits third to the right of Firoz",
-   "D": "Firoz sits opposite Hema",
-   "E": "Dinesh sits next to Bhavna"
+   "A": "Firoz sits opposite Hema",
+   "B": "Girish sits third to the right of Firoz",
+   "C": "Dinesh sits next to Bhavna",
+   "D": "Bhavna sits next to both Dinesh and Firoz",
+   "E": "Charu and Arun sit in the same row"
   },
   "why": {
    "A": "true in this arrangement",
-   "B": "true in this arrangement",
+   "C": "true in this arrangement",
    "D": "true in this arrangement",
    "E": "true in this arrangement"
   }
@@ -1363,19 +1363,19 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Dinesh and Girish",
-   "B": "Girish and Hema",
-   "C": "Arun and Ekta",
-   "D": "Arun and Dinesh",
-   "E": "Bhavna and Girish"
+   "A": "Bhavna and Girish",
+   "B": "Dinesh and Girish",
+   "C": "Arun and Dinesh",
+   "D": "Girish and Hema",
+   "E": "Arun and Ekta"
   },
   "why": {
    "A": "sit in two rows, but not in opposite corners",
-   "B": "sit in the same row",
-   "C": "sit in two rows, but not in opposite corners",
+   "B": "sit in two rows, but not in opposite corners",
+   "D": "sit in the same row",
    "E": "sit in two rows, but not in opposite corners"
   }
  },
@@ -1409,20 +1409,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Olga",
-   "B": "Manju",
-   "C": "Naveen",
+   "A": "Manju",
+   "B": "Naveen",
+   "C": "Lokesh",
    "D": "Kavita",
-   "E": "Lokesh"
+   "E": "Olga"
   },
   "why": {
-   "A": "Olga sits immediately to the right of Jeevan",
-   "B": "goes one seat too far",
-   "C": "stops one seat too early",
-   "D": "takes left for right"
+   "A": "goes one seat too far",
+   "B": "stops one seat too early",
+   "D": "takes left for right",
+   "E": "Olga sits immediately to the right of Jeevan"
   }
  },
  {
@@ -1455,20 +1455,20 @@
   "img": null,
   "width": 60,
   "no": 32,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "Third to the left",
-   "B": "Immediate left",
-   "C": "Second to the left",
-   "D": "Immediate right",
-   "E": "Second to the right"
+   "B": "Immediate right",
+   "C": "Second to the right",
+   "D": "Second to the left",
+   "E": "Immediate left"
   },
   "why": {
    "A": "counts one seat too many",
-   "B": "Kavita is there",
-   "D": "Lokesh is there",
-   "E": "takes left for right"
+   "B": "Lokesh is there",
+   "C": "takes left for right",
+   "E": "Kavita is there"
   }
  },
  {
@@ -1505,16 +1505,16 @@
   "time": 45,
   "options": {
    "A": "Jeevan",
-   "B": "Olga",
+   "B": "Manju",
    "C": "Naveen",
-   "D": "Manju",
+   "D": "Olga",
    "E": "Kavita"
   },
   "why": {
    "A": "Jeevan sits third to the left of Lokesh after the change",
-   "B": "Olga sits second to the left of Lokesh after the change",
+   "B": "takes left for right",
    "C": "Naveen sits second to the right of Lokesh after the change",
-   "D": "takes left for right"
+   "D": "Olga sits second to the left of Lokesh after the change"
   }
  },
  {
@@ -1547,20 +1547,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Manju and Olga",
-   "B": "Jeevan and Naveen",
-   "C": "Jeevan and Olga",
+   "A": "Lokesh and Manju",
+   "B": "Jeevan and Olga",
+   "C": "Manju and Olga",
    "D": "Jeevan and Lokesh",
-   "E": "Lokesh and Manju"
+   "E": "Jeevan and Naveen"
   },
   "why": {
-   "B": "neither of them sits next to Kavita",
-   "C": "only Olga sits next to Kavita",
+   "A": "only Manju sits next to Kavita",
+   "B": "only Olga sits next to Kavita",
    "D": "neither of them sits next to Kavita",
-   "E": "only Manju sits next to Kavita"
+   "E": "neither of them sits next to Kavita"
   }
  },
  {
@@ -1593,20 +1593,20 @@
   "img": null,
   "width": 60,
   "no": 35,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "2",
+   "A": "3",
    "B": "5",
-   "C": "3",
-   "D": "4",
-   "E": "1"
+   "C": "1",
+   "D": "2",
+   "E": "4"
   },
   "why": {
-   "A": "counts one seat wrongly",
    "B": "counts both ends",
-   "D": "counts Lokesh as well",
-   "E": "goes anticlockwise"
+   "C": "goes anticlockwise",
+   "D": "counts one seat wrongly",
+   "E": "counts Lokesh as well"
   }
  },
  {
@@ -1639,19 +1639,19 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Vivek",
-   "B": "Qasim",
+   "A": "Tarun",
+   "B": "Vivek",
    "C": "Pankaj",
-   "D": "Tarun",
+   "D": "Qasim",
    "E": "Uday"
   },
   "why": {
-   "B": "takes left for right",
+   "A": "goes one seat too far",
    "C": "Pankaj sits third to the left of Sagar",
-   "D": "goes one seat too far",
+   "D": "takes left for right",
    "E": "Uday sits second to the right of Sagar"
   }
  },
@@ -1685,20 +1685,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Sagar",
-   "B": "Qasim",
-   "C": "Rahul",
-   "D": "Pankaj",
-   "E": "Uday"
+   "A": "Uday",
+   "B": "Sagar",
+   "C": "Pankaj",
+   "D": "Qasim",
+   "E": "Rahul"
   },
   "why": {
-   "A": "Sagar sits immediately to the right of Vivek",
-   "B": "stops one seat too early",
-   "C": "goes one seat too far",
-   "D": "Pankaj sits second to the left of Vivek"
+   "B": "Sagar sits immediately to the right of Vivek",
+   "C": "Pankaj sits second to the left of Vivek",
+   "D": "stops one seat too early",
+   "E": "goes one seat too far"
   }
  },
  {
@@ -1731,20 +1731,20 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Sagar",
-   "B": "Rahul",
-   "C": "Tarun",
-   "D": "Uday",
-   "E": "Qasim"
+   "A": "Rahul",
+   "B": "Tarun",
+   "C": "Qasim",
+   "D": "Sagar",
+   "E": "Uday"
   },
   "why": {
-   "A": "Sagar sits third to the right of Pankaj",
-   "B": "Rahul sits far from Pankaj",
-   "D": "Uday sits fifth to the right of Pankaj",
-   "E": "Qasim sits fourth to the right of Pankaj"
+   "A": "Rahul sits far from Pankaj",
+   "C": "Qasim sits fourth to the right of Pankaj",
+   "D": "Sagar sits third to the right of Pankaj",
+   "E": "Uday sits fifth to the right of Pankaj"
   }
  },
  {
@@ -1777,20 +1777,20 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "5",
+   "A": "8",
    "B": "7",
-   "C": "4",
-   "D": "6",
-   "E": "8"
+   "C": "6",
+   "D": "5",
+   "E": "4"
   },
   "why": {
+   "A": "counts too many",
    "B": "counts both ends",
-   "C": "counts one person too few",
-   "D": "forgets to take 1 away",
-   "E": "counts too many"
+   "C": "forgets to take 1 away",
+   "E": "counts one person too few"
   }
  },
  {
@@ -1823,20 +1823,20 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Sagar and Tarun",
-   "B": "Pankaj and Qasim",
-   "C": "Uday and Vivek",
-   "D": "Pankaj and Rahul",
-   "E": "Pankaj and Sagar"
+   "A": "Pankaj and Sagar",
+   "B": "Sagar and Tarun",
+   "C": "Pankaj and Qasim",
+   "D": "Uday and Vivek",
+   "E": "Pankaj and Rahul"
   },
   "why": {
-   "A": "neither of them sits at an end",
-   "B": "Qasim does not sit at an end",
-   "C": "neither of them sits at an end",
-   "E": "Sagar does not sit at an end"
+   "A": "Sagar does not sit at an end",
+   "B": "neither of them sits at an end",
+   "C": "Qasim does not sit at an end",
+   "D": "neither of them sits at an end"
   }
  },
  {
@@ -1869,19 +1869,19 @@
   "img": null,
   "width": 60,
   "no": 41,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Gauri",
-   "B": "Anita",
-   "C": "Elina",
-   "D": "Bharat",
+   "A": "Anita",
+   "B": "Bharat",
+   "C": "Gauri",
+   "D": "Elina",
    "E": "Himesh"
   },
   "why": {
-   "A": "goes one seat too far",
-   "B": "stops one seat too early",
-   "C": "Elina sits fourth to the left of Chhavi",
+   "A": "stops one seat too early",
+   "C": "goes one seat too far",
+   "D": "Elina sits fourth to the left of Chhavi",
    "E": "takes left for right"
   }
  },
@@ -1915,19 +1915,19 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Chhavi and Elina",
-   "B": "Elina and Himesh",
-   "C": "Bharat and Elina",
-   "D": "Bharat and Himesh",
-   "E": "Anita and Elina"
+   "A": "Bharat and Himesh",
+   "B": "Chhavi and Elina",
+   "C": "Elina and Himesh",
+   "D": "Anita and Elina",
+   "E": "Bharat and Elina"
   },
   "why": {
-   "A": "only Elina sits next to Deepak",
-   "C": "only Elina sits next to Deepak",
-   "D": "only Himesh sits next to Deepak",
+   "A": "only Himesh sits next to Deepak",
+   "B": "only Elina sits next to Deepak",
+   "D": "only Elina sits next to Deepak",
    "E": "only Elina sits next to Deepak"
   }
  },
@@ -1965,16 +1965,16 @@
   "time": 45,
   "options": {
    "A": "Second to the left",
-   "B": "Immediate right",
-   "C": "Second to the right",
-   "D": "Third to the left",
-   "E": "Immediate left"
+   "B": "Immediate left",
+   "C": "Third to the left",
+   "D": "Immediate right",
+   "E": "Second to the right"
   },
   "why": {
-   "B": "Farhan is there",
-   "C": "takes left for right",
-   "D": "counts one seat too many",
-   "E": "Deepak is there"
+   "B": "Deepak is there",
+   "C": "counts one seat too many",
+   "D": "Farhan is there",
+   "E": "takes left for right"
   }
  },
  {
@@ -2010,17 +2010,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "Farhan sits third to the right of Deepak",
-   "B": "Chhavi sits next to both Bharat and Himesh",
-   "C": "Himesh sits next to Bharat",
-   "D": "Bharat sits third to the right of Deepak",
+   "A": "Chhavi sits next to both Bharat and Himesh",
+   "B": "Himesh sits next to Bharat",
+   "C": "Bharat sits third to the right of Deepak",
+   "D": "Farhan sits third to the right of Deepak",
    "E": "Gauri sits next to both Bharat and Elina"
   },
   "why": {
-   "A": "not true: Farhan sits second to the right of Deepak",
-   "B": "not true: Chhavi sits second to the left of Bharat",
-   "C": "not true: Himesh sits fourth to the left of Bharat",
-   "D": "not true: Bharat sits third to the left of Deepak"
+   "A": "not true: Chhavi sits second to the left of Bharat",
+   "B": "not true: Himesh sits fourth to the left of Bharat",
+   "C": "not true: Bharat sits third to the left of Deepak",
+   "D": "not true: Farhan sits second to the right of Deepak"
   }
  },
  {
@@ -2053,20 +2053,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Chhavi",
+   "A": "Gauri",
    "B": "Himesh",
-   "C": "Gauri",
-   "D": "Bharat",
-   "E": "Farhan"
+   "C": "Chhavi",
+   "D": "Farhan",
+   "E": "Bharat"
   },
   "why": {
+   "A": "Gauri sits immediately to the left of Elina",
    "B": "Himesh sits second to the right of Elina",
-   "C": "Gauri sits immediately to the left of Elina",
-   "D": "Bharat sits second to the left of Elina",
-   "E": "Farhan sits third to the right of Elina"
+   "D": "Farhan sits third to the right of Elina",
+   "E": "Bharat sits second to the left of Elina"
   }
  },
  {
@@ -2102,17 +2102,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "Lata",
-   "B": "Juhi",
-   "C": "Kunal",
+   "A": "Juhi",
+   "B": "Kunal",
+   "C": "Neha",
    "D": "Parul",
-   "E": "Neha"
+   "E": "Lata"
   },
   "why": {
-   "A": "Lata sits second to the left of Mukesh",
-   "B": "Juhi sits immediately to the right of Mukesh",
-   "C": "stops one seat too early",
-   "E": "takes left for right"
+   "A": "Juhi sits immediately to the right of Mukesh",
+   "B": "stops one seat too early",
+   "C": "takes left for right",
+   "E": "Lata sits second to the left of Mukesh"
   }
  },
  {
@@ -2145,20 +2145,20 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Third to the right",
-   "B": "Immediate right",
-   "C": "Third to the left",
-   "D": "Fourth to the left",
-   "E": "Immediate left"
+   "A": "Immediate right",
+   "B": "Fourth to the left",
+   "C": "Third to the right",
+   "D": "Immediate left",
+   "E": "Third to the left"
   },
   "why": {
-   "A": "takes left for right",
-   "B": "Irfan is there",
-   "D": "counts one seat too many",
-   "E": "Neha is there"
+   "A": "Irfan is there",
+   "B": "counts one seat too many",
+   "C": "takes left for right",
+   "D": "Neha is there"
   }
  },
  {
@@ -2191,18 +2191,18 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Four",
-   "B": "None",
-   "C": "Two",
+   "A": "None",
+   "B": "Two",
+   "C": "Four",
    "D": "One",
    "E": "Three"
   },
   "why": {
-   "A": "counts 4 too many",
-   "C": "counts 2 too many",
+   "B": "counts 2 too many",
+   "C": "counts 4 too many",
    "D": "also counts Irfan",
    "E": "counts 3 too many"
   }
@@ -2237,20 +2237,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Neha",
-   "B": "Irfan",
-   "C": "Mukesh",
+   "A": "Irfan",
+   "B": "Kunal",
+   "C": "Neha",
    "D": "Parul",
-   "E": "Kunal"
+   "E": "Mukesh"
   },
   "why": {
-   "A": "Neha sits third to the right of Lata after the change",
-   "B": "sat there before the change",
-   "C": "takes left for right",
-   "D": "Parul sits second to the right of Lata after the change"
+   "A": "sat there before the change",
+   "C": "Neha sits third to the right of Lata after the change",
+   "D": "Parul sits second to the right of Lata after the change",
+   "E": "takes left for right"
   }
  },
  {
@@ -2283,19 +2283,19 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Irfan sits second to the right of Neha",
-   "B": "Kunal sits third to the right of Irfan",
-   "C": "Neha sits next to Parul",
-   "D": "Mukesh sits next to both Juhi and Parul",
-   "E": "Juhi sits second to the left of Parul"
+   "A": "Juhi sits second to the left of Parul",
+   "B": "Mukesh sits next to both Juhi and Parul",
+   "C": "Irfan sits second to the right of Neha",
+   "D": "Neha sits next to Parul",
+   "E": "Kunal sits third to the right of Irfan"
   },
   "why": {
    "A": "true in this arrangement",
-   "B": "true in this arrangement",
    "C": "true in this arrangement",
+   "D": "true in this arrangement",
    "E": "true in this arrangement"
   }
  },
@@ -2329,20 +2329,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "E",
   "time": 75,
   "options": {
    "A": "Umesh",
-   "B": "Sahil",
-   "C": "Varun",
-   "D": "Reena",
-   "E": "Tina"
+   "B": "Varun",
+   "C": "Tina",
+   "D": "Sahil",
+   "E": "Reena"
   },
   "why": {
    "A": "stops one seat too early",
-   "B": "goes one seat too far",
-   "C": "Varun sits immediately to the right of Waheeda",
-   "E": "takes left for right"
+   "B": "Varun sits immediately to the right of Waheeda",
+   "C": "takes left for right",
+   "D": "goes one seat too far"
   }
  },
  {
@@ -2375,20 +2375,20 @@
   "img": null,
   "width": 60,
   "no": 52,
-  "key": "B",
+  "key": "E",
   "time": 75,
   "options": {
    "A": "One",
-   "B": "Three",
-   "C": "Five",
-   "D": "Two",
-   "E": "Four"
+   "B": "Four",
+   "C": "Two",
+   "D": "Five",
+   "E": "Three"
   },
   "why": {
    "A": "counts 2 too few",
-   "C": "counts 2 too many",
-   "D": "counts 1 too few",
-   "E": "counts 1 too many"
+   "B": "counts 1 too many",
+   "C": "counts 1 too few",
+   "D": "counts 2 too many"
   }
  },
  {
@@ -2421,20 +2421,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
    "A": "Sahil",
    "B": "Varun",
-   "C": "Reena",
-   "D": "Tina",
-   "E": "Waheeda"
+   "C": "Tina",
+   "D": "Waheeda",
+   "E": "Reena"
   },
   "why": {
    "A": "Sahil sits second to the left of Umesh after the change",
    "B": "Varun sits second to the right of Umesh after the change",
-   "C": "sat there before the change",
-   "D": "takes left for right"
+   "C": "takes left for right",
+   "E": "sat there before the change"
   }
  },
  {
@@ -2467,20 +2467,20 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "Umesh sits next to both Reena and Waheeda",
-   "B": "Reena and Umesh face the same direction",
-   "C": "Waheeda sits next to both Reena and Sahil",
-   "D": "Waheeda sits immediately to the right of Reena",
-   "E": "Tina sits second to the left of Waheeda"
+   "A": "Waheeda sits next to both Reena and Sahil",
+   "B": "Tina sits second to the left of Waheeda",
+   "C": "Umesh sits next to both Reena and Waheeda",
+   "D": "Reena and Umesh face the same direction",
+   "E": "Waheeda sits immediately to the right of Reena"
   },
   "why": {
-   "B": "not true: Reena faces the centre and Umesh faces outside",
-   "C": "not true: Waheeda sits second to the right of Reena",
-   "D": "not true: Waheeda sits second to the right of Reena",
-   "E": "not true: Tina sits second to the right of Waheeda"
+   "A": "not true: Waheeda sits second to the right of Reena",
+   "B": "not true: Tina sits second to the right of Waheeda",
+   "D": "not true: Reena faces the centre and Umesh faces outside",
+   "E": "not true: Waheeda sits second to the right of Reena"
   }
  },
  {
@@ -2513,20 +2513,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "Immediate left",
-   "B": "Immediate right",
-   "C": "Second to the left",
-   "D": "Third to the right",
-   "E": "Second to the right"
+   "A": "Second to the right",
+   "B": "Second to the left",
+   "C": "Third to the right",
+   "D": "Immediate right",
+   "E": "Immediate left"
   },
   "why": {
-   "A": "Waheeda is there",
-   "B": "Tina is there",
-   "C": "takes left for right",
-   "D": "counts one seat too many"
+   "B": "takes left for right",
+   "C": "counts one seat too many",
+   "D": "Tina is there",
+   "E": "Waheeda is there"
   }
  },
  {
@@ -2559,19 +2559,19 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "Five",
-   "B": "Three",
-   "C": "One",
-   "D": "Four",
+   "A": "Four",
+   "B": "One",
+   "C": "Three",
+   "D": "Five",
    "E": "Two"
   },
   "why": {
-   "A": "counts 2 too many",
-   "C": "counts 2 too few",
-   "D": "counts 1 too many",
+   "A": "counts 1 too many",
+   "B": "counts 2 too few",
+   "D": "counts 2 too many",
    "E": "counts 1 too few"
   }
  },
@@ -2605,20 +2605,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "Eshan",
+   "A": "Abhay",
    "B": "Cyrus",
-   "C": "Abhay",
-   "D": "Dolly",
-   "E": "Binita"
+   "C": "Dolly",
+   "D": "Binita",
+   "E": "Eshan"
   },
   "why": {
-   "A": "takes left for right",
+   "A": "Abhay sits third to the right of Falak",
    "B": "Cyrus sits second to the right of Falak",
-   "C": "Abhay sits third to the right of Falak",
-   "D": "Dolly sits fourth to the right of Falak"
+   "C": "Dolly sits fourth to the right of Falak",
+   "E": "takes left for right"
   }
  },
  {
@@ -2651,18 +2651,18 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "Falak",
-   "B": "Cyrus",
-   "C": "Eshan",
+   "A": "Eshan",
+   "B": "Falak",
+   "C": "Cyrus",
    "D": "Abhay",
    "E": "Dolly"
   },
   "why": {
-   "A": "stops one seat too early",
-   "B": "goes one seat too far",
+   "B": "stops one seat too early",
+   "C": "goes one seat too far",
    "D": "Abhay sits fourth to the left of Binita",
    "E": "Dolly sits fifth to the left of Binita"
   }
@@ -2697,20 +2697,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "Immediate left",
-   "B": "Third to the right",
-   "C": "Third to the left",
-   "D": "Fourth to the right",
-   "E": "Immediate right"
+   "A": "Third to the right",
+   "B": "Immediate left",
+   "C": "Immediate right",
+   "D": "Third to the left",
+   "E": "Fourth to the right"
   },
   "why": {
-   "A": "Binita is there",
-   "C": "takes left for right",
-   "D": "counts one seat too many",
-   "E": "Eshan is there"
+   "B": "Binita is there",
+   "C": "Eshan is there",
+   "D": "takes left for right",
+   "E": "counts one seat too many"
   }
  },
  {
@@ -2743,18 +2743,18 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "Abhay sits next to Eshan",
-   "B": "Falak sits next to Binita",
-   "C": "Exactly two persons sit between Abhay and Falak",
+   "A": "Falak sits next to Binita",
+   "B": "Exactly two persons sit between Abhay and Falak",
+   "C": "Abhay sits next to Eshan",
    "D": "Dolly and Cyrus face the same direction",
    "E": "Falak sits second to the left of Cyrus"
   },
   "why": {
+   "A": "true in this arrangement",
    "B": "true in this arrangement",
-   "C": "true in this arrangement",
    "D": "true in this arrangement",
    "E": "true in this arrangement"
   }

@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "Two",
-   "B": "One",
-   "C": "None",
-   "D": "Three",
-   "E": "Four"
+   "A": "Four",
+   "B": "Two",
+   "C": "One",
+   "D": "None",
+   "E": "Three"
   },
   "why": {
-   "B": "misses one",
-   "C": "misses two",
-   "D": "counts one too many",
-   "E": "counts two too many"
+   "A": "counts two too many",
+   "C": "misses one",
+   "D": "misses two",
+   "E": "counts one too many"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "Three",
-   "B": "None",
-   "C": "Four",
-   "D": "One",
-   "E": "Two"
+   "A": "Four",
+   "B": "Three",
+   "C": "One",
+   "D": "Two",
+   "E": "None"
   },
   "why": {
-   "A": "counts one too many",
-   "B": "misses two",
-   "C": "counts two too many",
-   "D": "misses one"
+   "A": "counts two too many",
+   "B": "counts one too many",
+   "C": "misses one",
+   "E": "misses two"
   }
  },
  {
@@ -121,20 +121,20 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "Four",
+   "A": "Three",
    "B": "Two",
-   "C": "One",
-   "D": "None",
-   "E": "Three"
+   "C": "None",
+   "D": "Four",
+   "E": "One"
   },
   "why": {
-   "A": "counts three too many",
+   "A": "counts two too many",
    "B": "counts one too many",
-   "D": "counts forwards only",
-   "E": "counts two too many"
+   "C": "counts forwards only",
+   "D": "counts three too many"
   }
  },
  {
@@ -167,19 +167,19 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "One",
+   "A": "Two",
    "B": "Three",
    "C": "Four",
-   "D": "Two",
+   "D": "One",
    "E": "None"
   },
   "why": {
-   "A": "misses one",
    "B": "counts one too many",
    "C": "counts two too many",
+   "D": "misses one",
    "E": "misses two"
   }
  },
@@ -213,18 +213,18 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "Three",
-   "B": "Two",
-   "C": "One",
+   "A": "Two",
+   "B": "One",
+   "C": "Three",
    "D": "Four",
    "E": "Five"
   },
   "why": {
-   "B": "misses one",
-   "C": "misses two",
+   "A": "misses one",
+   "B": "misses two",
    "D": "counts one too many",
    "E": "counts two too many"
   }
@@ -259,20 +259,20 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "None",
-   "B": "One",
-   "C": "Three",
-   "D": "Two",
-   "E": "Four"
+   "A": "Two",
+   "B": "Three",
+   "C": "One",
+   "D": "Four",
+   "E": "None"
   },
   "why": {
-   "A": "misses two",
-   "B": "counts forwards only",
-   "C": "counts one too many",
-   "E": "counts two too many"
+   "B": "counts one too many",
+   "C": "counts forwards only",
+   "D": "counts two too many",
+   "E": "misses two"
   }
  },
  {
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "None",
-   "B": "Two",
-   "C": "Four",
-   "D": "Three",
-   "E": "One"
+   "A": "Two",
+   "B": "None",
+   "C": "One",
+   "D": "Four",
+   "E": "Three"
   },
   "why": {
-   "A": "misses one",
-   "B": "counts one too many",
-   "C": "counts three too many",
-   "D": "counts two too many"
+   "A": "counts one too many",
+   "B": "misses one",
+   "D": "counts three too many",
+   "E": "counts two too many"
   }
  },
  {
@@ -354,17 +354,17 @@
   "key": "D",
   "time": 25,
   "options": {
-   "A": "One",
-   "B": "Three",
-   "C": "Four",
+   "A": "Four",
+   "B": "None",
+   "C": "One",
    "D": "Two",
-   "E": "None"
+   "E": "Three"
   },
   "why": {
-   "A": "counts forwards only",
-   "B": "counts one too many",
-   "C": "counts two too many",
-   "E": "misses two"
+   "A": "counts two too many",
+   "B": "misses two",
+   "C": "counts forwards only",
+   "E": "counts one too many"
   }
  },
  {
@@ -397,20 +397,20 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "One",
-   "B": "Three",
-   "C": "Four",
-   "D": "None",
-   "E": "Two"
+   "A": "Four",
+   "B": "None",
+   "C": "Two",
+   "D": "Three",
+   "E": "One"
   },
   "why": {
-   "B": "counts two too many",
-   "C": "counts three too many",
-   "D": "misses one",
-   "E": "counts one too many"
+   "A": "counts three too many",
+   "B": "misses one",
+   "C": "counts one too many",
+   "D": "counts two too many"
   }
  },
  {
@@ -443,20 +443,20 @@
   "img": null,
   "width": 60,
   "no": 10,
-  "key": "C",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "Two",
-   "B": "Four",
-   "C": "One",
-   "D": "None",
-   "E": "Three"
+   "A": "Three",
+   "B": "One",
+   "C": "Two",
+   "D": "Four",
+   "E": "None"
   },
   "why": {
-   "A": "counts one too many",
-   "B": "counts three too many",
-   "D": "misses one",
-   "E": "counts two too many"
+   "A": "counts two too many",
+   "C": "counts one too many",
+   "D": "counts three too many",
+   "E": "misses one"
   }
  },
  {
@@ -489,20 +489,20 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Three",
-   "B": "One",
+   "A": "One",
+   "B": "Three",
    "C": "None",
-   "D": "Two",
-   "E": "Four"
+   "D": "Four",
+   "E": "Two"
   },
   "why": {
-   "A": "counts pairs with any distance",
+   "B": "counts pairs with any distance",
    "C": "misses one",
-   "D": "counts one too many",
-   "E": "counts three too many"
+   "D": "counts three too many",
+   "E": "counts one too many"
   }
  },
  {
@@ -535,20 +535,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "PUBLISH",
+   "A": "STREAM",
    "B": "FACTORY",
-   "C": "BRANCH",
-   "D": "STREAM",
-   "E": "BLUNDER"
+   "C": "BLUNDER",
+   "D": "PUBLISH",
+   "E": "BRANCH"
   },
   "why": {
-   "A": "has no such pair",
+   "A": "has 1: S–T",
    "B": "has 1: T–R",
-   "C": "has 1: A–C",
-   "D": "has 1: S–T"
+   "D": "has no such pair",
+   "E": "has 1: A–C"
   }
  },
  {
@@ -581,20 +581,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Four",
-   "B": "Three",
-   "C": "One",
+   "A": "Three",
+   "B": "Four",
+   "C": "Five",
    "D": "Two",
-   "E": "Five"
+   "E": "One"
   },
   "why": {
-   "A": "counts one too many",
-   "C": "counts forwards only",
+   "B": "counts one too many",
+   "C": "counts two too many",
    "D": "counts backwards only",
-   "E": "counts two too many"
+   "E": "counts forwards only"
   }
  },
  {
@@ -627,20 +627,20 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Three",
-   "B": "None",
-   "C": "Four",
-   "D": "One",
-   "E": "Two"
+   "A": "Two",
+   "B": "One",
+   "C": "None",
+   "D": "Three",
+   "E": "Four"
   },
   "why": {
-   "A": "counts two too many",
-   "B": "counts the pairs of the old word",
-   "C": "counts three too many",
-   "E": "counts one too many"
+   "A": "counts one too many",
+   "C": "counts the pairs of the old word",
+   "D": "counts two too many",
+   "E": "counts three too many"
   }
  },
  {
@@ -673,20 +673,20 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "DYNAMIC",
-   "B": "GRANITE",
-   "C": "MARIGOLD",
-   "D": "HOSPITAL",
-   "E": "NUMBERS"
+   "A": "MARIGOLD",
+   "B": "NUMBERS",
+   "C": "GRANITE",
+   "D": "DYNAMIC",
+   "E": "HOSPITAL"
   },
   "why": {
-   "A": "has only 2: D–A, D–I",
-   "B": "has only 1: A–E",
-   "D": "has only 2: P–L, I–L",
-   "E": "has only 1: R–S"
+   "B": "has only 1: R–S",
+   "C": "has only 1: A–E",
+   "D": "has only 2: D–A, D–I",
+   "E": "has only 2: P–L, I–L"
   }
  },
  {
@@ -719,20 +719,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "None",
-   "B": "Two",
-   "C": "One",
-   "D": "Three",
-   "E": "Four"
+   "A": "Three",
+   "B": "One",
+   "C": "Four",
+   "D": "None",
+   "E": "Two"
   },
   "why": {
-   "A": "misses two",
-   "C": "misses one",
-   "D": "counts the pairs of the old word",
-   "E": "counts two too many"
+   "A": "counts the pairs of the old word",
+   "B": "misses one",
+   "C": "counts two too many",
+   "D": "misses two"
   }
  },
  {
@@ -765,20 +765,20 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Three",
-   "B": "One",
-   "C": "None",
-   "D": "Four",
-   "E": "Two"
+   "A": "One",
+   "B": "None",
+   "C": "Two",
+   "D": "Three",
+   "E": "Four"
   },
   "why": {
-   "A": "counts two too many",
-   "C": "misses one",
-   "D": "counts three too many",
-   "E": "counts the pairs with a vowel as well"
+   "B": "misses one",
+   "C": "counts the pairs with a vowel as well",
+   "D": "counts two too many",
+   "E": "counts three too many"
   }
  },
  {
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Five",
-   "B": "One",
-   "C": "Four",
-   "D": "Three",
-   "E": "Two"
+   "A": "Four",
+   "B": "Three",
+   "C": "One",
+   "D": "Two",
+   "E": "Five"
   },
   "why": {
-   "A": "counts two too many",
-   "B": "counts forwards only",
-   "C": "counts one too many",
-   "E": "counts backwards only"
+   "A": "counts one too many",
+   "C": "counts forwards only",
+   "D": "counts backwards only",
+   "E": "counts two too many"
   }
  },
  {
@@ -857,20 +857,20 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "Four",
-   "B": "None",
-   "C": "One",
-   "D": "Three",
-   "E": "Two"
+   "B": "Two",
+   "C": "None",
+   "D": "One",
+   "E": "Three"
   },
   "why": {
    "A": "counts three too many",
-   "B": "misses one",
-   "D": "counts two too many",
-   "E": "counts both directions"
+   "B": "counts both directions",
+   "C": "misses one",
+   "E": "counts two too many"
   }
  },
  {
@@ -903,19 +903,19 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Two",
+   "A": "One",
    "B": "Three",
-   "C": "Four",
-   "D": "One",
+   "C": "Two",
+   "D": "Four",
    "E": "None"
   },
   "why": {
+   "A": "misses one",
    "B": "counts one too many",
-   "C": "counts two too many",
-   "D": "misses one",
+   "D": "counts two too many",
    "E": "misses two"
   }
  },
@@ -949,20 +949,20 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "One",
-   "B": "Two",
-   "C": "Four",
-   "D": "Six",
-   "E": "Three"
+   "A": "Four",
+   "B": "Six",
+   "C": "Three",
+   "D": "Two",
+   "E": "One"
   },
   "why": {
-   "A": "misses one",
-   "C": "counts two too many",
-   "D": "counts the pairs with a vowel as well",
-   "E": "counts one too many"
+   "A": "counts two too many",
+   "B": "counts the pairs with a vowel as well",
+   "C": "counts one too many",
+   "E": "misses one"
   }
  },
  {
@@ -995,20 +995,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "One",
-   "B": "None",
+   "A": "None",
+   "B": "One",
    "C": "Four",
-   "D": "Two",
-   "E": "Three"
+   "D": "Three",
+   "E": "Two"
   },
   "why": {
-   "A": "misses one",
-   "B": "arranges them from A to Z",
+   "A": "arranges them from A to Z",
+   "B": "misses one",
    "C": "counts two too many",
-   "E": "counts one too many"
+   "D": "counts one too many"
   }
  },
  {
@@ -1041,20 +1041,20 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Five",
-   "B": "Two",
-   "C": "Four",
-   "D": "Three",
-   "E": "One"
+   "A": "One",
+   "B": "Five",
+   "C": "Three",
+   "D": "Two",
+   "E": "Four"
   },
   "why": {
-   "A": "counts both directions",
-   "C": "counts two too many",
-   "D": "counts forwards only",
-   "E": "misses one"
+   "A": "misses one",
+   "B": "counts both directions",
+   "C": "counts forwards only",
+   "E": "counts two too many"
   }
  },
  {
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Two",
-   "B": "Four",
+   "A": "Four",
+   "B": "Three",
    "C": "One",
-   "D": "Five",
-   "E": "Three"
+   "D": "Two",
+   "E": "Five"
   },
   "why": {
-   "A": "misses one",
-   "B": "counts the pairs of the old word",
+   "A": "counts the pairs of the old word",
    "C": "counts forwards only",
-   "D": "counts two too many"
+   "D": "misses one",
+   "E": "counts two too many"
   }
  },
  {
@@ -1133,19 +1133,19 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Four",
-   "B": "Three",
-   "C": "One",
-   "D": "None",
+   "A": "Three",
+   "B": "None",
+   "C": "Four",
+   "D": "One",
    "E": "Two"
   },
   "why": {
-   "A": "counts three too many",
-   "B": "counts two too many",
-   "D": "counts forwards only",
+   "A": "counts two too many",
+   "B": "counts forwards only",
+   "C": "counts three too many",
    "E": "counts the pairs of the old word"
   }
  },
@@ -1179,20 +1179,20 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Three",
-   "B": "Two",
-   "C": "One",
+   "A": "None",
+   "B": "One",
+   "C": "Three",
    "D": "Four",
-   "E": "None"
+   "E": "Two"
   },
   "why": {
-   "A": "counts all pairs",
-   "C": "misses one",
-   "D": "counts two too many",
-   "E": "misses two"
+   "A": "misses two",
+   "B": "misses one",
+   "C": "counts all pairs",
+   "D": "counts two too many"
   }
  },
  {
@@ -1225,20 +1225,20 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Two",
-   "B": "Four",
+   "A": "Three",
+   "B": "Two",
    "C": "None",
-   "D": "Three",
-   "E": "One"
+   "D": "One",
+   "E": "Four"
   },
   "why": {
-   "B": "counts pairs with any distance",
+   "A": "counts one too many",
    "C": "misses two",
-   "D": "counts one too many",
-   "E": "misses one"
+   "D": "misses one",
+   "E": "counts pairs with any distance"
   }
  },
  {
@@ -1271,20 +1271,20 @@
   "img": null,
   "width": 60,
   "no": 28,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Five",
-   "B": "Two",
-   "C": "Three",
-   "D": "Four",
-   "E": "One"
+   "A": "Three",
+   "B": "Five",
+   "C": "Four",
+   "D": "One",
+   "E": "Two"
   },
   "why": {
-   "A": "counts two too many",
-   "B": "misses one",
-   "D": "counts the pairs of the old number",
-   "E": "misses two"
+   "B": "counts two too many",
+   "C": "counts the pairs of the old number",
+   "D": "misses two",
+   "E": "misses one"
   }
  },
  {
@@ -1320,15 +1320,15 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "Four",
-   "B": "Six",
+   "A": "Six",
+   "B": "Four",
    "C": "Five",
    "D": "Two",
    "E": "Three"
   },
   "why": {
-   "A": "misses one",
-   "B": "counts one too many",
+   "A": "counts one too many",
+   "B": "misses one",
    "D": "counts forwards only",
    "E": "counts backwards only"
   }
@@ -1368,15 +1368,15 @@
   "options": {
    "A": "Four",
    "B": "One",
-   "C": "Two",
+   "C": "Five",
    "D": "Three",
-   "E": "Five"
+   "E": "Two"
   },
   "why": {
    "A": "counts one too many",
    "B": "misses two",
-   "C": "misses one",
-   "E": "counts two too many"
+   "C": "counts two too many",
+   "E": "misses one"
   }
  },
  {
@@ -1409,20 +1409,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Four",
-   "B": "Two",
-   "C": "Three",
-   "D": "None",
-   "E": "One"
+   "A": "One",
+   "B": "Three",
+   "C": "Two",
+   "D": "Four",
+   "E": "None"
   },
   "why": {
-   "A": "counts three too many",
-   "B": "counts one too many",
-   "C": "counts two too many",
-   "D": "misses one"
+   "B": "counts two too many",
+   "C": "counts one too many",
+   "D": "counts three too many",
+   "E": "misses one"
   }
  },
  {
@@ -1455,20 +1455,20 @@
   "img": null,
   "width": 60,
   "no": 32,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "One",
-   "B": "Two",
-   "C": "Three",
-   "D": "Five",
-   "E": "Four"
+   "A": "Three",
+   "B": "Five",
+   "C": "One",
+   "D": "Four",
+   "E": "Two"
   },
   "why": {
-   "A": "counts backwards only",
-   "B": "misses one",
-   "D": "counts two too many",
-   "E": "counts the backward pairs as well"
+   "B": "counts two too many",
+   "C": "counts backwards only",
+   "D": "counts the backward pairs as well",
+   "E": "misses one"
   }
  },
  {
@@ -1501,20 +1501,20 @@
   "img": null,
   "width": 60,
   "no": 33,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Four",
-   "B": "Five",
-   "C": "Two",
-   "D": "None",
-   "E": "Three"
+   "A": "Two",
+   "B": "Three",
+   "C": "None",
+   "D": "Five",
+   "E": "Four"
   },
   "why": {
-   "A": "counts one too many",
-   "B": "counts two too many",
-   "C": "misses one",
-   "D": "writes the digits in rising order"
+   "A": "misses one",
+   "C": "writes the digits in rising order",
+   "D": "counts two too many",
+   "E": "counts one too many"
   }
  },
  {
@@ -1547,20 +1547,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Three",
-   "B": "Five",
-   "C": "Two",
-   "D": "One",
-   "E": "Four"
+   "A": "Four",
+   "B": "One",
+   "C": "Five",
+   "D": "Two",
+   "E": "Three"
   },
   "why": {
-   "B": "counts two too many",
-   "C": "misses one",
-   "D": "counts the pairs of the old word",
-   "E": "counts one too many"
+   "A": "counts one too many",
+   "B": "counts the pairs of the old word",
+   "C": "counts two too many",
+   "D": "misses one"
   }
  },
  {
@@ -1596,17 +1596,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "Four",
-   "B": "None",
+   "A": "Three",
+   "B": "One",
    "C": "Two",
-   "D": "Three",
-   "E": "One"
+   "D": "Four",
+   "E": "None"
   },
   "why": {
-   "A": "counts two too many",
-   "B": "misses two",
-   "D": "counts one too many",
-   "E": "counts the pairs of the old word"
+   "A": "counts one too many",
+   "B": "counts the pairs of the old word",
+   "D": "counts two too many",
+   "E": "misses two"
   }
  },
  {
@@ -1639,20 +1639,20 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "I and E",
-   "B": "C and A",
-   "C": "D and I",
-   "D": "C and E",
-   "E": "P and T"
+   "A": "C and A",
+   "B": "C and E",
+   "C": "P and T",
+   "D": "I and E",
+   "E": "D and I"
   },
   "why": {
-   "B": "0 between them in the word, 1 in the alphabet",
-   "C": "3 between them in the word, 4 in the alphabet",
-   "D": "2 between them in the word, 1 in the alphabet",
-   "E": "4 between them in the word, 3 in the alphabet"
+   "A": "0 between them in the word, 1 in the alphabet",
+   "B": "2 between them in the word, 1 in the alphabet",
+   "C": "4 between them in the word, 3 in the alphabet",
+   "E": "3 between them in the word, 4 in the alphabet"
   }
  },
  {
@@ -1685,20 +1685,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Three",
+   "A": "Four",
    "B": "Two",
-   "C": "None",
-   "D": "Four",
-   "E": "One"
+   "C": "One",
+   "D": "Three",
+   "E": "None"
   },
   "why": {
-   "A": "counts two too many",
+   "A": "counts three too many",
    "B": "counts one too many",
-   "C": "writes the digits in rising order",
-   "D": "counts three too many"
+   "D": "counts two too many",
+   "E": "writes the digits in rising order"
   }
  },
  {
@@ -1731,18 +1731,18 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "V and U",
-   "B": "O and R",
-   "C": "E and I",
+   "A": "E and I",
+   "B": "V and U",
+   "C": "O and R",
    "D": "H and I",
    "E": "B and A"
   },
   "why": {
-   "A": "2 between them in the word, 0 in the alphabet",
-   "B": "1 between them in the word, 2 in the alphabet",
+   "B": "2 between them in the word, 0 in the alphabet",
+   "C": "1 between them in the word, 2 in the alphabet",
    "D": "2 between them in the word, 0 in the alphabet",
    "E": "2 between them in the word, 0 in the alphabet"
   }
@@ -1777,19 +1777,19 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "One",
+   "A": "Two",
    "B": "Three",
-   "C": "None",
-   "D": "Two",
+   "C": "One",
+   "D": "None",
    "E": "Four"
   },
   "why": {
+   "A": "counts all pairs",
    "B": "counts two too many",
-   "C": "misses one",
-   "D": "counts all pairs",
+   "D": "misses one",
    "E": "counts three too many"
   }
  },
@@ -1826,17 +1826,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "Four",
-   "B": "One",
-   "C": "None",
+   "A": "None",
+   "B": "Three",
+   "C": "One",
    "D": "Two",
-   "E": "Three"
+   "E": "Four"
   },
   "why": {
-   "A": "counts two too many",
-   "B": "misses one",
-   "C": "misses two",
-   "E": "counts one too many"
+   "A": "misses two",
+   "B": "counts one too many",
+   "C": "misses one",
+   "E": "counts two too many"
   }
  },
  {
@@ -1869,19 +1869,19 @@
   "img": null,
   "width": 60,
   "no": 41,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "D and I",
-   "B": "L and I",
-   "C": "H and I",
-   "D": "P and N",
+   "A": "P and N",
+   "B": "H and I",
+   "C": "L and I",
+   "D": "D and I",
    "E": "D and H"
   },
   "why": {
-   "A": "4 between them in the word and 4 in the alphabet, so it is such a pair",
-   "B": "2 between them in the word and 2 in the alphabet, so it is such a pair",
-   "C": "0 between them in the word and 0 in the alphabet, so it is such a pair",
+   "B": "0 between them in the word and 0 in the alphabet, so it is such a pair",
+   "C": "2 between them in the word and 2 in the alphabet, so it is such a pair",
+   "D": "4 between them in the word and 4 in the alphabet, so it is such a pair",
    "E": "3 between them in the word and 3 in the alphabet, so it is such a pair"
   }
  },
@@ -1915,20 +1915,20 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Four",
-   "B": "None",
-   "C": "One",
-   "D": "Three",
-   "E": "Two"
+   "A": "One",
+   "B": "Four",
+   "C": "Two",
+   "D": "None",
+   "E": "Three"
   },
   "why": {
-   "A": "counts four too many",
-   "C": "counts one too many",
-   "D": "arranges them from A to Z",
-   "E": "counts two too many"
+   "A": "counts one too many",
+   "B": "counts four too many",
+   "C": "counts two too many",
+   "E": "arranges them from A to Z"
   }
  },
  {
@@ -1961,20 +1961,20 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Four",
+   "A": "One",
    "B": "Six",
-   "C": "Three",
-   "D": "One",
-   "E": "Five"
+   "C": "Five",
+   "D": "Three",
+   "E": "Four"
   },
   "why": {
+   "A": "counts backwards only",
    "B": "counts two too many",
-   "C": "counts forwards only",
-   "D": "counts backwards only",
-   "E": "counts one too many"
+   "C": "counts one too many",
+   "D": "counts forwards only"
   }
  },
  {
@@ -2007,20 +2007,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "One",
-   "B": "Four",
-   "C": "Three",
-   "D": "None",
-   "E": "Two"
+   "A": "None",
+   "B": "One",
+   "C": "Two",
+   "D": "Three",
+   "E": "Four"
   },
   "why": {
-   "A": "misses one",
-   "B": "counts two too many",
-   "C": "arranges all letters together",
-   "D": "misses two"
+   "A": "misses two",
+   "B": "misses one",
+   "D": "arranges all letters together",
+   "E": "counts two too many"
   }
  },
  {
@@ -2053,20 +2053,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Two",
-   "B": "Four",
-   "C": "None",
-   "D": "Three",
-   "E": "One"
+   "A": "None",
+   "B": "Two",
+   "C": "Three",
+   "D": "One",
+   "E": "Four"
   },
   "why": {
-   "B": "counts two too many",
-   "C": "misses two",
-   "D": "counts the backward pairs as well",
-   "E": "counts backwards only"
+   "A": "misses two",
+   "C": "counts the backward pairs as well",
+   "D": "counts backwards only",
+   "E": "counts two too many"
   }
  },
  {
@@ -2099,20 +2099,20 @@
   "img": null,
   "width": 60,
   "no": 46,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "Three",
-   "B": "Four",
-   "C": "None",
-   "D": "One",
-   "E": "Two"
+   "B": "Two",
+   "C": "One",
+   "D": "Four",
+   "E": "None"
   },
   "why": {
    "A": "counts two too many",
-   "B": "counts three too many",
-   "C": "misses one",
-   "E": "arranges all letters together"
+   "B": "arranges all letters together",
+   "D": "counts three too many",
+   "E": "misses one"
   }
  },
  {
@@ -2145,20 +2145,20 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "BASKET",
-   "B": "GLIMPSE",
-   "C": "FRIEND",
-   "D": "THOUSAND",
-   "E": "WORLDS"
+   "A": "GLIMPSE",
+   "B": "THOUSAND",
+   "C": "WORLDS",
+   "D": "BASKET",
+   "E": "FRIEND"
   },
   "why": {
-   "A": "has 1: B–A",
-   "B": "has 2: G–I, I–E",
-   "D": "has 1: T–N",
-   "E": "has 1: O–S"
+   "A": "has 2: G–I, I–E",
+   "B": "has 1: T–N",
+   "C": "has 1: O–S",
+   "D": "has 1: B–A"
   }
  },
  {
@@ -2194,17 +2194,17 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "K and L",
+   "A": "I and L",
    "B": "U and Y",
    "C": "I and K",
-   "D": "Q and L",
-   "E": "I and L"
+   "D": "K and L",
+   "E": "Q and L"
   },
   "why": {
-   "A": "0 between them in the word and 0 in the alphabet, so it is such a pair",
+   "A": "2 between them in the word and 2 in the alphabet, so it is such a pair",
    "C": "1 between them in the word and 1 in the alphabet, so it is such a pair",
-   "D": "4 between them in the word and 4 in the alphabet, so it is such a pair",
-   "E": "2 between them in the word and 2 in the alphabet, so it is such a pair"
+   "D": "0 between them in the word and 0 in the alphabet, so it is such a pair",
+   "E": "4 between them in the word and 4 in the alphabet, so it is such a pair"
   }
  },
  {
@@ -2237,20 +2237,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "COMPARE",
+   "A": "FLAMINGO",
    "B": "FORMULATE",
-   "C": "FLAMINGO",
-   "D": "SPRING",
-   "E": "DEPARTING"
+   "C": "DEPARTING",
+   "D": "COMPARE",
+   "E": "SPRING"
   },
   "why": {
-   "A": "has only 1: P–R",
+   "A": "has only 3: L–I, L–G, I–G",
    "B": "has only 1: O–M",
-   "C": "has only 3: L–I, L–G, I–G",
-   "D": "has only 1: I–G"
+   "D": "has only 1: P–R",
+   "E": "has only 1: I–G"
   }
  },
  {
@@ -2283,20 +2283,20 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "None",
-   "B": "Four",
-   "C": "Three",
-   "D": "Two",
-   "E": "One"
+   "A": "One",
+   "B": "None",
+   "C": "Four",
+   "D": "Three",
+   "E": "Two"
   },
   "why": {
-   "A": "misses two",
-   "B": "counts two too many",
-   "C": "counts the pairs of the old number",
-   "E": "misses one"
+   "A": "misses one",
+   "B": "misses two",
+   "C": "counts two too many",
+   "D": "counts the pairs of the old number"
   }
  },
  {
@@ -2332,17 +2332,17 @@
   "key": "D",
   "time": 75,
   "options": {
-   "A": "Four",
-   "B": "One",
-   "C": "None",
+   "A": "One",
+   "B": "None",
+   "C": "Three",
    "D": "Two",
-   "E": "Three"
+   "E": "Four"
   },
   "why": {
-   "A": "counts two too many",
-   "B": "counts forwards only",
-   "C": "misses two",
-   "E": "counts the pairs of the old word"
+   "A": "counts forwards only",
+   "B": "misses two",
+   "C": "counts the pairs of the old word",
+   "E": "counts two too many"
   }
  },
  {
@@ -2378,17 +2378,17 @@
   "key": "B",
   "time": 75,
   "options": {
-   "A": "Five",
+   "A": "Three",
    "B": "Four",
-   "C": "Six",
-   "D": "One",
-   "E": "Three"
+   "C": "One",
+   "D": "Five",
+   "E": "Six"
   },
   "why": {
-   "A": "counts one too many",
-   "C": "counts two too many",
-   "D": "counts forwards only",
-   "E": "counts backwards only"
+   "A": "counts backwards only",
+   "C": "counts forwards only",
+   "D": "counts one too many",
+   "E": "counts two too many"
   }
  },
  {
@@ -2425,16 +2425,16 @@
   "time": 75,
   "options": {
    "A": "Three",
-   "B": "Six",
-   "C": "One",
-   "D": "Five",
+   "B": "One",
+   "C": "Five",
+   "D": "Six",
    "E": "Four"
   },
   "why": {
    "A": "misses one",
-   "B": "counts two too many",
-   "C": "counts forwards only",
-   "D": "counts the pairs of the old number"
+   "B": "counts forwards only",
+   "C": "counts the pairs of the old number",
+   "D": "counts two too many"
   }
  },
  {
@@ -2467,20 +2467,20 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "Three",
-   "B": "Four",
-   "C": "One",
-   "D": "Two",
-   "E": "Five"
+   "A": "Two",
+   "B": "One",
+   "C": "Five",
+   "D": "Three",
+   "E": "Four"
   },
   "why": {
-   "B": "counts one too many",
-   "C": "counts the pairs of the old word",
-   "D": "misses one",
-   "E": "counts two too many"
+   "A": "misses one",
+   "B": "counts the pairs of the old word",
+   "C": "counts two too many",
+   "E": "counts one too many"
   }
  },
  {
@@ -2513,20 +2513,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "Four",
-   "B": "Five",
-   "C": "One",
-   "D": "Two",
-   "E": "Three"
+   "A": "Two",
+   "B": "Three",
+   "C": "Four",
+   "D": "Five",
+   "E": "One"
   },
   "why": {
-   "A": "counts one too many",
-   "B": "counts two too many",
-   "C": "counts the pairs of the old word",
-   "D": "misses one"
+   "A": "misses one",
+   "C": "counts one too many",
+   "D": "counts two too many",
+   "E": "counts the pairs of the old word"
   }
  },
  {
@@ -2559,19 +2559,19 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "41",
-   "B": "37",
-   "C": "33",
-   "D": "15",
+   "A": "37",
+   "B": "15",
+   "C": "41",
+   "D": "33",
    "E": "22"
   },
   "why": {
-   "A": "starts with A = 2",
-   "C": "starts with A = 0",
-   "D": "finds only the pair G–H",
+   "B": "finds only the pair G–H",
+   "C": "starts with A = 2",
+   "D": "starts with A = 0",
    "E": "finds only the pair I–M"
   }
  },
@@ -2605,20 +2605,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "Two",
-   "B": "Six",
-   "C": "Five",
-   "D": "Three",
-   "E": "Four"
+   "A": "Five",
+   "B": "Four",
+   "C": "Two",
+   "D": "Six",
+   "E": "Three"
   },
   "why": {
-   "A": "counts the pairs of the old word",
-   "B": "counts two too many",
-   "C": "counts one too many",
-   "D": "misses one"
+   "A": "counts one too many",
+   "C": "counts the pairs of the old word",
+   "D": "counts two too many",
+   "E": "misses one"
   }
  },
  {
@@ -2651,20 +2651,20 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "Three",
-   "B": "One",
-   "C": "Two",
-   "D": "Four",
-   "E": "None"
+   "A": "One",
+   "B": "Three",
+   "C": "Four",
+   "D": "None",
+   "E": "Two"
   },
   "why": {
-   "A": "counts one too many",
-   "B": "counts the pairs of the old number",
-   "D": "counts two too many",
-   "E": "misses two"
+   "A": "counts the pairs of the old number",
+   "B": "counts one too many",
+   "C": "counts two too many",
+   "D": "misses two"
   }
  },
  {
@@ -2697,20 +2697,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "44",
-   "B": "48",
-   "C": "9",
-   "D": "39",
-   "E": "52"
+   "A": "39",
+   "B": "52",
+   "C": "48",
+   "D": "9",
+   "E": "44"
   },
   "why": {
-   "A": "starts with A = 0",
-   "C": "finds only the pair D–E",
-   "D": "finds only the pair S–T",
-   "E": "starts with A = 2"
+   "A": "finds only the pair S–T",
+   "B": "starts with A = 2",
+   "D": "finds only the pair D–E",
+   "E": "starts with A = 0"
   }
  },
  {
@@ -2743,20 +2743,20 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "Five",
-   "B": "Four",
-   "C": "Six",
-   "D": "One",
-   "E": "Seven"
+   "A": "One",
+   "B": "Six",
+   "C": "Seven",
+   "D": "Four",
+   "E": "Five"
   },
   "why": {
-   "B": "counts backwards only",
-   "C": "counts one too many",
-   "D": "counts forwards only",
-   "E": "counts two too many"
+   "A": "counts forwards only",
+   "B": "counts one too many",
+   "C": "counts two too many",
+   "D": "counts backwards only"
   }
  }
 ]

@@ -29,19 +29,19 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "dda",
-   "B": "add",
-   "C": "adc",
-   "D": "ddd",
+   "A": "adc",
+   "B": "ddd",
+   "C": "dda",
+   "D": "add",
    "E": "dac"
   },
   "why": {
-   "B": "gap 1 must be d; with a the first block would be abca and not abcd",
-   "C": "gap 1 must be d; with a the first block would be abca and not abcd",
-   "D": "gap 3 must be a; with d the third block would be dbcd and not abcd",
+   "A": "gap 1 must be d; with a the first block would be abca and not abcd",
+   "B": "gap 3 must be a; with d the third block would be dbcd and not abcd",
+   "D": "gap 1 must be d; with a the first block would be abca and not abcd",
    "E": "gap 2 must be d; with a the second block would be abca and not abcd"
   }
  },
@@ -78,16 +78,16 @@
   "key": "E",
   "time": 25,
   "options": {
-   "A": "qpp",
-   "B": "pqp",
-   "C": "qqp",
+   "A": "pqp",
+   "B": "qqp",
+   "C": "qpp",
    "D": "pqq",
    "E": "ppp"
   },
   "why": {
-   "A": "gap 1 must be p; with q the second block would be qqqp and not pqqp",
-   "B": "gap 2 must be p; with q the second block would be pqqq and not pqqp",
-   "C": "gap 1 must be p; with q the second block would be qqqq and not pqqp",
+   "A": "gap 2 must be p; with q the second block would be pqqq and not pqqp",
+   "B": "gap 1 must be p; with q the second block would be qqqq and not pqqp",
+   "C": "gap 1 must be p; with q the second block would be qqqp and not pqqp",
    "D": "gap 2 must be p; with q the second block would be pqqq and not pqqp"
   }
  },
@@ -121,20 +121,20 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "B",
   "time": 25,
   "options": {
    "A": "nnn",
-   "B": "nmn",
-   "C": "mnn",
-   "D": "nnm",
-   "E": "mmm"
+   "B": "mnn",
+   "C": "mmm",
+   "D": "nmn",
+   "E": "nnm"
   },
   "why": {
    "A": "gap 1 must be m; with n the second block would be nnn and not mnn",
-   "B": "gap 1 must be m; with n the second block would be nnn and not mnn",
+   "C": "gap 2 must be n; with m the third block would be mmn and not mnn",
    "D": "gap 1 must be m; with n the second block would be nnn and not mnn",
-   "E": "gap 2 must be n; with m the third block would be mmn and not mnn"
+   "E": "gap 1 must be m; with n the second block would be nnn and not mnn"
   }
  },
  {
@@ -167,20 +167,20 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "sttt",
-   "B": "stss",
-   "C": "ssss",
-   "D": "stst",
-   "E": "ttss"
+   "A": "ttss",
+   "B": "ssss",
+   "C": "stss",
+   "D": "sttt",
+   "E": "stst"
   },
   "why": {
-   "A": "gap 3 must be s; with t the third block would be tt and not ts",
-   "B": "gap 4 must be t; with s the fourth block would be ss and not ts",
-   "C": "gap 2 must be t; with s the second block would be ss and not ts",
-   "E": "gap 1 must be s; with t the first block would be tt and not ts"
+   "A": "gap 1 must be s; with t the first block would be tt and not ts",
+   "B": "gap 2 must be t; with s the second block would be ss and not ts",
+   "C": "gap 4 must be t; with s the fourth block would be ss and not ts",
+   "D": "gap 3 must be s; with t the third block would be tt and not ts"
   }
  },
  {
@@ -213,20 +213,20 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "lnn",
-   "B": "nnl",
-   "C": "lkk",
-   "D": "lll",
-   "E": "lmm"
+   "A": "lll",
+   "B": "lnn",
+   "C": "lmm",
+   "D": "nnl",
+   "E": "lkk"
   },
   "why": {
-   "B": "gap 1 must be l; with n the second block would be kmnn and not kmln",
-   "C": "gap 2 must be n; with k the second block would be kmlk and not kmln",
-   "D": "gap 2 must be n; with l the second block would be kmll and not kmln",
-   "E": "gap 2 must be n; with m the second block would be kmlm and not kmln"
+   "A": "gap 2 must be n; with l the second block would be kmll and not kmln",
+   "C": "gap 2 must be n; with m the second block would be kmlm and not kmln",
+   "D": "gap 1 must be l; with n the second block would be kmnn and not kmln",
+   "E": "gap 2 must be n; with k the second block would be kmlk and not kmln"
   }
  },
  {
@@ -262,17 +262,17 @@
   "key": "D",
   "time": 25,
   "options": {
-   "A": "yzz",
-   "B": "zyx",
-   "C": "xxx",
+   "A": "xxx",
+   "B": "xxy",
+   "C": "yzz",
    "D": "xyz",
-   "E": "xxy"
+   "E": "zyx"
   },
   "why": {
-   "A": "gap 1 must be x; with y the third block would be yzz and not xzy",
-   "B": "gap 1 must be x; with z the third block would be zzy and not xzy",
-   "C": "gap 2 must be y; with x the third block would be xzx and not xzy",
-   "E": "gap 2 must be y; with x the third block would be xzx and not xzy"
+   "A": "gap 2 must be y; with x the third block would be xzx and not xzy",
+   "B": "gap 2 must be y; with x the third block would be xzx and not xzy",
+   "C": "gap 1 must be x; with y the third block would be yzz and not xzy",
+   "E": "gap 1 must be x; with z the third block would be zzy and not xzy"
   }
  },
  {
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "abaa",
-   "B": "aaaa",
+   "A": "aaba",
+   "B": "babb",
    "C": "abba",
-   "D": "babb",
-   "E": "aaba"
+   "D": "abaa",
+   "E": "aaaa"
   },
   "why": {
-   "A": "gap 2 must be a; with b the third block would be bb and not ab",
-   "B": "gap 3 must be b; with a the fifth block would be aa and not ab",
+   "B": "gap 1 must be a; with b the second block would be bb and not ab",
    "C": "gap 2 must be a; with b the third block would be bb and not ab",
-   "D": "gap 1 must be a; with b the second block would be bb and not ab"
+   "D": "gap 2 must be a; with b the third block would be bb and not ab",
+   "E": "gap 3 must be b; with a the fifth block would be aa and not ab"
   }
  },
  {
@@ -351,19 +351,19 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "aab",
+   "A": "bbb",
    "B": "bab",
-   "C": "aba",
-   "D": "bbb",
+   "C": "aab",
+   "D": "aba",
    "E": "abb"
   },
   "why": {
-   "A": "gap 1 must be b; with a the first block would be aaa and not aab",
    "B": "gap 2 must be b; with a the second block would be aaa and not aab",
    "C": "gap 1 must be b; with a the first block would be aaa and not aab",
+   "D": "gap 1 must be b; with a the first block would be aaa and not aab",
    "E": "gap 1 must be b; with a the first block would be aaa and not aab"
   }
  },
@@ -397,18 +397,18 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "bba",
-   "B": "bbc",
-   "C": "aaa",
-   "D": "abb",
+   "A": "abb",
+   "B": "bba",
+   "C": "bbc",
+   "D": "aaa",
    "E": "bca"
   },
   "why": {
-   "B": "gap 3 must be a; with c the fourth block would be cbc and not abc",
-   "C": "gap 1 must be b; with a the first block would be aac and not abc",
+   "A": "gap 1 must be b; with a the first block would be aac and not abc",
+   "C": "gap 3 must be a; with c the fourth block would be cbc and not abc",
    "D": "gap 1 must be b; with a the first block would be aac and not abc",
    "E": "gap 2 must be b; with c the second block would be acc and not abc"
   }
@@ -489,20 +489,20 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "cbccb",
-   "B": "bccbc",
-   "C": "bccba",
-   "D": "cacbc",
-   "E": "cccbb"
+   "A": "bccba",
+   "B": "cbccb",
+   "C": "cccbb",
+   "D": "bccbc",
+   "E": "cacbc"
   },
   "why": {
-   "A": "gap 1 must be b; with c the second block would be acbb and not abbc",
-   "C": "gap 5 must be c; with a the fourth block would be abbbba and not abbbbc",
-   "D": "gap 1 must be b; with c the second block would be acba and not abbc",
-   "E": "gap 1 must be b; with c the second block would be acbc and not abbc"
+   "A": "gap 5 must be c; with a the fourth block would be abbbba and not abbbbc",
+   "B": "gap 1 must be b; with c the second block would be acbb and not abbc",
+   "C": "gap 1 must be b; with c the second block would be acbc and not abbc",
+   "E": "gap 1 must be b; with c the second block would be acba and not abbc"
   }
  },
  {
@@ -535,20 +535,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "qqqrp",
-   "B": "qrrrq",
-   "C": "qrrrr",
-   "D": "prrrq",
-   "E": "qrrrp"
+   "A": "prrrq",
+   "B": "qrrrp",
+   "C": "qrrrq",
+   "D": "qrrrr",
+   "E": "qqqrp"
   },
   "why": {
-   "A": "gap 2 must be r; with q the first block would be pqpq and not pqpr",
-   "B": "gap 5 must be p; with q the fourth block would be qqpr and not pqpr",
-   "C": "gap 5 must be p; with r the fourth block would be rqpr and not pqpr",
-   "D": "gap 1 must be q; with p the first block would be pppr and not pqpr"
+   "A": "gap 1 must be q; with p the first block would be pppr and not pqpr",
+   "C": "gap 5 must be p; with q the fourth block would be qqpr and not pqpr",
+   "D": "gap 5 must be p; with r the fourth block would be rqpr and not pqpr",
+   "E": "gap 2 must be r; with q the first block would be pqpq and not pqpr"
   }
  },
  {
@@ -581,20 +581,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "baac",
-   "B": "cabc",
-   "C": "cbac",
-   "D": "cbcc",
-   "E": "aabc"
+   "A": "cabc",
+   "B": "cbcc",
+   "C": "aabc",
+   "D": "baac",
+   "E": "cbac"
   },
   "why": {
-   "A": "gap 1 must be c; with b the first block would be abba and not abca",
-   "C": "gap 2 must be a; with b the first block would be abcb and not abca",
-   "D": "gap 2 must be a; with b the first block would be abcb and not abca",
-   "E": "gap 1 must be c; with a the first block would be abaa and not abca"
+   "B": "gap 2 must be a; with b the first block would be abcb and not abca",
+   "C": "gap 1 must be c; with a the first block would be abaa and not abca",
+   "D": "gap 1 must be c; with b the first block would be abba and not abca",
+   "E": "gap 2 must be a; with b the first block would be abcb and not abca"
   }
  },
  {
@@ -627,19 +627,19 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "qrppr",
-   "B": "rpprr",
-   "C": "rrqpr",
-   "D": "rrppr",
-   "E": "rpppq"
+   "B": "rpppq",
+   "C": "rrppr",
+   "D": "rrqpr",
+   "E": "rpprr"
   },
   "why": {
    "A": "gap 1 must be r; with q the first block would be ppqq and not ppqr",
    "B": "gap 2 must be r; with p the second block would be pqpp and not rqpp",
-   "C": "gap 3 must be p; with q the second block would be rqpq and not rqpp",
+   "D": "gap 3 must be p; with q the second block would be rqpq and not rqpp",
    "E": "gap 2 must be r; with p the second block would be pqpp and not rqpp"
   }
  },
@@ -673,20 +673,20 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "cbcb",
-   "B": "acaa",
-   "C": "abab",
-   "D": "cbac",
-   "E": "baba"
+   "A": "baba",
+   "B": "cbcb",
+   "C": "cbac",
+   "D": "acaa",
+   "E": "abab"
   },
   "why": {
-   "A": "gap 1 must be a; with c the first block would be acb and not aab",
-   "B": "gap 2 must be b; with c the second block would be cbc and not bbc",
-   "D": "gap 1 must be a; with c the first block would be acb and not aab",
-   "E": "gap 1 must be a; with b the first block would be abb and not aab"
+   "A": "gap 1 must be a; with b the first block would be abb and not aab",
+   "B": "gap 1 must be a; with c the first block would be acb and not aab",
+   "C": "gap 1 must be a; with c the first block would be acb and not aab",
+   "D": "gap 2 must be b; with c the second block would be cbc and not bbc"
   }
  },
  {
@@ -719,20 +719,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "cbaab",
-   "B": "caaab",
-   "C": "caaba",
+   "A": "caaab",
+   "B": "caaba",
+   "C": "cabaa",
    "D": "baaac",
-   "E": "cabaa"
+   "E": "cbaab"
   },
   "why": {
-   "A": "gap 2 must be a; with b the second block would be bbca and not abca",
-   "C": "gap 4 must be a; with b the fifth block would be abac and not aabc",
+   "B": "gap 4 must be a; with b the fifth block would be abac and not aabc",
+   "C": "gap 3 must be a; with b the fourth block would be cbab and not caab",
    "D": "gap 1 must be c; with b the first block would be aabb and not aabc",
-   "E": "gap 3 must be a; with b the fourth block would be cbab and not caab"
+   "E": "gap 2 must be a; with b the second block would be bbca and not abca"
   }
  },
  {
@@ -768,17 +768,17 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "ccca",
+   "A": "aadc",
    "B": "cdaa",
-   "C": "ddaa",
-   "D": "cdca",
-   "E": "aadc"
+   "C": "ccca",
+   "D": "ddaa",
+   "E": "cdca"
   },
   "why": {
-   "A": "gap 2 must be d; with c the first block would be abacc and not abacd",
-   "C": "gap 1 must be c; with d the first block would be abadd and not abacd",
-   "D": "gap 3 must be a; with c the second block would be abccd and not abacd",
-   "E": "gap 1 must be c; with a the first block would be abaaa and not abacd"
+   "A": "gap 1 must be c; with a the first block would be abaaa and not abacd",
+   "C": "gap 2 must be d; with c the first block would be abacc and not abacd",
+   "D": "gap 1 must be c; with d the first block would be abadd and not abacd",
+   "E": "gap 3 must be a; with c the second block would be abccd and not abacd"
   }
  },
  {
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "cbbac",
-   "B": "cbbba",
-   "C": "abbcc",
-   "D": "abbbc",
-   "E": "bbbac"
+   "A": "abbcc",
+   "B": "cbbac",
+   "C": "cbbba",
+   "D": "bbbac",
+   "E": "abbbc"
   },
   "why": {
-   "A": "gap 1 must be a; with c the first block would be acbbcc and not aabbcc",
+   "A": "gap 4 must be b; with c the third block would be aabccc and not aabbcc",
    "B": "gap 1 must be a; with c the first block would be acbbcc and not aabbcc",
-   "C": "gap 4 must be b; with c the third block would be aabccc and not aabbcc",
-   "E": "gap 1 must be a; with b the first block would be abbbcc and not aabbcc"
+   "C": "gap 1 must be a; with c the first block would be acbbcc and not aabbcc",
+   "D": "gap 1 must be a; with b the first block would be abbbcc and not aabbcc"
   }
  },
  {
@@ -857,20 +857,20 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "abab",
-   "B": "bbaa",
-   "C": "abaa",
-   "D": "aaaa",
-   "E": "aaba"
+   "A": "bbaa",
+   "B": "aaba",
+   "C": "aaaa",
+   "D": "abaa",
+   "E": "abab"
   },
   "why": {
-   "A": "gap 4 must be a; with b the third block would be abbba and not abbaa",
-   "B": "gap 1 must be a; with b the first block would be abbba and not abbaa",
-   "D": "gap 2 must be b; with a the second block would be abaaa and not abbaa",
-   "E": "gap 2 must be b; with a the second block would be abaab and not abbaa"
+   "A": "gap 1 must be a; with b the first block would be abbba and not abbaa",
+   "B": "gap 2 must be b; with a the second block would be abaab and not abbaa",
+   "C": "gap 2 must be b; with a the second block would be abaaa and not abbaa",
+   "E": "gap 4 must be a; with b the third block would be abbba and not abbaa"
   }
  },
  {
@@ -907,15 +907,15 @@
   "time": 45,
   "options": {
    "A": "yyyyy",
-   "B": "yyxyx",
-   "C": "yxyxy",
-   "D": "xyyyy",
-   "E": "yxxyy"
+   "B": "xyyyy",
+   "C": "yxxyy",
+   "D": "yyxyx",
+   "E": "yxyxy"
   },
   "why": {
-   "B": "gap 3 must be y; with x the third block would be xyyx and not xyyy",
+   "B": "gap 1 must be y; with x the second block would be xyxyy and not xyyyy",
    "C": "gap 2 must be y; with x the second block would be xyyyx and not xyyyy",
-   "D": "gap 1 must be y; with x the second block would be xyxyy and not xyyyy",
+   "D": "gap 3 must be y; with x the third block would be xyyx and not xyyy",
    "E": "gap 2 must be y; with x the second block would be xyyyx and not xyyyy"
   }
  },
@@ -949,19 +949,19 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "zywz",
-   "B": "zzwz",
-   "C": "zzzy",
-   "D": "zwzz",
+   "B": "zzzy",
+   "C": "zwzz",
+   "D": "zzwz",
    "E": "wzxz"
   },
   "why": {
    "A": "gap 2 must be z; with y the second block would be wxyyz and not wxyzz",
-   "C": "gap 3 must be w; with z the third block would be zxyzy and not wxyzz",
-   "D": "gap 2 must be z; with w the second block would be wxywz and not wxyzz",
+   "B": "gap 3 must be w; with z the third block would be zxyzy and not wxyzz",
+   "C": "gap 2 must be z; with w the second block would be wxywz and not wxyzz",
    "E": "gap 1 must be z; with w the first block would be wxywz and not wxyzz"
   }
  },
@@ -995,20 +995,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "bcbc",
-   "B": "abcb",
-   "C": "acba",
-   "D": "bcba",
-   "E": "daba"
+   "A": "acba",
+   "B": "bcba",
+   "C": "bcbc",
+   "D": "daba",
+   "E": "abcb"
   },
   "why": {
-   "A": "gap 4 must be a; with c the fifth block would be abc and not aba",
-   "B": "gap 1 must be b; with a the first block would be aaa and not aba",
-   "C": "gap 1 must be b; with a the first block would be aaa and not aba",
-   "E": "gap 1 must be b; with d the first block would be ada and not aba"
+   "A": "gap 1 must be b; with a the first block would be aaa and not aba",
+   "C": "gap 4 must be a; with c the fifth block would be abc and not aba",
+   "D": "gap 1 must be b; with d the first block would be ada and not aba",
+   "E": "gap 1 must be b; with a the first block would be aaa and not aba"
   }
  },
  {
@@ -1041,20 +1041,20 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "tstt",
-   "B": "ttst",
+   "A": "ttss",
+   "B": "tstt",
    "C": "ttts",
-   "D": "ttss",
-   "E": "stst"
+   "D": "stst",
+   "E": "ttst"
   },
   "why": {
-   "A": "gap 2 must be t; with s the first block would be sstts and not ssttt",
+   "A": "gap 4 must be t; with s the third block would be sstst and not ssttt",
+   "B": "gap 2 must be t; with s the first block would be sstts and not ssttt",
    "C": "gap 3 must be s; with t the third block would be tstst and not ssttt",
-   "D": "gap 4 must be t; with s the third block would be sstst and not ssttt",
-   "E": "gap 1 must be t; with s the first block would be sstst and not ssttt"
+   "D": "gap 1 must be t; with s the first block would be sstst and not ssttt"
   }
  },
  {
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "xzzxz",
-   "B": "zyzzy",
+   "A": "zyzzy",
+   "B": "xzzxz",
    "C": "yzzyy",
-   "D": "xzxyz",
-   "E": "yzzyz"
+   "D": "yzzyz",
+   "E": "xzxyz"
   },
   "why": {
-   "A": "gap 1 must be y; with x the first block would be xyxz and not xyyz",
-   "B": "gap 1 must be y; with z the first block would be xyzz and not xyyz",
+   "A": "gap 1 must be y; with z the first block would be xyzz and not xyyz",
+   "B": "gap 1 must be y; with x the first block would be xyxz and not xyyz",
    "C": "gap 5 must be z; with y the fourth block would be yxyy and not zxyy",
-   "D": "gap 1 must be y; with x the first block would be xyxz and not xyyz"
+   "E": "gap 1 must be y; with x the first block would be xyxz and not xyyz"
   }
  },
  {
@@ -1136,17 +1136,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "babab",
-   "B": "bbbab",
+   "A": "aaaab",
+   "B": "babaa",
    "C": "baaab",
-   "D": "aaaab",
-   "E": "babaa"
+   "D": "babab",
+   "E": "bbbab"
   },
   "why": {
-   "A": "gap 3 must be a; with b the third block would be baabb and not aaabb",
-   "B": "gap 2 must be a; with b the second block would be abbbb and not aabbb",
-   "D": "gap 1 must be b; with a the first block would be abbab and not abbbb",
-   "E": "gap 3 must be a; with b the third block would be baabb and not aaabb"
+   "A": "gap 1 must be b; with a the first block would be abbab and not abbbb",
+   "B": "gap 3 must be a; with b the third block would be baabb and not aaabb",
+   "D": "gap 3 must be a; with b the third block would be baabb and not aaabb",
+   "E": "gap 2 must be a; with b the second block would be abbbb and not aabbb"
   }
  },
  {
@@ -1179,17 +1179,17 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "qssqr",
-   "B": "rqssq",
+   "A": "rqssq",
+   "B": "qsssq",
    "C": "spssq",
    "D": "psssq",
-   "E": "qsssq"
+   "E": "qssqr"
   },
   "why": {
-   "A": "gap 1 must be r; with q the first block would be pqrsqs and not pqrsrq",
+   "B": "gap 1 must be r; with q the first block would be pqrsqs and not pqrsrq",
    "C": "gap 1 must be r; with s the first block would be pqrssp and not pqrsrq",
    "D": "gap 1 must be r; with p the first block would be pqrsps and not pqrsrq",
    "E": "gap 1 must be r; with q the first block would be pqrsqs and not pqrsrq"
@@ -1225,18 +1225,18 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "lkmkm",
-   "B": "mkmkl",
-   "C": "lkklm",
-   "D": "mkmkk",
+   "A": "lkklm",
+   "B": "mkmkk",
+   "C": "lkmkm",
+   "D": "mkmkl",
    "E": "lmmmm"
   },
   "why": {
+   "A": "gap 3 must be m; with k the third block would be kkklk and not kkklm",
    "B": "gap 1 must be l; with m the first block would be kmm and not klm",
-   "C": "gap 3 must be m; with k the third block would be kkklk and not kkklm",
    "D": "gap 1 must be l; with m the first block would be kmm and not klm",
    "E": "gap 2 must be k; with m the second block would be mklm and not kklm"
   }
@@ -1271,20 +1271,20 @@
   "img": null,
   "width": 60,
   "no": 28,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "oppmo",
-   "B": "opmno",
-   "C": "opnmo",
-   "D": "omnpo",
-   "E": "ppmmo"
+   "A": "opnmo",
+   "B": "omnpo",
+   "C": "opmno",
+   "D": "ppmmo",
+   "E": "oppmo"
   },
   "why": {
-   "A": "gap 3 must be n; with p the second block would be mpmmop and not mnmmop",
-   "B": "gap 3 must be n; with m the second block would be mmmmop and not mnmmop",
-   "D": "gap 2 must be p; with m the first block would be mnmmom and not mnmmop",
-   "E": "gap 1 must be o; with p the first block would be mnmmpp and not mnmmop"
+   "B": "gap 2 must be p; with m the first block would be mnmmom and not mnmmop",
+   "C": "gap 3 must be n; with m the second block would be mmmmop and not mnmmop",
+   "D": "gap 1 must be o; with p the first block would be mnmmpp and not mnmmop",
+   "E": "gap 3 must be n; with p the second block would be mpmmop and not mnmmop"
   }
  },
  {
@@ -1317,19 +1317,19 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "bbcab",
+   "A": "baccb",
    "B": "aaccb",
-   "C": "baccb",
-   "D": "bccab",
-   "E": "bbcca"
+   "C": "bccab",
+   "D": "bbcca",
+   "E": "bbcab"
   },
   "why": {
-   "A": "gap 2 must be a; with b the first block would be abccbb and not abccba",
    "B": "gap 1 must be b; with a the first block would be abccaa and not abccba",
-   "D": "gap 2 must be a; with c the first block would be abccbc and not abccba",
+   "C": "gap 2 must be a; with c the first block would be abccbc and not abccba",
+   "D": "gap 2 must be a; with b the first block would be abccbb and not abccba",
    "E": "gap 2 must be a; with b the first block would be abccbb and not abccba"
   }
  },
@@ -1368,9 +1368,9 @@
   "options": {
    "A": "cbacb",
    "B": "aaabb",
-   "C": "bbaac",
+   "C": "baabc",
    "D": "caabb",
-   "E": "baabc"
+   "E": "bbaac"
   },
   "why": {
    "A": "gap 2 must be a; with b the fourth block would be abaa and not aaaa",
@@ -1412,10 +1412,10 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "abbba",
+   "A": "aabbb",
    "B": "baabb",
-   "C": "aabbb",
-   "D": "abbbb",
+   "C": "abbbb",
+   "D": "abbba",
    "E": "bbbbb"
   },
   "why": {
@@ -1455,20 +1455,20 @@
   "img": null,
   "width": 60,
   "no": 32,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "pmmm",
-   "B": "pnnn",
-   "C": "pnpm",
-   "D": "pmpm",
-   "E": "mpnp"
+   "A": "pmpm",
+   "B": "pnpm",
+   "C": "mpnp",
+   "D": "pnnn",
+   "E": "pmmm"
   },
   "why": {
    "A": "gap 2 must be n; with m the second block would be mnmpm and not mnnpm",
-   "B": "gap 3 must be p; with n the third block would be mnnnn and not mnnpm",
-   "D": "gap 2 must be n; with m the second block would be mnmpm and not mnnpm",
-   "E": "gap 1 must be p; with m the first block would be mnnmm and not mnnpm"
+   "C": "gap 1 must be p; with m the first block would be mnnmm and not mnnpm",
+   "D": "gap 3 must be p; with n the third block would be mnnnn and not mnnpm",
+   "E": "gap 2 must be n; with m the second block would be mnmpm and not mnnpm"
   }
  },
  {
@@ -1504,17 +1504,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "qsrss",
-   "B": "ssrsr",
-   "C": "qsqsp",
-   "D": "rspsq",
+   "A": "ssrsr",
+   "B": "qsrss",
+   "C": "rspsq",
+   "D": "qsqsp",
    "E": "qspsr"
   },
   "why": {
-   "A": "gap 3 must be p; with r the third block would be rsrq and not rspq",
-   "B": "gap 1 must be q; with s the second block would be srsp and not qrsp",
-   "C": "gap 3 must be p; with q the third block would be rsqq and not rspq",
-   "D": "gap 1 must be q; with r the second block would be rrsp and not qrsp"
+   "A": "gap 1 must be q; with s the second block would be srsp and not qrsp",
+   "B": "gap 3 must be p; with r the third block would be rsrq and not rspq",
+   "C": "gap 1 must be q; with r the second block would be rrsp and not qrsp",
+   "D": "gap 3 must be p; with q the third block would be rsqq and not rspq"
   }
  },
  {
@@ -1551,16 +1551,16 @@
   "time": 45,
   "options": {
    "A": "tttst",
-   "B": "sttss",
-   "C": "stsst",
-   "D": "tsttt",
-   "E": "tttss"
+   "B": "tsttt",
+   "C": "tttss",
+   "D": "sttss",
+   "E": "stsst"
   },
   "why": {
-   "B": "gap 1 must be t; with s the first block would be sssss and not sssst",
-   "C": "gap 1 must be t; with s the first block would be sssss and not sssst",
-   "D": "gap 2 must be t; with s the second block would be sssst and not ssstt",
-   "E": "gap 5 must be t; with s the fourth block would be ststt and not stttt"
+   "B": "gap 2 must be t; with s the second block would be sssst and not ssstt",
+   "C": "gap 5 must be t; with s the fourth block would be ststt and not stttt",
+   "D": "gap 1 must be t; with s the first block would be sssss and not sssst",
+   "E": "gap 1 must be t; with s the first block would be sssss and not sssst"
   }
  },
  {
@@ -1596,15 +1596,15 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "dabcc",
-   "B": "acbcb",
+   "A": "acbcb",
+   "B": "dabcc",
    "C": "dcbcc",
    "D": "ddbcc",
    "E": "ccbcd"
   },
   "why": {
-   "A": "gap 2 must be c; with a the second block would be daba and not dcba",
-   "B": "gap 1 must be d; with a the first block would be abca and not abcd",
+   "A": "gap 1 must be d; with a the first block would be abca and not abcd",
+   "B": "gap 2 must be c; with a the second block would be daba and not dcba",
    "D": "gap 2 must be c; with d the second block would be ddba and not dcba",
    "E": "gap 1 must be d; with c the first block would be abcc and not abcd"
   }
@@ -1639,20 +1639,20 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "zxxwx",
-   "B": "xwxxz",
-   "C": "xzxwx",
-   "D": "zwxwx",
-   "E": "zxxxz"
+   "A": "xwxxz",
+   "B": "zwxwx",
+   "C": "zxxxz",
+   "D": "xzxwx",
+   "E": "zxxwx"
   },
   "why": {
-   "B": "gap 1 must be z; with x the first block would be xyzxw and not xyzzw",
-   "C": "gap 1 must be z; with x the first block would be xyzxw and not xyzzw",
-   "D": "gap 2 must be x; with w the second block would be wzzyw and not wzzyx",
-   "E": "gap 4 must be w; with x the fourth block would be xzzyz and not wzzyx"
+   "A": "gap 1 must be z; with x the first block would be xyzxw and not xyzzw",
+   "B": "gap 2 must be x; with w the second block would be wzzyw and not wzzyx",
+   "C": "gap 4 must be w; with x the fourth block would be xzzyz and not wzzyx",
+   "D": "gap 1 must be z; with x the first block would be xyzxw and not xyzzw"
   }
  },
  {
@@ -1685,20 +1685,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "badbb",
-   "B": "cabbb",
-   "C": "bbdad",
-   "D": "dadcb",
-   "E": "dadbb"
+   "A": "bbdad",
+   "B": "badbb",
+   "C": "dadcb",
+   "D": "dadbb",
+   "E": "cabbb"
   },
   "why": {
-   "A": "gap 1 must be d; with b the second block would be bcba and not bcda",
-   "B": "gap 1 must be d; with c the second block would be bcca and not bcda",
-   "C": "gap 1 must be d; with b the second block would be bcbb and not bcda",
-   "D": "gap 4 must be b; with c the third block would be cdac and not cdab"
+   "A": "gap 1 must be d; with b the second block would be bcbb and not bcda",
+   "B": "gap 1 must be d; with b the second block would be bcba and not bcda",
+   "C": "gap 4 must be b; with c the third block would be cdac and not cdab",
+   "E": "gap 1 must be d; with c the second block would be bcca and not bcda"
   }
  },
  {
@@ -1731,19 +1731,19 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "ccbac",
-   "B": "cabcb",
-   "C": "bcbac",
-   "D": "abbac",
+   "A": "abbac",
+   "B": "bcbac",
+   "C": "ccbac",
+   "D": "cabcb",
    "E": "babab"
   },
   "why": {
-   "A": "gap 1 must be b; with c the first block would be aaccb and not aabcb",
-   "B": "gap 1 must be b; with c the first block would be aacab and not aabcb",
-   "D": "gap 1 must be b; with a the first block would be aaabb and not aabcb",
+   "A": "gap 1 must be b; with a the first block would be aaabb and not aabcb",
+   "C": "gap 1 must be b; with c the first block would be aaccb and not aabcb",
+   "D": "gap 1 must be b; with c the first block would be aacab and not aabcb",
    "E": "gap 2 must be c; with a the first block would be aabab and not aabcb"
   }
  },
@@ -1781,16 +1781,16 @@
   "time": 45,
   "options": {
    "A": "dadda",
-   "B": "caddb",
-   "C": "bacda",
-   "D": "addad",
-   "E": "dcada"
+   "B": "dcada",
+   "C": "addad",
+   "D": "caddb",
+   "E": "bacda"
   },
   "why": {
-   "B": "gap 1 must be d; with c the first block would be abcdca and not abcdda",
-   "C": "gap 1 must be d; with b the first block would be abcdba and not abcdda",
-   "D": "gap 1 must be d; with a the first block would be abcdad and not abcdda",
-   "E": "gap 2 must be a; with c the first block would be abcddc and not abcdda"
+   "B": "gap 2 must be a; with c the first block would be abcddc and not abcdda",
+   "C": "gap 1 must be d; with a the first block would be abcdad and not abcdda",
+   "D": "gap 1 must be d; with c the first block would be abcdca and not abcdda",
+   "E": "gap 1 must be d; with b the first block would be abcdba and not abcdda"
   }
  },
  {
@@ -1826,17 +1826,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "prqpq",
-   "B": "qpqqp",
-   "C": "pqrpp",
+   "A": "qpqqp",
+   "B": "prqpq",
+   "C": "qqqpq",
    "D": "pqqpq",
-   "E": "qqqpq"
+   "E": "pqrpp"
   },
   "why": {
-   "A": "gap 2 must be q; with r the second block would be rqqq and not qqqq",
-   "B": "gap 1 must be p; with q the first block would be ppppq and not ppppp",
-   "C": "gap 3 must be q; with r the second block would be qqrq and not qqqq",
-   "E": "gap 1 must be p; with q the first block would be ppppq and not ppppp"
+   "A": "gap 1 must be p; with q the first block would be ppppq and not ppppp",
+   "B": "gap 2 must be q; with r the second block would be rqqq and not qqqq",
+   "C": "gap 1 must be p; with q the first block would be ppppq and not ppppp",
+   "E": "gap 3 must be q; with r the second block would be qqrq and not qqqq"
   }
  },
  {
@@ -1869,20 +1869,20 @@
   "img": null,
   "width": 60,
   "no": 41,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "nnnnn",
-   "B": "mmmmn",
-   "C": "nnmnn",
-   "D": "nnmmn",
-   "E": "nmmnn"
+   "A": "nnmnn",
+   "B": "nmmnn",
+   "C": "mmmmn",
+   "D": "nnnnn",
+   "E": "nnmmn"
   },
   "why": {
-   "A": "gap 3 must be m; with n the third block would be nmnn and not mmnn",
-   "B": "gap 1 must be n; with m the first block would be mmmmnnnm and not mmmmnnnn",
-   "C": "gap 4 must be m; with n the fourth block would be nn and not mn",
-   "E": "gap 2 must be n; with m the second block would be mmmnnm and not mmmnnn"
+   "A": "gap 4 must be m; with n the fourth block would be nn and not mn",
+   "B": "gap 2 must be n; with m the second block would be mmmnnm and not mmmnnn",
+   "C": "gap 1 must be n; with m the first block would be mmmmnnnm and not mmmmnnnn",
+   "D": "gap 3 must be m; with n the third block would be nmnn and not mmnn"
   }
  },
  {
@@ -1915,19 +1915,19 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "cdba",
-   "B": "cddb",
-   "C": "bbdb",
-   "D": "bddc",
+   "A": "bbdb",
+   "B": "bddc",
+   "C": "cdba",
+   "D": "cddb",
    "E": "dddb"
   },
   "why": {
-   "A": "gap 3 must be d; with b the fourth block would be baa and not daa",
-   "C": "gap 1 must be c; with b the second block would be bcb and not bcc",
-   "D": "gap 1 must be c; with b the second block would be bcb and not bcc",
+   "A": "gap 1 must be c; with b the second block would be bcb and not bcc",
+   "B": "gap 1 must be c; with b the second block would be bcb and not bcc",
+   "C": "gap 3 must be d; with b the fourth block would be baa and not daa",
    "E": "gap 1 must be c; with d the second block would be bcd and not bcc"
   }
  },
@@ -1961,19 +1961,19 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "yzzy",
-   "B": "yxzy",
-   "C": "yzyz",
-   "D": "zzzy",
+   "A": "yxzy",
+   "B": "yzzy",
+   "C": "zzzy",
+   "D": "yzyz",
    "E": "xzzy"
   },
   "why": {
-   "B": "gap 2 must be z; with x the first block would be xyyx and not xyyz",
-   "C": "gap 3 must be z; with y the second block would be xyyy and not xyyz",
-   "D": "gap 1 must be y; with z the first block would be xyzz and not xyyz",
+   "A": "gap 2 must be z; with x the first block would be xyyx and not xyyz",
+   "C": "gap 1 must be y; with z the first block would be xyzz and not xyyz",
+   "D": "gap 3 must be z; with y the second block would be xyyy and not xyyz",
    "E": "gap 1 must be y; with x the first block would be xyxz and not xyyz"
   }
  },
@@ -2007,20 +2007,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "khkgg",
-   "B": "kghgh",
-   "C": "gghgk",
-   "D": "kkhgg",
-   "E": "kghgg"
+   "A": "gghgk",
+   "B": "khkgg",
+   "C": "kghgh",
+   "D": "kghgg",
+   "E": "kkhgg"
   },
   "why": {
-   "A": "gap 2 must be g; with h the second block would be ghhhk and not ghhgk",
-   "B": "gap 5 must be g; with h the fourth block would be ghhhk and not ghhgk",
-   "C": "gap 1 must be k; with g the first block would be ghhgg and not ghhgk",
-   "D": "gap 2 must be g; with k the second block would be ghhkk and not ghhgk"
+   "A": "gap 1 must be k; with g the first block would be ghhgg and not ghhgk",
+   "B": "gap 2 must be g; with h the second block would be ghhhk and not ghhgk",
+   "C": "gap 5 must be g; with h the fourth block would be ghhhk and not ghhgk",
+   "E": "gap 2 must be g; with k the second block would be ghhkk and not ghhgk"
   }
  },
  {
@@ -2053,20 +2053,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "acab",
-   "B": "accc",
-   "C": "ccaa",
-   "D": "baca",
-   "E": "caab"
+   "A": "ccaa",
+   "B": "acab",
+   "C": "accc",
+   "D": "caab",
+   "E": "baca"
   },
   "why": {
-   "B": "gap 3 must be a; with c the second block would be acccb and not aabcb",
-   "C": "gap 1 must be a; with c the first block would be acbcb and not aabcb",
-   "D": "gap 1 must be a; with b the first block would be abbab and not aabcb",
-   "E": "gap 1 must be a; with c the first block would be acbab and not aabcb"
+   "A": "gap 1 must be a; with c the first block would be acbcb and not aabcb",
+   "C": "gap 3 must be a; with c the second block would be acccb and not aabcb",
+   "D": "gap 1 must be a; with c the first block would be acbab and not aabcb",
+   "E": "gap 1 must be a; with b the first block would be abbab and not aabcb"
   }
  },
  {
@@ -2099,19 +2099,19 @@
   "img": null,
   "width": 60,
   "no": 46,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "bacbb",
    "B": "babdc",
-   "C": "cadbc",
-   "D": "babbc",
-   "E": "cbbab"
+   "C": "babbc",
+   "D": "cbbab",
+   "E": "cadbc"
   },
   "why": {
    "A": "gap 3 must be b; with c the third block would be acbcd and not abbcd",
    "B": "gap 4 must be b; with d the fourth block would be abdcd and not abbcd",
-   "C": "gap 1 must be b; with c the first block would be abccd and not abbcd",
+   "D": "gap 1 must be b; with c the first block would be abccd and not abbcd",
    "E": "gap 1 must be b; with c the first block would be abccd and not abbcd"
   }
  },
@@ -2148,15 +2148,15 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "bacbb",
-   "B": "cbbab",
+   "A": "cbcac",
+   "B": "bacbb",
    "C": "bbcab",
    "D": "bbccb",
-   "E": "cbcac"
+   "E": "cbbab"
   },
   "why": {
-   "A": "gap 2 must be b; with a the first block would be aaba and not aabb",
-   "B": "gap 1 must be b; with c the first block would be aacb and not aabb",
+   "A": "gap 1 must be b; with c the first block would be aacb and not aabb",
+   "B": "gap 2 must be b; with a the first block would be aaba and not aabb",
    "D": "gap 4 must be a; with c the fourth block would be cabb and not aabb",
    "E": "gap 1 must be b; with c the first block would be aacb and not aabb"
   }
@@ -2191,20 +2191,20 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "bbbab",
-   "B": "bbbaa",
+   "A": "bbaab",
+   "B": "bbbab",
    "C": "bbbbb",
    "D": "aabbb",
-   "E": "bbaab"
+   "E": "bbbaa"
   },
   "why": {
-   "A": "gap 5 must be a; with b the fourth block would be aababbbb and not aaaabbbb",
+   "A": "gap 3 must be b; with a the third block would be aaaabb and not aaabbb",
+   "B": "gap 5 must be a; with b the fourth block would be aababbbb and not aaaabbbb",
    "C": "gap 4 must be a; with b the fourth block would be abbabbbb and not aaaabbbb",
-   "D": "gap 1 must be b; with a the first block would be aa and not ab",
-   "E": "gap 3 must be b; with a the third block would be aaaabb and not aaabbb"
+   "D": "gap 1 must be b; with a the first block would be aa and not ab"
   }
  },
  {
@@ -2237,20 +2237,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "qrpr",
-   "B": "rrpr",
-   "C": "rpqq",
+   "A": "rrpr",
+   "B": "rpqq",
+   "C": "qqpr",
    "D": "pppr",
-   "E": "qqpr"
+   "E": "qrpr"
   },
   "why": {
-   "A": "gap 2 must be q; with r the second block would be rrr and not qrr",
+   "A": "gap 1 must be q; with r the first block would be pqr and not pqq",
    "B": "gap 1 must be q; with r the first block would be pqr and not pqq",
-   "C": "gap 1 must be q; with r the first block would be pqr and not pqq",
-   "D": "gap 1 must be q; with p the first block would be pqp and not pqq"
+   "D": "gap 1 must be q; with p the first block would be pqp and not pqq",
+   "E": "gap 2 must be q; with r the second block would be rrr and not qrr"
   }
  },
  {
@@ -2286,17 +2286,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "badbc",
-   "B": "aabbb",
-   "C": "bbbab",
+   "A": "bbbab",
+   "B": "bacbb",
+   "C": "badbc",
    "D": "babbb",
-   "E": "bacbb"
+   "E": "aabbb"
   },
   "why": {
-   "A": "gap 3 must be b; with d the second block would be aadcbd and not aabcbd",
-   "B": "gap 1 must be b; with a the first block would be aaacbd and not aabcbd",
-   "C": "gap 2 must be a; with b the second block would be abbcbd and not aabcbd",
-   "E": "gap 3 must be b; with c the second block would be aaccbd and not aabcbd"
+   "A": "gap 2 must be a; with b the second block would be abbcbd and not aabcbd",
+   "B": "gap 3 must be b; with c the second block would be aaccbd and not aabcbd",
+   "C": "gap 3 must be b; with d the second block would be aadcbd and not aabcbd",
+   "E": "gap 1 must be b; with a the first block would be aaacbd and not aabcbd"
   }
  },
  {
@@ -2329,20 +2329,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "cbaacc",
-   "B": "aabacb",
-   "C": "cbcacb",
-   "D": "cbbacb",
-   "E": "bcabbc"
+   "A": "aabacb",
+   "B": "bcabbc",
+   "C": "cbaacc",
+   "D": "cbcacb",
+   "E": "cbbacb"
   },
   "why": {
-   "A": "gap 3 must be b; with a the second block would be bacac and not bbcac",
-   "B": "gap 1 must be c; with a the first block would be aabaa and not aabcb",
-   "C": "gap 3 must be b; with c the second block would be bccac and not bbcac",
-   "E": "gap 1 must be c; with b the first block would be aabbc and not aabcb"
+   "A": "gap 1 must be c; with a the first block would be aabaa and not aabcb",
+   "B": "gap 1 must be c; with b the first block would be aabbc and not aabcb",
+   "C": "gap 3 must be b; with a the second block would be bacac and not bbcac",
+   "D": "gap 3 must be b; with c the second block would be bccac and not bbcac"
   }
  },
  {
@@ -2375,20 +2375,20 @@
   "img": null,
   "width": 60,
   "no": 52,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "bcacbb",
-   "B": "bcacbc",
-   "C": "ccacbc",
+   "A": "bcacbc",
+   "B": "bcccbc",
+   "C": "bcacbb",
    "D": "cbcacb",
-   "E": "bcccbc"
+   "E": "ccacbc"
   },
   "why": {
-   "A": "gap 6 must be c; with b the third block would be aaabbbccb and not aaabbbccc",
-   "C": "gap 1 must be b; with c the first block would be acc and not abc",
+   "B": "gap 3 must be a; with c the second block would be acbbcc and not aabbcc",
+   "C": "gap 6 must be c; with b the third block would be aaabbbccb and not aaabbbccc",
    "D": "gap 1 must be b; with c the first block would be acb and not abc",
-   "E": "gap 3 must be a; with c the second block would be acbbcc and not aabbcc"
+   "E": "gap 1 must be b; with c the first block would be acc and not abc"
   }
  },
  {
@@ -2421,20 +2421,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
    "A": "yxyzzw",
    "B": "yxzzzw",
-   "C": "yzyzxz",
-   "D": "wxzyxy",
-   "E": "yxyzxw"
+   "C": "wxzyxy",
+   "D": "yxyzxw",
+   "E": "yzyzxz"
   },
   "why": {
    "A": "gap 5 must be x; with z the fourth block would be zyxzzw and not xyxzzw",
    "B": "gap 3 must be y; with z the third block would be zwxzxz and not zwxyxz",
-   "C": "gap 2 must be x; with z the first block would be xyzzzw and not xyxzzw",
-   "D": "gap 1 must be y; with w the first block would be xwxzzw and not xyxzzw"
+   "C": "gap 1 must be y; with w the first block would be xwxzzw and not xyxzzw",
+   "E": "gap 2 must be x; with z the first block would be xyzzzw and not xyxzzw"
   }
  },
  {
@@ -2467,20 +2467,20 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "prqqpp",
+   "A": "ppqqpp",
    "B": "prqppp",
-   "C": "ppqqrp",
-   "D": "ppqqpp",
-   "E": "prqqrp"
+   "C": "prqqpp",
+   "D": "prqqrp",
+   "E": "ppqqrp"
   },
   "why": {
+   "A": "gap 2 must be r; with p the first block would be ppqpq and not ppqrq",
    "B": "gap 4 must be q; with p the second block would be qprpr and not qqrpr",
-   "C": "gap 2 must be r; with p the first block would be ppqpq and not ppqrq",
-   "D": "gap 2 must be r; with p the first block would be ppqpq and not ppqrq",
-   "E": "gap 5 must be p; with r the third block would be rrrqp and not rrpqp"
+   "D": "gap 5 must be p; with r the third block would be rrrqp and not rrpqp",
+   "E": "gap 2 must be r; with p the first block would be ppqpq and not ppqrq"
   }
  },
  {
@@ -2516,17 +2516,17 @@
   "key": "E",
   "time": 75,
   "options": {
-   "A": "caaaaa",
-   "B": "aaaaab",
-   "C": "aaaaca",
-   "D": "bcaaac",
+   "A": "bcaaac",
+   "B": "aaaaca",
+   "C": "aaaaab",
+   "D": "caaaaa",
    "E": "acaaaa"
   },
   "why": {
-   "A": "gap 1 must be a; with c the first block would be abccbaa and not abacbca",
+   "A": "gap 1 must be a; with b the first block would be abbcbca and not abacbca",
    "B": "gap 2 must be c; with a the first block would be abacbaa and not abacbca",
    "C": "gap 2 must be c; with a the first block would be abacbaa and not abacbca",
-   "D": "gap 1 must be a; with b the first block would be abbcbca and not abacbca"
+   "D": "gap 1 must be a; with c the first block would be abccbaa and not abacbca"
   }
  },
  {
@@ -2559,20 +2559,20 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
    "A": "bbcada",
-   "B": "bccbda",
-   "C": "dccbdb",
-   "D": "bcbbdb",
-   "E": "adbccb"
+   "B": "dccbdb",
+   "C": "bccbda",
+   "D": "adbccb",
+   "E": "bcbbdb"
   },
   "why": {
    "A": "gap 2 must be c; with b the first block would be abbabd and not abcabd",
-   "C": "gap 1 must be b; with d the first block would be adcabd and not abcabd",
-   "D": "gap 3 must be c; with b the second block would be dbabba and not dbacba",
-   "E": "gap 1 must be b; with a the first block would be aadabd and not abcabd"
+   "B": "gap 1 must be b; with d the first block would be adcabd and not abcabd",
+   "D": "gap 1 must be b; with a the first block would be aadabd and not abcabd",
+   "E": "gap 3 must be c; with b the second block would be dbabba and not dbacba"
   }
  },
  {
@@ -2605,20 +2605,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "pmqmqp",
-   "B": "nqmmmp",
+   "A": "nqmmmp",
+   "B": "pqmqmp",
    "C": "pqpqmp",
-   "D": "nnmqmp",
-   "E": "pqmqmp"
+   "D": "pmqmqp",
+   "E": "nnmqmp"
   },
   "why": {
-   "A": "gap 2 must be q; with m the first block would be mnnpmpm and not mnnpmpq",
-   "B": "gap 1 must be p; with n the first block would be mnnnmpq and not mnnpmpq",
+   "A": "gap 1 must be p; with n the first block would be mnnnmpq and not mnnpmpq",
    "C": "gap 3 must be m; with p the second block would be mnnpppq and not mnnpmpq",
-   "D": "gap 1 must be p; with n the first block would be mnnnmpn and not mnnpmpq"
+   "D": "gap 2 must be q; with m the first block would be mnnpmpm and not mnnpmpq",
+   "E": "gap 1 must be p; with n the first block would be mnnnmpn and not mnnpmpq"
   }
  },
  {
@@ -2651,20 +2651,20 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "abdbba",
-   "B": "abcaba",
-   "C": "abacba",
+   "A": "abaabc",
+   "B": "abacba",
+   "C": "abcaba",
    "D": "adbcba",
-   "E": "abaabc"
+   "E": "abdbba"
   },
   "why": {
-   "A": "gap 3 must be a; with d the second block would be bbcdad and not bbcdaa",
-   "B": "gap 3 must be a; with c the second block would be bbcdac and not bbcdaa",
+   "A": "gap 4 must be c; with a the third block would be adaabb and not cdaabb",
+   "C": "gap 3 must be a; with c the second block would be bbcdac and not bbcdaa",
    "D": "gap 2 must be b; with d the first block would be aadbcd and not aabbcd",
-   "E": "gap 4 must be c; with a the third block would be adaabb and not cdaabb"
+   "E": "gap 3 must be a; with d the second block would be bbcdad and not bbcdaa"
   }
  },
  {
@@ -2697,19 +2697,19 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "suvtvs",
-   "B": "tustvs",
-   "C": "svtsut",
-   "D": "vustvv",
-   "E": "vusuvs"
+   "A": "tustvs",
+   "B": "vusuvs",
+   "C": "suvtvs",
+   "D": "svtsut",
+   "E": "vustvv"
   },
   "why": {
-   "A": "gap 1 must be t; with s the first block would be sstsuv and not ssttuv",
+   "B": "gap 1 must be t; with v the first block would be sstvuv and not ssttuv",
    "C": "gap 1 must be t; with s the first block would be sstsuv and not ssttuv",
-   "D": "gap 1 must be t; with v the first block would be sstvuv and not ssttuv",
+   "D": "gap 1 must be t; with s the first block would be sstsuv and not ssttuv",
    "E": "gap 1 must be t; with v the first block would be sstvuv and not ssttuv"
   }
  },
@@ -2743,19 +2743,19 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "ssrsrs",
+   "A": "srsrss",
    "B": "ssrstt",
-   "C": "ssrtrs",
-   "D": "srsrss",
+   "C": "ssrsrs",
+   "D": "ssrtrs",
    "E": "ssssts"
   },
   "why": {
+   "A": "gap 2 must be s; with r the first block would be rrrssrttt and not rrrsssttt",
    "B": "gap 5 must be r; with t the third block would be ttt and not rst",
-   "C": "gap 4 must be s; with t the second block would be rrsttt and not rrsstt",
-   "D": "gap 2 must be s; with r the first block would be rrrssrttt and not rrrsssttt",
+   "D": "gap 4 must be s; with t the second block would be rrsttt and not rrsstt",
    "E": "gap 3 must be r; with s the second block would be rssstt and not rrsstt"
   }
  }

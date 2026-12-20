@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "19",
-   "B": "20",
-   "C": "31",
-   "D": "21",
-   "E": "18"
+   "A": "18",
+   "B": "19",
+   "C": "21",
+   "D": "31",
+   "E": "20"
   },
   "why": {
-   "B": "counts one of the two persons",
-   "C": "adds the two places",
-   "D": "counts both persons",
-   "E": "subtracts 1 without need"
+   "A": "subtracts 1 without need",
+   "C": "counts both persons",
+   "D": "adds the two places",
+   "E": "counts one of the two persons"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "8",
-   "B": "2",
-   "C": "3",
-   "D": "1",
-   "E": "4"
+   "A": "1",
+   "B": "8",
+   "C": "4",
+   "D": "3",
+   "E": "2"
   },
   "why": {
-   "A": "one place short",
-   "B": "counts from the right end of the row",
-   "C": "counts from the left end of the row",
-   "D": "one place too far"
+   "A": "one place too far",
+   "B": "one place short",
+   "D": "counts from the left end of the row",
+   "E": "counts from the right end of the row"
   }
  },
  {
@@ -121,19 +121,19 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "15",
-   "B": "48",
-   "C": "46",
-   "D": "47",
+   "A": "48",
+   "B": "47",
+   "C": "15",
+   "D": "46",
    "E": "45"
   },
   "why": {
-   "A": "subtracts the places",
-   "B": "adds 1 instead of subtracting it",
-   "D": "counts the same one twice",
+   "A": "adds 1 instead of subtracting it",
+   "B": "counts the same one twice",
+   "C": "subtracts the places",
    "E": "leaves the one itself out"
   }
  },
@@ -167,20 +167,20 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "3",
-   "B": "8",
-   "C": "6",
-   "D": "5",
-   "E": "4"
+   "A": "4",
+   "B": "5",
+   "C": "8",
+   "D": "3",
+   "E": "6"
   },
   "why": {
-   "A": "counts 2 after 9",
-   "B": "counts every 2",
-   "C": "one place counted too many",
-   "E": "one place missed"
+   "A": "one place missed",
+   "C": "counts every 2",
+   "D": "counts 2 after 9",
+   "E": "one place counted too many"
   }
  },
  {
@@ -213,20 +213,20 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "18",
-   "B": "19",
-   "C": "54",
-   "D": "20",
-   "E": "17"
+   "A": "19",
+   "B": "20",
+   "C": "18",
+   "D": "17",
+   "E": "54"
   },
   "why": {
-   "B": "counts one of the two persons",
-   "C": "adds the two places",
-   "D": "counts both persons",
-   "E": "subtracts 1 without need"
+   "A": "counts one of the two persons",
+   "B": "counts both persons",
+   "D": "subtracts 1 without need",
+   "E": "adds the two places"
   }
  },
  {
@@ -259,20 +259,20 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "34^{th}",
-   "B": "35^{th}",
-   "C": "37^{th}",
-   "D": "36^{th}",
-   "E": "28^{th}"
+   "A": "36^{th}",
+   "B": "37^{th}",
+   "C": "34^{th}",
+   "D": "28^{th}",
+   "E": "35^{th}"
   },
   "why": {
-   "A": "subtracts 1 instead of adding it",
-   "B": "subtracts without adding 1",
-   "C": "adds 1 twice",
-   "E": "repeats the given place"
+   "B": "adds 1 twice",
+   "C": "subtracts 1 instead of adding it",
+   "D": "repeats the given place",
+   "E": "subtracts without adding 1"
   }
  },
  {
@@ -308,15 +308,15 @@
   "key": "E",
   "time": 25,
   "options": {
-   "A": "2",
-   "B": "8",
+   "A": "8",
+   "B": "2",
    "C": "3",
    "D": "5",
    "E": "4"
   },
   "why": {
-   "A": "counts 5 after 3",
-   "B": "counts every 5",
+   "A": "counts every 5",
+   "B": "counts 5 after 3",
    "C": "one place missed",
    "D": "one place counted too many"
   }
@@ -351,20 +351,20 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
    "A": "43",
-   "B": "44",
-   "C": "41",
-   "D": "42",
-   "E": "5"
+   "B": "5",
+   "C": "44",
+   "D": "41",
+   "E": "42"
   },
   "why": {
    "A": "counts the same one twice",
-   "B": "adds 1 instead of subtracting it",
-   "C": "leaves the one itself out",
-   "E": "subtracts the places"
+   "B": "subtracts the places",
+   "C": "adds 1 instead of subtracting it",
+   "D": "leaves the one itself out"
   }
  },
  {
@@ -397,17 +397,17 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "29^{th}",
-   "B": "17^{th}",
+   "A": "17^{th}",
+   "B": "29^{th}",
    "C": "27^{th}",
    "D": "28^{th}",
    "E": "30^{th}"
   },
   "why": {
-   "B": "repeats the given place",
+   "A": "repeats the given place",
    "C": "subtracts 1 instead of adding it",
    "D": "subtracts without adding 1",
    "E": "adds 1 twice"
@@ -443,19 +443,19 @@
   "img": null,
   "width": 60,
   "no": 10,
-  "key": "C",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "9",
-   "B": "2",
-   "C": "1",
-   "D": "5",
+   "A": "5",
+   "B": "1",
+   "C": "2",
+   "D": "9",
    "E": "4"
   },
   "why": {
-   "A": "one place too far",
-   "B": "neighbour of the given digit",
-   "D": "goes to the right",
+   "A": "goes to the right",
+   "C": "neighbour of the given digit",
+   "D": "one place too far",
    "E": "counts from the right end of the row"
   }
  },
@@ -489,19 +489,19 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "R",
-   "B": "B",
+   "A": "B",
+   "B": "A",
    "C": "I",
-   "D": "C",
-   "E": "A"
+   "D": "R",
+   "E": "C"
   },
   "why": {
-   "A": "goes to the right instead",
+   "B": "counts one place wrong",
    "C": "counts the first place from the wrong end",
-   "D": "counts one place wrong",
+   "D": "goes to the right instead",
    "E": "counts one place wrong"
   }
  },
@@ -535,20 +535,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "19^{th}",
-   "B": "40^{th}",
-   "C": "25^{th}",
-   "D": "33^{rd}",
-   "E": "26^{th}"
+   "A": "25^{th}",
+   "B": "26^{th}",
+   "C": "40^{th}",
+   "D": "19^{th}",
+   "E": "33^{rd}"
   },
   "why": {
-   "A": "gives the earlier place from the left",
-   "B": "shifts the wrong way",
-   "C": "forgets to add 1",
-   "D": "gives the new place from the right"
+   "A": "forgets to add 1",
+   "C": "shifts the wrong way",
+   "D": "gives the earlier place from the left",
+   "E": "gives the new place from the right"
   }
  },
  {
@@ -581,20 +581,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "30^{th}",
-   "B": "25^{th}",
-   "C": "43^{rd}",
-   "D": "24^{th}",
-   "E": "34^{th}"
+   "A": "43^{rd}",
+   "B": "30^{th}",
+   "C": "34^{th}",
+   "D": "25^{th}",
+   "E": "24^{th}"
   },
   "why": {
-   "A": "gives the rank from the bottom",
-   "C": "takes Kavita 9 ranks below Lokesh",
-   "D": "forgets to add 1",
-   "E": "gives Lokesh's rank from the top"
+   "A": "takes Kavita 9 ranks below Lokesh",
+   "B": "gives the rank from the bottom",
+   "C": "gives Lokesh's rank from the top",
+   "E": "forgets to add 1"
   }
  },
  {
@@ -627,20 +627,20 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "9",
    "B": "4",
    "C": "6",
-   "D": "3",
-   "E": "1"
+   "D": "1",
+   "E": "3"
   },
   "why": {
    "A": "one place too far",
    "B": "uses the old row",
    "C": "one place short",
-   "E": "counts from the wrong end"
+   "D": "counts from the wrong end"
   }
  },
  {
@@ -673,20 +673,20 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "50",
+   "A": "44",
    "B": "37",
-   "C": "51",
-   "D": "52",
-   "E": "44"
+   "C": "52",
+   "D": "51",
+   "E": "50"
   },
   "why": {
-   "A": "subtracts 1 twice",
+   "A": "leaves out those who did not pass",
    "B": "subtracts those who did not pass",
-   "D": "does not subtract 1",
-   "E": "leaves out those who did not pass"
+   "C": "does not subtract 1",
+   "E": "subtracts 1 twice"
   }
  },
  {
@@ -719,19 +719,19 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "10",
-   "B": "8",
+   "A": "8",
+   "B": "3",
    "C": "9",
-   "D": "3",
+   "D": "10",
    "E": "7"
   },
   "why": {
-   "A": "two places counted too many",
+   "B": "counts the sum 11",
    "C": "one place counted too many",
-   "D": "counts the sum 11",
+   "D": "two places counted too many",
    "E": "one place missed"
   }
  },
@@ -765,20 +765,20 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "30",
-   "B": "29",
-   "C": "31",
-   "D": "28",
-   "E": "43"
+   "A": "28",
+   "B": "30",
+   "C": "43",
+   "D": "31",
+   "E": "29"
   },
   "why": {
-   "A": "subtracts 1 instead of 2",
-   "C": "does not take the two persons themselves away",
-   "D": "subtracts 3 instead of 2",
-   "E": "takes the places as not overlapping"
+   "A": "subtracts 3 instead of 2",
+   "B": "subtracts 1 instead of 2",
+   "C": "takes the places as not overlapping",
+   "D": "does not take the two persons themselves away"
   }
  },
  {
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "17^{th}",
-   "B": "33^{rd}",
-   "C": "8^{th}",
-   "D": "32^{nd}",
-   "E": "31^{st}"
+   "A": "33^{rd}",
+   "B": "8^{th}",
+   "C": "17^{th}",
+   "D": "31^{st}",
+   "E": "32^{nd}"
   },
   "why": {
-   "A": "gives Esha's old place",
-   "B": "adds 1 twice",
-   "C": "gives Esha's place from the front",
-   "E": "forgets to add 1"
+   "A": "adds 1 twice",
+   "B": "gives Esha's place from the front",
+   "C": "gives Esha's old place",
+   "D": "forgets to add 1"
   }
  },
  {
@@ -857,19 +857,19 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "38",
-   "B": "45",
-   "C": "44",
-   "D": "43",
+   "A": "45",
+   "B": "38",
+   "C": "43",
+   "D": "44",
    "E": "30"
   },
   "why": {
-   "A": "adds the two places of Ajay",
-   "B": "does not subtract 1",
-   "D": "subtracts 2",
+   "A": "does not subtract 1",
+   "B": "adds the two places of Ajay",
+   "C": "subtracts 2",
    "E": "uses Ajay's old place"
   }
  },
@@ -905,19 +905,19 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Rohan",
-   "B": "Omkar",
-   "C": "Prem",
-   "D": "Nikhil",
+   "A": "Nikhil",
+   "B": "Rohan",
+   "C": "Omkar",
+   "D": "Prem",
    "E": "Qadir"
   },
   "why": {
-   "B": "is number 5 from the top, below Rohan",
-   "C": "is number 2 from the top, above Rohan",
-   "D": "is number 3 from the top, above Rohan",
+   "A": "is number 3 from the top, above Rohan",
+   "C": "is number 5 from the top, below Rohan",
+   "D": "is number 2 from the top, above Rohan",
    "E": "is number 1 from the top, above Rohan"
   }
  },
@@ -951,19 +951,19 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "37",
-   "B": "35",
-   "C": "34",
-   "D": "57",
+   "B": "34",
+   "C": "57",
+   "D": "35",
    "E": "36"
   },
   "why": {
    "A": "does not take the two persons themselves away",
-   "C": "subtracts 3 instead of 2",
-   "D": "takes the places as not overlapping",
+   "B": "subtracts 3 instead of 2",
+   "C": "takes the places as not overlapping",
    "E": "subtracts 1 instead of 2"
   }
  },
@@ -997,20 +997,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "29^{th}",
-   "B": "12^{th}",
-   "C": "32^{nd}",
-   "D": "26^{th}",
-   "E": "25^{th}"
+   "A": "25^{th}",
+   "B": "32^{nd}",
+   "C": "26^{th}",
+   "D": "29^{th}",
+   "E": "12^{th}"
   },
   "why": {
-   "A": "takes the middle of the whole row",
-   "B": "does not add the first place",
-   "C": "gives the place from the right",
-   "E": "one place short"
+   "A": "one place short",
+   "B": "gives the place from the right",
+   "D": "takes the middle of the whole row",
+   "E": "does not add the first place"
   }
  },
  {
@@ -1043,20 +1043,20 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "29",
-   "B": "44",
-   "C": "33",
-   "D": "45",
-   "E": "43"
+   "A": "45",
+   "B": "43",
+   "C": "29",
+   "D": "33",
+   "E": "44"
   },
   "why": {
-   "A": "uses Rupa's old place",
-   "C": "adds the two places of Rupa",
-   "D": "does not subtract 1",
-   "E": "subtracts 2"
+   "A": "does not subtract 1",
+   "B": "subtracts 2",
+   "C": "uses Rupa's old place",
+   "D": "adds the two places of Rupa"
   }
  },
  {
@@ -1089,20 +1089,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "6",
-   "B": "4",
+   "A": "7",
+   "B": "6",
    "C": "8",
    "D": "9",
-   "E": "7"
+   "E": "4"
   },
   "why": {
-   "A": "one place missed",
-   "B": "counts only pairs that go down",
+   "B": "one place missed",
    "C": "one place counted too many",
-   "D": "two places counted too many"
+   "D": "two places counted too many",
+   "E": "counts only pairs that go down"
   }
  },
  {
@@ -1135,20 +1135,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "7",
-   "B": "4",
-   "C": "5",
-   "D": "6",
-   "E": "3"
+   "A": "6",
+   "B": "7",
+   "C": "4",
+   "D": "3",
+   "E": "5"
   },
   "why": {
-   "A": "two places too many",
-   "B": "misses one place",
-   "D": "one place too many",
-   "E": "looks at the two sides the wrong way round"
+   "A": "one place too many",
+   "B": "two places too many",
+   "C": "misses one place",
+   "D": "looks at the two sides the wrong way round"
   }
  },
  {
@@ -1181,19 +1181,19 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "11",
-   "B": "10",
+   "A": "49",
+   "B": "11",
    "C": "7",
-   "D": "49",
+   "D": "10",
    "E": "39"
   },
   "why": {
-   "A": "counts Qasim as well",
+   "A": "counts all the students behind him",
+   "B": "counts Qasim as well",
    "C": "gives the boys ahead of him",
-   "D": "counts all the students behind him",
    "E": "counts the girls behind him"
   }
  },
@@ -1227,19 +1227,19 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "O",
-   "B": "C",
-   "C": "N",
-   "D": "P",
+   "A": "N",
+   "B": "P",
+   "C": "O",
+   "D": "C",
    "E": "X"
   },
   "why": {
-   "B": "goes to the left instead",
-   "C": "counts one place wrong",
-   "D": "counts one place wrong",
+   "A": "counts one place wrong",
+   "B": "counts one place wrong",
+   "D": "goes to the left instead",
    "E": "counts the first place from the wrong end"
   }
  },
@@ -1273,20 +1273,20 @@
   "img": null,
   "width": 60,
   "no": 28,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "34^{th}",
-   "B": "28^{th}",
-   "C": "31^{st}",
+   "A": "28^{th}",
+   "B": "30^{th}",
+   "C": "34^{th}",
    "D": "25^{th}",
-   "E": "30^{th}"
+   "E": "31^{st}"
   },
   "why": {
-   "A": "uses the old place with the new total",
-   "B": "uses the new place with the old total",
-   "D": "gives the new place from the top",
-   "E": "forgets to add 1"
+   "A": "uses the new place with the old total",
+   "B": "forgets to add 1",
+   "C": "uses the old place with the new total",
+   "D": "gives the new place from the top"
   }
  },
  {
@@ -1319,20 +1319,20 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "15^{th}",
-   "B": "11^{th}",
-   "C": "30^{th}",
-   "D": "31^{st}",
-   "E": "29^{th}"
+   "A": "29^{th}",
+   "B": "30^{th}",
+   "C": "31^{st}",
+   "D": "15^{th}",
+   "E": "11^{th}"
   },
   "why": {
-   "A": "gives Indu's place from the front",
-   "B": "gives Indu's old place",
-   "D": "adds 1 twice",
-   "E": "forgets to add 1"
+   "A": "forgets to add 1",
+   "C": "adds 1 twice",
+   "D": "gives Indu's place from the front",
+   "E": "gives Indu's old place"
   }
  },
  {
@@ -1365,20 +1365,20 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "6",
-   "B": "7",
-   "C": "4",
-   "D": "5",
-   "E": "3"
+   "A": "3",
+   "B": "5",
+   "C": "7",
+   "D": "4",
+   "E": "6"
   },
   "why": {
-   "A": "counts one number too many",
-   "B": "counts two numbers too many",
-   "C": "misses one number",
-   "E": "uses only separate pairs (first-second, third-fourth …)"
+   "A": "uses only separate pairs (first-second, third-fourth …)",
+   "C": "counts two numbers too many",
+   "D": "misses one number",
+   "E": "counts one number too many"
   }
  },
  {
@@ -1413,20 +1413,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Esha",
+   "A": "Asha",
    "B": "Charu",
-   "C": "Diya",
-   "D": "Bina",
-   "E": "Asha"
+   "C": "Esha",
+   "D": "Diya",
+   "E": "Bina"
   },
   "why": {
-   "A": "is number 1 from the top, above Asha",
    "B": "is number 5 from the top, below Asha",
-   "C": "is number 4 from the top, below Asha",
-   "D": "is number 2 from the top, above Asha"
+   "C": "is number 1 from the top, above Asha",
+   "D": "is number 4 from the top, below Asha",
+   "E": "is number 2 from the top, above Asha"
   }
  },
  {
@@ -1463,15 +1463,15 @@
   "time": 45,
   "options": {
    "A": "54",
-   "B": "34",
+   "B": "57",
    "C": "56",
-   "D": "57",
+   "D": "34",
    "E": "55"
   },
   "why": {
    "A": "leaves the two named ones out",
-   "B": "takes the two as overlapping",
-   "D": "adds 1 without need",
+   "B": "adds 1 without need",
+   "D": "takes the two as overlapping",
    "E": "subtracts 1 without need"
   }
  },
@@ -1505,20 +1505,20 @@
   "img": null,
   "width": 60,
   "no": 33,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "5",
-   "B": "3",
-   "C": "9",
-   "D": "2",
-   "E": "4"
+   "A": "3",
+   "B": "9",
+   "C": "5",
+   "D": "4",
+   "E": "2"
   },
   "why": {
-   "A": "one place counted too many",
-   "B": "one place missed",
-   "C": "counts every such digit",
-   "D": "counts 7s between two odd digits"
+   "A": "one place missed",
+   "B": "counts every such digit",
+   "C": "one place counted too many",
+   "E": "counts 7s between two odd digits"
   }
  },
  {
@@ -1551,20 +1551,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "7",
-   "B": "9",
-   "C": "8",
-   "D": "1",
-   "E": "6"
+   "A": "9",
+   "B": "7",
+   "C": "6",
+   "D": "8",
+   "E": "1"
   },
   "why": {
-   "B": "two places too many",
-   "C": "one place too many",
-   "D": "looks at the two sides the wrong way round",
-   "E": "misses one place"
+   "A": "two places too many",
+   "C": "misses one place",
+   "D": "one place too many",
+   "E": "looks at the two sides the wrong way round"
   }
  },
  {
@@ -1597,18 +1597,18 @@
   "img": null,
   "width": 60,
   "no": 35,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "4",
-   "B": "5",
-   "C": "9",
+   "A": "9",
+   "B": "4",
+   "C": "5",
    "D": "2",
    "E": "6"
   },
   "why": {
-   "A": "one place short",
-   "B": "takes the first digit of the new row",
+   "B": "one place short",
+   "C": "takes the first digit of the new row",
    "D": "one place too far",
    "E": "uses the old row"
   }
@@ -1643,20 +1643,20 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "6",
+   "A": "7",
    "B": "1",
-   "C": "4",
-   "D": "2",
-   "E": "7"
+   "C": "6",
+   "D": "4",
+   "E": "2"
   },
   "why": {
+   "A": "takes a neighbour of the middle",
    "B": "does not reverse the row",
-   "C": "takes the middle digit",
-   "D": "one place too far to the left",
-   "E": "takes a neighbour of the middle"
+   "D": "takes the middle digit",
+   "E": "one place too far to the left"
   }
  },
  {
@@ -1692,17 +1692,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "6",
+   "A": "4",
    "B": "7",
    "C": "1",
-   "D": "4",
+   "D": "6",
    "E": "5"
   },
   "why": {
-   "A": "one place counted too many",
+   "A": "one place missed",
    "B": "counts every such digit",
    "C": "has odd before and even after",
-   "D": "one place missed"
+   "D": "one place counted too many"
   }
  },
  {
@@ -1735,20 +1735,20 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "8",
+   "A": "1",
    "B": "9",
-   "C": "1",
-   "D": "3",
-   "E": "6"
+   "C": "8",
+   "D": "6",
+   "E": "3"
   },
   "why": {
-   "A": "takes the middle digit",
    "B": "does not reverse the row",
-   "D": "takes a neighbour of the middle",
-   "E": "one place too far to the left"
+   "C": "takes the middle digit",
+   "D": "one place too far to the left",
+   "E": "takes a neighbour of the middle"
   }
  },
  {
@@ -1781,20 +1781,20 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "12",
-   "B": "43",
-   "C": "7",
-   "D": "13",
-   "E": "31"
+   "A": "13",
+   "B": "12",
+   "C": "43",
+   "D": "31",
+   "E": "7"
   },
   "why": {
-   "B": "counts all the students behind him",
-   "C": "gives the boys ahead of him",
-   "D": "counts Pawan as well",
-   "E": "counts the girls behind him"
+   "A": "counts Pawan as well",
+   "C": "counts all the students behind him",
+   "D": "counts the girls behind him",
+   "E": "gives the boys ahead of him"
   }
  },
  {
@@ -1827,20 +1827,20 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "3",
-   "B": "4",
-   "C": "5",
-   "D": "2",
-   "E": "1"
+   "B": "5",
+   "C": "4",
+   "D": "1",
+   "E": "2"
   },
   "why": {
    "A": "counts one number too many",
-   "B": "also reads the pairs from right to left",
-   "C": "counts three numbers too many",
-   "E": "misses one number"
+   "B": "counts three numbers too many",
+   "C": "also reads the pairs from right to left",
+   "D": "misses one number"
   }
  },
  {
@@ -1876,16 +1876,16 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "One",
+   "A": "Four",
    "B": "Three",
-   "C": "Four",
+   "C": "One",
    "D": "Two",
    "E": "None"
   },
   "why": {
-   "A": "uses ascending order",
+   "A": "counts 2 places too many; compare 9472631 with 9764321",
    "B": "counts 1 place too many; compare 9472631 with 9764321",
-   "C": "counts 2 places too many; compare 9472631 with 9764321",
+   "C": "uses ascending order",
    "E": "counts 2 places too few; compare 9472631 with 9764321"
   }
  },
@@ -1924,15 +1924,15 @@
   "options": {
    "A": "27^{th}",
    "B": "22^{nd}",
-   "C": "24^{th}",
-   "D": "12^{th}",
-   "E": "21^{st}"
+   "C": "12^{th}",
+   "D": "21^{st}",
+   "E": "24^{th}"
   },
   "why": {
    "A": "gives the place from the right",
-   "C": "takes the middle of the whole row",
-   "D": "does not add the first place",
-   "E": "one place short"
+   "C": "does not add the first place",
+   "D": "one place short",
+   "E": "takes the middle of the whole row"
   }
  },
  {
@@ -1965,18 +1965,18 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "26^{th}",
-   "B": "39^{th}",
-   "C": "52^{nd}",
+   "A": "39^{th}",
+   "B": "52^{nd}",
+   "C": "26^{th}",
    "D": "25^{th}",
    "E": "43^{rd}"
   },
   "why": {
-   "B": "gives Geeta's rank from the top",
-   "C": "takes Farhan 13 ranks below Geeta",
+   "A": "gives Geeta's rank from the top",
+   "B": "takes Farhan 13 ranks below Geeta",
    "D": "forgets to add 1",
    "E": "gives the rank from the bottom"
   }
@@ -2011,20 +2011,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "41",
-   "B": "45",
+   "A": "44",
+   "B": "34",
    "C": "43",
-   "D": "34",
-   "E": "44"
+   "D": "45",
+   "E": "41"
   },
   "why": {
-   "A": "leaves the three named persons out",
-   "B": "adds 1 without need",
+   "B": "stops at Naina's gap",
    "C": "forgets Naina",
-   "D": "stops at Naina's gap"
+   "D": "adds 1 without need",
+   "E": "leaves the three named persons out"
   }
  },
  {
@@ -2057,20 +2057,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "45",
-   "B": "27",
-   "C": "46",
+   "A": "46",
+   "B": "43",
+   "C": "45",
    "D": "44",
-   "E": "43"
+   "E": "27"
   },
   "why": {
-   "B": "takes the two as overlapping",
-   "C": "adds 1 without need",
+   "A": "adds 1 without need",
+   "B": "leaves the two named ones out",
    "D": "subtracts 1 without need",
-   "E": "leaves the two named ones out"
+   "E": "takes the two as overlapping"
   }
  },
  {
@@ -2106,17 +2106,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "31",
-   "B": "25",
-   "C": "27",
+   "A": "29",
+   "B": "31",
+   "C": "25",
    "D": "30",
-   "E": "29"
+   "E": "27"
   },
   "why": {
-   "A": "adds 1 without need",
-   "B": "stops at Kiran's gap",
-   "C": "leaves the three named persons out",
-   "E": "forgets Kiran"
+   "A": "forgets Kiran",
+   "B": "adds 1 without need",
+   "C": "stops at Kiran's gap",
+   "E": "leaves the three named persons out"
   }
  },
  {
@@ -2149,20 +2149,20 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "30^{th}",
-   "B": "24^{th}",
-   "C": "25^{th}",
-   "D": "19^{th}",
-   "E": "35^{th}"
+   "B": "35^{th}",
+   "C": "19^{th}",
+   "D": "24^{th}",
+   "E": "25^{th}"
   },
   "why": {
    "A": "gives the new place from the right",
-   "B": "forgets to add 1",
-   "D": "gives the earlier place from the left",
-   "E": "shifts the wrong way"
+   "B": "shifts the wrong way",
+   "C": "gives the earlier place from the left",
+   "D": "forgets to add 1"
   }
  },
  {
@@ -2195,20 +2195,20 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Four",
-   "B": "None",
-   "C": "Two",
+   "A": "None",
+   "B": "Three",
+   "C": "Four",
    "D": "One",
-   "E": "Three"
+   "E": "Two"
   },
   "why": {
-   "A": "counts 4 places too many; compare 6837425 with 2345678",
-   "C": "counts 2 places too many; compare 6837425 with 2345678",
+   "B": "counts 3 places too many; compare 6837425 with 2345678",
+   "C": "counts 4 places too many; compare 6837425 with 2345678",
    "D": "uses descending order",
-   "E": "counts 3 places too many; compare 6837425 with 2345678"
+   "E": "counts 2 places too many; compare 6837425 with 2345678"
   }
  },
  {
@@ -2241,20 +2241,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "66",
-   "B": "68",
-   "C": "55",
-   "D": "43",
-   "E": "67"
+   "A": "68",
+   "B": "43",
+   "C": "67",
+   "D": "66",
+   "E": "55"
   },
   "why": {
-   "A": "subtracts 1 twice",
-   "B": "does not subtract 1",
-   "C": "leaves out those who did not pass",
-   "D": "subtracts those who did not pass"
+   "A": "does not subtract 1",
+   "B": "subtracts those who did not pass",
+   "D": "subtracts 1 twice",
+   "E": "leaves out those who did not pass"
   }
  },
  {
@@ -2287,19 +2287,19 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "26^{th}",
-   "B": "30^{th}",
+   "A": "27^{th}",
+   "B": "26^{th}",
    "C": "17^{th}",
-   "D": "27^{th}",
+   "D": "30^{th}",
    "E": "24^{th}"
   },
   "why": {
-   "A": "forgets to add 1",
-   "B": "uses the old place with the new total",
+   "B": "forgets to add 1",
    "C": "gives the new place from the top",
+   "D": "uses the old place with the new total",
    "E": "uses the new place with the old total"
   }
  },
@@ -2333,20 +2333,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "416",
-   "B": "739",
-   "C": "927",
-   "D": "348",
-   "E": "582"
+   "A": "927",
+   "B": "582",
+   "C": "739",
+   "D": "416",
+   "E": "348"
   },
   "why": {
-   "A": "becomes 614, number 4 from the top",
-   "B": "becomes 937, number 1 from the top; it is the second largest before the change",
-   "C": "becomes 729, number 3 from the top",
-   "E": "becomes 285, number 5 from the top"
+   "A": "becomes 729, number 3 from the top",
+   "B": "becomes 285, number 5 from the top",
+   "C": "becomes 937, number 1 from the top; it is the second largest before the change",
+   "D": "becomes 614, number 4 from the top"
   }
  },
  {
@@ -2379,20 +2379,20 @@
   "img": null,
   "width": 60,
   "no": 52,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "12",
-   "B": "11",
-   "C": "14",
-   "D": "7",
-   "E": "10"
+   "A": "10",
+   "B": "7",
+   "C": "11",
+   "D": "12",
+   "E": "14"
   },
   "why": {
-   "A": "counts one boy too many",
-   "C": "gives the girls with a lower rank",
-   "D": "gives the boys with a higher rank",
-   "E": "takes Sneha's rank as the number above her"
+   "A": "takes Sneha's rank as the number above her",
+   "B": "gives the boys with a higher rank",
+   "D": "counts one boy too many",
+   "E": "gives the girls with a lower rank"
   }
  },
  {
@@ -2425,20 +2425,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "K",
-   "B": "L",
-   "C": "J",
-   "D": "H",
-   "E": "G"
+   "A": "L",
+   "B": "H",
+   "C": "K",
+   "D": "G",
+   "E": "J"
   },
   "why": {
-   "A": "is number 3 from the top",
-   "B": "is number 4 from the top",
-   "C": "is number 6 from the top",
-   "D": "is number 2 from the top"
+   "A": "is number 4 from the top",
+   "B": "is number 2 from the top",
+   "C": "is number 3 from the top",
+   "E": "is number 6 from the top"
   }
  },
  {
@@ -2476,15 +2476,15 @@
   "options": {
    "A": "826",
    "B": "473",
-   "C": "694",
-   "D": "357",
-   "E": "518"
+   "C": "518",
+   "D": "694",
+   "E": "357"
   },
   "why": {
    "B": "becomes 743, number 2 from the top; it is the second smallest before the change",
-   "C": "becomes 964, number 1 from the top",
-   "D": "becomes 537, number 3 from the top",
-   "E": "becomes 158, number 5 from the top"
+   "C": "becomes 158, number 5 from the top",
+   "D": "becomes 964, number 1 from the top",
+   "E": "becomes 537, number 3 from the top"
   }
  },
  {
@@ -2517,20 +2517,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
    "A": "37",
-   "B": "42",
-   "C": "48",
-   "D": "38",
-   "E": "36"
+   "B": "36",
+   "C": "38",
+   "D": "42",
+   "E": "48"
   },
   "why": {
    "A": "subtracts 1 instead of 2",
-   "B": "ignores the persons between",
-   "C": "takes Amit to the left of Bhanu: this gives the greatest number",
-   "D": "does not take the two persons themselves away"
+   "C": "does not take the two persons themselves away",
+   "D": "ignores the persons between",
+   "E": "takes Amit to the left of Bhanu: this gives the greatest number"
   }
  },
  {
@@ -2563,20 +2563,20 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "30",
-   "B": "12",
-   "C": "8",
-   "D": "13",
-   "E": "16"
+   "A": "16",
+   "B": "13",
+   "C": "12",
+   "D": "30",
+   "E": "8"
   },
   "why": {
-   "A": "counts up to the end of the row",
-   "C": "subtracts the shift instead of undoing it",
-   "D": "counts one of the two persons",
-   "E": "forgets the shift to the left"
+   "A": "forgets the shift to the left",
+   "B": "counts one of the two persons",
+   "D": "counts up to the end of the row",
+   "E": "subtracts the shift instead of undoing it"
   }
  },
  {
@@ -2609,20 +2609,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "64",
+   "A": "47",
    "B": "55",
-   "C": "47",
-   "D": "48",
-   "E": "46"
+   "C": "48",
+   "D": "46",
+   "E": "64"
   },
   "why": {
-   "A": "takes Chetan to the left of Disha: this gives the greatest number",
+   "A": "subtracts 1 instead of 2",
    "B": "ignores the persons between",
-   "C": "subtracts 1 instead of 2",
-   "D": "does not take the two persons themselves away"
+   "C": "does not take the two persons themselves away",
+   "E": "takes Chetan to the left of Disha: this gives the greatest number"
   }
  },
  {
@@ -2655,20 +2655,20 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "R",
-   "B": "P",
-   "C": "Q",
-   "D": "S",
-   "E": "T"
+   "A": "Q",
+   "B": "T",
+   "C": "S",
+   "D": "P",
+   "E": "R"
   },
   "why": {
-   "A": "is number 3 from the top",
-   "B": "is number 6 from the top",
-   "D": "is number 2 from the top",
-   "E": "is number 1 from the top"
+   "B": "is number 1 from the top",
+   "C": "is number 2 from the top",
+   "D": "is number 6 from the top",
+   "E": "is number 3 from the top"
   }
  },
  {
@@ -2701,20 +2701,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
    "A": "8",
-   "B": "14",
-   "C": "20",
-   "D": "15",
-   "E": "32"
+   "B": "20",
+   "C": "14",
+   "D": "32",
+   "E": "15"
   },
   "why": {
    "A": "subtracts the shift instead of undoing it",
-   "C": "forgets the shift to the left",
-   "D": "counts one of the two persons",
-   "E": "counts up to the end of the row"
+   "B": "forgets the shift to the left",
+   "D": "counts up to the end of the row",
+   "E": "counts one of the two persons"
   }
  },
  {
@@ -2747,20 +2747,20 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "18",
-   "B": "17",
-   "C": "19",
-   "D": "9",
-   "E": "35"
+   "A": "17",
+   "B": "19",
+   "C": "35",
+   "D": "18",
+   "E": "9"
   },
   "why": {
-   "B": "takes Tanvi's rank as the number above her",
-   "C": "counts one boy too many",
-   "D": "gives the boys with a higher rank",
-   "E": "gives all students with a lower rank"
+   "A": "takes Tanvi's rank as the number above her",
+   "B": "counts one boy too many",
+   "C": "gives all students with a lower rank",
+   "E": "gives the boys with a higher rank"
   }
  }
 ]

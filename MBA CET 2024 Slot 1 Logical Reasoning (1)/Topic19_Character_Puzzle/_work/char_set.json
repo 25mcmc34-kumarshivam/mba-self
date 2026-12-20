@@ -55,20 +55,20 @@
   "img": "c01.png",
   "width": 112,
   "no": 1,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "31",
-   "B": "27",
-   "C": "34",
-   "D": "23",
-   "E": "30"
+   "A": "30",
+   "B": "31",
+   "C": "23",
+   "D": "34",
+   "E": "27"
   },
   "why": {
-   "B": "leaves out the left arm",
-   "C": "slip of 3 in the calculation",
-   "D": "leaves out the top arm",
-   "E": "slip of 1 in the calculation"
+   "A": "slip of 1 in the calculation",
+   "C": "leaves out the top arm",
+   "D": "slip of 3 in the calculation",
+   "E": "leaves out the left arm"
   }
  },
  {
@@ -124,20 +124,20 @@
   "img": "c02.png",
   "width": 126,
   "no": 2,
-  "key": "E",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "7",
+   "A": "5",
    "B": "4",
-   "C": "2",
-   "D": "15",
-   "E": "5"
+   "C": "7",
+   "D": "2",
+   "E": "15"
   },
   "why": {
-   "A": "slip of 2 in the calculation",
    "B": "slip of 1 in the calculation",
-   "C": "slip of 3 in the calculation",
-   "D": "leaves out the top corner"
+   "C": "slip of 2 in the calculation",
+   "D": "slip of 3 in the calculation",
+   "E": "leaves out the top corner"
   }
  },
  {
@@ -194,16 +194,16 @@
   "time": 25,
   "options": {
    "A": "13",
-   "B": "14",
+   "B": "12",
    "C": "11",
    "D": "60",
-   "E": "12"
+   "E": "14"
   },
   "why": {
    "A": "slip of 2 in the calculation",
-   "B": "slip of 3 in the calculation",
+   "B": "slip of 1 in the calculation",
    "D": "adds instead of multiplying",
-   "E": "slip of 1 in the calculation"
+   "E": "slip of 3 in the calculation"
   }
  },
  {
@@ -256,20 +256,20 @@
   "img": "c04.png",
   "width": 100,
   "no": 4,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "43",
-   "B": "51",
-   "C": "52",
-   "D": "53",
-   "E": "55"
+   "A": "52",
+   "B": "55",
+   "C": "43",
+   "D": "51",
+   "E": "53"
   },
   "why": {
-   "A": "subtracts digit by digit without borrowing",
+   "A": "slip of 1 in the calculation",
    "B": "slip of 2 in the calculation",
-   "C": "slip of 1 in the calculation",
-   "E": "slip of 2 in the calculation"
+   "C": "subtracts digit by digit without borrowing",
+   "D": "slip of 2 in the calculation"
   }
  },
  {
@@ -328,19 +328,19 @@
   "img": "c05.png",
   "width": 112,
   "no": 5,
-  "key": "A",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "6",
-   "B": "10",
-   "C": "9",
-   "D": "8",
-   "E": "4"
+   "A": "9",
+   "B": "4",
+   "C": "6",
+   "D": "10",
+   "E": "8"
   },
   "why": {
-   "B": "leaves out the top arm",
-   "C": "slip of 3 in the calculation",
-   "D": "slip of 2 in the calculation",
+   "A": "slip of 3 in the calculation",
+   "B": "slip of 2 in the calculation",
+   "D": "leaves out the top arm",
    "E": "slip of 2 in the calculation"
   }
  },
@@ -397,17 +397,17 @@
   "key": "D",
   "time": 25,
   "options": {
-   "A": "40",
-   "B": "95",
-   "C": "27",
+   "A": "95",
+   "B": "40",
+   "C": "35",
    "D": "37",
-   "E": "35"
+   "E": "27"
   },
   "why": {
-   "A": "slip of 3 in the calculation",
-   "B": "takes the difference",
-   "C": "slip of 10 in the calculation",
-   "E": "slip of 2 in the calculation"
+   "A": "takes the difference",
+   "B": "slip of 3 in the calculation",
+   "C": "slip of 2 in the calculation",
+   "E": "slip of 10 in the calculation"
   }
  },
  {
@@ -463,17 +463,17 @@
   "key": "E",
   "time": 25,
   "options": {
-   "A": "74",
-   "B": "30",
-   "C": "23",
-   "D": "19",
+   "A": "23",
+   "B": "19",
+   "C": "74",
+   "D": "30",
    "E": "20"
   },
   "why": {
-   "A": "adds instead of subtracting",
-   "B": "subtracts digit by digit without borrowing",
-   "C": "slip of 3 in the calculation",
-   "D": "slip of 1 in the calculation"
+   "A": "slip of 3 in the calculation",
+   "B": "slip of 1 in the calculation",
+   "C": "adds instead of subtracting",
+   "D": "subtracts digit by digit without borrowing"
   }
  },
  {
@@ -529,16 +529,16 @@
   "key": "D",
   "time": 25,
   "options": {
-   "A": "20",
-   "B": "102",
-   "C": "90",
+   "A": "102",
+   "B": "90",
+   "C": "20",
    "D": "100",
    "E": "103"
   },
   "why": {
-   "A": "adds instead of multiplying",
-   "B": "slip of 2 in the calculation",
-   "C": "slip of 10 in the calculation",
+   "A": "slip of 2 in the calculation",
+   "B": "slip of 10 in the calculation",
+   "C": "adds instead of multiplying",
    "E": "slip of 3 in the calculation"
   }
  },
@@ -592,20 +592,20 @@
   "img": "c09.png",
   "width": 38,
   "no": 9,
-  "key": "A",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "61",
+   "A": "59",
    "B": "62",
-   "C": "59",
+   "C": "45",
    "D": "27",
-   "E": "45"
+   "E": "61"
   },
   "why": {
+   "A": "slip of 2 in the calculation",
    "B": "slip of 1 in the calculation",
-   "C": "slip of 2 in the calculation",
-   "D": "takes the difference",
-   "E": "adds only one digit"
+   "C": "adds only one digit",
+   "D": "takes the difference"
   }
  },
  {
@@ -661,19 +661,19 @@
   "img": "c10.png",
   "width": 126,
   "no": 10,
-  "key": "C",
+  "key": "B",
   "time": 25,
   "options": {
    "A": "26",
-   "B": "42",
-   "C": "43",
-   "D": "23",
+   "B": "43",
+   "C": "23",
+   "D": "42",
    "E": "40"
   },
   "why": {
    "A": "leaves out the right corner",
-   "B": "slip of 1 in the calculation",
-   "D": "leaves out the top corner",
+   "C": "leaves out the top corner",
+   "D": "slip of 1 in the calculation",
    "E": "slip of 3 in the calculation"
   }
  },
@@ -736,17 +736,17 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "66",
+   "A": "9",
    "B": "11",
    "C": "8",
-   "D": "9",
-   "E": "13"
+   "D": "13",
+   "E": "66"
   },
   "why": {
-   "A": "leaves out one corner",
+   "A": "slip of 2 in the calculation",
    "C": "slip of 3 in the calculation",
    "D": "slip of 2 in the calculation",
-   "E": "slip of 2 in the calculation"
+   "E": "leaves out one corner"
   }
  },
  {
@@ -802,20 +802,20 @@
   "img": "c12.png",
   "width": 126,
   "no": 12,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "3",
-   "B": "7",
-   "C": "6",
+   "A": "6",
+   "B": "3",
+   "C": "5",
    "D": "157",
-   "E": "5"
+   "E": "7"
   },
   "why": {
-   "A": "slip of 2 in the calculation",
+   "A": "slip of 1 in the calculation",
    "B": "slip of 2 in the calculation",
-   "C": "slip of 1 in the calculation",
-   "D": "adds the corners"
+   "D": "adds the corners",
+   "E": "slip of 2 in the calculation"
   }
  },
  {
@@ -874,20 +874,20 @@
   "img": "c13.png",
   "width": 112,
   "no": 13,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "24",
-   "B": "68",
-   "C": "75",
-   "D": "32",
-   "E": "69"
+   "A": "75",
+   "B": "69",
+   "C": "68",
+   "D": "24",
+   "E": "32"
   },
   "why": {
-   "A": "adds all four arms",
-   "C": "multiplies neighbours",
-   "D": "takes the difference of the products",
-   "E": "slip of 1 in the calculation"
+   "A": "multiplies neighbours",
+   "B": "slip of 1 in the calculation",
+   "D": "adds all four arms",
+   "E": "takes the difference of the products"
   }
  },
  {
@@ -940,20 +940,20 @@
   "img": "c14.png",
   "width": 38,
   "no": 14,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "13",
-   "B": "35",
+   "A": "57",
+   "B": "75",
    "C": "58",
-   "D": "57",
-   "E": "75"
+   "D": "35",
+   "E": "13"
   },
   "why": {
-   "A": "does not divide",
-   "B": "divides by 2",
+   "B": "takes the difference",
    "C": "slip of 1 in the calculation",
-   "E": "takes the difference"
+   "D": "divides by 2",
+   "E": "does not divide"
   }
  },
  {
@@ -1012,17 +1012,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "114",
+   "A": "63",
    "B": "135",
    "C": "115",
-   "D": "15",
-   "E": "63"
+   "D": "114",
+   "E": "15"
   },
   "why": {
-   "A": "slip of 1 in the calculation",
+   "A": "multiplies only the right number",
    "B": "multiplies left and right",
-   "D": "takes the difference of left and right",
-   "E": "multiplies only the right number"
+   "D": "slip of 1 in the calculation",
+   "E": "takes the difference of left and right"
   }
  },
  {
@@ -1080,15 +1080,15 @@
   "options": {
    "A": "83",
    "B": "85",
-   "C": "43",
-   "D": "37",
-   "E": "168"
+   "C": "168",
+   "D": "43",
+   "E": "37"
   },
   "why": {
    "A": "slip of 2 in the calculation",
-   "C": "subtracts the second number",
-   "D": "doubles the first number",
-   "E": "multiplies the two numbers"
+   "C": "multiplies the two numbers",
+   "D": "subtracts the second number",
+   "E": "doubles the first number"
   }
  },
  {
@@ -1141,20 +1141,20 @@
   "img": "c17.png",
   "width": 100,
   "no": 17,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "225",
-   "B": "199",
-   "C": "4",
-   "D": "197",
-   "E": "251"
+   "A": "199",
+   "B": "251",
+   "C": "197",
+   "D": "4",
+   "E": "225"
   },
   "why": {
-   "A": "forgets the right number",
-   "C": "doubles the top number",
-   "D": "slip of 2 in the calculation",
-   "E": "adds the right number"
+   "B": "adds the right number",
+   "C": "slip of 2 in the calculation",
+   "D": "doubles the top number",
+   "E": "forgets the right number"
   }
  },
  {
@@ -1207,20 +1207,20 @@
   "img": "c18.png",
   "width": 100,
   "no": 18,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "68",
-   "B": "33",
-   "C": "26",
-   "D": "58",
-   "E": "92"
+   "B": "92",
+   "C": "58",
+   "D": "33",
+   "E": "26"
   },
   "why": {
    "A": "slip of 10 in the calculation",
-   "B": "takes 2 × top − right",
-   "C": "multiplies the right number",
-   "E": "adds the right number"
+   "B": "adds the right number",
+   "D": "takes 2 × top − right",
+   "E": "multiplies the right number"
   }
  },
  {
@@ -1279,20 +1279,20 @@
   "img": "c19.png",
   "width": 112,
   "no": 19,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "36",
-   "B": "13",
-   "C": "26",
-   "D": "35",
-   "E": "52"
+   "A": "35",
+   "B": "52",
+   "C": "36",
+   "D": "26",
+   "E": "13"
   },
   "why": {
-   "A": "slip of 10 in the calculation",
-   "B": "divides by 4",
-   "D": "adds top and bottom only",
-   "E": "does not divide"
+   "A": "adds top and bottom only",
+   "B": "does not divide",
+   "C": "slip of 10 in the calculation",
+   "E": "divides by 4"
   }
  },
  {
@@ -1348,20 +1348,20 @@
   "img": "c20.png",
   "width": 38,
   "no": 20,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "13",
-   "B": "14",
-   "C": "16",
-   "D": "15",
-   "E": "11"
+   "A": "14",
+   "B": "16",
+   "C": "15",
+   "D": "11",
+   "E": "13"
   },
   "why": {
-   "B": "slip of 1 in the calculation",
-   "C": "slip of 3 in the calculation",
-   "D": "slip of 2 in the calculation",
-   "E": "slip of 2 in the calculation"
+   "A": "slip of 1 in the calculation",
+   "B": "slip of 3 in the calculation",
+   "C": "slip of 2 in the calculation",
+   "D": "slip of 2 in the calculation"
   }
  },
  {
@@ -1414,19 +1414,19 @@
   "img": "c21.png",
   "width": 100,
   "no": 21,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "21",
-   "B": "19",
+   "A": "19",
+   "B": "22",
    "C": "18",
-   "D": "16",
-   "E": "22"
+   "D": "21",
+   "E": "16"
   },
   "why": {
-   "A": "slip of 2 in the calculation",
+   "B": "slip of 3 in the calculation",
    "C": "slip of 1 in the calculation",
-   "D": "slip of 3 in the calculation",
+   "D": "slip of 2 in the calculation",
    "E": "slip of 3 in the calculation"
   }
  },
@@ -1483,20 +1483,20 @@
   "img": "c22.png",
   "width": 100,
   "no": 22,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "5",
-   "B": "16",
-   "C": "1",
-   "D": "4",
-   "E": "3"
+   "A": "16",
+   "B": "4",
+   "C": "5",
+   "D": "3",
+   "E": "1"
   },
   "why": {
-   "A": "slip of 1 in the calculation",
-   "B": "takes the next sectors",
-   "C": "slip of 3 in the calculation",
-   "E": "slip of 1 in the calculation"
+   "A": "takes the next sectors",
+   "C": "slip of 1 in the calculation",
+   "D": "slip of 1 in the calculation",
+   "E": "slip of 3 in the calculation"
   }
  },
  {
@@ -1555,20 +1555,20 @@
   "img": "c23.png",
   "width": 112,
   "no": 23,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "70",
-   "B": "8",
-   "C": "11",
-   "D": "5",
-   "E": "10"
+   "A": "8",
+   "B": "5",
+   "C": "70",
+   "D": "10",
+   "E": "11"
   },
   "why": {
-   "A": "divides by 4",
-   "C": "slip of 3 in the calculation",
-   "D": "slip of 3 in the calculation",
-   "E": "slip of 2 in the calculation"
+   "B": "slip of 3 in the calculation",
+   "C": "divides by 4",
+   "D": "slip of 2 in the calculation",
+   "E": "slip of 3 in the calculation"
   }
  },
  {
@@ -1624,17 +1624,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "31",
+   "A": "37",
    "B": "133",
-   "C": "33",
-   "D": "37",
+   "C": "31",
+   "D": "33",
    "E": "34"
   },
   "why": {
    "A": "slip of 3 in the calculation",
    "B": "doubles the first number",
-   "C": "slip of 1 in the calculation",
-   "D": "slip of 3 in the calculation"
+   "C": "slip of 3 in the calculation",
+   "D": "slip of 1 in the calculation"
   }
  },
  {
@@ -1690,20 +1690,20 @@
   "img": "c25.png",
   "width": 38,
   "no": 25,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "31",
+   "A": "30",
    "B": "32",
-   "C": "30",
+   "C": "11",
    "D": "35",
-   "E": "11"
+   "E": "31"
   },
   "why": {
-   "A": "slip of 1 in the calculation",
    "B": "slip of 2 in the calculation",
+   "C": "adds the places",
    "D": "takes the next place",
-   "E": "adds the places"
+   "E": "slip of 1 in the calculation"
   }
  },
  {
@@ -1759,20 +1759,20 @@
   "img": "c26.png",
   "width": 126,
   "no": 26,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "54",
-   "B": "7",
+   "A": "8",
+   "B": "5",
    "C": "6",
-   "D": "5",
-   "E": "8"
+   "D": "54",
+   "E": "7"
   },
   "why": {
-   "A": "adds all corners",
+   "A": "slip of 1 in the calculation",
+   "B": "slip of 2 in the calculation",
    "C": "slip of 1 in the calculation",
-   "D": "slip of 2 in the calculation",
-   "E": "slip of 1 in the calculation"
+   "D": "adds all corners"
   }
  },
  {
@@ -1831,20 +1831,20 @@
   "img": "c27.png",
   "width": 126,
   "no": 27,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "31",
-   "B": "32",
-   "C": "41",
-   "D": "30",
-   "E": "33"
+   "A": "41",
+   "B": "31",
+   "C": "33",
+   "D": "32",
+   "E": "30"
   },
   "why": {
-   "B": "slip of 1 in the calculation",
-   "C": "slip of 10 in the calculation",
+   "A": "slip of 10 in the calculation",
+   "C": "slip of 2 in the calculation",
    "D": "slip of 1 in the calculation",
-   "E": "slip of 2 in the calculation"
+   "E": "slip of 1 in the calculation"
   }
  },
  {
@@ -1892,20 +1892,20 @@
   "img": "c28.png",
   "width": 40,
   "no": 28,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "37",
-   "B": "51",
-   "C": "49",
-   "D": "50",
-   "E": "61"
+   "A": "61",
+   "B": "50",
+   "C": "37",
+   "D": "49",
+   "E": "51"
   },
   "why": {
-   "A": "adds 12 again",
-   "B": "adds 1 instead of taking it away",
-   "D": "doubles and forgets the 1",
-   "E": "takes the mean of the neighbours"
+   "A": "takes the mean of the neighbours",
+   "B": "doubles and forgets the 1",
+   "C": "adds 12 again",
+   "E": "adds 1 instead of taking it away"
   }
  },
  {
@@ -1958,20 +1958,20 @@
   "img": "c29.png",
   "width": 100,
   "no": 29,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "19",
-   "B": "17",
-   "C": "16",
-   "D": "24",
-   "E": "18"
+   "B": "18",
+   "C": "24",
+   "D": "17",
+   "E": "16"
   },
   "why": {
    "A": "slip of 3 in the calculation",
-   "B": "slip of 1 in the calculation",
-   "D": "takes 2 × top − right",
-   "E": "slip of 2 in the calculation"
+   "B": "slip of 2 in the calculation",
+   "C": "takes 2 × top − right",
+   "D": "slip of 1 in the calculation"
   }
  },
  {
@@ -2030,20 +2030,20 @@
   "img": "c30.png",
   "width": 126,
   "no": 30,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "18",
-   "B": "71",
-   "C": "19",
-   "D": "70",
-   "E": "49"
+   "A": "71",
+   "B": "49",
+   "C": "70",
+   "D": "19",
+   "E": "18"
   },
   "why": {
-   "A": "takes the differences along the sides",
-   "B": "slip of 1 in the calculation",
-   "C": "adds the two differences",
-   "E": "adds all corners"
+   "A": "slip of 1 in the calculation",
+   "B": "adds all corners",
+   "D": "adds the two differences",
+   "E": "takes the differences along the sides"
   }
  },
  {
@@ -2099,20 +2099,20 @@
   "img": "c31.png",
   "width": 38,
   "no": 31,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "19",
-   "B": "13",
-   "C": "22",
-   "D": "67",
-   "E": "21"
+   "A": "22",
+   "B": "19",
+   "C": "67",
+   "D": "21",
+   "E": "13"
   },
   "why": {
-   "A": "slip of 2 in the calculation",
-   "B": "adds the first and the third",
-   "C": "slip of 1 in the calculation",
-   "D": "adds all three numbers"
+   "A": "slip of 1 in the calculation",
+   "B": "slip of 2 in the calculation",
+   "C": "adds all three numbers",
+   "E": "adds the first and the third"
   }
  },
  {
@@ -2174,17 +2174,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "11",
-   "B": "12",
+   "A": "8",
+   "B": "13",
    "C": "10",
-   "D": "8",
-   "E": "13"
+   "D": "12",
+   "E": "11"
   },
   "why": {
-   "A": "slip of 1 in the calculation",
-   "B": "slip of 2 in the calculation",
+   "A": "slip of 2 in the calculation",
+   "B": "slip of 3 in the calculation",
    "D": "slip of 2 in the calculation",
-   "E": "slip of 3 in the calculation"
+   "E": "slip of 1 in the calculation"
   }
  },
  {
@@ -2252,16 +2252,16 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "56",
+   "A": "144",
    "B": "182",
-   "C": "144",
+   "C": "56",
    "D": "28",
    "E": "192"
   },
   "why": {
-   "A": "adds the two sums twice",
+   "A": "multiplies the sums of left and right halves",
    "B": "slip of 10 in the calculation",
-   "C": "multiplies the sums of left and right halves",
+   "C": "adds the two sums twice",
    "D": "adds all six digits"
   }
  },
@@ -2318,20 +2318,20 @@
   "img": "c34.png",
   "width": 38,
   "no": 34,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "O",
-   "B": "M",
-   "C": "P",
-   "D": "N",
-   "E": "R"
+   "A": "M",
+   "B": "O",
+   "C": "R",
+   "D": "P",
+   "E": "N"
   },
   "why": {
-   "B": "slip of 2 in the calculation",
-   "C": "slip of 1 in the calculation",
-   "D": "takes the next place",
-   "E": "slip of 3 in the calculation"
+   "A": "slip of 2 in the calculation",
+   "C": "slip of 3 in the calculation",
+   "D": "slip of 1 in the calculation",
+   "E": "takes the next place"
   }
  },
  {
@@ -2384,20 +2384,20 @@
   "img": "c35.png",
   "width": 38,
   "no": 35,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "60",
-   "B": "21",
-   "C": "20",
+   "A": "21",
+   "B": "30",
+   "C": "60",
    "D": "8",
-   "E": "30"
+   "E": "20"
   },
   "why": {
-   "A": "does not divide",
-   "B": "slip of 1 in the calculation",
-   "D": "takes the difference",
-   "E": "divides by 2"
+   "A": "slip of 1 in the calculation",
+   "B": "divides by 2",
+   "C": "does not divide",
+   "D": "takes the difference"
   }
  },
  {
@@ -2454,15 +2454,15 @@
   "time": 45,
   "options": {
    "A": "4",
-   "B": "7",
+   "B": "2",
    "C": "3",
-   "D": "6",
-   "E": "2"
+   "D": "7",
+   "E": "6"
   },
   "why": {
-   "B": "slip of 3 in the calculation",
+   "B": "slip of 2 in the calculation",
    "C": "slip of 1 in the calculation",
-   "D": "slip of 2 in the calculation",
+   "D": "slip of 3 in the calculation",
    "E": "slip of 2 in the calculation"
   }
  },
@@ -2528,20 +2528,20 @@
   "img": "c37.png",
   "width": 112,
   "no": 37,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "78",
-   "B": "208",
+   "A": "377",
+   "B": "380",
    "C": "39",
-   "D": "377",
-   "E": "380"
+   "D": "208",
+   "E": "78"
   },
   "why": {
-   "A": "adds the two sums twice",
-   "B": "multiplies the sums of left and right halves",
+   "A": "slip of 3 in the calculation",
    "C": "adds all six digits",
-   "D": "slip of 3 in the calculation"
+   "D": "multiplies the sums of left and right halves",
+   "E": "adds the two sums twice"
   }
  },
  {
@@ -2594,18 +2594,18 @@
   "img": "c38.png",
   "width": 38,
   "no": 38,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "34",
+   "A": "36",
    "B": "72",
-   "C": "36",
-   "D": "38",
+   "C": "38",
+   "D": "34",
    "E": "37"
   },
   "why": {
-   "A": "slip of 2 in the calculation",
    "B": "multiplies only two numbers",
+   "C": "slip of 2 in the calculation",
    "D": "slip of 2 in the calculation",
    "E": "slip of 1 in the calculation"
   }
@@ -2663,19 +2663,19 @@
   "img": "c39.png",
   "width": 126,
   "no": 39,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "68",
-   "B": "27",
-   "C": "103",
-   "D": "44",
+   "A": "27",
+   "B": "68",
+   "C": "44",
+   "D": "103",
    "E": "67"
   },
   "why": {
-   "B": "adds all corners",
-   "C": "multiplies left and top",
-   "D": "subtracts the top number",
+   "A": "adds all corners",
+   "C": "subtracts the top number",
+   "D": "multiplies left and top",
    "E": "slip of 1 in the calculation"
   }
  },
@@ -2735,20 +2735,20 @@
   "img": "c40.png",
   "width": 126,
   "no": 40,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "18",
+   "A": "102",
    "B": "124",
-   "C": "15",
-   "D": "17",
-   "E": "102"
+   "C": "18",
+   "D": "15",
+   "E": "17"
   },
   "why": {
-   "A": "slip of 1 in the calculation",
+   "A": "adds all corners",
    "B": "adds the two differences",
-   "C": "slip of 2 in the calculation",
-   "E": "adds all corners"
+   "C": "slip of 1 in the calculation",
+   "D": "slip of 2 in the calculation"
   }
  },
  {
@@ -2807,17 +2807,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "12",
+   "A": "13",
    "B": "3",
    "C": "2",
    "D": "4",
-   "E": "13"
+   "E": "12"
   },
   "why": {
-   "A": "multiplies the first and the third",
+   "A": "adds the first two numbers",
    "B": "slip of 1 in the calculation",
    "C": "slip of 2 in the calculation",
-   "E": "adds the first two numbers"
+   "E": "multiplies the first and the third"
   }
  },
  {
@@ -2873,19 +2873,19 @@
   "img": "c42.png",
   "width": 100,
   "no": 42,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "14",
-   "B": "12",
-   "C": "27",
-   "D": "15",
+   "A": "27",
+   "B": "15",
+   "C": "12",
+   "D": "14",
    "E": "3"
   },
   "why": {
-   "A": "slip of 2 in the calculation",
-   "C": "multiplies neighbours",
-   "D": "adds opposite sectors",
+   "A": "multiplies neighbours",
+   "B": "adds opposite sectors",
+   "D": "slip of 2 in the calculation",
    "E": "takes the next sectors"
   }
  },
@@ -2945,20 +2945,20 @@
   "img": "c43.png",
   "width": 112,
   "no": 43,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "5",
+   "A": "31",
    "B": "3",
    "C": "7",
    "D": "41",
-   "E": "31"
+   "E": "5"
   },
   "why": {
+   "A": "adds all four arms",
    "B": "slip of 2 in the calculation",
    "C": "multiplies neighbours",
-   "D": "takes the difference of the products",
-   "E": "adds all four arms"
+   "D": "takes the difference of the products"
   }
  },
  {
@@ -3006,20 +3006,20 @@
   "img": "c44.png",
   "width": 40,
   "no": 44,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "72",
-   "B": "8",
-   "C": "36",
-   "D": "14",
-   "E": "6"
+   "B": "14",
+   "C": "6",
+   "D": "8",
+   "E": "36"
   },
   "why": {
    "A": "divides 216 by 3",
-   "B": "wrong cube root",
-   "C": "squares instead of finding the cube root",
-   "D": "takes a square root"
+   "B": "takes a square root",
+   "D": "wrong cube root",
+   "E": "squares instead of finding the cube root"
   }
  },
  {
@@ -3139,20 +3139,20 @@
   "img": "c46.png",
   "width": 40,
   "no": 46,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "146",
-   "B": "24",
+   "B": "145",
    "C": "143",
-   "D": "145",
-   "E": "144"
+   "D": "144",
+   "E": "24"
   },
   "why": {
    "A": "adds 2",
-   "B": "doubles instead of squaring",
    "C": "takes 1 away",
-   "E": "forgets to add 1"
+   "D": "forgets to add 1",
+   "E": "doubles instead of squaring"
   }
  },
  {
@@ -3208,19 +3208,19 @@
   "img": "c47.png",
   "width": 126,
   "no": 47,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "17",
-   "B": "122",
-   "C": "125",
-   "D": "119",
+   "B": "119",
+   "C": "122",
+   "D": "125",
    "E": "120"
   },
   "why": {
    "A": "adds the corners",
-   "B": "slip of 3 in the calculation",
-   "D": "squares only two corners",
+   "B": "squares only two corners",
+   "C": "slip of 3 in the calculation",
    "E": "multiplies the corners"
   }
  },
@@ -3277,18 +3277,18 @@
   "img": "c48.png",
   "width": 50,
   "no": 48,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "13",
-   "B": "15",
-   "C": "40",
+   "A": "15",
+   "B": "40",
+   "C": "13",
    "D": "69",
    "E": "155"
   },
   "why": {
-   "A": "slip of 2 in the calculation",
-   "C": "adds the first two numbers",
+   "B": "adds the first two numbers",
+   "C": "slip of 2 in the calculation",
    "D": "adds the third number",
    "E": "multiplies the first and the third"
   }
@@ -3346,20 +3346,20 @@
   "img": "c49.png",
   "width": 126,
   "no": 49,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "2",
-   "B": "10",
-   "C": "17",
-   "D": "33",
-   "E": "5"
+   "A": "33",
+   "B": "5",
+   "C": "10",
+   "D": "17",
+   "E": "2"
   },
   "why": {
-   "A": "slip of 3 in the calculation",
-   "B": "takes the difference of left and right",
-   "C": "multiplies only the right number",
-   "D": "multiplies left and right"
+   "A": "multiplies left and right",
+   "C": "takes the difference of left and right",
+   "D": "multiplies only the right number",
+   "E": "slip of 3 in the calculation"
   }
  },
  {
@@ -3410,17 +3410,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "159",
-   "B": "128",
-   "C": "126",
+   "A": "128",
+   "B": "159",
+   "C": "95",
    "D": "127",
-   "E": "95"
+   "E": "126"
   },
   "why": {
-   "A": "takes the mean of the neighbours",
-   "B": "adds 2 instead of 1",
-   "C": "doubles and forgets the 1",
-   "E": "adds 32 once more"
+   "A": "adds 2 instead of 1",
+   "B": "takes the mean of the neighbours",
+   "C": "adds 32 once more",
+   "E": "doubles and forgets the 1"
   }
  },
  {
@@ -3476,20 +3476,20 @@
   "img": "c51.png",
   "width": 126,
   "no": 51,
-  "key": "D",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "38",
-   "B": "11",
-   "C": "31",
-   "D": "41",
-   "E": "87"
+   "A": "41",
+   "B": "31",
+   "C": "87",
+   "D": "11",
+   "E": "38"
   },
   "why": {
-   "A": "multiplies left and right",
-   "B": "squares singly",
-   "C": "slip of 10 in the calculation",
-   "E": "adds the top number"
+   "B": "slip of 10 in the calculation",
+   "C": "adds the top number",
+   "D": "squares singly",
+   "E": "multiplies left and right"
   }
  },
  {
@@ -3542,20 +3542,20 @@
   "img": "c52.png",
   "width": 38,
   "no": 52,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "126",
-   "B": "72",
-   "C": "62",
-   "D": "90",
-   "E": "108"
+   "A": "72",
+   "B": "108",
+   "C": "90",
+   "D": "62",
+   "E": "126"
   },
   "why": {
-   "A": "turns only the second number round",
-   "C": "slip of 10 in the calculation",
-   "D": "adds without turning the digits round",
-   "E": "turns the second number round as well"
+   "B": "turns the second number round as well",
+   "C": "adds without turning the digits round",
+   "D": "slip of 10 in the calculation",
+   "E": "turns only the second number round"
   }
  },
  {
@@ -3620,20 +3620,20 @@
   "img": "c53.png",
   "width": 112,
   "no": 53,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "56",
-   "B": "87",
+   "A": "87",
+   "B": "56",
    "C": "130",
-   "D": "267",
-   "E": "89"
+   "D": "89",
+   "E": "267"
   },
   "why": {
-   "A": "reads the lower digits from right to left",
-   "B": "slip of 2 in the calculation",
+   "A": "slip of 2 in the calculation",
+   "B": "reads the lower digits from right to left",
    "C": "multiplies the digit sums",
-   "D": "does not divide"
+   "E": "does not divide"
   }
  },
  {
@@ -3689,20 +3689,20 @@
   "img": "c54.png",
   "width": 126,
   "no": 54,
-  "key": "A",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "8",
+   "A": "6",
    "B": "10",
-   "C": "34",
-   "D": "7",
-   "E": "6"
+   "C": "8",
+   "D": "34",
+   "E": "7"
   },
   "why": {
+   "A": "slip of 2 in the calculation",
    "B": "slip of 2 in the calculation",
-   "C": "multiplies left and right",
-   "D": "slip of 1 in the calculation",
-   "E": "slip of 2 in the calculation"
+   "D": "multiplies left and right",
+   "E": "slip of 1 in the calculation"
   }
  },
  {
@@ -3761,20 +3761,20 @@
   "img": "c55.png",
   "width": 112,
   "no": 55,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
    "A": "87",
-   "B": "192",
-   "C": "206",
-   "D": "94",
-   "E": "194"
+   "B": "94",
+   "C": "192",
+   "D": "194",
+   "E": "206"
   },
   "why": {
    "A": "squares the side arms",
-   "B": "slip of 2 in the calculation",
-   "C": "adds the product",
-   "D": "multiplies top and bottom"
+   "B": "multiplies top and bottom",
+   "C": "slip of 2 in the calculation",
+   "E": "adds the product"
   }
  },
  {
@@ -3833,17 +3833,17 @@
   "key": "B",
   "time": 75,
   "options": {
-   "A": "161",
+   "A": "268",
    "B": "160",
-   "C": "268",
-   "D": "28",
-   "E": "192"
+   "C": "28",
+   "D": "192",
+   "E": "161"
   },
   "why": {
-   "A": "slip of 1 in the calculation",
-   "C": "squares the lower letter",
-   "D": "adds the places",
-   "E": "multiplies the places"
+   "A": "squares the lower letter",
+   "C": "adds the places",
+   "D": "multiplies the places",
+   "E": "slip of 1 in the calculation"
   }
  },
  {
@@ -3902,20 +3902,20 @@
   "img": "c57.png",
   "width": 112,
   "no": 57,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "1",
-   "B": "3",
-   "C": "6",
-   "D": "7",
-   "E": "4"
+   "A": "7",
+   "B": "6",
+   "C": "3",
+   "D": "4",
+   "E": "1"
   },
   "why": {
    "A": "slip of 3 in the calculation",
-   "B": "slip of 1 in the calculation",
-   "C": "slip of 2 in the calculation",
-   "D": "slip of 3 in the calculation"
+   "B": "slip of 2 in the calculation",
+   "C": "slip of 1 in the calculation",
+   "E": "slip of 3 in the calculation"
   }
  },
  {
@@ -3984,16 +3984,16 @@
   "time": 75,
   "options": {
    "A": "369",
-   "B": "738",
+   "B": "244",
    "C": "246",
    "D": "324",
-   "E": "244"
+   "E": "738"
   },
   "why": {
    "A": "divides by 2",
-   "B": "does not divide",
+   "B": "slip of 2 in the calculation",
    "D": "multiplies the digit sums",
-   "E": "slip of 2 in the calculation"
+   "E": "does not divide"
   }
  },
  {
@@ -4049,19 +4049,19 @@
   "img": "c59.png",
   "width": 38,
   "no": 59,
-  "key": "B",
+  "key": "D",
   "time": 75,
   "options": {
    "A": "X",
-   "B": "Y",
+   "B": "Z",
    "C": "V",
-   "D": "Z",
+   "D": "Y",
    "E": "W"
   },
   "why": {
    "A": "slip of 1 in the calculation",
+   "B": "slip of 1 in the calculation",
    "C": "slip of 3 in the calculation",
-   "D": "slip of 1 in the calculation",
    "E": "slip of 2 in the calculation"
   }
  },
@@ -4115,20 +4115,20 @@
   "img": "c60.png",
   "width": 38,
   "no": 60,
-  "key": "A",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "21",
+   "A": "23",
    "B": "66",
-   "C": "23",
+   "C": "20",
    "D": "12",
-   "E": "20"
+   "E": "21"
   },
   "why": {
+   "A": "slip of 2 in the calculation",
    "B": "adds without turning the digits round",
-   "C": "slip of 2 in the calculation",
-   "D": "turns the second number round as well",
-   "E": "slip of 1 in the calculation"
+   "C": "slip of 1 in the calculation",
+   "D": "turns the second number round as well"
   }
  }
 ]

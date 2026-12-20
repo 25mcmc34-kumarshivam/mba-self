@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "16",
-   "B": "64",
-   "C": "15",
+   "A": "47",
+   "B": "16",
+   "C": "64",
    "D": "34",
-   "E": "47"
+   "E": "15"
   },
   "why": {
-   "B": "gives those who like at least one",
-   "C": "gives those who like both",
+   "A": "takes only the coffee group away",
+   "C": "gives those who like at least one",
    "D": "takes only the tea group away",
-   "E": "takes only the coffee group away"
+   "E": "gives those who like both"
   }
  },
  {
@@ -191,20 +191,20 @@
   "img": "d02.png",
   "width": 120,
   "no": 2,
-  "key": "E",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "(b)",
-   "B": "(d)",
+   "A": "(d)",
+   "B": "(e)",
    "C": "(c)",
-   "D": "(a)",
-   "E": "(e)"
+   "D": "(b)",
+   "E": "(a)"
   },
   "why": {
-   "A": "shows one circle cut by two circles that do not meet; that does not match the pairs",
-   "B": "shows two overlapping circles, and a third one apart; that does not match the pairs",
+   "A": "shows two overlapping circles, and a third one apart; that does not match the pairs",
    "C": "shows two separate circles inside a big one; that does not match the pairs",
-   "D": "shows three circles apart from each other; that does not match the pairs"
+   "D": "shows one circle cut by two circles that do not meet; that does not match the pairs",
+   "E": "shows three circles apart from each other; that does not match the pairs"
   }
  },
  {
@@ -352,20 +352,20 @@
   "img": "d03.png",
   "width": 120,
   "no": 3,
-  "key": "C",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "(d)",
-   "B": "(b)",
-   "C": "(e)",
-   "D": "(a)",
-   "E": "(c)"
+   "A": "(c)",
+   "B": "(d)",
+   "C": "(a)",
+   "D": "(e)",
+   "E": "(b)"
   },
   "why": {
-   "A": "shows two overlapping circles inside a big one; but nothing belongs to all three classes",
-   "B": "shows a circle inside another, and a third one cutting only the bigger one; that does not match the pairs",
-   "D": "shows one circle inside another, and a third one apart; that does not match the pairs",
-   "E": "shows one inside the other, three levels; but nothing belongs to all three classes"
+   "A": "shows one inside the other, three levels; but nothing belongs to all three classes",
+   "B": "shows two overlapping circles inside a big one; but nothing belongs to all three classes",
+   "C": "shows one circle inside another, and a third one apart; that does not match the pairs",
+   "E": "shows a circle inside another, and a third one cutting only the bigger one; that does not match the pairs"
   }
  },
  {
@@ -398,19 +398,19 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "68",
-   "B": "37",
+   "A": "37",
+   "B": "27",
    "C": "31",
-   "D": "27",
+   "D": "68",
    "E": "6"
   },
   "why": {
-   "A": "gives those who play exactly one",
-   "B": "gives those who play only kabaddi",
+   "A": "gives those who play only kabaddi",
    "C": "gives those who play only football",
+   "D": "gives those who play exactly one",
    "E": "subtracts the two groups"
   }
  },
@@ -448,16 +448,16 @@
   "time": 25,
   "options": {
    "A": "20",
-   "B": "100",
-   "C": "26",
-   "D": "48",
-   "E": "66"
+   "B": "48",
+   "C": "66",
+   "D": "26",
+   "E": "100"
   },
   "why": {
-   "B": "gives those who like at least one",
-   "C": "gives those who like both",
-   "D": "takes only the mangoes group away",
-   "E": "takes only the grapes group away"
+   "B": "takes only the mangoes group away",
+   "C": "takes only the grapes group away",
+   "D": "gives those who like both",
+   "E": "gives those who like at least one"
   }
  },
  {
@@ -610,17 +610,17 @@
   "key": "D",
   "time": 25,
   "options": {
-   "A": "(e)",
+   "A": "(d)",
    "B": "(a)",
    "C": "(b)",
    "D": "(c)",
-   "E": "(d)"
+   "E": "(e)"
   },
   "why": {
-   "A": "shows one inside the other, three levels; but nothing belongs to all three classes",
+   "A": "shows three circles apart from each other; that does not match the pairs",
    "B": "shows one circle cut by two circles that do not meet; that does not match the pairs",
    "C": "shows one circle inside another, and a third one apart; that does not match the pairs",
-   "E": "shows three circles apart from each other; that does not match the pairs"
+   "E": "shows one inside the other, three levels; but nothing belongs to all three classes"
   }
  },
  {
@@ -653,20 +653,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "43",
+   "A": "17",
    "B": "18",
-   "C": "7",
-   "D": "25",
-   "E": "17"
+   "C": "25",
+   "D": "43",
+   "E": "7"
   },
   "why": {
-   "A": "gives those who play exactly one",
    "B": "gives those who play only carrom",
-   "C": "subtracts the two groups",
-   "D": "gives those who play only chess"
+   "C": "gives those who play only chess",
+   "D": "gives those who play exactly one",
+   "E": "subtracts the two groups"
   }
  },
  {
@@ -817,20 +817,20 @@
   "img": "d08.png",
   "width": 120,
   "no": 8,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
    "A": "(a)",
-   "B": "(b)",
-   "C": "(c)",
-   "D": "(e)",
-   "E": "(d)"
+   "B": "(c)",
+   "C": "(b)",
+   "D": "(d)",
+   "E": "(e)"
   },
   "why": {
    "A": "shows three circles apart from each other; but something belongs to all three classes",
-   "B": "shows a circle inside another, and a third one cutting both; that does not match the pairs",
-   "C": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
-   "E": "shows two overlapping circles with a small one in the common part; that does not match the pairs"
+   "B": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
+   "C": "shows a circle inside another, and a third one cutting both; that does not match the pairs",
+   "D": "shows two overlapping circles with a small one in the common part; that does not match the pairs"
   }
  },
  {
@@ -985,16 +985,16 @@
   "time": 25,
   "options": {
    "A": "(c)",
-   "B": "(d)",
+   "B": "(b)",
    "C": "(e)",
-   "D": "(a)",
-   "E": "(b)"
+   "D": "(d)",
+   "E": "(a)"
   },
   "why": {
-   "B": "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes",
+   "B": "shows two separate circles inside a big one; but something belongs to all three classes",
    "C": "shows two overlapping circles inside a big one; that does not match the pairs",
-   "D": "shows three circles apart from each other; but something belongs to all three classes",
-   "E": "shows two separate circles inside a big one; but something belongs to all three classes"
+   "D": "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes",
+   "E": "shows three circles apart from each other; but something belongs to all three classes"
   }
  },
  {
@@ -1144,20 +1144,20 @@
   "img": "d10.png",
   "width": 120,
   "no": 10,
-  "key": "C",
+  "key": "E",
   "time": 25,
   "options": {
    "A": "(c)",
-   "B": "(e)",
-   "C": "(a)",
+   "B": "(d)",
+   "C": "(e)",
    "D": "(b)",
-   "E": "(d)"
+   "E": "(a)"
   },
   "why": {
    "A": "shows three circles that all overlap each other; but nothing belongs to all three classes",
-   "B": "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes",
-   "D": "shows one inside the other, three levels; but nothing belongs to all three classes",
-   "E": "shows one circle cut by two circles that do not meet; that does not match the pairs"
+   "B": "shows one circle cut by two circles that do not meet; that does not match the pairs",
+   "C": "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes",
+   "D": "shows one inside the other, three levels; but nothing belongs to all three classes"
   }
  },
  {
@@ -1190,20 +1190,20 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "220",
-   "B": "140",
-   "C": "100",
-   "D": "80",
-   "E": "240"
+   "A": "100",
+   "B": "240",
+   "C": "80",
+   "D": "140",
+   "E": "220"
   },
   "why": {
-   "A": "gives all who read novels",
-   "C": "gives those who read poems but not novels",
-   "D": "gives those who do both",
-   "E": "gives those who do exactly one"
+   "A": "gives those who read poems but not novels",
+   "B": "gives those who do exactly one",
+   "C": "gives those who do both",
+   "E": "gives all who read novels"
   }
  },
  {
@@ -1357,20 +1357,20 @@
   "img": "d12.png",
   "width": 120,
   "no": 12,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "(c)",
-   "B": "(d)",
-   "C": "(e)",
-   "D": "(b)",
-   "E": "(a)"
+   "B": "(e)",
+   "C": "(a)",
+   "D": "(d)",
+   "E": "(b)"
   },
   "why": {
    "A": "shows two overlapping circles, and a third one apart; but something belongs to all three classes",
-   "B": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
-   "C": "shows a circle inside another, and a third one cutting both; that does not match the pairs",
-   "D": "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes"
+   "B": "shows a circle inside another, and a third one cutting both; that does not match the pairs",
+   "D": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
+   "E": "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes"
   }
  },
  {
@@ -1403,20 +1403,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "43",
-   "B": "54",
-   "C": "36",
-   "D": "18",
-   "E": "61"
+   "A": "54",
+   "B": "36",
+   "C": "43",
+   "D": "61",
+   "E": "18"
   },
   "why": {
-   "A": "gives those who use a tablet",
-   "C": "gives only a laptop",
-   "D": "gives the 'both' group",
-   "E": "takes the 'both' group away from all"
+   "B": "gives only a laptop",
+   "C": "gives those who use a tablet",
+   "D": "takes the 'both' group away from all",
+   "E": "gives the 'both' group"
   }
  },
  {
@@ -1571,20 +1571,20 @@
   "img": "d14.png",
   "width": 120,
   "no": 14,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "(d)",
+   "A": "(c)",
    "B": "(a)",
-   "C": "(e)",
-   "D": "(b)",
-   "E": "(c)"
+   "C": "(b)",
+   "D": "(d)",
+   "E": "(e)"
   },
   "why": {
-   "A": "shows a circle inside another, and a third one cutting both; that does not match the pairs",
+   "A": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
    "B": "shows one circle cut by two circles that do not meet; but something belongs to all three classes",
-   "C": "shows one inside the other, three levels; that does not match the pairs",
-   "E": "shows one circle inside another, and a third one apart; but something belongs to all three classes"
+   "D": "shows a circle inside another, and a third one cutting both; that does not match the pairs",
+   "E": "shows one inside the other, three levels; that does not match the pairs"
   }
  },
  {
@@ -1617,20 +1617,20 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "32",
+   "A": "117",
    "B": "43",
-   "C": "75",
-   "D": "117",
-   "E": "96"
+   "C": "96",
+   "D": "75",
+   "E": "32"
   },
   "why": {
-   "A": "counts only the second group",
+   "A": "adds without taking the 'both' group away",
    "B": "counts only the first group",
-   "D": "adds without taking the 'both' group away",
-   "E": "gives 'at least one': the 'both' group is taken away only once"
+   "C": "gives 'at least one': the 'both' group is taken away only once",
+   "E": "counts only the second group"
   }
  },
  {
@@ -1663,20 +1663,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "55%",
-   "B": "40%",
-   "C": "15%",
+   "A": "75%",
+   "B": "15%",
+   "C": "40%",
    "D": "60%",
-   "E": "75%"
+   "E": "55%"
   },
   "why": {
-   "A": "gives those who passed in Physics",
-   "C": "does not add the 'both' group back",
+   "A": "takes away only those who failed in both",
+   "B": "does not add the 'both' group back",
    "D": "gives those who failed in at least one",
-   "E": "takes away only those who failed in both"
+   "E": "gives those who passed in Physics"
   }
  },
  {
@@ -1831,16 +1831,16 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "(d)",
+   "A": "(e)",
    "B": "(b)",
    "C": "(c)",
-   "D": "(e)",
+   "D": "(d)",
    "E": "(a)"
   },
   "why": {
-   "A": "shows two separate circles inside a big one; that does not match the pairs",
+   "A": "shows three circles apart from each other; that does not match the pairs",
    "C": "shows two overlapping circles inside a big one; but nothing belongs to all three classes",
-   "D": "shows three circles apart from each other; that does not match the pairs",
+   "D": "shows two separate circles inside a big one; that does not match the pairs",
    "E": "shows one circle inside another, and a third one apart; that does not match the pairs"
   }
  },
@@ -1877,16 +1877,16 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "64",
-   "B": "160",
-   "C": "28",
+   "A": "160",
+   "B": "28",
+   "C": "64",
    "D": "40",
    "E": "52"
   },
   "why": {
-   "A": "subtracts the 'all three' group",
-   "B": "gives those who learn at least one",
-   "C": "adds the 'all three' group twice",
+   "A": "gives those who learn at least one",
+   "B": "adds the 'all three' group twice",
+   "C": "subtracts the 'all three' group",
    "E": "forgets to add the 'all three' group"
   }
  },
@@ -2041,20 +2041,20 @@
   "img": "d19.png",
   "width": 120,
   "no": 19,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "(e)",
-   "B": "(b)",
-   "C": "(d)",
-   "D": "(c)",
-   "E": "(a)"
+   "B": "(a)",
+   "C": "(b)",
+   "D": "(d)",
+   "E": "(c)"
   },
   "why": {
    "A": "shows two overlapping circles, and a third one apart; but something belongs to all three classes",
-   "B": "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes",
-   "D": "shows one inside the other, three levels; that does not match the pairs",
-   "E": "shows two overlapping circles inside a big one; that does not match the pairs"
+   "B": "shows two overlapping circles inside a big one; that does not match the pairs",
+   "C": "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes",
+   "E": "shows one inside the other, three levels; that does not match the pairs"
   }
  },
  {
@@ -2087,20 +2087,20 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "144",
-   "B": "228",
-   "C": "84",
-   "D": "288",
-   "E": "372"
+   "A": "84",
+   "B": "288",
+   "C": "228",
+   "D": "372",
+   "E": "144"
   },
   "why": {
-   "B": "gives those who watch serials but not films",
-   "C": "gives those who do neither",
-   "D": "gives all who watch films",
-   "E": "gives those who do exactly one"
+   "A": "gives those who do neither",
+   "B": "gives all who watch films",
+   "C": "gives those who watch serials but not films",
+   "D": "gives those who do exactly one"
   }
  },
  {
@@ -2256,20 +2256,20 @@
   "img": "d21.png",
   "width": 120,
   "no": 21,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "(b)",
-   "B": "(c)",
-   "C": "(e)",
+   "A": "(d)",
+   "B": "(e)",
+   "C": "(c)",
    "D": "(a)",
-   "E": "(d)"
+   "E": "(b)"
   },
   "why": {
-   "A": "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes",
-   "C": "shows two overlapping circles with a small one in the common part; but nothing belongs to all three classes",
+   "A": "shows two separate circles inside a big one; that does not match the pairs",
+   "B": "shows two overlapping circles with a small one in the common part; but nothing belongs to all three classes",
    "D": "shows one circle inside another, and a third one apart; that does not match the pairs",
-   "E": "shows two separate circles inside a big one; that does not match the pairs"
+   "E": "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes"
   }
  },
  {
@@ -2302,19 +2302,19 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "163",
-   "B": "125",
-   "C": "38",
-   "D": "87",
+   "A": "125",
+   "B": "87",
+   "C": "163",
+   "D": "38",
    "E": "49"
   },
   "why": {
-   "A": "adds without taking the 'both' group away",
-   "B": "gives 'at least one': the 'both' group is taken away only once",
-   "C": "counts only the second group",
+   "A": "gives 'at least one': the 'both' group is taken away only once",
+   "C": "adds without taking the 'both' group away",
+   "D": "counts only the second group",
    "E": "counts only the first group"
   }
  },
@@ -2480,20 +2480,20 @@
   "img": "d23.png",
   "width": 120,
   "no": 23,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "(a)",
-   "B": "(d)",
-   "C": "(e)",
-   "D": "(b)",
-   "E": "(c)"
+   "A": "(b)",
+   "B": "(c)",
+   "C": "(d)",
+   "D": "(e)",
+   "E": "(a)"
   },
   "why": {
-   "A": "shows two overlapping circles, and a third one apart; but something belongs to all three classes",
-   "C": "shows two separate circles inside a big one; but something belongs to all three classes",
-   "D": "shows two overlapping circles inside a big one; that does not match the pairs",
-   "E": "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes"
+   "A": "shows two overlapping circles inside a big one; that does not match the pairs",
+   "B": "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes",
+   "D": "shows two separate circles inside a big one; but something belongs to all three classes",
+   "E": "shows two overlapping circles, and a third one apart; but something belongs to all three classes"
   }
  },
  {
@@ -2526,20 +2526,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "51",
-   "B": "31",
-   "C": "24",
-   "D": "63",
-   "E": "55"
+   "A": "55",
+   "B": "24",
+   "C": "31",
+   "D": "51",
+   "E": "63"
   },
   "why": {
-   "A": "gives those who speak Marathi",
-   "B": "gives those who speak only Hindi",
-   "C": "gives those who speak both",
-   "D": "adds those who speak neither"
+   "B": "gives those who speak both",
+   "C": "gives those who speak only Hindi",
+   "D": "gives those who speak Marathi",
+   "E": "adds those who speak neither"
   }
  },
  {
@@ -2575,17 +2575,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "48",
+   "A": "120",
    "B": "21",
    "C": "30",
-   "D": "39",
-   "E": "120"
+   "D": "48",
+   "E": "39"
   },
   "why": {
-   "A": "subtracts the 'all three' group",
+   "A": "gives those who learn at least one",
    "B": "adds the 'all three' group twice",
-   "D": "forgets to add the 'all three' group",
-   "E": "gives those who learn at least one"
+   "D": "subtracts the 'all three' group",
+   "E": "forgets to add the 'all three' group"
   }
  },
  {
@@ -2743,20 +2743,20 @@
   "img": "d26.png",
   "width": 120,
   "no": 26,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "(a)",
-   "B": "(b)",
-   "C": "(c)",
-   "D": "(d)",
-   "E": "(e)"
+   "A": "(b)",
+   "B": "(c)",
+   "C": "(d)",
+   "D": "(e)",
+   "E": "(a)"
   },
   "why": {
-   "A": "shows one inside the other, three levels; that does not match the pairs",
-   "C": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
-   "D": "shows three circles apart from each other; but something belongs to all three classes",
-   "E": "shows two overlapping circles, and a third one apart; but something belongs to all three classes"
+   "B": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
+   "C": "shows three circles apart from each other; but something belongs to all three classes",
+   "D": "shows two overlapping circles, and a third one apart; but something belongs to all three classes",
+   "E": "shows one inside the other, three levels; that does not match the pairs"
   }
  },
  {
@@ -2789,20 +2789,20 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "23",
-   "B": "38",
-   "C": "85",
-   "D": "62",
-   "E": "53"
+   "A": "38",
+   "B": "85",
+   "C": "62",
+   "D": "53",
+   "E": "23"
   },
   "why": {
-   "B": "takes the 'all three' group away only once",
-   "C": "takes the 'all three' group away from all",
-   "D": "gives those with exactly one",
-   "E": "does not take the 'all three' group away"
+   "A": "takes the 'all three' group away only once",
+   "B": "takes the 'all three' group away from all",
+   "C": "gives those with exactly one",
+   "D": "does not take the 'all three' group away"
   }
  },
  {
@@ -2958,18 +2958,18 @@
   "img": "d28.png",
   "width": 120,
   "no": 28,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "(d)",
-   "B": "(c)",
-   "C": "(a)",
+   "A": "(a)",
+   "B": "(d)",
+   "C": "(c)",
    "D": "(b)",
    "E": "(e)"
   },
   "why": {
-   "A": "shows three circles apart from each other; that does not match the pairs",
-   "B": "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes",
+   "B": "shows three circles apart from each other; that does not match the pairs",
+   "C": "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes",
    "D": "shows one circle inside another, and a third one apart; that does not match the pairs",
    "E": "shows three circles that all overlap each other; but nothing belongs to all three classes"
   }
@@ -3123,19 +3123,19 @@
   "img": "d29.png",
   "width": 120,
   "no": 29,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "(c)",
-   "B": "(e)",
-   "C": "(d)",
-   "D": "(a)",
+   "A": "(e)",
+   "B": "(a)",
+   "C": "(c)",
+   "D": "(d)",
    "E": "(b)"
   },
   "why": {
-   "A": "shows one inside the other, three levels; but nothing belongs to all three classes",
-   "B": "shows two overlapping circles with a small one in the common part; but nothing belongs to all three classes",
-   "D": "shows one circle inside another, and a third one apart; that does not match the pairs",
+   "A": "shows two overlapping circles with a small one in the common part; but nothing belongs to all three classes",
+   "B": "shows one circle inside another, and a third one apart; that does not match the pairs",
+   "C": "shows one inside the other, three levels; but nothing belongs to all three classes",
    "E": "shows two separate circles inside a big one; that does not match the pairs"
   }
  },
@@ -3169,20 +3169,20 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "14",
-   "B": "65",
-   "C": "42",
-   "D": "56",
-   "E": "37"
+   "A": "56",
+   "B": "42",
+   "C": "14",
+   "D": "37",
+   "E": "65"
   },
   "why": {
-   "A": "gives the 'both' group",
-   "B": "takes the 'both' group away from all",
-   "C": "gives only wheat",
-   "E": "gives those who grow cotton"
+   "B": "gives only wheat",
+   "C": "gives the 'both' group",
+   "D": "gives those who grow cotton",
+   "E": "takes the 'both' group away from all"
   }
  },
  {
@@ -3218,17 +3218,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "113",
-   "B": "36",
-   "C": "83",
-   "D": "54",
+   "A": "36",
+   "B": "83",
+   "C": "54",
+   "D": "113",
    "E": "90"
   },
   "why": {
-   "A": "adds those who speak neither",
-   "B": "gives those who speak both",
-   "C": "gives those who speak German",
-   "D": "gives those who speak only French"
+   "A": "gives those who speak both",
+   "B": "gives those who speak German",
+   "C": "gives those who speak only French",
+   "D": "adds those who speak neither"
   }
  },
  {
@@ -3264,16 +3264,16 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "88%",
+   "A": "72%",
    "B": "66%",
    "C": "50%",
-   "D": "72%",
+   "D": "88%",
    "E": "38%"
   },
   "why": {
-   "A": "takes away only those who failed in both",
+   "A": "gives those who passed in English",
    "B": "gives those who passed in Mathematics",
-   "D": "gives those who passed in English",
+   "D": "takes away only those who failed in both",
    "E": "does not add the 'both' group back"
   }
  },
@@ -3432,20 +3432,20 @@
   "img": "d33.png",
   "width": 120,
   "no": 33,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "(d)",
-   "B": "(e)",
-   "C": "(b)",
-   "D": "(a)",
-   "E": "(c)"
+   "A": "(b)",
+   "B": "(d)",
+   "C": "(e)",
+   "D": "(c)",
+   "E": "(a)"
   },
   "why": {
-   "A": "shows one circle cut by two circles that do not meet; but something belongs to all three classes",
-   "B": "shows two overlapping circles inside a big one; that does not match the pairs",
-   "C": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
-   "D": "shows one inside the other, three levels; that does not match the pairs"
+   "A": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
+   "B": "shows one circle cut by two circles that do not meet; but something belongs to all three classes",
+   "C": "shows two overlapping circles inside a big one; that does not match the pairs",
+   "E": "shows one inside the other, three levels; that does not match the pairs"
   }
  },
  {
@@ -3602,16 +3602,16 @@
   "time": 45,
   "options": {
    "A": "(b)",
-   "B": "(e)",
-   "C": "(c)",
-   "D": "(a)",
-   "E": "(d)"
+   "B": "(c)",
+   "C": "(d)",
+   "D": "(e)",
+   "E": "(a)"
   },
   "why": {
-   "B": "shows two overlapping circles inside a big one; but nothing belongs to all three classes",
-   "C": "shows one circle inside another, and a third one apart; that does not match the pairs",
-   "D": "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes",
-   "E": "shows two overlapping circles with a small one in the common part; but nothing belongs to all three classes"
+   "B": "shows one circle inside another, and a third one apart; that does not match the pairs",
+   "C": "shows two overlapping circles with a small one in the common part; but nothing belongs to all three classes",
+   "D": "shows two overlapping circles inside a big one; but nothing belongs to all three classes",
+   "E": "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes"
   }
  },
  {
@@ -3808,20 +3808,20 @@
   "img": "d36.png",
   "width": 120,
   "no": 36,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "(c)",
-   "B": "(a)",
-   "C": "(d)",
-   "D": "(b)",
-   "E": "(e)"
+   "A": "(a)",
+   "B": "(b)",
+   "C": "(e)",
+   "D": "(d)",
+   "E": "(c)"
   },
   "why": {
-   "B": "shows one circle cut by two circles that do not meet; but something belongs to all three classes",
-   "C": "shows two overlapping circles inside a big one; that does not match the pairs",
-   "D": "shows three circles apart from each other; but something belongs to all three classes",
-   "E": "shows a circle inside another, and a third one cutting both; that does not match the pairs"
+   "A": "shows one circle cut by two circles that do not meet; but something belongs to all three classes",
+   "B": "shows three circles apart from each other; but something belongs to all three classes",
+   "C": "shows a circle inside another, and a third one cutting both; that does not match the pairs",
+   "D": "shows two overlapping circles inside a big one; that does not match the pairs"
   }
  },
  {
@@ -3854,20 +3854,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "85",
+   "A": "118",
    "B": "77",
-   "C": "55",
-   "D": "118",
-   "E": "33"
+   "C": "33",
+   "D": "55",
+   "E": "85"
   },
   "why": {
-   "A": "gives those with exactly one",
+   "A": "takes the 'all three' group away from all",
    "B": "does not take the 'all three' group away",
-   "C": "takes the 'all three' group away only once",
-   "D": "takes the 'all three' group away from all"
+   "D": "takes the 'all three' group away only once",
+   "E": "gives those with exactly one"
   }
  },
  {
@@ -4022,20 +4022,20 @@
   "img": "d38.png",
   "width": 120,
   "no": 38,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "(d)",
-   "B": "(a)",
-   "C": "(c)",
-   "D": "(e)",
-   "E": "(b)"
+   "B": "(c)",
+   "C": "(b)",
+   "D": "(a)",
+   "E": "(e)"
   },
   "why": {
    "A": "shows one circle cut by two circles that do not meet; but something belongs to all three classes",
-   "B": "shows two overlapping circles, and a third one apart; but something belongs to all three classes",
-   "D": "shows one inside the other, three levels; that does not match the pairs",
-   "E": "shows two separate circles inside a big one; but something belongs to all three classes"
+   "C": "shows two separate circles inside a big one; but something belongs to all three classes",
+   "D": "shows two overlapping circles, and a third one apart; but something belongs to all three classes",
+   "E": "shows one inside the other, three levels; that does not match the pairs"
   }
  },
  {
@@ -4188,20 +4188,20 @@
   "img": "d39.png",
   "width": 120,
   "no": 39,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "(c)",
-   "B": "(d)",
-   "C": "(b)",
-   "D": "(a)",
-   "E": "(e)"
+   "A": "(a)",
+   "B": "(e)",
+   "C": "(d)",
+   "D": "(b)",
+   "E": "(c)"
   },
   "why": {
-   "B": "shows one circle cut by two circles that do not meet; that does not match the pairs",
-   "C": "shows two separate circles inside a big one; that does not match the pairs",
-   "D": "shows one inside the other, three levels; but nothing belongs to all three classes",
-   "E": "shows two overlapping circles inside a big one; but nothing belongs to all three classes"
+   "A": "shows one inside the other, three levels; but nothing belongs to all three classes",
+   "B": "shows two overlapping circles inside a big one; but nothing belongs to all three classes",
+   "C": "shows one circle cut by two circles that do not meet; that does not match the pairs",
+   "D": "shows two separate circles inside a big one; that does not match the pairs"
   }
  },
  {
@@ -4237,17 +4237,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "171",
-   "B": "109",
-   "C": "240",
+   "A": "109",
+   "B": "240",
+   "C": "200",
    "D": "300",
-   "E": "200"
+   "E": "171"
   },
   "why": {
-   "A": "uses those who failed in Civics",
-   "B": "takes the failed students as the 'passed in both' group",
-   "C": "gives those who passed in at least one",
-   "E": "uses those who failed in History"
+   "A": "takes the failed students as the 'passed in both' group",
+   "B": "gives those who passed in at least one",
+   "C": "uses those who failed in History",
+   "E": "uses those who failed in Civics"
   }
  },
  {
@@ -4330,20 +4330,20 @@
   "img": null,
   "width": 60,
   "no": 41,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "1",
-   "B": "4",
-   "C": "6",
-   "D": "3",
-   "E": "5"
+   "A": "5",
+   "B": "3",
+   "C": "1",
+   "D": "4",
+   "E": "6"
   },
   "why": {
-   "A": "this region is for lawyers only",
-   "B": "this region is for women and lawyers and doctors",
-   "C": "this region is for women and doctors only",
-   "E": "this region is for women only"
+   "A": "this region is for women only",
+   "C": "this region is for lawyers only",
+   "D": "this region is for women and lawyers and doctors",
+   "E": "this region is for women and doctors only"
   }
  },
  {
@@ -4429,17 +4429,17 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "1",
+   "A": "6",
    "B": "7",
-   "C": "2",
-   "D": "6",
-   "E": "5"
+   "C": "1",
+   "D": "5",
+   "E": "2"
   },
   "why": {
-   "A": "this region is for lawyers only",
-   "C": "this region is for lawyers and doctors only",
-   "D": "this region is for women and doctors only",
-   "E": "this region is for women only"
+   "A": "this region is for women and doctors only",
+   "C": "this region is for lawyers only",
+   "D": "this region is for women only",
+   "E": "this region is for lawyers and doctors only"
   }
  },
  {
@@ -4522,20 +4522,20 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "4",
-   "B": "5",
-   "C": "3",
-   "D": "6",
-   "E": "2"
+   "A": "2",
+   "B": "3",
+   "C": "6",
+   "D": "5",
+   "E": "4"
   },
   "why": {
-   "B": "this region is for women only",
-   "C": "this region is for women and lawyers only",
-   "D": "this region is for women and doctors only",
-   "E": "this region is for lawyers and doctors only"
+   "A": "this region is for lawyers and doctors only",
+   "B": "this region is for women and lawyers only",
+   "C": "this region is for women and doctors only",
+   "D": "this region is for women only"
   }
  },
  {
@@ -4618,20 +4618,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "7",
-   "B": "4",
-   "C": "1",
-   "D": "3",
-   "E": "2"
+   "A": "1",
+   "B": "3",
+   "C": "7",
+   "D": "2",
+   "E": "4"
   },
   "why": {
-   "A": "this region is for doctors only",
-   "B": "this region is for women and lawyers and doctors",
-   "C": "this region is for lawyers only",
-   "D": "this region is for women and lawyers only"
+   "A": "this region is for lawyers only",
+   "B": "this region is for women and lawyers only",
+   "C": "this region is for doctors only",
+   "E": "this region is for women and lawyers and doctors"
   }
  },
  {
@@ -4718,16 +4718,16 @@
   "time": 45,
   "options": {
    "A": "5",
-   "B": "1",
-   "C": "7",
+   "B": "7",
+   "C": "6",
    "D": "3",
-   "E": "6"
+   "E": "1"
   },
   "why": {
-   "B": "this region is for lawyers only",
-   "C": "this region is for doctors only",
+   "B": "this region is for doctors only",
+   "C": "this region is for women and doctors only",
    "D": "this region is for women and lawyers only",
-   "E": "this region is for women and doctors only"
+   "E": "this region is for lawyers only"
   }
  },
  {
@@ -4817,20 +4817,20 @@
   "img": null,
   "width": 60,
   "no": 46,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "125",
-   "B": "185",
-   "C": "11",
-   "D": "60",
-   "E": "49"
+   "A": "49",
+   "B": "11",
+   "C": "60",
+   "D": "125",
+   "E": "185"
   },
   "why": {
-   "A": "counts those with one game",
-   "B": "counts everybody who plays",
-   "C": "counts all three only",
-   "E": "leaves out the students who play all three"
+   "A": "leaves out the students who play all three",
+   "B": "counts all three only",
+   "D": "counts those with one game",
+   "E": "counts everybody who plays"
   }
  },
  {
@@ -4920,20 +4920,20 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "76",
-   "B": "114",
-   "C": "65",
-   "D": "125",
-   "E": "185"
+   "A": "114",
+   "B": "125",
+   "C": "76",
+   "D": "185",
+   "E": "65"
   },
   "why": {
-   "A": "forgets to take away the 11 in the middle",
-   "B": "takes away the outer numbers and the middle only",
-   "D": "takes away only the students with one game",
-   "E": "gives the students who play"
+   "A": "takes away the outer numbers and the middle only",
+   "B": "takes away only the students with one game",
+   "C": "forgets to take away the 11 in the middle",
+   "D": "gives the students who play"
   }
  },
  {
@@ -5023,20 +5023,20 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "41",
-   "B": "13",
-   "C": "17",
-   "D": "24",
-   "E": "19"
+   "B": "19",
+   "C": "24",
+   "D": "13",
+   "E": "17"
   },
   "why": {
    "A": "reads tennis alone",
-   "C": "reads the part between cricket and hockey",
-   "D": "includes the 11 who also play hockey",
-   "E": "reads the part between hockey and tennis"
+   "B": "reads the part between hockey and tennis",
+   "C": "includes the 11 who also play hockey",
+   "E": "reads the part between cricket and hockey"
   }
  },
  {
@@ -5126,20 +5126,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "89",
-   "B": "72",
-   "C": "36",
+   "B": "83",
+   "C": "72",
    "D": "94",
-   "E": "83"
+   "E": "36"
   },
   "why": {
    "A": "adds the cricket circle",
-   "B": "forgets the middle part",
-   "C": "counts hockey alone",
-   "D": "counts the middle part twice"
+   "C": "forgets the middle part",
+   "D": "counts the middle part twice",
+   "E": "counts hockey alone"
   }
  },
  {
@@ -5229,19 +5229,19 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "84",
-   "B": "5",
-   "C": "7",
-   "D": "12",
+   "A": "12",
+   "B": "84",
+   "C": "5",
+   "D": "7",
    "E": "6"
   },
   "why": {
-   "A": "adds instead of subtracting",
-   "B": "compares tennis with hockey",
-   "C": "compares cricket with tennis",
+   "B": "adds instead of subtracting",
+   "C": "compares tennis with hockey",
+   "D": "compares cricket with tennis",
    "E": "compares the whole circles"
   }
  },
@@ -5275,20 +5275,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "86",
-   "B": "34",
-   "C": "41",
-   "D": "60",
-   "E": "26"
+   "A": "34",
+   "B": "60",
+   "C": "26",
+   "D": "41",
+   "E": "86"
   },
   "why": {
-   "A": "adds the 'all three' group twice",
-   "B": "takes the 'all three' group away twice",
-   "C": "gives those who grow only maize",
-   "E": "gives those in all three groups"
+   "A": "takes the 'all three' group away twice",
+   "C": "gives those in all three groups",
+   "D": "gives those who grow only maize",
+   "E": "adds the 'all three' group twice"
   }
  },
  {
@@ -5324,17 +5324,17 @@
   "key": "B",
   "time": 75,
   "options": {
-   "A": "36 and 81",
+   "A": "45 and 94",
    "B": "45 and 81",
-   "C": "45 and 130",
-   "D": "0 and 81",
-   "E": "45 and 94"
+   "C": "36 and 81",
+   "D": "45 and 130",
+   "E": "0 and 81"
   },
   "why": {
-   "A": "takes those who do not know the first as the least value",
-   "C": "takes everybody as the greatest value",
-   "D": "thinks the two groups can be fully separate, but there are too many people",
-   "E": "takes the larger group as the greatest value"
+   "A": "takes the larger group as the greatest value",
+   "C": "takes those who do not know the first as the least value",
+   "D": "takes everybody as the greatest value",
+   "E": "thinks the two groups can be fully separate, but there are too many people"
   }
  },
  {
@@ -5367,20 +5367,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "68",
-   "B": "34",
-   "C": "20",
-   "D": "24",
-   "E": "44"
+   "A": "44",
+   "B": "24",
+   "C": "68",
+   "D": "20",
+   "E": "34"
   },
   "why": {
-   "A": "adds the 'all three' group twice",
-   "B": "gives those who play only chess",
-   "C": "takes the 'all three' group away twice",
-   "D": "gives those in all three groups"
+   "B": "gives those in all three groups",
+   "C": "adds the 'all three' group twice",
+   "D": "takes the 'all three' group away twice",
+   "E": "gives those who play only chess"
   }
  },
  {
@@ -5413,20 +5413,20 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "30%",
-   "B": "60%",
-   "C": "45%",
-   "D": "70%",
-   "E": "55%"
+   "A": "60%",
+   "B": "55%",
+   "C": "70%",
+   "D": "45%",
+   "E": "30%"
   },
   "why": {
-   "B": "takes only the fridge and the computer",
-   "C": "takes only the computer and the car (75 + 70 − 100)",
-   "D": "gives the largest possible value (the smallest of the three)",
-   "E": "takes only the fridge and the car"
+   "A": "takes only the fridge and the computer",
+   "B": "takes only the fridge and the car",
+   "C": "gives the largest possible value (the smallest of the three)",
+   "D": "takes only the computer and the car (75 + 70 − 100)"
   }
  },
  {
@@ -5459,20 +5459,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "23 and 44",
-   "B": "21 and 75",
-   "C": "0 and 44",
-   "D": "21 and 52",
-   "E": "21 and 44"
+   "A": "21 and 75",
+   "B": "0 and 44",
+   "C": "21 and 52",
+   "D": "21 and 44",
+   "E": "23 and 44"
   },
   "why": {
-   "A": "takes those who do not know the first as the least value",
-   "B": "takes everybody as the greatest value",
-   "C": "thinks the two groups can be fully separate, but there are too many people",
-   "D": "takes the larger group as the greatest value"
+   "A": "takes everybody as the greatest value",
+   "B": "thinks the two groups can be fully separate, but there are too many people",
+   "C": "takes the larger group as the greatest value",
+   "E": "takes those who do not know the first as the least value"
   }
  },
  {
@@ -5562,20 +5562,20 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "36.5%",
-   "B": "34%",
-   "C": "38.5%",
-   "D": "29.5%",
-   "E": "14.5%"
+   "A": "29.5%",
+   "B": "38.5%",
+   "C": "36.5%",
+   "D": "14.5%",
+   "E": "34%"
   },
   "why": {
-   "A": "uses the Hindi circle",
-   "C": "counts the middle part twice",
-   "D": "forgets the middle part",
-   "E": "uses Marathi alone"
+   "A": "forgets the middle part",
+   "B": "counts the middle part twice",
+   "C": "uses the Hindi circle",
+   "D": "uses Marathi alone"
   }
  },
  {
@@ -5665,20 +5665,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "69%",
-   "B": "20.5%",
-   "C": "44%",
-   "D": "35.5%",
-   "E": "31%"
+   "A": "20.5%",
+   "B": "31%",
+   "C": "69%",
+   "D": "44%",
+   "E": "35.5%"
   },
   "why": {
-   "A": "gives the families that read a paper",
-   "B": "gives the families with two papers",
-   "C": "gives the families with one paper",
-   "D": "leaves the middle part out of the sum"
+   "A": "gives the families with two papers",
+   "C": "gives the families that read a paper",
+   "D": "gives the families with one paper",
+   "E": "leaves the middle part out of the sum"
   }
  },
  {
@@ -5871,20 +5871,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "E",
   "time": 75,
   "options": {
    "A": "118",
-   "B": "218",
-   "C": "258",
-   "D": "200",
-   "E": "276"
+   "B": "258",
+   "C": "200",
+   "D": "276",
+   "E": "218"
   },
   "why": {
    "A": "adds the outer numbers only",
-   "C": "counts the families with both papers twice",
-   "D": "forgets the middle part",
-   "E": "counts the Marathi-only families too"
+   "B": "counts the families with both papers twice",
+   "C": "forgets the middle part",
+   "D": "counts the Marathi-only families too"
   }
  },
  {
@@ -5974,20 +5974,20 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "72.6%",
-   "B": "27.4%",
-   "C": "26.5%",
-   "D": "49.3%",
-   "E": "84.9%"
+   "A": "26.5%",
+   "B": "49.3%",
+   "C": "72.6%",
+   "D": "84.9%",
+   "E": "27.4%"
   },
   "why": {
-   "B": "gives those who do read English",
-   "C": "divides by all 400 families",
-   "D": "uses Hindi alone and forgets Hindi with Marathi",
-   "E": "leaves only the part with two papers out"
+   "A": "divides by all 400 families",
+   "B": "uses Hindi alone and forgets Hindi with Marathi",
+   "D": "leaves only the part with two papers out",
+   "E": "gives those who do read English"
   }
  }
 ]

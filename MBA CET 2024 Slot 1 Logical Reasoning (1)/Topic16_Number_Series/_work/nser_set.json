@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "81",
+   "A": "90",
    "B": "80",
-   "C": "90",
-   "D": "79",
-   "E": "72"
+   "C": "79",
+   "D": "72",
+   "E": "81"
   },
   "why": {
+   "A": "takes 9 × 10",
    "B": "slip in the square",
-   "C": "takes 9 × 10",
-   "D": "adds 15 again",
-   "E": "takes 8 × 9"
+   "C": "adds 15 again",
+   "D": "takes 8 × 9"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "27",
-   "B": "28",
-   "C": "24",
-   "D": "25",
-   "E": "26"
+   "A": "24",
+   "B": "27",
+   "C": "26",
+   "D": "28",
+   "E": "25"
   },
   "why": {
-   "A": "adds 7",
-   "B": "adds 8",
-   "C": "adds 4",
-   "D": "adds 5 again"
+   "A": "adds 4",
+   "B": "adds 7",
+   "D": "adds 8",
+   "E": "adds 5 again"
   }
  },
  {
@@ -121,18 +121,18 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "B",
   "time": 25,
   "options": {
    "A": "172",
-   "B": "164",
-   "C": "162",
+   "B": "162",
+   "C": "164",
    "D": "243",
    "E": "270"
   },
   "why": {
    "A": "slip of 10",
-   "B": "slip in dividing",
+   "C": "slip in dividing",
    "D": "divides by 2",
    "E": "takes the mean of the neighbours"
   }
@@ -167,19 +167,19 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "57",
-   "B": "55",
-   "C": "58",
-   "D": "59",
+   "A": "59",
+   "B": "58",
+   "C": "57",
+   "D": "55",
    "E": "63"
   },
   "why": {
-   "A": "takes 57, but 57 = 3 × 19",
-   "B": "takes the next odd number, but 55 = 5 × 11",
-   "C": "takes an even number",
+   "B": "takes an even number",
+   "C": "takes 57, but 57 = 3 × 19",
+   "D": "takes the next odd number, but 55 = 5 × 11",
    "E": "adds 10"
   }
  },
@@ -213,20 +213,20 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "169",
-   "B": "144",
-   "C": "159",
-   "D": "196",
-   "E": "173"
+   "A": "196",
+   "B": "173",
+   "C": "144",
+   "D": "169",
+   "E": "159"
   },
   "why": {
-   "B": "takes 12²",
-   "C": "slip of 10",
-   "D": "takes 14²",
-   "E": "takes the mean of the neighbours"
+   "A": "takes 14²",
+   "B": "takes the mean of the neighbours",
+   "C": "takes 12²",
+   "E": "slip of 10"
   }
  },
  {
@@ -259,20 +259,20 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
    "A": "89",
    "B": "76",
    "C": "74",
-   "D": "75",
-   "E": "68"
+   "D": "68",
+   "E": "75"
   },
   "why": {
    "A": "adds 7",
    "B": "takes 6 away",
    "C": "takes 8 away",
-   "E": "takes 7 away twice"
+   "D": "takes 7 away twice"
   }
  },
  {
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "C",
   "time": 25,
   "options": {
    "A": "25",
-   "B": "27",
-   "C": "30",
+   "B": "30",
+   "C": "29",
    "D": "26",
-   "E": "29"
+   "E": "27"
   },
   "why": {
    "A": "takes the next odd number, but 25 = 5 × 5",
-   "B": "takes an odd number, but 27 = 3 × 9",
-   "C": "slip of 1 in the last step",
-   "D": "adds 3"
+   "B": "slip of 1 in the last step",
+   "D": "adds 3",
+   "E": "takes an odd number, but 27 = 3 × 9"
   }
  },
  {
@@ -351,20 +351,20 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "72",
-   "B": "98",
-   "C": "64",
-   "D": "96",
-   "E": "144"
+   "A": "144",
+   "B": "96",
+   "C": "98",
+   "D": "64",
+   "E": "72"
   },
   "why": {
-   "A": "adds 24 once more",
-   "B": "slip in doubling",
-   "C": "adds 16",
-   "E": "multiplies by 3"
+   "A": "multiplies by 3",
+   "C": "slip in doubling",
+   "D": "adds 16",
+   "E": "adds 24 once more"
   }
  },
  {
@@ -397,20 +397,20 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "53",
-   "B": "51",
-   "C": "62",
-   "D": "52",
-   "E": "54"
+   "A": "54",
+   "B": "52",
+   "C": "53",
+   "D": "51",
+   "E": "62"
   },
   "why": {
-   "B": "adds 7",
-   "C": "adds 9 twice",
-   "D": "adds 8",
-   "E": "adds 10"
+   "A": "adds 10",
+   "B": "adds 8",
+   "D": "adds 7",
+   "E": "adds 9 twice"
   }
  },
  {
@@ -443,20 +443,20 @@
   "img": null,
   "width": 60,
   "no": 10,
-  "key": "C",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "49",
-   "B": "70",
-   "C": "47",
+   "A": "46",
+   "B": "47",
+   "C": "49",
    "D": "45",
-   "E": "46"
+   "E": "70"
   },
   "why": {
-   "A": "adds 14",
-   "B": "doubles the last term",
+   "A": "adds 11",
+   "C": "adds 14",
    "D": "adds 10 again",
-   "E": "adds 11"
+   "E": "doubles the last term"
   }
  },
  {
@@ -489,19 +489,19 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "9",
-   "B": "54",
-   "C": "36",
-   "D": "45",
+   "B": "45",
+   "C": "54",
+   "D": "36",
    "E": "72"
   },
   "why": {
    "A": "divides by 2 where 3 must multiply",
-   "C": "multiplies by 2",
-   "D": "adds 27",
+   "B": "adds 27",
+   "D": "multiplies by 2",
    "E": "multiplies by 4"
   }
  },
@@ -539,16 +539,16 @@
   "time": 45,
   "options": {
    "A": "81",
-   "B": "79",
+   "B": "86",
    "C": "134",
-   "D": "86",
+   "D": "79",
    "E": "91"
   },
   "why": {
    "A": "takes 5 away",
-   "B": "adds 36",
+   "B": "forgets the + 5",
    "C": "multiplies by 3 and adds 5",
-   "D": "forgets the + 5"
+   "D": "adds 36"
   }
  },
  {
@@ -586,15 +586,15 @@
   "options": {
    "A": "64",
    "B": "70",
-   "C": "50",
-   "D": "68",
-   "E": "62"
+   "C": "62",
+   "D": "50",
+   "E": "68"
   },
   "why": {
    "A": "adds 8",
-   "C": "takes 6 away where 14 must be added",
-   "D": "adds 12",
-   "E": "takes the mean step"
+   "C": "takes the mean step",
+   "D": "takes 6 away where 14 must be added",
+   "E": "adds 12"
   }
  },
  {
@@ -627,20 +627,20 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "99",
-   "B": "100",
-   "C": "95",
-   "D": "97",
-   "E": "103"
+   "A": "97",
+   "B": "103",
+   "C": "100",
+   "D": "99",
+   "E": "95"
   },
   "why": {
-   "A": "takes 1 away",
-   "B": "forgets the − 3",
-   "C": "takes 5 away",
-   "E": "adds 3"
+   "B": "adds 3",
+   "C": "forgets the − 3",
+   "D": "takes 1 away",
+   "E": "takes 5 away"
   }
  },
  {
@@ -673,20 +673,20 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "34",
-   "B": "37",
-   "C": "38",
-   "D": "40",
-   "E": "36"
+   "B": "36",
+   "C": "37",
+   "D": "38",
+   "E": "40"
   },
   "why": {
    "A": "adds 7 again",
-   "B": "adds 10",
-   "D": "adds 13",
-   "E": "adds 9, which is not a prime"
+   "B": "adds 9, which is not a prime",
+   "C": "adds 10",
+   "E": "adds 13"
   }
  },
  {
@@ -719,20 +719,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "63",
-   "B": "65",
-   "C": "49",
+   "B": "49",
+   "C": "81",
    "D": "64",
-   "E": "81"
+   "E": "65"
   },
   "why": {
    "A": "takes 1 away",
-   "C": "multiplies by 3 again",
-   "D": "forgets the + 1",
-   "E": "multiplies by 5"
+   "B": "multiplies by 3 again",
+   "C": "multiplies by 5",
+   "D": "forgets the + 1"
   }
  },
  {
@@ -765,20 +765,20 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "61",
-   "B": "49",
-   "C": "50",
+   "A": "43",
+   "B": "50",
+   "C": "49",
    "D": "47",
-   "E": "43"
+   "E": "61"
   },
   "why": {
-   "A": "adds 36",
-   "C": "doubles the term before",
+   "A": "adds 18",
+   "B": "doubles the term before",
    "D": "adds 22",
-   "E": "adds 18"
+   "E": "adds 36"
   }
  },
  {
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "20",
-   "B": "57",
-   "C": "36",
-   "D": "24",
-   "E": "18"
+   "B": "24",
+   "C": "18",
+   "D": "36",
+   "E": "57"
   },
   "why": {
    "A": "adds 8",
-   "B": "goes on with the other series",
-   "C": "multiplies by 3",
-   "E": "adds 6 again"
+   "C": "adds 6 again",
+   "D": "multiplies by 3",
+   "E": "goes on with the other series"
   }
  },
  {
@@ -857,18 +857,18 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "20",
+   "A": "42",
    "B": "44",
-   "C": "42",
+   "C": "20",
    "D": "41",
    "E": "22"
   },
   "why": {
-   "A": "is near the middle of the two neighbours",
    "B": "takes 2 away",
+   "C": "is near the middle of the two neighbours",
    "D": "takes 5 away",
    "E": "goes on with the other series"
   }
@@ -903,20 +903,20 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "32",
-   "B": "33",
-   "C": "38",
-   "D": "31",
-   "E": "26"
+   "A": "26",
+   "B": "38",
+   "C": "31",
+   "D": "33",
+   "E": "32"
   },
   "why": {
-   "B": "adds 2",
-   "C": "doubles 19",
-   "D": "forgets the + 1",
-   "E": "adds 7 again"
+   "A": "adds 7 again",
+   "B": "doubles 19",
+   "C": "forgets the + 1",
+   "D": "adds 2"
   }
  },
  {
@@ -949,20 +949,20 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "144",
-   "B": "176",
+   "A": "176",
+   "B": "144",
    "C": "160",
-   "D": "192",
-   "E": "184"
+   "D": "184",
+   "E": "192"
   },
   "why": {
-   "A": "takes 64 away again",
+   "B": "takes 64 away again",
    "C": "takes 48 away",
-   "D": "takes 16 away",
-   "E": "takes 24 away"
+   "D": "takes 24 away",
+   "E": "takes 16 away"
   }
  },
  {
@@ -995,20 +995,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "26",
-   "B": "63",
-   "C": "18",
-   "D": "16",
-   "E": "14"
+   "B": "16",
+   "C": "14",
+   "D": "18",
+   "E": "63"
   },
   "why": {
    "A": "adds 5",
-   "B": "multiplies by 3 where 5 must be taken away",
-   "C": "takes 3 away",
-   "E": "takes 7 away"
+   "C": "takes 7 away",
+   "D": "takes 3 away",
+   "E": "multiplies by 3 where 5 must be taken away"
   }
  },
  {
@@ -1041,20 +1041,20 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "29",
-   "B": "62",
+   "A": "61",
+   "B": "29",
    "C": "25",
    "D": "64",
-   "E": "61"
+   "E": "62"
   },
   "why": {
-   "A": "goes on with the other series",
+   "A": "takes 10 away",
+   "B": "goes on with the other series",
    "C": "takes the mean of the neighbours",
-   "D": "takes 7 away",
-   "E": "takes 10 away"
+   "D": "takes 7 away"
   }
  },
  {
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "17",
-   "B": "27",
-   "C": "28",
-   "D": "35",
-   "E": "26"
+   "A": "28",
+   "B": "35",
+   "C": "26",
+   "D": "27",
+   "E": "17"
   },
   "why": {
-   "A": "multiplies by 2 again",
-   "B": "forgets the − 1",
-   "C": "adds 1",
-   "D": "multiplies by 4"
+   "A": "adds 1",
+   "B": "multiplies by 4",
+   "D": "forgets the − 1",
+   "E": "multiplies by 2 again"
   }
  },
  {
@@ -1133,20 +1133,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "38",
    "B": "31",
-   "C": "33",
+   "C": "28",
    "D": "36",
-   "E": "28"
+   "E": "33"
   },
   "why": {
    "A": "adds 2, 3, 5, 10 and 18",
    "B": "adds 13",
-   "D": "doubles the last term",
-   "E": "adds only the last two terms"
+   "C": "adds only the last two terms",
+   "D": "doubles the last term"
   }
  },
  {
@@ -1179,20 +1179,20 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "52",
-   "B": "65",
-   "C": "76",
-   "D": "63",
-   "E": "70"
+   "A": "70",
+   "B": "52",
+   "C": "63",
+   "D": "65",
+   "E": "76"
   },
   "why": {
-   "A": "takes 49 away again",
-   "C": "takes 25 away",
-   "D": "takes 38 away",
-   "E": "is near the middle of the two neighbours"
+   "A": "is near the middle of the two neighbours",
+   "B": "takes 49 away again",
+   "C": "takes 38 away",
+   "E": "takes 25 away"
   }
  },
  {
@@ -1230,14 +1230,14 @@
   "options": {
    "A": "32",
    "B": "256",
-   "C": "96",
-   "D": "16",
+   "C": "16",
+   "D": "96",
    "E": "48"
   },
   "why": {
    "B": "multiplies by 4 where 2 must divide",
-   "C": "takes the mean of the neighbours",
-   "D": "divides by 4",
+   "C": "divides by 4",
+   "D": "takes the mean of the neighbours",
    "E": "adds 32 to 16"
   }
  },
@@ -1274,15 +1274,15 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "80",
-   "B": "60",
+   "A": "60",
+   "B": "80",
    "C": "48",
    "D": "40",
    "E": "126"
   },
   "why": {
-   "A": "divides by 3",
-   "B": "divides by 4",
+   "A": "divides by 4",
+   "B": "divides by 3",
    "D": "divides by 6 again",
    "E": "takes the mean of the neighbours"
   }
@@ -1317,20 +1317,20 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "50",
-   "B": "72",
-   "C": "54",
+   "A": "30",
+   "B": "54",
+   "C": "72",
    "D": "36",
-   "E": "30"
+   "E": "50"
   },
   "why": {
-   "A": "goes on with the other series",
-   "B": "multiplies by 4",
+   "A": "adds 12 again",
+   "C": "multiplies by 4",
    "D": "multiplies by 2",
-   "E": "adds 12 again"
+   "E": "goes on with the other series"
   }
  },
  {
@@ -1363,20 +1363,20 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "75",
-   "B": "64",
+   "A": "70",
+   "B": "74",
    "C": "77",
-   "D": "70",
-   "E": "74"
+   "D": "75",
+   "E": "64"
   },
   "why": {
-   "A": "adds 13 again",
-   "B": "adds only the last digit",
+   "B": "adds the product of the digits, 12",
    "C": "adds 15",
-   "E": "adds the product of the digits, 12"
+   "D": "adds 13 again",
+   "E": "adds only the last digit"
   }
  },
  {
@@ -1409,20 +1409,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "45",
-   "B": "58",
-   "C": "43",
-   "D": "40",
-   "E": "47"
+   "A": "47",
+   "B": "43",
+   "C": "40",
+   "D": "58",
+   "E": "45"
   },
   "why": {
-   "A": "adds 16",
-   "B": "doubles 29",
-   "C": "adds 14",
-   "D": "adds 11 again"
+   "B": "adds 14",
+   "C": "adds 11 again",
+   "D": "doubles 29",
+   "E": "adds 16"
   }
  },
  {
@@ -1455,20 +1455,20 @@
   "img": null,
   "width": 60,
   "no": 32,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "46",
-   "B": "62",
-   "C": "64",
-   "D": "66",
-   "E": "60"
+   "A": "60",
+   "B": "46",
+   "C": "66",
+   "D": "64",
+   "E": "62"
   },
   "why": {
-   "A": "takes 10 away",
-   "B": "adds 6",
-   "D": "adds 10",
-   "E": "adds 4"
+   "A": "adds 4",
+   "B": "takes 10 away",
+   "C": "adds 10",
+   "E": "adds 6"
   }
  },
  {
@@ -1506,15 +1506,15 @@
   "options": {
    "A": "72",
    "B": "24",
-   "C": "60",
-   "D": "36",
+   "C": "36",
+   "D": "60",
    "E": "48"
   },
   "why": {
    "A": "multiplies by 6",
    "B": "doubles",
-   "C": "multiplies by 5",
-   "D": "multiplies by 3 again"
+   "C": "multiplies by 3 again",
+   "D": "multiplies by 5"
   }
  },
  {
@@ -1547,20 +1547,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "21",
-   "B": "24",
-   "C": "22",
-   "D": "17",
-   "E": "16"
+   "A": "17",
+   "B": "21",
+   "C": "24",
+   "D": "16",
+   "E": "22"
   },
   "why": {
-   "B": "takes the mean of the neighbours",
-   "C": "adds all four terms before",
-   "D": "adds only the last two terms",
-   "E": "adds 5 again"
+   "A": "adds only the last two terms",
+   "C": "takes the mean of the neighbours",
+   "D": "adds 5 again",
+   "E": "adds all four terms before"
   }
  },
  {
@@ -1593,20 +1593,20 @@
   "img": null,
   "width": 60,
   "no": 35,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "68",
-   "B": "72",
-   "C": "66",
+   "A": "66",
+   "B": "68",
+   "C": "64",
    "D": "62",
-   "E": "64"
+   "E": "72"
   },
   "why": {
-   "A": "adds 4",
-   "B": "takes 8 × 9",
+   "B": "adds 4",
+   "C": "forgets the + 2",
    "D": "takes 2 away",
-   "E": "forgets the + 2"
+   "E": "takes 8 × 9"
   }
  },
  {
@@ -1639,20 +1639,20 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "341",
-   "B": "343",
+   "A": "294",
+   "B": "345",
    "C": "362",
-   "D": "345",
-   "E": "294"
+   "D": "343",
+   "E": "341"
   },
   "why": {
-   "B": "forgets the − 2",
+   "A": "takes 6 × 49",
+   "B": "adds 2",
    "C": "takes the mean of the neighbours",
-   "D": "adds 2",
-   "E": "takes 6 × 49"
+   "D": "forgets the − 2"
   }
  },
  {
@@ -1685,20 +1685,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "216",
-   "B": "432",
-   "C": "288",
-   "D": "350",
-   "E": "360"
+   "B": "360",
+   "C": "350",
+   "D": "432",
+   "E": "288"
   },
   "why": {
    "A": "multiplies by 3",
-   "B": "multiplies by 6",
-   "C": "multiplies by 4 again",
-   "D": "slip of 10"
+   "C": "slip of 10",
+   "D": "multiplies by 6",
+   "E": "multiplies by 4 again"
   }
  },
  {
@@ -1731,20 +1731,20 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "141",
-   "B": "125",
-   "C": "126",
-   "D": "101",
-   "E": "124"
+   "A": "101",
+   "B": "126",
+   "C": "125",
+   "D": "124",
+   "E": "141"
   },
   "why": {
-   "A": "takes the mean of the neighbours",
-   "B": "forgets the + 1",
-   "D": "adds 36 instead of 61",
-   "E": "takes 1 away"
+   "A": "adds 36 instead of 61",
+   "C": "forgets the + 1",
+   "D": "takes 1 away",
+   "E": "takes the mean of the neighbours"
   }
  },
  {
@@ -1777,19 +1777,19 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "58",
+   "A": "57",
    "B": "54",
-   "C": "57",
-   "D": "56",
+   "C": "56",
+   "D": "58",
    "E": "69"
   },
   "why": {
+   "A": "adds 24",
    "B": "adds 21",
-   "C": "adds 24",
-   "D": "adds 23",
+   "C": "adds 23",
    "E": "adds 36"
   }
  },
@@ -1823,19 +1823,19 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "141",
    "B": "142",
-   "C": "140",
-   "D": "134",
+   "C": "134",
+   "D": "140",
    "E": "133"
   },
   "why": {
    "A": "adds 11 again",
    "B": "adds 12",
-   "C": "adds 10",
+   "D": "adds 10",
    "E": "adds only the middle digit"
   }
  },
@@ -1869,20 +1869,20 @@
   "img": null,
   "width": 60,
   "no": 41,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "130",
-   "B": "135",
-   "C": "100",
-   "D": "120",
-   "E": "125"
+   "A": "135",
+   "B": "130",
+   "C": "125",
+   "D": "100",
+   "E": "120"
   },
   "why": {
-   "A": "adds 5",
-   "B": "takes the mean of the neighbours",
-   "C": "takes 5² away",
-   "E": "forgets to take 5 away"
+   "A": "takes the mean of the neighbours",
+   "B": "adds 5",
+   "C": "forgets to take 5 away",
+   "D": "takes 5² away"
   }
  },
  {
@@ -1915,20 +1915,20 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "87",
-   "B": "58",
-   "C": "55",
-   "D": "32",
-   "E": "61"
+   "B": "55",
+   "C": "61",
+   "D": "58",
+   "E": "32"
   },
   "why": {
    "A": "multiplies by 3",
-   "C": "doubles and takes 3 away",
-   "D": "adds 3 where 2 must multiply",
-   "E": "doubles and adds 3"
+   "B": "doubles and takes 3 away",
+   "C": "doubles and adds 3",
+   "E": "adds 3 where 2 must multiply"
   }
  },
  {
@@ -1961,20 +1961,20 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "66",
+   "A": "48",
    "B": "56",
-   "C": "48",
+   "C": "74",
    "D": "64",
-   "E": "74"
+   "E": "66"
   },
   "why": {
+   "A": "takes 13 away where 5 must be added",
    "B": "takes 5 away",
-   "C": "takes 13 away where 5 must be added",
-   "D": "adds 3",
-   "E": "adds 13"
+   "C": "adds 13",
+   "D": "adds 3"
   }
  },
  {
@@ -2007,20 +2007,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "76",
+   "A": "80",
    "B": "133",
-   "C": "80",
+   "C": "79",
    "D": "120",
-   "E": "79"
+   "E": "76"
   },
   "why": {
-   "A": "divides first and then takes 4 away",
+   "A": "divides 241 by 3 without taking 4 away and drops the remainder",
    "B": "takes the mean of the neighbours",
-   "C": "divides 241 by 3 without taking 4 away and drops the remainder",
-   "D": "divides by 2"
+   "D": "divides by 2",
+   "E": "divides first and then takes 4 away"
   }
  },
  {
@@ -2053,19 +2053,19 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "31",
+   "A": "35",
    "B": "33",
    "C": "34",
-   "D": "35",
+   "D": "31",
    "E": "29"
   },
   "why": {
+   "A": "adds 9",
    "B": "adds 7",
    "C": "adds 8",
-   "D": "adds 9",
    "E": "adds 3"
   }
  },
@@ -2103,16 +2103,16 @@
   "time": 45,
   "options": {
    "A": "24",
-   "B": "36",
-   "C": "33",
+   "B": "33",
+   "C": "27",
    "D": "30",
-   "E": "27"
+   "E": "36"
   },
   "why": {
    "A": "takes 6 away and halves",
-   "B": "takes the mean of the neighbours",
-   "C": "halves first and then adds 6",
-   "E": "halves and forgets the 6"
+   "B": "halves first and then adds 6",
+   "C": "halves and forgets the 6",
+   "E": "takes the mean of the neighbours"
   }
  },
  {
@@ -2145,18 +2145,18 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "246",
-   "B": "406",
-   "C": "244",
+   "B": "244",
+   "C": "406",
    "D": "248",
    "E": "162"
   },
   "why": {
    "A": "forgets the − 2",
-   "B": "takes the mean of the neighbours",
+   "C": "takes the mean of the neighbours",
    "D": "adds 2",
    "E": "multiplies by 2 and takes 2 away"
   }
@@ -2191,20 +2191,20 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "74",
-   "B": "72",
-   "C": "70",
-   "D": "64",
-   "E": "81"
+   "A": "72",
+   "B": "81",
+   "C": "64",
+   "D": "74",
+   "E": "70"
   },
   "why": {
-   "A": "adds 18",
-   "C": "adds 14 again",
-   "D": "takes 8²",
-   "E": "takes 9²"
+   "B": "takes 9²",
+   "C": "takes 8²",
+   "D": "adds 18",
+   "E": "adds 14 again"
   }
  },
  {
@@ -2237,20 +2237,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "142",
    "B": "139",
-   "C": "143",
+   "C": "141",
    "D": "145",
-   "E": "141"
+   "E": "143"
   },
   "why": {
    "A": "takes 16 away",
    "B": "takes 19 away again",
-   "C": "takes 15 away, which is not a prime",
-   "D": "takes 13 away"
+   "D": "takes 13 away",
+   "E": "takes 15 away, which is not a prime"
   }
  },
  {
@@ -2283,19 +2283,19 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "60",
-   "B": "40",
-   "C": "20",
-   "D": "24",
+   "A": "24",
+   "B": "20",
+   "C": "60",
+   "D": "40",
    "E": "30"
   },
   "why": {
-   "A": "divides by 2",
-   "B": "divides by 3",
-   "C": "divides by 6 again",
+   "B": "divides by 6 again",
+   "C": "divides by 2",
+   "D": "divides by 3",
    "E": "divides by 4"
   }
  },
@@ -2329,20 +2329,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "46",
-   "B": "48",
-   "C": "30",
-   "D": "49",
-   "E": "34"
+   "A": "48",
+   "B": "46",
+   "C": "34",
+   "D": "30",
+   "E": "49"
   },
   "why": {
-   "A": "takes 10 away",
-   "B": "takes 8 away",
-   "C": "takes the mean of the neighbours",
-   "E": "goes on with the squares"
+   "A": "takes 8 away",
+   "B": "takes 10 away",
+   "C": "goes on with the squares",
+   "D": "takes the mean of the neighbours"
   }
  },
  {
@@ -2375,20 +2375,20 @@
   "img": null,
   "width": 60,
   "no": 52,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "64",
-   "B": "49",
-   "C": "81",
-   "D": "343",
-   "E": "36"
+   "A": "49",
+   "B": "343",
+   "C": "64",
+   "D": "36",
+   "E": "81"
   },
   "why": {
-   "A": "takes 8²",
-   "C": "takes 9²",
-   "D": "takes the cube of 7",
-   "E": "takes 6²"
+   "B": "takes the cube of 7",
+   "C": "takes 8²",
+   "D": "takes 6²",
+   "E": "takes 9²"
   }
  },
  {
@@ -2421,20 +2421,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "139",
-   "B": "98",
-   "C": "125",
-   "D": "124",
-   "E": "126"
+   "A": "125",
+   "B": "139",
+   "C": "124",
+   "D": "126",
+   "E": "98"
   },
   "why": {
-   "A": "takes the mean of the neighbours",
-   "B": "adds 35 again",
-   "C": "forgets the + 1",
-   "D": "takes 1 away where 1 must be added"
+   "A": "forgets the + 1",
+   "B": "takes the mean of the neighbours",
+   "C": "takes 1 away where 1 must be added",
+   "E": "adds 35 again"
   }
  },
  {
@@ -2467,20 +2467,20 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "64",
+   "A": "72",
    "B": "46",
-   "C": "72",
-   "D": "54",
-   "E": "81"
+   "C": "81",
+   "D": "64",
+   "E": "54"
   },
   "why": {
+   "A": "takes the mean of the neighbours",
    "B": "adds 19 again",
-   "C": "takes the mean of the neighbours",
-   "D": "doubles 27",
-   "E": "multiplies 27 by 3"
+   "C": "multiplies 27 by 3",
+   "E": "doubles 27"
   }
  },
  {
@@ -2513,20 +2513,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "61",
-   "B": "76",
-   "C": "70",
-   "D": "72",
-   "E": "73"
+   "A": "76",
+   "B": "73",
+   "C": "72",
+   "D": "61",
+   "E": "70"
   },
   "why": {
-   "A": "adds 20 again",
-   "B": "adds 35",
-   "C": "adds 29 (steps grow by 9 again)",
-   "D": "adds 31"
+   "A": "adds 35",
+   "C": "adds 31",
+   "D": "adds 20 again",
+   "E": "adds 29 (steps grow by 9 again)"
   }
  },
  {
@@ -2559,20 +2559,20 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "36",
-   "B": "27",
+   "A": "24",
+   "B": "36",
    "C": "18",
-   "D": "26",
-   "E": "24"
+   "D": "27",
+   "E": "26"
   },
   "why": {
-   "A": "multiplies by 4 and adds 4",
+   "A": "forgets the + 3",
+   "B": "multiplies by 4 and adds 4",
    "C": "multiplies by 2 again and adds 2",
-   "D": "adds 2 again",
-   "E": "forgets the + 3"
+   "E": "adds 2 again"
   }
  },
  {
@@ -2605,20 +2605,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "C",
   "time": 75,
   "options": {
    "A": "46",
    "B": "40",
-   "C": "57",
-   "D": "52",
-   "E": "50"
+   "C": "50",
+   "D": "57",
+   "E": "52"
   },
   "why": {
    "A": "adds 18 (steps grow by 6 again)",
    "B": "adds 12 again",
-   "C": "takes the mean of the neighbours",
-   "D": "adds 24"
+   "D": "takes the mean of the neighbours",
+   "E": "adds 24"
   }
  },
  {
@@ -2651,20 +2651,20 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "D",
   "time": 75,
   "options": {
    "A": "100",
-   "B": "99",
-   "C": "101",
-   "D": "102",
-   "E": "97"
+   "B": "97",
+   "C": "99",
+   "D": "101",
+   "E": "102"
   },
   "why": {
    "A": "forgets the + 1",
-   "B": "takes 1 away where 1 must be added",
-   "D": "adds 2",
-   "E": "adds 17 again"
+   "B": "adds 17 again",
+   "C": "takes 1 away where 1 must be added",
+   "E": "adds 2"
   }
  },
  {
@@ -2697,20 +2697,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "26",
-   "B": "39",
-   "C": "36",
-   "D": "38",
-   "E": "52"
+   "A": "52",
+   "B": "38",
+   "C": "39",
+   "D": "36",
+   "E": "26"
   },
   "why": {
-   "A": "multiplies by 2 again and adds 2",
-   "C": "forgets the + 3",
-   "D": "adds 2 again",
-   "E": "multiplies by 4 and adds 4"
+   "A": "multiplies by 4 and adds 4",
+   "B": "adds 2 again",
+   "D": "forgets the + 3",
+   "E": "multiplies by 2 again and adds 2"
   }
  },
  {
@@ -2748,14 +2748,14 @@
   "options": {
    "A": "49",
    "B": "36",
-   "C": "64",
-   "D": "343",
+   "C": "343",
+   "D": "64",
    "E": "125"
   },
   "why": {
    "B": "takes 6²",
-   "C": "takes 8²",
-   "D": "takes the cube of 7",
+   "C": "takes the cube of 7",
+   "D": "takes 8²",
    "E": "takes 5³"
   }
  }

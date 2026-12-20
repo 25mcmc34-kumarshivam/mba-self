@@ -1,0 +1,11 @@
+{
+ "pattern": "No pattern in this paper: 2024 Slot 1 LR did not ask Critical Reasoning. The set follows the usual CET forms: statement with two assumptions, conclusions, actions or arguments, cause and effect, strengthen, weaken, inference, explaining a surprise, flaw and parallel argument.",
+ "times": {
+  "easy": 30,
+  "medium": 55,
+  "difficult": 80
+ },
+ "sets": {},
+ "easy_text": "One short statement, one clear link.",
+ "note": "<b>All questions:</b> take the statements as true, even if they differ from what you know. Use only what is said and what follows from it."
+}

@@ -25,6 +25,7 @@ for d in DS:
         rng.shuffle(g)
     order += g
     for s in M.SETS: order += [q for q in M.Q if q["diff"] == d and q["set"] == s]
+rng = random.Random(seed+7*T["no"])      # every topic gets its own key
 while True:
     keys = list("ABCDE"*12); rng.shuffle(keys)
     if all(not (keys[i] == keys[i+1] == keys[i+2]) for i in range(58)) and sum(keys[i] == keys[i+1] for i in range(59)) <= 4: break

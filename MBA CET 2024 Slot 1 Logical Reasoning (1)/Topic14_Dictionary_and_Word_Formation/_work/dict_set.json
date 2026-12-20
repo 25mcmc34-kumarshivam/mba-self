@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "R",
-   "B": "L",
-   "C": "A",
-   "D": "O",
-   "E": "S"
+   "A": "O",
+   "B": "R",
+   "C": "S",
+   "D": "L",
+   "E": "A"
   },
   "why": {
-   "B": "counts from the wrong end",
-   "C": "takes the first letter",
-   "D": "goes one place too far",
-   "E": "stops one place early"
+   "A": "goes one place too far",
+   "C": "stops one place early",
+   "D": "counts from the wrong end",
+   "E": "takes the first letter"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "D",
   "time": 25,
   "options": {
    "A": "HANDLE",
-   "B": "DUSTY",
-   "C": "STOOD",
-   "D": "SOUTHERN",
-   "E": "SOUTH"
+   "B": "STOOD",
+   "C": "DUSTY",
+   "D": "SOUTH",
+   "E": "SOUTHERN"
   },
   "why": {
    "A": "cannot be formed: THOUSAND has no L",
-   "B": "cannot be formed: THOUSAND has no Y",
-   "C": "cannot be formed: THOUSAND has only one O, the word needs 2",
-   "D": "cannot be formed: THOUSAND has no E"
+   "B": "cannot be formed: THOUSAND has only one O, the word needs 2",
+   "C": "cannot be formed: THOUSAND has no Y",
+   "E": "cannot be formed: THOUSAND has no E"
   }
  },
  {
@@ -121,20 +121,20 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "Organ",
-   "B": "Orchid",
-   "C": "Orbit",
-   "D": "Orange",
-   "E": "Order"
+   "A": "Order",
+   "B": "Orbit",
+   "C": "Orange",
+   "D": "Orchid",
+   "E": "Organ"
   },
   "why": {
-   "A": "comes after Orbit: after 'Or' the letter G is later than B",
-   "B": "comes after Orbit: after 'Or' the letter C is later than B",
-   "D": "comes before Orbit: after 'Or' the letter A is earlier than B",
-   "E": "comes after Orbit: after 'Or' the letter D is later than B"
+   "A": "comes after Orbit: after 'Or' the letter D is later than B",
+   "C": "comes before Orbit: after 'Or' the letter A is earlier than B",
+   "D": "comes after Orbit: after 'Or' the letter C is later than B",
+   "E": "comes after Orbit: after 'Or' the letter G is later than B"
   }
  },
  {
@@ -149,15 +149,15 @@
     "is missing in CROWD"
    ],
    [
-    "S",
-    "is missing in GLOVE"
-   ],
-   [
     "T",
     "is missing in GLOVE"
    ],
    [
     "N",
+    "is missing in GLOVE"
+   ],
+   [
+    "S",
     "is missing in GLOVE"
    ]
   ],
@@ -167,20 +167,20 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "E",
-   "B": "S",
-   "C": "T",
-   "D": "O",
-   "E": "N"
+   "A": "T",
+   "B": "N",
+   "C": "E",
+   "D": "S",
+   "E": "O"
   },
   "why": {
-   "A": "is missing in CROWD",
+   "A": "is missing in GLOVE",
    "B": "is missing in GLOVE",
-   "C": "is missing in GLOVE",
-   "E": "is missing in GLOVE"
+   "C": "is missing in CROWD",
+   "D": "is missing in GLOVE"
   }
  },
  {
@@ -217,16 +217,16 @@
   "time": 25,
   "options": {
    "A": "C",
-   "B": "O",
+   "B": "D",
    "C": "U",
-   "D": "D",
-   "E": "B"
+   "D": "B",
+   "E": "O"
   },
   "why": {
-   "B": "counts from the wrong end",
+   "B": "goes one place too far",
    "C": "counts from the end of the word before it is arranged",
-   "D": "goes one place too far",
-   "E": "stops one place early"
+   "D": "stops one place early",
+   "E": "counts from the wrong end"
   }
  },
  {
@@ -259,19 +259,19 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "B",
   "time": 25,
   "options": {
    "A": "Plank",
-   "B": "Plan",
+   "B": "Plant",
    "C": "Plane",
-   "D": "Plant",
+   "D": "Plan",
    "E": "Planet"
   },
   "why": {
    "A": "comes before Plant: after 'Plan' the letter K is earlier than T",
-   "B": "comes before Plant: the shorter word stands first",
    "C": "comes before Plant: after 'Plan' the letter E is earlier than T",
+   "D": "comes before Plant: the shorter word stands first",
    "E": "comes before Plant: after 'Plan' the letter E is earlier than T"
   }
  },
@@ -291,11 +291,11 @@
     "is missing in CLOUD"
    ],
    [
-    "I",
+    "B",
     "is missing in CLOUD"
    ],
    [
-    "B",
+    "I",
     "is missing in CLOUD"
    ]
   ],
@@ -308,16 +308,16 @@
   "key": "E",
   "time": 25,
   "options": {
-   "A": "C",
-   "B": "R",
-   "C": "B",
-   "D": "I",
+   "A": "R",
+   "B": "I",
+   "C": "C",
+   "D": "B",
    "E": "D"
   },
   "why": {
-   "A": "is missing in BIRD",
+   "A": "is missing in CLOUD",
    "B": "is missing in CLOUD",
-   "C": "is missing in CLOUD",
+   "C": "is missing in BIRD",
    "D": "is missing in CLOUD"
   }
  },
@@ -351,20 +351,20 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "Camel",
-   "B": "Candle",
-   "C": "Castle",
-   "D": "Carpet",
-   "E": "Cattle"
+   "A": "Castle",
+   "B": "Camel",
+   "C": "Carpet",
+   "D": "Cattle",
+   "E": "Candle"
   },
   "why": {
-   "A": "comes before Carpet: after 'Ca' the letter M is earlier than R",
-   "B": "comes before Carpet: after 'Ca' the letter N is earlier than R",
-   "C": "comes after Carpet: after 'Ca' the letter S is later than R",
-   "E": "comes after Carpet: after 'Ca' the letter T is later than R"
+   "A": "comes after Carpet: after 'Ca' the letter S is later than R",
+   "B": "comes before Carpet: after 'Ca' the letter M is earlier than R",
+   "D": "comes after Carpet: after 'Ca' the letter T is later than R",
+   "E": "comes before Carpet: after 'Ca' the letter N is earlier than R"
   }
  },
  {
@@ -397,20 +397,20 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "Marble",
+   "A": "Marine",
    "B": "Market",
    "C": "Martyr",
-   "D": "Margin",
-   "E": "Marine"
+   "D": "Marble",
+   "E": "Margin"
   },
   "why": {
+   "A": "comes after Marble: after 'Mar' the letter I is later than B",
    "B": "comes after Marble: after 'Mar' the letter K is later than B",
    "C": "comes after Marble: after 'Mar' the letter T is later than B",
-   "D": "comes after Marble: after 'Mar' the letter G is later than B",
-   "E": "comes after Marble: after 'Mar' the letter I is later than B"
+   "E": "comes after Marble: after 'Mar' the letter G is later than B"
   }
  },
  {
@@ -446,11 +446,11 @@
   "key": "C",
   "time": 25,
   "options": {
-   "A": "RANGE",
-   "B": "DEAN",
+   "A": "DEAN",
+   "B": "DANGER",
    "C": "READY",
-   "D": "GRADE",
-   "E": "DANGER"
+   "D": "RANGE",
+   "E": "GRADE"
   },
   "why": {
    "A": "can be formed from GARDEN",
@@ -494,17 +494,17 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "F",
+   "A": "M",
    "B": "H",
-   "C": "M",
-   "D": "T",
-   "E": "G"
+   "C": "F",
+   "D": "G",
+   "E": "T"
   },
   "why": {
-   "A": "FAND is not a word",
-   "C": "MAND is not a word",
-   "D": "TAND is not a word",
-   "E": "GEAT is not a word"
+   "A": "MAND is not a word",
+   "C": "FAND is not a word",
+   "D": "GEAT is not a word",
+   "E": "TAND is not a word"
   }
  },
  {
@@ -537,20 +537,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Genetic",
-   "B": "Generate",
-   "C": "Genius",
-   "D": "General",
-   "E": "Generic"
+   "A": "Generic",
+   "B": "General",
+   "C": "Genetic",
+   "D": "Genius",
+   "E": "Generate"
   },
   "why": {
-   "A": "comes just after Generous",
-   "B": "is number 2 in the list, and Generous is number 4",
-   "C": "is number 6 in the list, and Generous is number 4",
-   "D": "is number 1 in the list, and Generous is number 4"
+   "B": "is number 1 in the list, and Generous is number 4",
+   "C": "comes just after Generous",
+   "D": "is number 6 in the list, and Generous is number 4",
+   "E": "is number 2 in the list, and Generous is number 4"
   }
  },
  {
@@ -588,15 +588,15 @@
   "options": {
    "A": "Translate",
    "B": "Transit",
-   "C": "Transfer",
-   "D": "Transform",
-   "E": "Transmit"
+   "C": "Transform",
+   "D": "Transmit",
+   "E": "Transfer"
   },
   "why": {
    "A": "comes after Transit: after 'Trans' the letter L is later than I",
    "C": "comes before Transit: after 'Trans' the letter F is earlier than I",
-   "D": "comes before Transit: after 'Trans' the letter F is earlier than I",
-   "E": "comes after Transit: after 'Trans' the letter M is later than I"
+   "D": "comes after Transit: after 'Trans' the letter M is later than I",
+   "E": "comes before Transit: after 'Trans' the letter F is earlier than I"
   }
  },
  {
@@ -629,20 +629,20 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "HAMMER",
+   "A": "TEACHER",
    "B": "HEATER",
-   "C": "TEACHER",
-   "D": "PRACTICE",
-   "E": "PATIENT"
+   "C": "HAMMER",
+   "D": "PATIENT",
+   "E": "PRACTICE"
   },
   "why": {
-   "A": "cannot be formed: PHARMACEUTICAL has only one M, the word needs 2",
+   "A": "cannot be formed: PHARMACEUTICAL has only one E, the word needs 2",
    "B": "cannot be formed: PHARMACEUTICAL has only one E, the word needs 2",
-   "C": "cannot be formed: PHARMACEUTICAL has only one E, the word needs 2",
-   "E": "cannot be formed: PHARMACEUTICAL has only one T, the word needs 2"
+   "C": "cannot be formed: PHARMACEUTICAL has only one M, the word needs 2",
+   "D": "cannot be formed: PHARMACEUTICAL has only one T, the word needs 2"
   }
  },
  {
@@ -675,20 +675,20 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Command",
-   "B": "Comment",
-   "C": "Commit",
-   "D": "Commerce",
-   "E": "Common"
+   "A": "Commerce",
+   "B": "Command",
+   "C": "Common",
+   "D": "Commit",
+   "E": "Comment"
   },
   "why": {
-   "A": "is 5th from the end",
-   "B": "is 4th from the end: this is the answer if you count from the start",
-   "D": "is 3rd from the end",
-   "E": "is 1st from the end"
+   "A": "is 3rd from the end",
+   "B": "is 5th from the end",
+   "C": "is 1st from the end",
+   "E": "is 4th from the end: this is the answer if you count from the start"
   }
  },
  {
@@ -721,18 +721,18 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "TONIC",
-   "B": "STATION",
-   "C": "NOTION",
+   "B": "TUITION",
+   "C": "STATION",
    "D": "SUCTION",
-   "E": "TUITION"
+   "E": "NOTION"
   },
   "why": {
    "A": "can be formed from CONSTITUTION",
-   "C": "can be formed from CONSTITUTION",
+   "B": "can be formed from CONSTITUTION",
    "D": "can be formed from CONSTITUTION",
    "E": "can be formed from CONSTITUTION"
   }
@@ -767,20 +767,20 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Grill",
-   "B": "Grieve",
-   "C": "Grievance",
+   "A": "Grid",
+   "B": "Grill",
+   "C": "Grieve",
    "D": "Grim",
-   "E": "Grid"
+   "E": "Grievance"
   },
   "why": {
-   "A": "comes after Grieve: after 'Gri' the letter L is later than E",
-   "C": "comes before Grieve: after 'Griev' the letter A is earlier than E",
+   "A": "comes before Grieve: after 'Gri' the letter D is earlier than E",
+   "B": "comes after Grieve: after 'Gri' the letter L is later than E",
    "D": "comes after Grieve: after 'Gri' the letter M is later than E",
-   "E": "comes before Grieve: after 'Gri' the letter D is earlier than E"
+   "E": "comes before Grieve: after 'Griev' the letter A is earlier than E"
   }
  },
  {
@@ -813,20 +813,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Quartz",
-   "B": "Quarrel",
+   "A": "Quarry",
+   "B": "Quart",
    "C": "Quarter",
-   "D": "Quarry",
-   "E": "Quart"
+   "D": "Quartz",
+   "E": "Quarrel"
   },
   "why": {
-   "A": "comes after Quarry: after 'Quar' the letter T is later than R",
-   "B": "comes before Quarry: after 'Quarr' the letter E is earlier than Y",
+   "B": "comes after Quarry: after 'Quar' the letter T is later than R",
    "C": "comes after Quarry: after 'Quar' the letter T is later than R",
-   "E": "comes after Quarry: after 'Quar' the letter T is later than R"
+   "D": "comes after Quarry: after 'Quar' the letter T is later than R",
+   "E": "comes before Quarry: after 'Quarr' the letter E is earlier than Y"
   }
  },
  {
@@ -859,20 +859,20 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "Strict",
-   "B": "Strength",
-   "C": "Stretch",
+   "B": "Stream",
+   "C": "Strength",
    "D": "Stress",
-   "E": "Stream"
+   "E": "Stretch"
   },
   "why": {
    "A": "comes after Stretch: after 'Str' the letter I is later than E",
-   "B": "comes before Stretch: after 'Stre' the letter N is earlier than T",
-   "D": "comes before Stretch: after 'Stre' the letter S is earlier than T",
-   "E": "comes before Stretch: after 'Stre' the letter A is earlier than T"
+   "B": "comes before Stretch: after 'Stre' the letter A is earlier than T",
+   "C": "comes before Stretch: after 'Stre' the letter N is earlier than T",
+   "D": "comes before Stretch: after 'Stre' the letter S is earlier than T"
   }
  },
  {
@@ -883,20 +883,20 @@
   "correct": "C",
   "wrong": [
    [
-    "A",
-    "is missing in SCHOOL"
-   ],
-   [
     "L",
     "is missing in CHAPTER"
    ],
    [
-    "I",
-    "is missing in CHAPTER"
+    "A",
+    "is missing in SCHOOL"
    ],
    [
-    "S",
+    "P",
     "is missing in MIRACLE"
+   ],
+   [
+    "I",
+    "is missing in CHAPTER"
    ]
   ],
   "method": "C is the only letter that stands in all four words.",
@@ -905,19 +905,19 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "C",
-   "B": "L",
-   "C": "I",
-   "D": "A",
-   "E": "S"
+   "A": "L",
+   "B": "I",
+   "C": "A",
+   "D": "C",
+   "E": "P"
   },
   "why": {
+   "A": "is missing in CHAPTER",
    "B": "is missing in CHAPTER",
-   "C": "is missing in CHAPTER",
-   "D": "is missing in SCHOOL",
+   "C": "is missing in SCHOOL",
    "E": "is missing in MIRACLE"
   }
  },
@@ -951,20 +951,20 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Formal",
-   "B": "Format",
-   "C": "Formula",
-   "D": "Form",
-   "E": "Former"
+   "A": "Format",
+   "B": "Formula",
+   "C": "Formal",
+   "D": "Former",
+   "E": "Form"
   },
   "why": {
-   "A": "comes before Format: after 'Forma' the letter L is earlier than T",
-   "C": "comes after Format: after 'Form' the letter U is later than A",
-   "D": "comes before Format: the shorter word stands first",
-   "E": "comes after Format: after 'Form' the letter E is later than A"
+   "B": "comes after Format: after 'Form' the letter U is later than A",
+   "C": "comes before Format: after 'Forma' the letter L is earlier than T",
+   "D": "comes after Format: after 'Form' the letter E is later than A",
+   "E": "comes before Format: the shorter word stands first"
   }
  },
  {
@@ -1001,16 +1001,16 @@
   "time": 45,
   "options": {
    "A": "Second",
-   "B": "First",
+   "B": "Fourth",
    "C": "Last",
    "D": "Third",
-   "E": "Fourth"
+   "E": "First"
   },
   "why": {
    "A": "would put Concise in front of Concert",
-   "B": "would put Concise in front of Conceal",
+   "B": "would put Concise behind Conclude",
    "C": "would put Concise behind Concrete",
-   "E": "would put Concise behind Conclude"
+   "E": "would put Concise in front of Conceal"
   }
  },
  {
@@ -1043,20 +1043,20 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Brace",
-   "B": "Brass",
-   "C": "Brave",
-   "D": "Bracelet",
-   "E": "Bracket"
+   "A": "Bracket",
+   "B": "Bracelet",
+   "C": "Brace",
+   "D": "Brave",
+   "E": "Brass"
   },
   "why": {
    "A": "comes before Brass: after 'Bra' the letter C is earlier than S",
-   "C": "comes after Brass: after 'Bra' the letter V is later than S",
-   "D": "comes before Brass: after 'Bra' the letter C is earlier than S",
-   "E": "comes before Brass: after 'Bra' the letter C is earlier than S"
+   "B": "comes before Brass: after 'Bra' the letter C is earlier than S",
+   "C": "comes before Brass: after 'Bra' the letter C is earlier than S",
+   "D": "comes after Brass: after 'Bra' the letter V is later than S"
   }
  },
  {
@@ -1089,20 +1089,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "MARTIAN",
-   "B": "STATION",
-   "C": "TRADITION",
-   "D": "RATION",
-   "E": "MINISTER"
+   "A": "MINISTER",
+   "B": "RATION",
+   "C": "STATION",
+   "D": "TRADITION",
+   "E": "MARTIAN"
   },
   "why": {
-   "A": "can be formed from ADMINISTRATION",
    "B": "can be formed from ADMINISTRATION",
    "C": "can be formed from ADMINISTRATION",
-   "D": "can be formed from ADMINISTRATION"
+   "D": "can be formed from ADMINISTRATION",
+   "E": "can be formed from ADMINISTRATION"
   }
  },
  {
@@ -1135,20 +1135,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Happen",
+   "A": "Harmful",
    "B": "Harness",
-   "C": "Harmful",
-   "D": "Haste",
-   "E": "Harass"
+   "C": "Harass",
+   "D": "Happen",
+   "E": "Haste"
   },
   "why": {
-   "A": "comes before Harbour",
    "B": "comes after Harmony",
-   "D": "comes after Harmony",
-   "E": "comes before Harbour"
+   "C": "comes before Harbour",
+   "D": "comes before Harbour",
+   "E": "comes after Harmony"
   }
  },
  {
@@ -1181,20 +1181,20 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Paradise",
-   "B": "Parachute",
-   "C": "Parallel",
-   "D": "Paralyse",
-   "E": "Parasite"
+   "A": "Paralyse",
+   "B": "Parallel",
+   "C": "Parachute",
+   "D": "Parasite",
+   "E": "Paradise"
   },
   "why": {
-   "A": "comes after Parachute: after 'Para' the letter D is later than C",
-   "C": "comes after Parachute: after 'Para' the letter L is later than C",
-   "D": "comes after Parachute: after 'Para' the letter L is later than C",
-   "E": "comes after Parachute: after 'Para' the letter S is later than C"
+   "A": "comes after Parachute: after 'Para' the letter L is later than C",
+   "B": "comes after Parachute: after 'Para' the letter L is later than C",
+   "D": "comes after Parachute: after 'Para' the letter S is later than C",
+   "E": "comes after Parachute: after 'Para' the letter D is later than C"
   }
  },
  {
@@ -1231,16 +1231,16 @@
   "time": 45,
   "options": {
    "A": "Ambition",
-   "B": "Relation",
-   "C": "Caution",
+   "B": "Edition",
+   "C": "Relation",
    "D": "Position",
-   "E": "Edition"
+   "E": "Caution"
   },
   "why": {
-   "B": "read backwards it is NOITALER, number 1 in the list",
-   "C": "read backwards it is NOITUAC, number 5 in the list; it has the asked place if the words are read forwards",
+   "B": "read backwards it is NOITIDE, number 3 in the list",
+   "C": "read backwards it is NOITALER, number 1 in the list",
    "D": "read backwards it is NOITISOP, number 4 in the list",
-   "E": "read backwards it is NOITIDE, number 3 in the list"
+   "E": "read backwards it is NOITUAC, number 5 in the list; it has the asked place if the words are read forwards"
   }
  },
  {
@@ -1273,19 +1273,19 @@
   "img": null,
   "width": 60,
   "no": 28,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "2, 1, 4, 3, 5",
    "B": "2, 3, 1, 4, 5",
-   "C": "2, 1, 3, 4, 5",
-   "D": "1, 2, 3, 4, 5",
+   "C": "1, 2, 3, 4, 5",
+   "D": "2, 1, 3, 4, 5",
    "E": "2, 1, 3, 5, 4"
   },
   "why": {
    "A": "puts Vacuum before Vaccine",
    "B": "puts Vaccine before Vacate",
-   "D": "puts Vacate before Vacant",
+   "C": "puts Vacate before Vacant",
    "E": "puts Vague before Vacuum"
   }
  },
@@ -1319,20 +1319,20 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Intervene",
-   "B": "Interview",
-   "C": "Interrupt",
+   "A": "Interview",
+   "B": "Intervene",
+   "C": "Interval",
    "D": "Interpret",
-   "E": "Interval"
+   "E": "Interrupt"
   },
   "why": {
    "A": "comes after Interrupt: after 'Inter' the letter V is later than R",
    "B": "comes after Interrupt: after 'Inter' the letter V is later than R",
-   "D": "comes before Interrupt: after 'Inter' the letter P is earlier than R",
-   "E": "comes after Interrupt: after 'Inter' the letter V is later than R"
+   "C": "comes after Interrupt: after 'Inter' the letter V is later than R",
+   "D": "comes before Interrupt: after 'Inter' the letter P is earlier than R"
   }
  },
  {
@@ -1368,17 +1368,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "N",
-   "B": "L",
+   "A": "T",
+   "B": "N",
    "C": "E",
    "D": "K",
-   "E": "T"
+   "E": "L"
   },
   "why": {
-   "A": "is missing in SKULL",
-   "B": "is missing in KITCHEN",
+   "A": "is missing in MONKEY",
+   "B": "is missing in SKULL",
    "C": "is missing in SKULL",
-   "E": "is missing in MONKEY"
+   "E": "is missing in KITCHEN"
   }
  },
  {
@@ -1411,20 +1411,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Four",
-   "B": "Two",
-   "C": "Three",
+   "A": "Two",
+   "B": "Four",
+   "C": "One",
    "D": "None",
-   "E": "One"
+   "E": "Three"
   },
   "why": {
    "A": "places counted wrongly; compare DOLPHIN with DHILNOP",
    "B": "places counted wrongly; compare DOLPHIN with DHILNOP",
-   "C": "places counted wrongly; compare DOLPHIN with DHILNOP",
-   "D": "places counted wrongly; compare DOLPHIN with DHILNOP"
+   "D": "places counted wrongly; compare DOLPHIN with DHILNOP",
+   "E": "places counted wrongly; compare DOLPHIN with DHILNOP"
   }
  },
  {
@@ -1457,20 +1457,20 @@
   "img": null,
   "width": 60,
   "no": 32,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Premature",
-   "B": "Premier",
-   "C": "Premium",
-   "D": "Premise",
-   "E": "Prelude"
+   "A": "Premier",
+   "B": "Premature",
+   "C": "Prelude",
+   "D": "Premium",
+   "E": "Premise"
   },
   "why": {
-   "A": "comes before Premium: after 'Prem' the letter A is earlier than I",
-   "B": "comes before Premium: after 'Premi' the letter E is earlier than U",
-   "D": "comes before Premium: after 'Premi' the letter S is earlier than U",
-   "E": "comes before Premium: after 'Pre' the letter L is earlier than M"
+   "A": "comes before Premium: after 'Premi' the letter E is earlier than U",
+   "B": "comes before Premium: after 'Prem' the letter A is earlier than I",
+   "C": "comes before Premium: after 'Pre' the letter L is earlier than M",
+   "E": "comes before Premium: after 'Premi' the letter S is earlier than U"
   }
  },
  {
@@ -1503,20 +1503,20 @@
   "img": null,
   "width": 60,
   "no": 33,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "Nationalist",
-   "B": "Native",
-   "C": "Nationalise",
-   "D": "National",
-   "E": "Nationality"
+   "B": "National",
+   "C": "Native",
+   "D": "Nationality",
+   "E": "Nationalise"
   },
   "why": {
    "A": "comes before Nationality: after 'Nationali' the letter S is earlier than T",
-   "B": "comes after Nationality: after 'Nati' the letter V is later than O",
-   "C": "comes before Nationality: after 'Nationali' the letter S is earlier than T",
-   "D": "comes before Nationality: the shorter word stands first"
+   "B": "comes before Nationality: the shorter word stands first",
+   "C": "comes after Nationality: after 'Nati' the letter V is later than O",
+   "E": "comes before Nationality: after 'Nationali' the letter S is earlier than T"
   }
  },
  {
@@ -1549,20 +1549,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Similar",
-   "B": "Sincere",
-   "C": "Since",
-   "D": "Signal",
-   "E": "Sight"
+   "A": "Signal",
+   "B": "Sight",
+   "C": "Sincere",
+   "D": "Since",
+   "E": "Similar"
   },
   "why": {
-   "B": "comes after Simple",
+   "A": "comes before Silence",
+   "B": "comes before Silence",
    "C": "comes after Simple",
-   "D": "comes before Silence",
-   "E": "comes before Silence"
+   "D": "comes after Simple"
   }
  },
  {
@@ -1598,11 +1598,11 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "MINT",
-   "B": "VENOM",
+   "A": "ENTER",
+   "B": "INVENTOR",
    "C": "MOVEMENT",
-   "D": "INVENTOR",
-   "E": "ENTER"
+   "D": "MINT",
+   "E": "VENOM"
   },
   "why": {
    "A": "can be formed from ENVIRONMENT",
@@ -1643,20 +1643,20 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "T",
+   "A": "E",
    "B": "I",
-   "C": "G",
+   "C": "T",
    "D": "R",
-   "E": "E"
+   "E": "G"
   },
   "why": {
+   "A": "is the fourth letter of TIGER",
    "B": "is the second letter of TIGER",
-   "C": "is the third letter of TIGER",
    "D": "is the last letter of TIGER",
-   "E": "is the fourth letter of TIGER"
+   "E": "is the third letter of TIGER"
   }
  },
  {
@@ -1689,20 +1689,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Economist",
-   "B": "Economic",
-   "C": "Ecology",
-   "D": "Economy",
-   "E": "Economise"
+   "A": "Economic",
+   "B": "Economise",
+   "C": "Economy",
+   "D": "Economist",
+   "E": "Ecology"
   },
   "why": {
-   "A": "comes after Economise: after 'Economis' the letter T is later than E",
-   "B": "comes before Economise: after 'Economi' the letter C is earlier than S",
-   "C": "comes before Economise: after 'Eco' the letter L is earlier than N",
-   "D": "comes after Economise: after 'Econom' the letter Y is later than I"
+   "A": "comes before Economise: after 'Economi' the letter C is earlier than S",
+   "C": "comes after Economise: after 'Econom' the letter Y is later than I",
+   "D": "comes after Economise: after 'Economis' the letter T is later than E",
+   "E": "comes before Economise: after 'Eco' the letter L is earlier than N"
   }
  },
  {
@@ -1735,18 +1735,18 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "VERSIONS",
-   "B": "RESERVE",
-   "C": "OVATION",
+   "A": "OVATION",
+   "B": "SERVICES",
+   "C": "RESERVE",
    "D": "NATIONAL",
-   "E": "SERVICES"
+   "E": "VERSIONS"
   },
   "why": {
-   "A": "cannot be formed: CONVERSATION has only one S, the word needs 2",
-   "B": "cannot be formed: CONVERSATION has only one R, the word needs 2",
+   "B": "cannot be formed: CONVERSATION has only one S, the word needs 2",
+   "C": "cannot be formed: CONVERSATION has only one R, the word needs 2",
    "D": "cannot be formed: CONVERSATION has only one A, the word needs 2",
    "E": "cannot be formed: CONVERSATION has only one S, the word needs 2"
   }
@@ -1781,18 +1781,18 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Dissect",
-   "B": "Dissolve",
-   "C": "Disserve",
+   "A": "Disserve",
+   "B": "Dissect",
+   "C": "Dissolve",
    "D": "Dissent",
    "E": "Dissuade"
   },
   "why": {
-   "B": "comes after Dissect: after 'Diss' the letter O is later than E",
-   "C": "comes after Dissect: after 'Disse' the letter R is later than C",
+   "A": "comes after Dissect: after 'Disse' the letter R is later than C",
+   "C": "comes after Dissect: after 'Diss' the letter O is later than E",
    "D": "comes after Dissect: after 'Disse' the letter N is later than C",
    "E": "comes after Dissect: after 'Diss' the letter U is later than E"
   }
@@ -1829,20 +1829,20 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "R",
-   "B": "L",
-   "C": "B",
-   "D": "D",
-   "E": "M"
+   "A": "B",
+   "B": "R",
+   "C": "M",
+   "D": "L",
+   "E": "D"
   },
   "why": {
-   "A": "RARK is not a word",
-   "B": "LUSK is not a word",
-   "C": "BICE is not a word",
-   "E": "MAMP is not a word"
+   "A": "BICE is not a word",
+   "B": "RARK is not a word",
+   "C": "MAMP is not a word",
+   "D": "LUSK is not a word"
   }
  },
  {
@@ -1875,19 +1875,19 @@
   "img": null,
   "width": 60,
   "no": 41,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Two",
-   "B": "Three",
-   "C": "Four",
-   "D": "One",
-   "E": "None"
+   "A": "None",
+   "B": "One",
+   "C": "Three",
+   "D": "Four",
+   "E": "Two"
   },
   "why": {
    "A": "places counted wrongly; compare BLANKET with ABEKLNT",
-   "B": "places counted wrongly; compare BLANKET with ABEKLNT",
    "C": "places counted wrongly; compare BLANKET with ABEKLNT",
+   "D": "places counted wrongly; compare BLANKET with ABEKLNT",
    "E": "places counted wrongly; compare BLANKET with ABEKLNT"
   }
  },
@@ -1921,20 +1921,20 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Last",
-   "B": "Second",
-   "C": "Third",
-   "D": "First",
-   "E": "Fourth"
+   "A": "Second",
+   "B": "Fourth",
+   "C": "First",
+   "D": "Last",
+   "E": "Third"
   },
   "why": {
-   "A": "would put Proceed behind Procure",
-   "C": "would put Proceed behind Process",
-   "D": "would put Proceed in front of Procedure",
-   "E": "would put Proceed behind Proclaim"
+   "B": "would put Proceed behind Proclaim",
+   "C": "would put Proceed in front of Procedure",
+   "D": "would put Proceed behind Procure",
+   "E": "would put Proceed behind Process"
   }
  },
  {
@@ -1967,19 +1967,19 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Content",
-   "B": "Context",
-   "C": "Contempt",
-   "D": "Contend",
+   "A": "Contempt",
+   "B": "Contend",
+   "C": "Content",
+   "D": "Context",
    "E": "Contest"
   },
   "why": {
-   "B": "comes after Content: after 'Conte' the letter X is later than N",
-   "C": "comes before Content: after 'Conte' the letter M is earlier than N",
-   "D": "comes before Content: after 'Conten' the letter D is earlier than T",
+   "A": "comes before Content: after 'Conte' the letter M is earlier than N",
+   "B": "comes before Content: after 'Conten' the letter D is earlier than T",
+   "D": "comes after Content: after 'Conte' the letter X is later than N",
    "E": "comes after Content: after 'Conte' the letter S is later than N"
   }
  },
@@ -2013,20 +2013,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "1",
-   "B": "5",
-   "C": "3",
-   "D": "4",
-   "E": "2"
+   "A": "4",
+   "B": "2",
+   "C": "1",
+   "D": "3",
+   "E": "5"
   },
   "why": {
-   "A": "misses one new vowel",
-   "B": "counts the consonants",
-   "C": "counts one letter too many",
-   "D": "counts two letters too many"
+   "A": "counts two letters too many",
+   "C": "misses one new vowel",
+   "D": "counts one letter too many",
+   "E": "counts the consonants"
   }
  },
  {
@@ -2059,20 +2059,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Reside",
+   "A": "Reservoir",
    "B": "Reserve",
-   "C": "Reservoir",
-   "D": "Resemble",
-   "E": "Resent"
+   "C": "Resemble",
+   "D": "Resent",
+   "E": "Reside"
   },
   "why": {
+   "A": "comes before Reside: after 'Res' the letter E is earlier than I",
    "B": "comes before Reside: after 'Res' the letter E is earlier than I",
    "C": "comes before Reside: after 'Res' the letter E is earlier than I",
-   "D": "comes before Reside: after 'Res' the letter E is earlier than I",
-   "E": "comes before Reside: after 'Res' the letter E is earlier than I"
+   "D": "comes before Reside: after 'Res' the letter E is earlier than I"
   }
  },
  {
@@ -2105,19 +2105,19 @@
   "img": null,
   "width": 60,
   "no": 46,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "5",
-   "B": "4",
-   "C": "1",
-   "D": "2",
+   "A": "1",
+   "B": "2",
+   "C": "4",
+   "D": "5",
    "E": "3"
   },
   "why": {
-   "A": "counts the consonants",
-   "B": "counts two letters too many",
-   "C": "misses one new vowel",
+   "A": "misses one new vowel",
+   "C": "counts two letters too many",
+   "D": "counts the consonants",
    "E": "counts one letter too many"
   }
  },
@@ -2151,20 +2151,20 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Static",
+   "A": "State",
    "B": "Status",
-   "C": "Statue",
-   "D": "Stature",
-   "E": "State"
+   "C": "Stature",
+   "D": "Static",
+   "E": "Statue"
   },
   "why": {
-   "A": "comes just before Station",
+   "A": "is number 1 in the list, and Station is number 3",
    "B": "is number 6 in the list, and Station is number 3",
-   "D": "is number 5 in the list, and Station is number 3",
-   "E": "is number 1 in the list, and Station is number 3"
+   "C": "is number 5 in the list, and Station is number 3",
+   "D": "comes just before Station"
   }
  },
  {
@@ -2199,19 +2199,19 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "E",
-   "B": "C",
-   "C": "L",
-   "D": "A",
+   "A": "C",
+   "B": "A",
+   "C": "E",
+   "D": "L",
    "E": "M"
   },
   "why": {
-   "A": "is the fourth letter of CAMEL",
-   "C": "is the last letter of CAMEL",
-   "D": "is the second letter of CAMEL",
+   "B": "is the second letter of CAMEL",
+   "C": "is the fourth letter of CAMEL",
+   "D": "is the last letter of CAMEL",
    "E": "is the third letter of CAMEL"
   }
  },
@@ -2245,20 +2245,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Phoenix",
-   "B": "Phrase",
-   "C": "Physics",
-   "D": "Photo",
-   "E": "Phonetic"
+   "A": "Physics",
+   "B": "Phonetic",
+   "C": "Photo",
+   "D": "Phrase",
+   "E": "Phoenix"
   },
   "why": {
-   "A": "is 5th from the end",
-   "B": "is 2nd from the end: this is the answer if you count from the start",
-   "C": "is 1st from the end",
-   "D": "is 3rd from the end"
+   "A": "is 1st from the end",
+   "C": "is 3rd from the end",
+   "D": "is 2nd from the end: this is the answer if you count from the start",
+   "E": "is 5th from the end"
   }
  },
  {
@@ -2294,17 +2294,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "5, 1, 2, 3, 4",
-   "B": "5, 1, 4, 2, 3",
-   "C": "1, 5, 2, 4, 3",
+   "A": "5, 2, 1, 4, 3",
+   "B": "5, 1, 2, 3, 4",
+   "C": "5, 1, 4, 2, 3",
    "D": "5, 1, 2, 4, 3",
-   "E": "5, 2, 1, 4, 3"
+   "E": "1, 5, 2, 4, 3"
   },
   "why": {
-   "A": "puts Deter before Detect",
-   "B": "puts Detect before Detain",
-   "C": "puts Detail before Detach",
-   "E": "puts Detain before Detail"
+   "A": "puts Detain before Detail",
+   "B": "puts Deter before Detect",
+   "C": "puts Detect before Detain",
+   "E": "puts Detail before Detach"
   }
  },
  {
@@ -2339,20 +2339,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "A",
+   "A": "L",
    "B": "T",
-   "C": "I",
-   "D": "P",
-   "E": "L"
+   "C": "P",
+   "D": "A",
+   "E": "I"
   },
   "why": {
-   "A": "is the third letter of PLANET",
+   "A": "is the second letter of PLANET",
    "B": "is the last letter of PLANET",
-   "C": "is the first letter of INTERPOLATE",
-   "E": "is the second letter of PLANET"
+   "D": "is the third letter of PLANET",
+   "E": "is the first letter of INTERPOLATE"
   }
  },
  {
@@ -2388,17 +2388,17 @@
   "key": "B",
   "time": 75,
   "options": {
-   "A": "BDEA",
+   "A": "DAEB",
    "B": "DBAE",
-   "C": "DEAB",
-   "D": "DBEA",
-   "E": "DAEB"
+   "C": "BDEA",
+   "D": "DEAB",
+   "E": "DBEA"
   },
   "why": {
-   "A": "is counted from the end",
-   "C": "is two places too far",
-   "D": "is one place too far",
-   "E": "is one place too early"
+   "A": "is one place too early",
+   "C": "is counted from the end",
+   "D": "is two places too far",
+   "E": "is one place too far"
   }
  },
  {
@@ -2431,20 +2431,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "6th",
-   "B": "120th",
-   "C": "116th",
-   "D": "114th",
-   "E": "115th"
+   "A": "115th",
+   "B": "114th",
+   "C": "6th",
+   "D": "120th",
+   "E": "116th"
   },
   "why": {
-   "A": "counts from the end",
-   "B": "gives the number of all arrangements",
-   "C": "counts the word itself twice",
-   "D": "gives the number of arrangements before it"
+   "B": "gives the number of arrangements before it",
+   "C": "counts from the end",
+   "D": "gives the number of all arrangements",
+   "E": "counts the word itself twice"
   }
  },
  {
@@ -2479,20 +2479,20 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "O",
+   "A": "R",
    "B": "A",
-   "C": "R",
-   "D": "E",
-   "E": "D"
+   "C": "E",
+   "D": "D",
+   "E": "O"
   },
   "why": {
+   "A": "is the second letter of ORANGE",
    "B": "is the third letter of ORANGE",
-   "C": "is the second letter of ORANGE",
-   "D": "is the last letter of ORANGE",
-   "E": "is the first letter of DEMONSTRATING"
+   "C": "is the last letter of ORANGE",
+   "D": "is the first letter of DEMONSTRATING"
   }
  },
  {
@@ -2525,20 +2525,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "DEFEND",
-   "B": "PENANCE",
-   "C": "PENDING",
-   "D": "DEPENDENT",
-   "E": "DEEPENED"
+   "A": "DEPENDENT",
+   "B": "PENDING",
+   "C": "DEFEND",
+   "D": "DEEPENED",
+   "E": "PENANCE"
   },
   "why": {
-   "A": "cannot be formed: INDEPENDENCE has no F",
-   "B": "cannot be formed: INDEPENDENCE has no A",
-   "C": "cannot be formed: INDEPENDENCE has no G",
-   "D": "cannot be formed: INDEPENDENCE has no T"
+   "A": "cannot be formed: INDEPENDENCE has no T",
+   "B": "cannot be formed: INDEPENDENCE has no G",
+   "C": "cannot be formed: INDEPENDENCE has no F",
+   "E": "cannot be formed: INDEPENDENCE has no A"
   }
  },
  {
@@ -2571,20 +2571,20 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "Errand",
-   "B": "Garland",
-   "C": "Island",
-   "D": "Brigand",
-   "E": "Husband"
+   "A": "Brigand",
+   "B": "Errand",
+   "C": "Husband",
+   "D": "Island",
+   "E": "Garland"
   },
   "why": {
-   "A": "read backwards it is DNARRE, number 5 in the list",
-   "C": "read backwards it is DNALSI, number 4 in the list",
-   "D": "read backwards it is DNAGIRB, number 2 in the list",
-   "E": "read backwards it is DNABSUH, number 1 in the list"
+   "A": "read backwards it is DNAGIRB, number 2 in the list",
+   "B": "read backwards it is DNARRE, number 5 in the list",
+   "C": "read backwards it is DNABSUH, number 1 in the list",
+   "D": "read backwards it is DNALSI, number 4 in the list"
   }
  },
  {
@@ -2617,20 +2617,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "C",
   "time": 75,
   "options": {
    "A": "COMMA",
    "B": "DOMAIN",
-   "C": "AMMO",
+   "C": "COMMODITY",
    "D": "ACTION",
-   "E": "COMMODITY"
+   "E": "AMMO"
   },
   "why": {
    "A": "can be formed from ACCOMMODATION",
    "B": "can be formed from ACCOMMODATION",
-   "C": "can be formed from ACCOMMODATION",
-   "D": "can be formed from ACCOMMODATION"
+   "D": "can be formed from ACCOMMODATION",
+   "E": "can be formed from ACCOMMODATION"
   }
  },
  {
@@ -2663,19 +2663,19 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "21st",
-   "B": "19th",
-   "C": "20th",
-   "D": "5th",
+   "A": "20th",
+   "B": "5th",
+   "C": "19th",
+   "D": "21st",
    "E": "24th"
   },
   "why": {
-   "A": "counts the word itself twice",
-   "B": "gives the number of arrangements before it",
-   "D": "counts from the end",
+   "B": "counts from the end",
+   "C": "gives the number of arrangements before it",
+   "D": "counts the word itself twice",
    "E": "gives the number of all arrangements"
   }
  },
@@ -2709,20 +2709,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "4, 1, 2, 5, 3",
-   "B": "4, 1, 5, 2, 3",
-   "C": "1, 4, 5, 2, 3",
-   "D": "4, 5, 1, 2, 3",
-   "E": "4, 1, 5, 3, 2"
+   "A": "4, 1, 5, 3, 2",
+   "B": "4, 1, 2, 5, 3",
+   "C": "4, 1, 5, 2, 3",
+   "D": "1, 4, 5, 2, 3",
+   "E": "4, 5, 1, 2, 3"
   },
   "why": {
-   "A": "puts Obstacle before Obsess",
-   "C": "puts Observe before Obscure",
-   "D": "puts Obsess before Observe",
-   "E": "puts Obstruct before Obstacle"
+   "A": "puts Obstruct before Obstacle",
+   "B": "puts Obstacle before Obsess",
+   "D": "puts Observe before Obscure",
+   "E": "puts Obsess before Observe"
   }
  },
  {
@@ -2755,19 +2755,19 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "ICETR",
+   "A": "ICRET",
    "B": "ICERT",
    "C": "ITRCE",
-   "D": "ICRET",
+   "D": "ICETR",
    "E": "ICRTE"
   },
   "why": {
+   "A": "is one place too far",
    "B": "is one place too early",
    "C": "is counted from the end",
-   "D": "is one place too far",
    "E": "is two places too far"
   }
  }

@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "13",
-   "B": "12",
-   "C": "24",
-   "D": "11",
-   "E": "14"
+   "A": "12",
+   "B": "14",
+   "C": "11",
+   "D": "24",
+   "E": "13"
   },
   "why": {
-   "B": "counts the gaps",
-   "C": "counts both sides of the path",
-   "D": "leaves out both ends",
-   "E": "adds 2"
+   "A": "counts the gaps",
+   "B": "adds 2",
+   "C": "leaves out both ends",
+   "D": "counts both sides of the path"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "50",
-   "B": "20",
-   "C": "35",
-   "D": "30",
-   "E": "15"
+   "A": "30",
+   "B": "35",
+   "C": "15",
+   "D": "20",
+   "E": "50"
   },
   "why": {
-   "A": "is the price of the notebook",
-   "B": "wrong halving",
-   "C": "is only the difference",
-   "D": "takes 65 − 35 and does not halve"
+   "A": "takes 65 − 35 and does not halve",
+   "B": "is only the difference",
+   "D": "wrong halving",
+   "E": "is the price of the notebook"
   }
  },
  {
@@ -121,20 +121,20 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "10",
+   "A": "24",
    "B": "28",
-   "C": "20",
-   "D": "24",
-   "E": "16"
+   "C": "16",
+   "D": "20",
+   "E": "10"
   },
   "why": {
-   "A": "adds 4 and 6",
+   "A": "counts 6 cuts",
    "B": "counts 7 cuts",
-   "D": "counts 6 cuts",
-   "E": "counts 4 cuts"
+   "C": "counts 4 cuts",
+   "E": "adds 4 and 6"
   }
  },
  {
@@ -167,19 +167,19 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "12",
-   "B": "10",
-   "C": "16",
-   "D": "14",
+   "A": "14",
+   "B": "12",
+   "C": "10",
+   "D": "16",
    "E": "18"
   },
   "why": {
-   "A": "is the middle one",
-   "B": "is the youngest",
-   "C": "adds 4 to the middle age",
+   "B": "is the middle one",
+   "C": "is the youngest",
+   "D": "adds 4 to the middle age",
    "E": "halves the sum"
   }
  },
@@ -213,20 +213,20 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "69",
-   "B": "68",
-   "C": "138",
+   "A": "138",
+   "B": "69",
+   "C": "67",
    "D": "70",
-   "E": "67"
+   "E": "68"
   },
   "why": {
-   "B": "is the smaller page number",
-   "C": "adds 1 to the sum",
+   "A": "adds 1 to the sum",
+   "C": "takes 1 away too often",
    "D": "adds 1 once more",
-   "E": "takes 1 away too often"
+   "E": "is the smaller page number"
   }
  },
  {
@@ -262,17 +262,17 @@
   "key": "D",
   "time": 25,
   "options": {
-   "A": "15",
-   "B": "60",
-   "C": "44",
+   "A": "44",
+   "B": "15",
+   "C": "17",
    "D": "20",
-   "E": "17"
+   "E": "60"
   },
   "why": {
-   "A": "takes 8 away and divides by 3",
-   "B": "does not divide by 3",
-   "C": "takes 8 away once more",
-   "E": "divides 52 by 3 and ignores the 8"
+   "A": "takes 8 away once more",
+   "B": "takes 8 away and divides by 3",
+   "C": "divides 52 by 3 and ignores the 8",
+   "E": "does not divide by 3"
   }
  },
  {
@@ -310,15 +310,15 @@
   "options": {
    "A": "11",
    "B": "17",
-   "C": "14",
-   "D": "12",
+   "C": "12",
+   "D": "14",
    "E": "8"
   },
   "why": {
    "A": "is the second",
    "B": "is the eldest",
-   "C": "is the third",
-   "D": "shares the sum equally"
+   "C": "shares the sum equally",
+   "D": "is the third"
   }
  },
  {
@@ -354,17 +354,17 @@
   "key": "D",
   "time": 25,
   "options": {
-   "A": "12",
-   "B": "13",
-   "C": "10",
+   "A": "13",
+   "B": "10",
+   "C": "24",
    "D": "11",
-   "E": "24"
+   "E": "12"
   },
   "why": {
-   "A": "takes one cut for every piece",
-   "B": "adds 1 instead of taking 1 away",
-   "C": "takes 2 away",
-   "E": "two cuts for every piece"
+   "A": "adds 1 instead of taking 1 away",
+   "B": "takes 2 away",
+   "C": "two cuts for every piece",
+   "E": "takes one cut for every piece"
   }
  },
  {
@@ -397,20 +397,20 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "19",
-   "B": "23",
-   "C": "56",
-   "D": "28",
-   "E": "38"
+   "A": "28",
+   "B": "56",
+   "C": "38",
+   "D": "19",
+   "E": "23"
   },
   "why": {
-   "B": "halves 47 and ignores the 9",
-   "C": "adds 9 instead of taking it away",
-   "D": "adds 9 before halving",
-   "E": "does not halve"
+   "A": "adds 9 before halving",
+   "B": "adds 9 instead of taking it away",
+   "C": "does not halve",
+   "E": "halves 47 and ignores the 9"
   }
  },
  {
@@ -443,20 +443,20 @@
   "img": null,
   "width": 60,
   "no": 10,
-  "key": "C",
+  "key": "E",
   "time": 25,
   "options": {
    "A": "23",
-   "B": "38",
-   "C": "19",
+   "B": "15",
+   "C": "38",
    "D": "27",
-   "E": "15"
+   "E": "19"
   },
   "why": {
    "A": "shares equally and ignores the 8",
-   "B": "takes 8 away and does not halve",
-   "D": "is the number of Rani",
-   "E": "takes 8 away from the half"
+   "B": "takes 8 away from the half",
+   "C": "takes 8 away and does not halve",
+   "D": "is the number of Rani"
   }
  },
  {
@@ -489,20 +489,20 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "24",
-   "B": "22",
-   "C": "23",
-   "D": "21",
-   "E": "20"
+   "A": "21",
+   "B": "20",
+   "C": "22",
+   "D": "24",
+   "E": "23"
   },
   "why": {
-   "A": "forgets the dogs",
-   "C": "takes only one dog away",
-   "D": "takes the boy away as well",
-   "E": "takes the dogs away twice"
+   "A": "takes the boy away as well",
+   "B": "takes the dogs away twice",
+   "D": "forgets the dogs",
+   "E": "takes only one dog away"
   }
  },
  {
@@ -535,20 +535,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "6",
+   "A": "8",
    "B": "5",
-   "C": "12",
-   "D": "8",
-   "E": "7"
+   "C": "6",
+   "D": "7",
+   "E": "12"
   },
   "why": {
-   "A": "reaches 18 m only and stops there",
+   "A": "divides 23 by 3 and forgets that there is no slide after the top",
    "B": "divides 23 by 5 only",
-   "C": "wrong gain per day",
-   "D": "divides 23 by 3 and forgets that there is no slide after the top"
+   "C": "reaches 18 m only and stops there",
+   "E": "wrong gain per day"
   }
  },
  {
@@ -581,20 +581,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "30",
-   "B": "60",
-   "C": "20",
-   "D": "40",
-   "E": "80"
+   "A": "40",
+   "B": "80",
+   "C": "30",
+   "D": "20",
+   "E": "60"
   },
   "why": {
-   "A": "takes the difference as 20",
-   "C": "is the number of Gauri",
-   "D": "is the number of each after the gift",
-   "E": "is the total"
+   "A": "is the number of each after the gift",
+   "B": "is the total",
+   "C": "takes the difference as 20",
+   "D": "is the number of Gauri"
   }
  },
  {
@@ -630,16 +630,16 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "21",
-   "B": "18",
-   "C": "14",
+   "A": "18",
+   "B": "14",
+   "C": "21",
    "D": "12",
    "E": "24"
   },
   "why": {
-   "A": "divides 84 by 4",
-   "B": "is the number of hens",
-   "C": "wrong division",
+   "A": "is the number of hens",
+   "B": "wrong division",
+   "C": "divides 84 by 4",
    "E": "takes 84 − 60 and does not halve"
   }
  },
@@ -677,16 +677,16 @@
   "time": 45,
   "options": {
    "A": "22",
-   "B": "33",
+   "B": "11",
    "C": "12",
-   "D": "13",
-   "E": "11"
+   "D": "33",
+   "E": "13"
   },
   "why": {
    "A": "divides 66 by 3",
-   "B": "halves 66",
-   "D": "adds 1",
-   "E": "is the number of hands shaken by one person"
+   "B": "is the number of hands shaken by one person",
+   "D": "halves 66",
+   "E": "adds 1"
   }
  },
  {
@@ -719,20 +719,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "13",
-   "B": "14",
-   "C": "24",
-   "D": "12",
-   "E": "19"
+   "A": "14",
+   "B": "24",
+   "C": "12",
+   "D": "19",
+   "E": "13"
   },
   "why": {
-   "A": "takes half of the vehicles",
-   "C": "is the number of wheels above 52",
-   "D": "is the number of cars",
-   "E": "divides 76 by 4"
+   "B": "is the number of wheels above 52",
+   "C": "is the number of cars",
+   "D": "divides 76 by 4",
+   "E": "takes half of the vehicles"
   }
  },
  {
@@ -765,19 +765,19 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "30",
-   "B": "25",
-   "C": "20",
-   "D": "40",
+   "A": "25",
+   "B": "30",
+   "C": "40",
+   "D": "20",
    "E": "35"
   },
   "why": {
-   "A": "is the equal number after the first exchange",
-   "C": "is the number of Amar after giving 5",
-   "D": "is the number of Bimal after getting 5",
+   "B": "is the equal number after the first exchange",
+   "C": "is the number of Bimal after getting 5",
+   "D": "is the number of Amar after giving 5",
    "E": "is the number of Bimal"
   }
  },
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "990",
-   "B": "45",
-   "C": "43",
-   "D": "44",
-   "E": "22"
+   "A": "43",
+   "B": "44",
+   "C": "990",
+   "D": "22",
+   "E": "45"
   },
   "why": {
-   "A": "lets every player meet every other player",
-   "B": "takes one match for every player",
-   "C": "takes 2 away",
-   "E": "counts the first round only"
+   "A": "takes 2 away",
+   "C": "lets every player meet every other player",
+   "D": "counts the first round only",
+   "E": "takes one match for every player"
   }
  },
  {
@@ -857,20 +857,20 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "30",
-   "B": "13",
-   "C": "15",
-   "D": "10",
-   "E": "20"
+   "A": "13",
+   "B": "10",
+   "C": "20",
+   "D": "30",
+   "E": "15"
   },
   "why": {
-   "A": "counts camels and riders",
-   "B": "lets all riders walk: 80 ÷ 6 is about 13",
-   "D": "is the number of riders who walk",
-   "E": "counts the legs of the camels only"
+   "A": "lets all riders walk: 80 ÷ 6 is about 13",
+   "B": "is the number of riders who walk",
+   "C": "counts the legs of the camels only",
+   "D": "counts camels and riders"
   }
  },
  {
@@ -903,20 +903,20 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "8",
-   "B": "7",
-   "C": "9",
-   "D": "5",
-   "E": "10"
+   "A": "5",
+   "B": "10",
+   "C": "8",
+   "D": "9",
+   "E": "7"
   },
   "why": {
-   "B": "stops at 35 litres before pouring",
-   "C": "adds an hour",
-   "D": "divides 40 by 9 only",
-   "E": "adds two hours"
+   "A": "divides 40 by 9 only",
+   "B": "adds two hours",
+   "D": "adds an hour",
+   "E": "stops at 35 litres before pouring"
   }
  },
  {
@@ -949,20 +949,20 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Coins, Armour, Dolls, Bronze, Fossils, Enamel",
-   "B": "Dolls, Enamel, Bronze, Coins, Fossils, Armour",
+   "A": "Fossils, Coins, Enamel, Armour, Bronze, Dolls",
+   "B": "Coins, Armour, Dolls, Bronze, Fossils, Enamel",
    "C": "Bronze, Enamel, Fossils, Dolls, Coins, Armour",
-   "D": "Fossils, Coins, Enamel, Armour, Bronze, Dolls",
-   "E": "Fossils, Armour, Coins, Bronze, Dolls, Enamel"
+   "D": "Fossils, Armour, Coins, Bronze, Dolls, Enamel",
+   "E": "Dolls, Enamel, Bronze, Coins, Fossils, Armour"
   },
   "why": {
-   "A": "breaks the clue 'Fossils comes somewhere before Armour'",
+   "A": "breaks the clue 'Exactly three halls come between Enamel and Armour'",
+   "B": "breaks the clue 'Fossils comes somewhere before Armour'",
    "C": "breaks the clue 'At least one hall comes between Fossils and Dolls'",
-   "D": "breaks the clue 'Exactly three halls come between Enamel and Armour'",
-   "E": "breaks the clue 'Coins comes somewhere before Armour'"
+   "D": "breaks the clue 'Coins comes somewhere before Armour'"
   }
  },
  {
@@ -995,20 +995,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Bronze",
-   "B": "Armour",
-   "C": "Enamel",
-   "D": "Dolls",
-   "E": "Coins"
+   "A": "Armour",
+   "B": "Coins",
+   "C": "Dolls",
+   "D": "Enamel",
+   "E": "Bronze"
   },
   "why": {
-   "A": "possible: Enamel, Fossils, Bronze, Coins, Armour, Dolls",
-   "B": "possible: Enamel, Bronze, Coins, Fossils, Armour, Dolls",
-   "C": "possible: Fossils, Enamel, Bronze, Coins, Dolls, Armour",
-   "E": "possible: Enamel, Bronze, Fossils, Coins, Armour, Dolls"
+   "A": "possible: Enamel, Bronze, Coins, Fossils, Armour, Dolls",
+   "B": "possible: Enamel, Bronze, Fossils, Coins, Armour, Dolls",
+   "D": "possible: Fossils, Enamel, Bronze, Coins, Dolls, Armour",
+   "E": "possible: Enamel, Fossils, Bronze, Coins, Armour, Dolls"
   }
  },
  {
@@ -1041,20 +1041,20 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Enamel comes fourth",
-   "B": "Enamel does not come fifth",
-   "C": "Fossils comes immediately before Bronze",
-   "D": "Enamel comes immediately before Bronze",
-   "E": "Armour comes fourth"
+   "A": "Enamel does not come fifth",
+   "B": "Armour comes fourth",
+   "C": "Enamel comes immediately before Bronze",
+   "D": "Enamel comes fourth",
+   "E": "Fossils comes immediately before Bronze"
   },
   "why": {
-   "A": "fails in the order Enamel, Bronze, Coins, Fossils, Armour, Dolls",
-   "C": "fails in the order Enamel, Bronze, Coins, Fossils, Armour, Dolls, which fits all clues",
-   "D": "fails in the order Enamel, Coins, Bronze, Fossils, Armour, Dolls, which fits all clues",
-   "E": "fails in the order Enamel, Bronze, Coins, Fossils, Armour, Dolls"
+   "B": "fails in the order Enamel, Bronze, Coins, Fossils, Armour, Dolls",
+   "C": "fails in the order Enamel, Coins, Bronze, Fossils, Armour, Dolls, which fits all clues",
+   "D": "fails in the order Enamel, Bronze, Coins, Fossils, Armour, Dolls",
+   "E": "fails in the order Enamel, Bronze, Coins, Fossils, Armour, Dolls, which fits all clues"
   }
  },
  {
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Third",
-   "B": "First",
-   "C": "Second",
-   "D": "Fifth",
-   "E": "Sixth"
+   "A": "Second",
+   "B": "Fifth",
+   "C": "Third",
+   "D": "Sixth",
+   "E": "First"
   },
   "why": {
    "A": "breaks the clues",
-   "B": "breaks the clues",
+   "B": "possible only without the extra condition",
    "C": "breaks the clues",
-   "D": "possible only without the extra condition"
+   "E": "breaks the clues"
   }
  },
  {
@@ -1133,20 +1133,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Dolls",
-   "B": "Coins",
-   "C": "Enamel",
-   "D": "Bronze",
-   "E": "Armour"
+   "A": "Bronze",
+   "B": "Enamel",
+   "C": "Armour",
+   "D": "Dolls",
+   "E": "Coins"
   },
   "why": {
    "A": "never comes second with this condition",
-   "B": "never comes second with this condition",
+   "C": "comes sixth in this case",
    "D": "never comes second with this condition",
-   "E": "comes sixth in this case"
+   "E": "never comes second with this condition"
   }
  },
  {
@@ -1179,20 +1179,20 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Asha",
-   "B": "Elina",
-   "C": "Bimal",
-   "D": "Chitra",
-   "E": "Dinesh"
+   "A": "Elina",
+   "B": "Dinesh",
+   "C": "Chitra",
+   "D": "Bimal",
+   "E": "Asha"
   },
   "why": {
-   "A": "Asha speaks on Friday",
-   "C": "Bimal speaks on Monday",
-   "D": "Chitra speaks on Saturday",
-   "E": "Dinesh speaks on Wednesday"
+   "B": "Dinesh speaks on Wednesday",
+   "C": "Chitra speaks on Saturday",
+   "D": "Bimal speaks on Monday",
+   "E": "Asha speaks on Friday"
   }
  },
  {
@@ -1225,20 +1225,20 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Friday",
-   "B": "Wednesday",
-   "C": "Monday",
-   "D": "Thursday",
-   "E": "Tuesday"
+   "A": "Wednesday",
+   "B": "Friday",
+   "C": "Tuesday",
+   "D": "Monday",
+   "E": "Thursday"
   },
   "why": {
-   "B": "Dinesh speaks on Wednesday",
-   "C": "Bimal speaks on Monday",
-   "D": "Elina speaks on Thursday",
-   "E": "Farid speaks on Tuesday"
+   "A": "Dinesh speaks on Wednesday",
+   "C": "Farid speaks on Tuesday",
+   "D": "Bimal speaks on Monday",
+   "E": "Elina speaks on Thursday"
   }
  },
  {
@@ -1271,20 +1271,20 @@
   "img": null,
   "width": 60,
   "no": 28,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "3",
+   "A": "2",
    "B": "0",
-   "C": "1",
-   "D": "2",
-   "E": "4"
+   "C": "4",
+   "D": "3",
+   "E": "1"
   },
   "why": {
-   "A": "counts both ends",
+   "A": "subtracts the two places and forgets to take 1 away",
    "B": "leaves out one more",
-   "D": "subtracts the two places and forgets to take 1 away",
-   "E": "adds where it must subtract"
+   "C": "adds where it must subtract",
+   "D": "counts both ends"
   }
  },
  {
@@ -1317,20 +1317,20 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "Farid does not speak on Wednesday",
-   "B": "Asha speaks on Friday or on Saturday",
-   "C": "No person speaks between Chitra and Farid",
-   "D": "Bimal speaks on Monday or on Tuesday",
-   "E": "Chitra speaks on Saturday"
+   "A": "Bimal speaks on Monday or on Tuesday",
+   "B": "Chitra speaks on Saturday",
+   "C": "Asha speaks on Friday or on Saturday",
+   "D": "Farid does not speak on Wednesday",
+   "E": "No person speaks between Chitra and Farid"
   },
   "why": {
    "A": "true in this arrangement",
    "B": "true in this arrangement",
-   "D": "true in this arrangement",
-   "E": "true in this arrangement"
+   "C": "true in this arrangement",
+   "D": "true in this arrangement"
   }
  },
  {
@@ -1368,15 +1368,15 @@
   "options": {
    "A": "Bimal",
    "B": "Elina",
-   "C": "Dinesh",
+   "C": "Chitra",
    "D": "Asha",
-   "E": "Chitra"
+   "E": "Dinesh"
   },
   "why": {
    "A": "speaks on Monday after the change",
    "B": "speaks on Tuesday after the change",
-   "C": "is next on the other side",
-   "E": "speaks on Saturday after the change"
+   "C": "speaks on Saturday after the change",
+   "E": "is next on the other side"
   }
  },
  {
@@ -1409,20 +1409,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "turtle",
-   "B": "parrot",
-   "C": "rabbit",
-   "D": "cat",
-   "E": "dog"
+   "A": "cat",
+   "B": "dog",
+   "C": "parrot",
+   "D": "rabbit",
+   "E": "turtle"
   },
   "why": {
-   "A": "goes with Gokhale",
-   "B": "goes with Kulkarni",
-   "C": "goes with Hegde",
-   "D": "goes with Joshi"
+   "A": "goes with Joshi",
+   "C": "goes with Kulkarni",
+   "D": "goes with Hegde",
+   "E": "goes with Gokhale"
   }
  },
  {
@@ -1458,17 +1458,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "Iyer",
-   "B": "Joshi",
+   "A": "Joshi",
+   "B": "Iyer",
    "C": "Gokhale",
-   "D": "Kulkarni",
-   "E": "Hegde"
+   "D": "Hegde",
+   "E": "Kulkarni"
   },
   "why": {
-   "A": "Iyer owns the dog",
-   "B": "Joshi owns the cat",
-   "D": "Kulkarni owns the parrot",
-   "E": "Hegde owns the rabbit"
+   "A": "Joshi owns the cat",
+   "B": "Iyer owns the dog",
+   "D": "Hegde owns the rabbit",
+   "E": "Kulkarni owns the parrot"
   }
  },
  {
@@ -1501,20 +1501,20 @@
   "img": null,
   "width": 60,
   "no": 33,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Joshi",
-   "B": "Gokhale",
-   "C": "Iyer",
-   "D": "Hegde",
-   "E": "Kulkarni"
+   "A": "Kulkarni",
+   "B": "Iyer",
+   "C": "Hegde",
+   "D": "Joshi",
+   "E": "Gokhale"
   },
   "why": {
-   "A": "Joshi lives on floor 5",
-   "B": "is the one named in the question",
-   "C": "Iyer lives on floor 4",
-   "D": "Hegde lives on floor 3"
+   "B": "Iyer lives on floor 4",
+   "C": "Hegde lives on floor 3",
+   "D": "Joshi lives on floor 5",
+   "E": "is the one named in the question"
   }
  },
  {
@@ -1547,20 +1547,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Exactly one family lives between Hegde and the family with the turtle",
-   "B": "Exactly one family lives between Gokhale and the family with the turtle",
-   "C": "Kulkarni owns the cat",
-   "D": "Joshi lives on floor 4",
-   "E": "The family with the parrot lives somewhere below the family with the turtle"
+   "A": "Exactly one family lives between Gokhale and the family with the turtle",
+   "B": "The family with the parrot lives somewhere below the family with the turtle",
+   "C": "Exactly one family lives between Hegde and the family with the turtle",
+   "D": "Kulkarni owns the cat",
+   "E": "Joshi lives on floor 4"
   },
   "why": {
-   "B": "not true: Gokhale lives on floor 1 and the family with the turtle is Gokhale, who lives on floor 1",
-   "C": "not true: Kulkarni lives on floor 2 and the family with the cat is Joshi, who lives on floor 5",
-   "D": "not true: Joshi lives on floor 5",
-   "E": "not true: the family with the parrot is Kulkarni, who lives on floor 2 and the family with the turtle is Gokhale, who lives on floor 1"
+   "A": "not true: Gokhale lives on floor 1 and the family with the turtle is Gokhale, who lives on floor 1",
+   "B": "not true: the family with the parrot is Kulkarni, who lives on floor 2 and the family with the turtle is Gokhale, who lives on floor 1",
+   "D": "not true: Kulkarni lives on floor 2 and the family with the cat is Joshi, who lives on floor 5",
+   "E": "not true: Joshi lives on floor 5"
   }
  },
  {
@@ -1593,20 +1593,20 @@
   "img": null,
   "width": 60,
   "no": 35,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Iyer and Kulkarni",
-   "B": "Joshi and Kulkarni",
-   "C": "Iyer and Joshi",
-   "D": "Gokhale and Joshi",
-   "E": "Gokhale and Hegde"
+   "A": "Iyer and Joshi",
+   "B": "Gokhale and Joshi",
+   "C": "Iyer and Kulkarni",
+   "D": "Gokhale and Hegde",
+   "E": "Joshi and Kulkarni"
   },
   "why": {
-   "A": "1 between them",
-   "B": "2 between them",
-   "D": "3 between them",
-   "E": "1 between them"
+   "B": "3 between them",
+   "C": "1 between them",
+   "D": "1 between them",
+   "E": "2 between them"
   }
  },
  {
@@ -1639,20 +1639,20 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "10",
+   "A": "12",
    "B": "11",
-   "C": "20",
-   "D": "9",
-   "E": "12"
+   "C": "10",
+   "D": "20",
+   "E": "9"
   },
   "why": {
+   "A": "counts two orders that break a clue",
    "B": "counts one order that breaks a clue",
-   "C": "counts every order twice",
-   "D": "misses one order",
-   "E": "counts two orders that break a clue"
+   "D": "counts every order twice",
+   "E": "misses one order"
   }
  },
  {
@@ -1685,20 +1685,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "No event takes place between Poetry and Nature",
-   "B": "Exactly one event takes place between Music and Rally",
-   "C": "Exactly one event takes place between Nature and Rally",
-   "D": "Quiz takes place immediately before Rally",
-   "E": "Rally takes place in January"
+   "A": "Rally takes place in January",
+   "B": "Quiz takes place immediately before Rally",
+   "C": "Exactly one event takes place between Music and Rally",
+   "D": "Exactly one event takes place between Nature and Rally",
+   "E": "No event takes place between Poetry and Nature"
   },
   "why": {
-   "A": "possible: Nature, Poetry, Opera, Music, Quiz, Rally",
-   "B": "possible: Poetry, Opera, Music, Nature, Rally, Quiz",
-   "C": "possible: Poetry, Opera, Music, Nature, Quiz, Rally",
-   "D": "possible: Poetry, Opera, Music, Nature, Quiz, Rally"
+   "B": "possible: Poetry, Opera, Music, Nature, Quiz, Rally",
+   "C": "possible: Poetry, Opera, Music, Nature, Rally, Quiz",
+   "D": "possible: Poetry, Opera, Music, Nature, Quiz, Rally",
+   "E": "possible: Nature, Poetry, Opera, Music, Quiz, Rally"
   }
  },
  {
@@ -1731,20 +1731,20 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Opera",
-   "B": "Music",
-   "C": "Rally",
+   "A": "Nature",
+   "B": "Rally",
+   "C": "Opera",
    "D": "Poetry",
-   "E": "Nature"
+   "E": "Music"
   },
   "why": {
-   "A": "takes place in February in this case",
-   "B": "takes place in March in this case",
+   "A": "takes place in April in this case",
+   "C": "takes place in February in this case",
    "D": "takes place in January in this case",
-   "E": "takes place in April in this case"
+   "E": "takes place in March in this case"
   }
  },
  {
@@ -1777,20 +1777,20 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "Poetry, Opera, Music, Nature, Quiz, Rally",
-   "B": "Quiz, Opera, Music, Nature, Poetry, Rally",
+   "A": "Poetry, Rally, Opera, Music, Nature, Quiz",
+   "B": "Nature, Quiz, Opera, Poetry, Music, Rally",
    "C": "Nature, Quiz, Rally, Opera, Music, Poetry",
-   "D": "Nature, Quiz, Opera, Poetry, Music, Rally",
-   "E": "Poetry, Rally, Opera, Music, Nature, Quiz"
+   "D": "Poetry, Opera, Music, Nature, Quiz, Rally",
+   "E": "Quiz, Opera, Music, Nature, Poetry, Rally"
   },
   "why": {
-   "B": "breaks the clue 'Nature takes place somewhere before Quiz'",
+   "A": "breaks the clue 'Nature takes place somewhere before Rally'",
+   "B": "breaks the clue 'Opera takes place immediately before Music'",
    "C": "breaks the clue 'Exactly one event takes place between Nature and Opera'",
-   "D": "breaks the clue 'Opera takes place immediately before Music'",
-   "E": "breaks the clue 'Nature takes place somewhere before Rally'"
+   "E": "breaks the clue 'Nature takes place somewhere before Quiz'"
   }
  },
  {
@@ -1823,20 +1823,20 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "Exactly one event takes place between Quiz and Poetry",
-   "B": "Exactly one event takes place between Music and Rally",
-   "C": "Music takes place somewhere before Quiz",
-   "D": "Opera does not take place in January",
-   "E": "Music takes place in February"
+   "B": "Opera does not take place in January",
+   "C": "Music takes place in February",
+   "D": "Exactly one event takes place between Music and Rally",
+   "E": "Music takes place somewhere before Quiz"
   },
   "why": {
    "A": "fails in the order Poetry, Opera, Music, Nature, Quiz, Rally, which fits all clues",
-   "B": "fails in the order Poetry, Opera, Music, Nature, Quiz, Rally, which fits all clues",
-   "C": "fails in the order Nature, Quiz, Opera, Music, Poetry, Rally, which fits all clues",
-   "E": "fails in the order Poetry, Opera, Music, Nature, Quiz, Rally"
+   "C": "fails in the order Poetry, Opera, Music, Nature, Quiz, Rally",
+   "D": "fails in the order Poetry, Opera, Music, Nature, Quiz, Rally, which fits all clues",
+   "E": "fails in the order Nature, Quiz, Opera, Music, Poetry, Rally, which fits all clues"
   }
  },
  {
@@ -1872,17 +1872,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "Cuttack",
-   "B": "Delhi",
-   "C": "Erode",
+   "A": "Agra",
+   "B": "Erode",
+   "C": "Cuttack",
    "D": "Bhopal",
-   "E": "Agra"
+   "E": "Delhi"
   },
   "why": {
-   "A": "goes with Omkar",
-   "B": "goes with Priya",
-   "C": "goes with Naina",
-   "E": "goes with Manoj"
+   "A": "goes with Manoj",
+   "B": "goes with Naina",
+   "C": "goes with Omkar",
+   "E": "goes with Priya"
   }
  },
  {
@@ -1915,20 +1915,20 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "florist",
-   "B": "engineer",
-   "C": "clerk",
-   "D": "baker",
-   "E": "dentist"
+   "A": "engineer",
+   "B": "dentist",
+   "C": "florist",
+   "D": "clerk",
+   "E": "baker"
   },
   "why": {
-   "A": "goes with Priya",
-   "C": "goes with Lata",
-   "D": "goes with Manoj",
-   "E": "goes with Omkar"
+   "B": "goes with Omkar",
+   "C": "goes with Priya",
+   "D": "goes with Lata",
+   "E": "goes with Manoj"
   }
  },
  {
@@ -1961,20 +1961,20 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Manoj",
-   "B": "Priya",
-   "C": "Lata",
-   "D": "Naina",
-   "E": "Omkar"
+   "A": "Lata",
+   "B": "Omkar",
+   "C": "Manoj",
+   "D": "Priya",
+   "E": "Naina"
   },
   "why": {
-   "B": "Priya comes from Delhi",
-   "C": "Lata comes from Bhopal",
-   "D": "Naina comes from Erode",
-   "E": "Omkar comes from Cuttack"
+   "A": "Lata comes from Bhopal",
+   "B": "Omkar comes from Cuttack",
+   "D": "Priya comes from Delhi",
+   "E": "Naina comes from Erode"
   }
  },
  {
@@ -2010,17 +2010,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "Naina",
-   "B": "Omkar",
-   "C": "Manoj",
-   "D": "Priya",
+   "A": "Omkar",
+   "B": "Manoj",
+   "C": "Priya",
+   "D": "Naina",
    "E": "Lata"
   },
   "why": {
-   "A": "Naina is the engineer",
-   "B": "Omkar is the dentist",
-   "C": "Manoj is the baker",
-   "D": "Priya is the florist"
+   "A": "Omkar is the dentist",
+   "B": "Manoj is the baker",
+   "C": "Priya is the florist",
+   "D": "Naina is the engineer"
   }
  },
  {
@@ -2053,20 +2053,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Naina comes from Erode",
-   "B": "Lata comes from Delhi",
-   "C": "The friend from Cuttack is the clerk",
+   "A": "Manoj comes from Bhopal",
+   "B": "Naina comes from Erode",
+   "C": "Lata comes from Delhi",
    "D": "Lata comes from Cuttack",
-   "E": "Manoj comes from Bhopal"
+   "E": "The friend from Cuttack is the clerk"
   },
   "why": {
-   "B": "not true: Lata comes from Bhopal and the friend from Delhi is Priya",
-   "C": "not true: the friend from Cuttack is Omkar and the clerk is Lata",
+   "A": "not true: Manoj comes from Agra and the friend from Bhopal is Lata",
+   "C": "not true: Lata comes from Bhopal and the friend from Delhi is Priya",
    "D": "not true: Lata comes from Bhopal and the friend from Cuttack is Omkar",
-   "E": "not true: Manoj comes from Agra and the friend from Bhopal is Lata"
+   "E": "not true: the friend from Cuttack is Omkar and the clerk is Lata"
   }
  },
  {
@@ -2099,20 +2099,20 @@
   "img": null,
   "width": 60,
   "no": 46,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "Green",
-   "B": "White",
-   "C": "Blue",
-   "D": "Grey",
-   "E": "Red"
+   "A": "Red",
+   "B": "Blue",
+   "C": "Grey",
+   "D": "White",
+   "E": "Green"
   },
   "why": {
-   "A": "Green stands sixth",
-   "B": "White stands seventh",
-   "C": "Blue stands third",
-   "E": "Red stands fifth"
+   "A": "Red stands fifth",
+   "B": "Blue stands third",
+   "D": "White stands seventh",
+   "E": "Green stands sixth"
   }
  },
  {
@@ -2145,20 +2145,20 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Green",
+   "A": "Black",
    "B": "Pink",
-   "C": "Black",
-   "D": "Blue",
-   "E": "White"
+   "C": "Green",
+   "D": "White",
+   "E": "Blue"
   },
   "why": {
-   "A": "Green stands sixth (reads the direction the wrong way)",
    "B": "Pink stands second",
-   "D": "Blue stands third",
-   "E": "White stands seventh"
+   "C": "Green stands sixth (reads the direction the wrong way)",
+   "D": "White stands seventh",
+   "E": "Blue stands third"
   }
  },
  {
@@ -2191,20 +2191,20 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "4",
-   "B": "1",
-   "C": "0",
-   "D": "2",
-   "E": "3"
+   "A": "2",
+   "B": "0",
+   "C": "4",
+   "D": "3",
+   "E": "1"
   },
   "why": {
-   "A": "adds where it must subtract",
-   "C": "leaves out one more",
-   "D": "subtracts the two places and forgets to take 1 away",
-   "E": "counts both ends"
+   "A": "subtracts the two places and forgets to take 1 away",
+   "B": "leaves out one more",
+   "C": "adds where it must subtract",
+   "D": "counts both ends"
   }
  },
  {
@@ -2237,20 +2237,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Green",
-   "B": "Pink",
-   "C": "Red",
-   "D": "Blue",
-   "E": "White"
+   "A": "Blue",
+   "B": "White",
+   "C": "Pink",
+   "D": "Green",
+   "E": "Red"
   },
   "why": {
-   "A": "stands first after the change",
-   "B": "was there before the change",
-   "C": "is next on the other side",
-   "D": "stands third after the change"
+   "A": "stands third after the change",
+   "C": "was there before the change",
+   "D": "stands first after the change",
+   "E": "is next on the other side"
   }
  },
  {
@@ -2283,19 +2283,19 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "Blue and Green",
-   "B": "Red and White",
+   "A": "Red and White",
+   "B": "Blue and Black",
    "C": "Green and Black",
-   "D": "Blue and Black",
+   "D": "Blue and Green",
    "E": "Blue and White"
   },
   "why": {
-   "A": "2 between them",
-   "B": "1 between them",
+   "A": "1 between them",
    "C": "1 between them",
+   "D": "2 between them",
    "E": "3 between them"
   }
  },
@@ -2329,20 +2329,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "tennis",
-   "B": "carrom",
-   "C": "squash",
-   "D": "hockey",
-   "E": "chess"
+   "A": "chess",
+   "B": "tennis",
+   "C": "hockey",
+   "D": "squash",
+   "E": "carrom"
   },
   "why": {
-   "A": "goes with Sonal",
-   "B": "goes with Usha",
-   "C": "goes with Vikas",
-   "E": "goes with Tarun"
+   "A": "goes with Tarun",
+   "B": "goes with Sonal",
+   "D": "goes with Vikas",
+   "E": "goes with Usha"
   }
  },
  {
@@ -2375,20 +2375,20 @@
   "img": null,
   "width": 60,
   "no": 52,
-  "key": "B",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "white",
-   "B": "green",
-   "C": "yellow",
-   "D": "red",
-   "E": "blue"
+   "A": "yellow",
+   "B": "blue",
+   "C": "red",
+   "D": "white",
+   "E": "green"
   },
   "why": {
-   "A": "goes with Usha",
-   "C": "goes with Tarun",
-   "D": "goes with Vikas",
-   "E": "goes with Sonal"
+   "A": "goes with Tarun",
+   "B": "goes with Sonal",
+   "C": "goes with Vikas",
+   "D": "goes with Usha"
   }
  },
  {
@@ -2421,20 +2421,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "Friday",
-   "B": "Monday",
-   "C": "Tuesday",
-   "D": "Wednesday",
-   "E": "Thursday"
+   "A": "Thursday",
+   "B": "Friday",
+   "C": "Wednesday",
+   "D": "Tuesday",
+   "E": "Monday"
   },
   "why": {
-   "A": "Usha plays on Friday",
-   "B": "Tarun plays on Monday",
-   "C": "Vikas plays on Tuesday",
-   "D": "Sonal plays on Wednesday"
+   "B": "Usha plays on Friday",
+   "C": "Sonal plays on Wednesday",
+   "D": "Vikas plays on Tuesday",
+   "E": "Tarun plays on Monday"
   }
  },
  {
@@ -2467,19 +2467,19 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "No player plays between the player in white and Sonal",
-   "B": "The tennis player plays somewhere before the carrom player",
-   "C": "The player in blue plays somewhere before Usha",
-   "D": "Tarun does not play on Thursday",
-   "E": "The player in yellow plays on Monday or on Friday"
+   "A": "The player in blue plays somewhere before Usha",
+   "B": "The player in yellow plays on Monday or on Friday",
+   "C": "The tennis player plays somewhere before the carrom player",
+   "D": "No player plays between the player in white and Sonal",
+   "E": "Tarun does not play on Thursday"
   },
   "why": {
+   "A": "true in this arrangement",
    "B": "true in this arrangement",
    "C": "true in this arrangement",
-   "D": "true in this arrangement",
    "E": "true in this arrangement"
   }
  },
@@ -2516,17 +2516,17 @@
   "key": "E",
   "time": 75,
   "options": {
-   "A": "Usha",
-   "B": "Vikas",
+   "A": "Rohan",
+   "B": "Usha",
    "C": "Tarun",
-   "D": "Rohan",
+   "D": "Vikas",
    "E": "Sonal"
   },
   "why": {
-   "A": "Usha plays on Friday",
-   "B": "is the one named in the question",
+   "A": "Rohan plays on Thursday",
+   "B": "Usha plays on Friday",
    "C": "Tarun plays on Monday (reads the direction the wrong way)",
-   "D": "Rohan plays on Thursday"
+   "D": "is the one named in the question"
   }
  },
  {
@@ -2559,20 +2559,20 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "Deven",
-   "B": "Geeta",
-   "C": "Charu",
-   "D": "Bela",
-   "E": "Anil"
+   "A": "Bela",
+   "B": "Charu",
+   "C": "Anil",
+   "D": "Geeta",
+   "E": "Deven"
   },
   "why": {
-   "A": "possible: Anil, Bela, Deven, Firoz, Charu, Esha, Geeta",
-   "C": "possible: Anil, Bela, Deven, Charu, Firoz, Esha, Geeta",
-   "D": "possible: Anil, Deven, Bela, Firoz, Esha, Charu, Geeta",
-   "E": "possible: Anil, Firoz, Deven, Bela, Charu, Esha, Geeta"
+   "A": "possible: Anil, Deven, Bela, Firoz, Esha, Charu, Geeta",
+   "B": "possible: Anil, Bela, Deven, Charu, Firoz, Esha, Geeta",
+   "C": "possible: Anil, Firoz, Deven, Bela, Charu, Esha, Geeta",
+   "E": "possible: Anil, Bela, Deven, Firoz, Charu, Esha, Geeta"
   }
  },
  {
@@ -2605,20 +2605,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
    "A": "No person speaks between Charu and Geeta",
-   "B": "Deven speaks second",
-   "C": "No person speaks between Geeta and Firoz",
+   "B": "Exactly two persons speak between Bela and Deven",
+   "C": "Deven speaks second",
    "D": "Anil speaks somewhere before Bela",
-   "E": "Exactly two persons speak between Bela and Deven"
+   "E": "No person speaks between Geeta and Firoz"
   },
   "why": {
    "A": "possible: Anil, Deven, Bela, Firoz, Esha, Charu, Geeta",
-   "B": "possible: Anil, Deven, Bela, Charu, Esha, Firoz, Geeta",
-   "C": "possible: Anil, Bela, Deven, Firoz, Geeta, Esha, Charu",
-   "D": "possible: Anil, Bela, Deven, Charu, Firoz, Esha, Geeta"
+   "C": "possible: Anil, Deven, Bela, Charu, Esha, Firoz, Geeta",
+   "D": "possible: Anil, Bela, Deven, Charu, Firoz, Esha, Geeta",
+   "E": "possible: Anil, Bela, Deven, Firoz, Geeta, Esha, Charu"
   }
  },
  {
@@ -2651,20 +2651,20 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "Fourth",
-   "B": "Second",
-   "C": "First",
-   "D": "Fifth",
-   "E": "Sixth"
+   "A": "First",
+   "B": "Fourth",
+   "C": "Fifth",
+   "D": "Sixth",
+   "E": "Second"
   },
   "why": {
-   "A": "breaks the clues",
-   "B": "possible only without the extra condition",
+   "B": "breaks the clues",
+   "C": "breaks the clues",
    "D": "breaks the clues",
-   "E": "breaks the clues"
+   "E": "possible only without the extra condition"
   }
  },
  {
@@ -2697,20 +2697,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "Charu",
-   "B": "Deven",
-   "C": "Anil",
-   "D": "Bela",
-   "E": "Esha"
+   "A": "Anil",
+   "B": "Charu",
+   "C": "Deven",
+   "D": "Esha",
+   "E": "Bela"
   },
   "why": {
    "A": "never speaks third with this condition",
-   "C": "never speaks third with this condition",
-   "D": "never speaks third with this condition",
-   "E": "speaks sixth in this case"
+   "B": "never speaks third with this condition",
+   "D": "speaks sixth in this case",
+   "E": "never speaks third with this condition"
   }
  },
  {
@@ -2743,17 +2743,17 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "Anil does not speak sixth",
-   "B": "Charu speaks immediately before Esha",
+   "A": "No person speaks between Bela and Esha",
+   "B": "Anil does not speak sixth",
    "C": "Anil speaks first",
-   "D": "No person speaks between Bela and Esha",
-   "E": "Exactly one person speaks between Firoz and Charu"
+   "D": "Exactly one person speaks between Firoz and Charu",
+   "E": "Charu speaks immediately before Esha"
   },
   "why": {
-   "B": "fails in the order Anil, Bela, Deven, Charu, Firoz, Esha, Geeta, which fits all clues",
+   "A": "fails in the order Anil, Bela, Deven, Charu, Firoz, Esha, Geeta, which fits all clues",
    "C": "fails in the order Bela, Anil, Deven, Charu, Firoz, Esha, Geeta, which fits all clues",
    "D": "fails in the order Anil, Bela, Deven, Charu, Firoz, Esha, Geeta, which fits all clues",
    "E": "fails in the order Anil, Bela, Deven, Charu, Firoz, Esha, Geeta, which fits all clues"

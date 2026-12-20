@@ -29,19 +29,19 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "GT",
+   "A": "GV",
    "B": "GU",
-   "C": "GV",
-   "D": "TG",
+   "C": "TG",
+   "D": "GT",
    "E": "HT"
   },
   "why": {
+   "A": "the second letter goes the wrong way",
    "B": "the second letter is not moved at all",
-   "C": "the second letter goes the wrong way",
-   "D": "the right letters, but in the reverse order",
+   "C": "the right letters, but in the reverse order",
    "E": "the first letter is 1 too far (miscount)"
   }
  },
@@ -79,16 +79,16 @@
   "time": 25,
   "options": {
    "A": "pe",
-   "B": "eo",
-   "C": "eq",
-   "D": "fp",
+   "B": "eq",
+   "C": "fp",
+   "D": "eo",
    "E": "ep"
   },
   "why": {
    "A": "the right letters, but in the reverse order",
-   "B": "the second letter is 1 too early (miscount)",
-   "C": "the second letter is 1 too far (miscount)",
-   "D": "the first letter is 1 too far (miscount)"
+   "B": "the second letter is 1 too far (miscount)",
+   "C": "the first letter is 1 too far (miscount)",
+   "D": "the second letter is 1 too early (miscount)"
   }
  },
  {
@@ -121,20 +121,20 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "n",
-   "B": "m",
-   "C": "l",
+   "A": "l",
+   "B": "v",
+   "C": "n",
    "D": "k",
-   "E": "v"
+   "E": "m"
   },
   "why": {
-   "A": "the letter is 2 too far",
-   "B": "the letter goes on with the step before, which is not right here",
+   "B": "the letter goes the wrong way",
+   "C": "the letter is 2 too far",
    "D": "the letter is 1 too early (miscount)",
-   "E": "the letter goes the wrong way"
+   "E": "the letter goes on with the step before, which is not right here"
   }
  },
  {
@@ -167,19 +167,19 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "A",
   "time": 25,
   "options": {
-   "A": "N15",
-   "B": "S14",
-   "C": "X14",
-   "D": "N14",
+   "A": "N14",
+   "B": "N15",
+   "C": "S14",
+   "D": "X14",
    "E": "P14"
   },
   "why": {
-   "A": "the number is 1 too far (miscount)",
-   "B": "the letter is not moved at all",
-   "C": "the letter goes the wrong way",
+   "B": "the number is 1 too far (miscount)",
+   "C": "the letter is not moved at all",
+   "D": "the letter goes the wrong way",
    "E": "the letter is 2 too far"
   }
  },
@@ -213,20 +213,20 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "ir",
-   "B": "er",
-   "C": "jr",
-   "D": "ri",
-   "E": "iv"
+   "A": "ri",
+   "B": "ir",
+   "C": "er",
+   "D": "iv",
+   "E": "jr"
   },
   "why": {
-   "B": "the first letter goes the wrong way",
-   "C": "the first letter is 1 too far (miscount)",
-   "D": "the right letters, but in the reverse order",
-   "E": "the second letter goes the wrong way"
+   "A": "the right letters, but in the reverse order",
+   "C": "the first letter goes the wrong way",
+   "D": "the second letter goes the wrong way",
+   "E": "the first letter is 1 too far (miscount)"
   }
  },
  {
@@ -263,15 +263,15 @@
   "time": 25,
   "options": {
    "A": "n",
-   "B": "o",
-   "C": "l",
+   "B": "l",
+   "C": "o",
    "D": "m",
    "E": "u"
   },
   "why": {
    "A": "the letter is 1 too far (miscount)",
-   "B": "the letter is 2 too far",
-   "C": "the letter is 1 too early (miscount)",
+   "B": "the letter is 1 too early (miscount)",
+   "C": "the letter is 2 too far",
    "E": "the letter goes the wrong way"
   }
  },
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "C",
   "time": 25,
   "options": {
    "A": "L9",
-   "B": "L13",
-   "C": "L11",
+   "B": "L11",
+   "C": "L12",
    "D": "M12",
-   "E": "L12"
+   "E": "L13"
   },
   "why": {
    "A": "the number is not moved at all",
-   "B": "the number is 1 too far (miscount)",
-   "C": "the number is 1 too early (miscount)",
-   "D": "the letter is 1 too far (miscount)"
+   "B": "the number is 1 too early (miscount)",
+   "D": "the letter is 1 too far (miscount)",
+   "E": "the number is 1 too far (miscount)"
   }
  },
  {
@@ -351,20 +351,20 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "F",
-   "B": "K",
+   "A": "Q",
+   "B": "F",
    "C": "R",
-   "D": "P",
-   "E": "Q"
+   "D": "K",
+   "E": "P"
   },
   "why": {
-   "A": "the letter goes the wrong way",
-   "B": "the letter is not moved at all",
+   "A": "the letter is 1 too far (miscount)",
+   "B": "the letter goes the wrong way",
    "C": "the letter is 2 too far",
-   "E": "the letter is 1 too far (miscount)"
+   "D": "the letter is not moved at all"
   }
  },
  {
@@ -397,20 +397,20 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "N",
-   "B": "H",
-   "C": "M",
-   "D": "K",
-   "E": "P"
+   "A": "K",
+   "B": "M",
+   "C": "H",
+   "D": "P",
+   "E": "N"
   },
   "why": {
-   "B": "the letter goes the wrong way",
-   "C": "the letter is 1 too early (miscount)",
-   "D": "the letter is not moved at all",
-   "E": "the letter is 2 too far"
+   "A": "the letter is not moved at all",
+   "B": "the letter is 1 too early (miscount)",
+   "C": "the letter goes the wrong way",
+   "D": "the letter is 2 too far"
   }
  },
  {
@@ -443,20 +443,20 @@
   "img": null,
   "width": 60,
   "no": 10,
-  "key": "C",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "PK",
-   "B": "KQ",
-   "C": "KP",
-   "D": "KR",
-   "E": "KO"
+   "A": "KO",
+   "B": "KP",
+   "C": "PK",
+   "D": "KQ",
+   "E": "KR"
   },
   "why": {
-   "A": "the right letters, but in the reverse order",
-   "B": "the second letter is 1 too far (miscount)",
-   "D": "the second letter is 2 too far",
-   "E": "the second letter is 1 too early (miscount)"
+   "A": "the second letter is 1 too early (miscount)",
+   "C": "the right letters, but in the reverse order",
+   "D": "the second letter is 1 too far (miscount)",
+   "E": "the second letter is 2 too far"
   }
  },
  {
@@ -489,20 +489,20 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "gpti",
-   "B": "gvti",
-   "C": "itvg",
+   "A": "gvti",
+   "B": "gvtl",
+   "C": "gpti",
    "D": "ivti",
-   "E": "gvtl"
+   "E": "itvg"
   },
   "why": {
-   "A": "the second letter goes the wrong way",
-   "C": "the right letters, but in the reverse order",
+   "B": "the fourth letter is not moved at all",
+   "C": "the second letter goes the wrong way",
    "D": "the first letter is 2 too far",
-   "E": "the fourth letter is not moved at all"
+   "E": "the right letters, but in the reverse order"
   }
  },
  {
@@ -535,20 +535,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "i",
+   "A": "p",
    "B": "j",
-   "C": "p",
+   "C": "h",
    "D": "l",
-   "E": "h"
+   "E": "i"
   },
   "why": {
-   "A": "the letter is 1 too far (miscount)",
+   "A": "the letter goes the wrong way",
    "B": "the letter is 2 too far",
-   "C": "the letter goes the wrong way",
-   "D": "the letter is not moved at all"
+   "D": "the letter is not moved at all",
+   "E": "the letter is 1 too far (miscount)"
   }
  },
  {
@@ -581,20 +581,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "ltk",
-   "B": "ttk",
-   "C": "utk",
-   "D": "ktt",
-   "E": "tuk"
+   "A": "ktt",
+   "B": "utk",
+   "C": "ltk",
+   "D": "tuk",
+   "E": "ttk"
   },
   "why": {
-   "A": "the first letter goes the wrong way",
-   "C": "the first letter is 1 too far (miscount)",
-   "D": "the right letters, but in the reverse order",
-   "E": "the second letter is 1 too far (miscount)"
+   "A": "the right letters, but in the reverse order",
+   "B": "the first letter is 1 too far (miscount)",
+   "C": "the first letter goes the wrong way",
+   "D": "the second letter is 1 too far (miscount)"
   }
  },
  {
@@ -630,17 +630,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "B63",
-   "B": "C62",
+   "A": "C62",
+   "B": "C81",
    "C": "C64",
    "D": "C63",
-   "E": "C81"
+   "E": "B63"
   },
   "why": {
-   "A": "the letter is 1 too early (miscount)",
-   "B": "the number is 1 too early (miscount)",
+   "A": "the number is 1 too early (miscount)",
+   "B": "the number goes the wrong way",
    "C": "the number is 1 too far (miscount)",
-   "E": "the number goes the wrong way"
+   "E": "the letter is 1 too early (miscount)"
   }
  },
  {
@@ -673,20 +673,20 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "I",
-   "B": "O",
-   "C": "N",
-   "D": "P",
-   "E": "G"
+   "A": "P",
+   "B": "N",
+   "C": "I",
+   "D": "G",
+   "E": "O"
   },
   "why": {
-   "A": "the letter is not moved at all",
-   "B": "the letter is 1 too far (miscount)",
-   "D": "the letter is 2 too far",
-   "E": "the letter goes on with the step before, which is not right here"
+   "A": "the letter is 2 too far",
+   "C": "the letter is not moved at all",
+   "D": "the letter goes on with the step before, which is not right here",
+   "E": "the letter is 1 too far (miscount)"
   }
  },
  {
@@ -719,20 +719,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "QN",
-   "B": "PN",
-   "C": "NP",
-   "D": "BN",
-   "E": "IN"
+   "A": "NP",
+   "B": "BN",
+   "C": "PN",
+   "D": "IN",
+   "E": "QN"
   },
   "why": {
-   "A": "the first letter is 1 too far (miscount)",
-   "C": "the right letters, but in the reverse order",
-   "D": "the first letter goes the wrong way",
-   "E": "the first letter is not moved at all"
+   "A": "the right letters, but in the reverse order",
+   "B": "the first letter goes the wrong way",
+   "D": "the first letter is not moved at all",
+   "E": "the first letter is 1 too far (miscount)"
   }
  },
  {
@@ -765,20 +765,20 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "LW",
-   "B": "LO",
-   "C": "OL",
-   "D": "LS",
-   "E": "DO"
+   "A": "OL",
+   "B": "LS",
+   "C": "DO",
+   "D": "LO",
+   "E": "LW"
   },
   "why": {
-   "A": "the second letter goes the wrong way",
-   "C": "the right letters, but in the reverse order",
-   "D": "the second letter is not moved at all",
-   "E": "the first letter goes the wrong way"
+   "A": "the right letters, but in the reverse order",
+   "B": "the second letter is not moved at all",
+   "C": "the first letter goes the wrong way",
+   "E": "the second letter goes the wrong way"
   }
  },
  {
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "ohm",
-   "B": "qnm",
-   "C": "nnm",
-   "D": "onm",
-   "E": "mno"
+   "A": "mno",
+   "B": "nnm",
+   "C": "onm",
+   "D": "qnm",
+   "E": "ohm"
   },
   "why": {
-   "A": "the second letter goes the wrong way",
-   "B": "the first letter is 2 too far",
-   "C": "the first letter is 1 too early (miscount)",
-   "E": "the right letters, but in the reverse order"
+   "A": "the right letters, but in the reverse order",
+   "B": "the first letter is 1 too early (miscount)",
+   "D": "the first letter is 2 too far",
+   "E": "the second letter goes the wrong way"
   }
  },
  {
@@ -857,18 +857,18 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "lql",
-   "B": "kql",
-   "C": "lqk",
+   "A": "lqk",
+   "B": "lql",
+   "C": "kql",
    "D": "lqf",
    "E": "lqa"
   },
   "why": {
-   "A": "the third letter is 1 too far (miscount)",
-   "B": "the right letters, but in the reverse order",
+   "B": "the third letter is 1 too far (miscount)",
+   "C": "the right letters, but in the reverse order",
    "D": "the third letter is not moved at all",
    "E": "the third letter goes the wrong way"
   }
@@ -903,20 +903,20 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "KL23",
-   "B": "LL23",
-   "C": "CL23",
+   "A": "CL23",
+   "B": "KL23",
+   "C": "KK23",
    "D": "JL23",
-   "E": "KK23"
+   "E": "LL23"
   },
   "why": {
-   "B": "the first letter is 1 too far (miscount)",
-   "C": "the first letter goes the wrong way",
+   "A": "the first letter goes the wrong way",
+   "C": "the second letter is 1 too early (miscount)",
    "D": "the first letter goes on with the step before, which is not right here",
-   "E": "the second letter is 1 too early (miscount)"
+   "E": "the first letter is 1 too far (miscount)"
   }
  },
  {
@@ -949,19 +949,19 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "PL",
-   "B": "LP",
+   "A": "KP",
+   "B": "PL",
    "C": "NP",
-   "D": "KP",
+   "D": "LP",
    "E": "LR"
   },
   "why": {
-   "A": "the right letters, but in the reverse order",
+   "A": "the first letter goes on with the step before, which is not right here",
+   "B": "the right letters, but in the reverse order",
    "C": "the first letter is 2 too far",
-   "D": "the first letter goes on with the step before, which is not right here",
    "E": "the second letter is 2 too far"
   }
  },
@@ -998,17 +998,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "IN",
-   "B": "NU",
-   "C": "NJ",
+   "A": "RI",
+   "B": "IN",
+   "C": "NU",
    "D": "NI",
-   "E": "RI"
+   "E": "NJ"
   },
   "why": {
-   "A": "the right letters, but in the reverse order",
-   "B": "the second letter goes the wrong way",
-   "C": "the second letter is 1 too far (miscount)",
-   "E": "the first letter is not moved at all"
+   "A": "the first letter is not moved at all",
+   "B": "the right letters, but in the reverse order",
+   "C": "the second letter goes the wrong way",
+   "E": "the second letter is 1 too far (miscount)"
   }
  },
  {
@@ -1041,19 +1041,19 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "iuu",
-   "B": "itu",
-   "C": "ntu",
-   "D": "uti",
+   "A": "itu",
+   "B": "iuu",
+   "C": "uti",
+   "D": "ntu",
    "E": "inu"
   },
   "why": {
-   "A": "the second letter is 1 too far (miscount)",
-   "C": "the first letter is not moved at all",
-   "D": "the right letters, but in the reverse order",
+   "B": "the second letter is 1 too far (miscount)",
+   "C": "the right letters, but in the reverse order",
+   "D": "the first letter is not moved at all",
    "E": "the second letter goes the wrong way"
   }
  },
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "IH",
-   "B": "IG",
-   "C": "GI",
-   "D": "HI",
-   "E": "II"
+   "B": "II",
+   "C": "HI",
+   "D": "IG",
+   "E": "GI"
   },
   "why": {
    "A": "the second letter is 1 too early (miscount)",
-   "B": "the second letter goes on with the step before, which is not right here",
-   "C": "the first letter is not moved at all",
-   "D": "the first letter is 1 too early (miscount)"
+   "C": "the first letter is 1 too early (miscount)",
+   "D": "the second letter goes on with the step before, which is not right here",
+   "E": "the first letter is not moved at all"
   }
  },
  {
@@ -1133,20 +1133,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "oen",
-   "B": "ofo",
-   "C": "ofn",
+   "A": "ofo",
+   "B": "oen",
+   "C": "ofm",
    "D": "nfo",
-   "E": "ofm"
+   "E": "ofn"
   },
   "why": {
-   "A": "the second letter is 1 too early (miscount)",
-   "B": "the third letter is 1 too far (miscount)",
-   "D": "the right letters, but in the reverse order",
-   "E": "the third letter is 1 too early (miscount)"
+   "A": "the third letter is 1 too far (miscount)",
+   "B": "the second letter is 1 too early (miscount)",
+   "C": "the third letter is 1 too early (miscount)",
+   "D": "the right letters, but in the reverse order"
   }
  },
  {
@@ -1179,20 +1179,20 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "RW",
-   "B": "PW",
-   "C": "WP",
-   "D": "PX",
-   "E": "PO"
+   "A": "PW",
+   "B": "WP",
+   "C": "PX",
+   "D": "PO",
+   "E": "RW"
   },
   "why": {
-   "A": "the first letter is 2 too far",
-   "C": "the right letters, but in the reverse order",
-   "D": "the second letter is 1 too far (miscount)",
-   "E": "the second letter goes the wrong way"
+   "B": "the right letters, but in the reverse order",
+   "C": "the second letter is 1 too far (miscount)",
+   "D": "the second letter goes the wrong way",
+   "E": "the first letter is 2 too far"
   }
  },
  {
@@ -1225,20 +1225,20 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "wich",
-   "B": "whch",
-   "C": "wikh",
-   "D": "yich",
-   "E": "hciw"
+   "A": "hciw",
+   "B": "wikh",
+   "C": "whch",
+   "D": "wich",
+   "E": "yich"
   },
   "why": {
-   "B": "the second letter is 1 too early (miscount)",
-   "C": "the third letter goes the wrong way",
-   "D": "the first letter is 2 too far",
-   "E": "the right letters, but in the reverse order"
+   "A": "the right letters, but in the reverse order",
+   "B": "the third letter goes the wrong way",
+   "C": "the second letter is 1 too early (miscount)",
+   "E": "the first letter is 2 too far"
   }
  },
  {
@@ -1274,17 +1274,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "sjt",
-   "B": "tjq",
+   "A": "tjq",
+   "B": "sjt",
    "C": "qjt",
-   "D": "rjt",
-   "E": "qlt"
+   "D": "qlt",
+   "E": "rjt"
   },
   "why": {
-   "A": "the first letter is 2 too far",
-   "B": "the right letters, but in the reverse order",
-   "D": "the first letter is 1 too far (miscount)",
-   "E": "the second letter is 2 too far"
+   "A": "the right letters, but in the reverse order",
+   "B": "the first letter is 2 too far",
+   "D": "the second letter is 2 too far",
+   "E": "the first letter is 1 too far (miscount)"
   }
  },
  {
@@ -1317,20 +1317,20 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "mqn",
-   "B": "moj",
-   "C": "mon",
-   "D": "mgn",
-   "E": "nom"
+   "B": "nom",
+   "C": "mgn",
+   "D": "moj",
+   "E": "mon"
   },
   "why": {
    "A": "the second letter is 2 too far",
-   "B": "the third letter is not moved at all",
-   "D": "the second letter goes the wrong way",
-   "E": "the right letters, but in the reverse order"
+   "B": "the right letters, but in the reverse order",
+   "C": "the second letter goes the wrong way",
+   "D": "the third letter is not moved at all"
   }
  },
  {
@@ -1363,20 +1363,20 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "P48",
-   "B": "V48",
-   "C": "U50",
-   "D": "U48",
-   "E": "U47"
+   "A": "U47",
+   "B": "U48",
+   "C": "V48",
+   "D": "P48",
+   "E": "U50"
   },
   "why": {
-   "A": "the letter is not moved at all",
-   "B": "the letter is 1 too far (miscount)",
-   "C": "the number is 2 too far",
-   "E": "the number is 1 too early (miscount)"
+   "A": "the number is 1 too early (miscount)",
+   "C": "the letter is 1 too far (miscount)",
+   "D": "the letter is not moved at all",
+   "E": "the number is 2 too far"
   }
  },
  {
@@ -1409,20 +1409,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "KM23",
-   "B": "ML23",
-   "C": "KL19",
-   "D": "EL23",
-   "E": "KL23"
+   "A": "EL23",
+   "B": "KM23",
+   "C": "ML23",
+   "D": "KL23",
+   "E": "KL19"
   },
   "why": {
-   "A": "the second letter is 1 too far (miscount)",
-   "B": "the first letter is 2 too far",
-   "C": "the number is not moved at all",
-   "D": "the first letter goes the wrong way"
+   "A": "the first letter goes the wrong way",
+   "B": "the second letter is 1 too far (miscount)",
+   "C": "the first letter is 2 too far",
+   "E": "the number is not moved at all"
   }
  },
  {
@@ -1455,20 +1455,20 @@
   "img": null,
   "width": 60,
   "no": 32,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "atp",
    "B": "ptz",
-   "C": "pta",
+   "C": "ptb",
    "D": "pha",
-   "E": "ptb"
+   "E": "pta"
   },
   "why": {
    "A": "the right letters, but in the reverse order",
    "B": "the third letter is 1 too early (miscount)",
-   "D": "the second letter goes the wrong way",
-   "E": "the third letter is 1 too far (miscount)"
+   "C": "the third letter is 1 too far (miscount)",
+   "D": "the second letter goes the wrong way"
   }
  },
  {
@@ -1501,20 +1501,20 @@
   "img": null,
   "width": 60,
   "no": 33,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "TN",
-   "B": "SM",
+   "A": "SN",
+   "B": "TN",
    "C": "NS",
-   "D": "SO",
-   "E": "SN"
+   "D": "SM",
+   "E": "SO"
   },
   "why": {
-   "A": "the first letter is 1 too far (miscount)",
-   "B": "the second letter is 1 too early (miscount)",
+   "B": "the first letter is 1 too far (miscount)",
    "C": "the right letters, but in the reverse order",
-   "D": "the second letter is 1 too far (miscount)"
+   "D": "the second letter is 1 too early (miscount)",
+   "E": "the second letter is 1 too far (miscount)"
   }
  },
  {
@@ -1547,20 +1547,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "vxe",
-   "B": "vxf",
-   "C": "exv",
-   "D": "vxi",
-   "E": "uxe"
+   "A": "uxe",
+   "B": "vxi",
+   "C": "vxe",
+   "D": "vxf",
+   "E": "exv"
   },
   "why": {
-   "B": "the third letter is 1 too far (miscount)",
-   "C": "the right letters, but in the reverse order",
-   "D": "the third letter is not moved at all",
-   "E": "the first letter goes on with the step before, which is not right here"
+   "A": "the first letter goes on with the step before, which is not right here",
+   "B": "the third letter is not moved at all",
+   "D": "the third letter is 1 too far (miscount)",
+   "E": "the right letters, but in the reverse order"
   }
  },
  {
@@ -1593,20 +1593,20 @@
   "img": null,
   "width": 60,
   "no": 35,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "T22",
+   "A": "R22",
    "B": "J22",
-   "C": "R22",
-   "D": "N22",
-   "E": "S22"
+   "C": "T22",
+   "D": "S22",
+   "E": "N22"
   },
   "why": {
-   "A": "the letter is 2 too far",
    "B": "the letter goes the wrong way",
-   "D": "the letter is not moved at all",
-   "E": "the letter is 1 too far (miscount)"
+   "C": "the letter is 2 too far",
+   "D": "the letter is 1 too far (miscount)",
+   "E": "the letter is not moved at all"
   }
  },
  {
@@ -1639,20 +1639,20 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "J54R",
-   "B": "J54S",
-   "C": "J56R",
-   "D": "J54Q",
-   "E": "J54J"
+   "A": "J54Q",
+   "B": "J54R",
+   "C": "J54S",
+   "D": "J54J",
+   "E": "J56R"
   },
   "why": {
-   "B": "the second letter is 1 too far (miscount)",
-   "C": "the number is 2 too far",
-   "D": "the second letter is 1 too early (miscount)",
-   "E": "the second letter goes the wrong way"
+   "A": "the second letter is 1 too early (miscount)",
+   "C": "the second letter is 1 too far (miscount)",
+   "D": "the second letter goes the wrong way",
+   "E": "the number is 2 too far"
   }
  },
  {
@@ -1685,20 +1685,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "J",
-   "B": "C",
-   "C": "G",
-   "D": "I",
-   "E": "K"
+   "A": "I",
+   "B": "G",
+   "C": "J",
+   "D": "K",
+   "E": "C"
   },
   "why": {
-   "A": "the letter is 1 too early (miscount)",
-   "B": "the letter goes the wrong way",
-   "C": "the letter is not moved at all",
-   "D": "the letter goes on with the step before, which is not right here"
+   "A": "the letter goes on with the step before, which is not right here",
+   "B": "the letter is not moved at all",
+   "C": "the letter is 1 too early (miscount)",
+   "E": "the letter goes the wrong way"
   }
  },
  {
@@ -1735,16 +1735,16 @@
   "time": 45,
   "options": {
    "A": "K26R",
-   "B": "K26N",
+   "B": "K28L",
    "C": "K26L",
-   "D": "K28L",
-   "E": "L26L"
+   "D": "L26L",
+   "E": "K26N"
   },
   "why": {
    "A": "the second letter goes the wrong way",
-   "B": "the second letter is 2 too far",
-   "D": "the number is 2 too far",
-   "E": "the first letter is 1 too far (miscount)"
+   "B": "the number is 2 too far",
+   "D": "the first letter is 1 too far (miscount)",
+   "E": "the second letter is 2 too far"
   }
  },
  {
@@ -1777,20 +1777,20 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "TU",
+   "A": "NU",
    "B": "TV",
    "C": "UT",
-   "D": "NU",
-   "E": "UU"
+   "D": "UU",
+   "E": "TU"
   },
   "why": {
+   "A": "the first letter goes the wrong way",
    "B": "the second letter is 1 too far (miscount)",
    "C": "the right letters, but in the reverse order",
-   "D": "the first letter goes the wrong way",
-   "E": "the first letter is 1 too far (miscount)"
+   "D": "the first letter is 1 too far (miscount)"
   }
  },
  {
@@ -1823,20 +1823,20 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "W40",
-   "B": "Q20",
-   "C": "T40",
-   "D": "Q40",
-   "E": "R40"
+   "A": "Q20",
+   "B": "R40",
+   "C": "Q40",
+   "D": "T40",
+   "E": "W40"
   },
   "why": {
-   "A": "the letter goes the wrong way",
-   "B": "the number is not moved at all",
-   "C": "the letter is not moved at all",
-   "E": "the letter is 1 too far (miscount)"
+   "A": "the number is not moved at all",
+   "B": "the letter is 1 too far (miscount)",
+   "D": "the letter is not moved at all",
+   "E": "the letter goes the wrong way"
   }
  },
  {
@@ -1873,16 +1873,16 @@
   "time": 45,
   "options": {
    "A": "K81",
-   "B": "J81",
+   "B": "I121",
    "C": "I83",
    "D": "I81",
-   "E": "I121"
+   "E": "J81"
   },
   "why": {
    "A": "the letter is not moved at all",
-   "B": "the letter is 1 too far (miscount)",
+   "B": "the number is not moved at all",
    "C": "the number is 2 too far",
-   "E": "the number is not moved at all"
+   "E": "the letter is 1 too far (miscount)"
   }
  },
  {
@@ -1915,20 +1915,20 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "OL",
-   "B": "OM",
-   "C": "MO",
-   "D": "CM",
-   "E": "PM"
+   "B": "MO",
+   "C": "OM",
+   "D": "PM",
+   "E": "CM"
   },
   "why": {
    "A": "the second letter is 1 too early (miscount)",
-   "C": "the right letters, but in the reverse order",
-   "D": "the first letter goes the wrong way",
-   "E": "the first letter is 1 too far (miscount)"
+   "B": "the right letters, but in the reverse order",
+   "D": "the first letter is 1 too far (miscount)",
+   "E": "the first letter goes the wrong way"
   }
  },
  {
@@ -1961,20 +1961,20 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "fvm",
+   "A": "mvf",
    "B": "fvn",
    "C": "fvl",
-   "D": "mvf",
-   "E": "fxm"
+   "D": "fxm",
+   "E": "fvm"
   },
   "why": {
+   "A": "the right letters, but in the reverse order",
    "B": "the third letter is 1 too far (miscount)",
    "C": "the third letter is not moved at all",
-   "D": "the right letters, but in the reverse order",
-   "E": "the second letter is 2 too far"
+   "D": "the second letter is 2 too far"
   }
  },
  {
@@ -2007,20 +2007,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "QK",
-   "B": "JQ",
-   "C": "KR",
-   "D": "QQ",
-   "E": "KQ"
+   "A": "QQ",
+   "B": "KR",
+   "C": "QK",
+   "D": "KQ",
+   "E": "JQ"
   },
   "why": {
-   "A": "the right letters, but in the reverse order",
-   "B": "the first letter is 1 too early (miscount)",
-   "C": "the second letter goes on with the step before, which is not right here",
-   "D": "the first letter goes the wrong way"
+   "A": "the first letter goes the wrong way",
+   "B": "the second letter goes on with the step before, which is not right here",
+   "C": "the right letters, but in the reverse order",
+   "E": "the first letter is 1 too early (miscount)"
   }
  },
  {
@@ -2053,20 +2053,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "lgl",
-   "B": "lfl",
-   "C": "egl",
-   "D": "lgi",
-   "E": "lcl"
+   "A": "egl",
+   "B": "lgl",
+   "C": "lfl",
+   "D": "lcl",
+   "E": "lgi"
   },
   "why": {
-   "B": "the second letter is 1 too early (miscount)",
-   "C": "the first letter is not moved at all",
-   "D": "the third letter is not moved at all",
-   "E": "the second letter is not moved at all"
+   "A": "the first letter is not moved at all",
+   "C": "the second letter is 1 too early (miscount)",
+   "D": "the second letter is not moved at all",
+   "E": "the third letter is not moved at all"
   }
  },
  {
@@ -2099,20 +2099,20 @@
   "img": null,
   "width": 60,
   "no": 46,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "LO",
-   "B": "MN",
-   "C": "NL",
-   "D": "LN",
-   "E": "LP"
+   "A": "LN",
+   "B": "NL",
+   "C": "LP",
+   "D": "LO",
+   "E": "MN"
   },
   "why": {
-   "A": "the second letter goes on with the step before, which is not right here",
-   "B": "the first letter is 1 too far (miscount)",
-   "C": "the right letters, but in the reverse order",
-   "E": "the second letter is 2 too far"
+   "B": "the right letters, but in the reverse order",
+   "C": "the second letter is 2 too far",
+   "D": "the second letter goes on with the step before, which is not right here",
+   "E": "the first letter is 1 too far (miscount)"
   }
  },
  {
@@ -2148,17 +2148,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "U",
+   "A": "R",
    "B": "W",
    "C": "V",
-   "D": "R",
-   "E": "X"
+   "D": "X",
+   "E": "U"
   },
   "why": {
-   "A": "the letter is 1 too early (miscount)",
+   "A": "the letter goes the wrong way",
    "B": "the letter is 1 too far (miscount)",
-   "D": "the letter goes the wrong way",
-   "E": "the letter is 2 too far"
+   "D": "the letter is 2 too far",
+   "E": "the letter is 1 too early (miscount)"
   }
  },
  {
@@ -2191,20 +2191,20 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "I64",
-   "B": "H64",
-   "C": "H66",
-   "D": "H41",
-   "E": "H65"
+   "B": "H41",
+   "C": "H65",
+   "D": "H64",
+   "E": "H66"
   },
   "why": {
    "A": "the letter is 1 too far (miscount)",
-   "C": "the number is 2 too far",
-   "D": "the number goes on with the step before, which is not right here",
-   "E": "the number is 1 too far (miscount)"
+   "B": "the number goes on with the step before, which is not right here",
+   "C": "the number is 1 too far (miscount)",
+   "E": "the number is 2 too far"
   }
  },
  {
@@ -2237,20 +2237,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "e",
+   "A": "k",
    "B": "o",
-   "C": "k",
+   "C": "n",
    "D": "p",
-   "E": "n"
+   "E": "e"
   },
   "why": {
-   "A": "the letter goes on with the step before, which is not right here",
+   "A": "the letter is not moved at all",
    "B": "the letter is 1 too far (miscount)",
-   "C": "the letter is not moved at all",
-   "D": "the letter is 2 too far"
+   "D": "the letter is 2 too far",
+   "E": "the letter goes on with the step before, which is not right here"
   }
  },
  {
@@ -2283,20 +2283,20 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "kmv",
-   "B": "kmo",
-   "C": "hmp",
-   "D": "kmp",
-   "E": "pmk"
+   "A": "kmo",
+   "B": "hmp",
+   "C": "kmv",
+   "D": "pmk",
+   "E": "kmp"
   },
   "why": {
-   "A": "the third letter goes the wrong way",
-   "B": "the third letter is 1 too early (miscount)",
-   "C": "the first letter is not moved at all",
-   "E": "the right letters, but in the reverse order"
+   "A": "the third letter is 1 too early (miscount)",
+   "B": "the first letter is not moved at all",
+   "C": "the third letter goes the wrong way",
+   "D": "the right letters, but in the reverse order"
   }
  },
  {
@@ -2329,20 +2329,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "IM",
-   "B": "JI",
-   "C": "IP",
-   "D": "IJ",
-   "E": "JJ"
+   "A": "IJ",
+   "B": "IM",
+   "C": "JI",
+   "D": "JJ",
+   "E": "IP"
   },
   "why": {
-   "A": "the second letter is not moved at all",
-   "B": "the right letters, but in the reverse order",
-   "C": "the second letter goes the wrong way",
-   "E": "the first letter is 1 too far (miscount)"
+   "B": "the second letter is not moved at all",
+   "C": "the right letters, but in the reverse order",
+   "D": "the first letter is 1 too far (miscount)",
+   "E": "the second letter goes the wrong way"
   }
  },
  {
@@ -2378,17 +2378,17 @@
   "key": "B",
   "time": 75,
   "options": {
-   "A": "FF24",
+   "A": "FD10",
    "B": "FD24",
-   "C": "ED24",
-   "D": "FD28",
-   "E": "FD10"
+   "C": "FF24",
+   "D": "ED24",
+   "E": "FD28"
   },
   "why": {
-   "A": "the second letter is 2 too far",
-   "C": "the first letter is 1 too early (miscount)",
-   "D": "goes on with the last step, − 2, for the number",
-   "E": "adds the places instead of multiplying"
+   "A": "adds the places instead of multiplying",
+   "C": "the second letter is 2 too far",
+   "D": "the first letter is 1 too early (miscount)",
+   "E": "goes on with the last step, − 2, for the number"
   }
  },
  {
@@ -2425,16 +2425,16 @@
   "time": 75,
   "options": {
    "A": "TS",
-   "B": "MS",
-   "C": "SQ",
-   "D": "PS",
+   "B": "PS",
+   "C": "MS",
+   "D": "SQ",
    "E": "SS"
   },
   "why": {
    "A": "the first letter is 1 too far (miscount)",
-   "B": "the first letter goes the wrong way",
-   "C": "the second letter goes on with the step before, which is not right here",
-   "D": "the first letter is not moved at all"
+   "B": "the first letter is not moved at all",
+   "C": "the first letter goes the wrong way",
+   "D": "the second letter goes on with the step before, which is not right here"
   }
  },
  {
@@ -2467,20 +2467,20 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "LU",
-   "B": "MU",
+   "A": "LE",
+   "B": "LU",
    "C": "LM",
    "D": "UL",
-   "E": "LE"
+   "E": "MU"
   },
   "why": {
-   "B": "the first letter is 1 too far (miscount)",
+   "A": "the second letter goes the wrong way",
    "C": "the second letter is not moved at all",
    "D": "the right letters, but in the reverse order",
-   "E": "the second letter goes the wrong way"
+   "E": "the first letter is 1 too far (miscount)"
   }
  },
  {
@@ -2513,20 +2513,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "gdj",
-   "B": "kcj",
-   "C": "kdk",
-   "D": "jdk",
-   "E": "kdj"
+   "A": "kdj",
+   "B": "kdk",
+   "C": "jdk",
+   "D": "gdj",
+   "E": "kcj"
   },
   "why": {
-   "A": "the first letter is not moved at all",
-   "B": "the second letter is 1 too early (miscount)",
-   "C": "the third letter is 1 too far (miscount)",
-   "D": "the right letters, but in the reverse order"
+   "B": "the third letter is 1 too far (miscount)",
+   "C": "the right letters, but in the reverse order",
+   "D": "the first letter is not moved at all",
+   "E": "the second letter is 1 too early (miscount)"
   }
  },
  {
@@ -2559,20 +2559,20 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "EJ35",
-   "B": "CJ35",
-   "C": "TJ35",
+   "A": "TJ35",
+   "B": "EJ35",
+   "C": "CJ37",
    "D": "CI35",
-   "E": "CJ37"
+   "E": "CJ35"
   },
   "why": {
-   "A": "the first letter is 2 too far",
-   "C": "the first letter is not moved at all",
-   "D": "the second letter is 1 too early (miscount)",
-   "E": "the number is 2 too far"
+   "A": "the first letter is not moved at all",
+   "B": "the first letter is 2 too far",
+   "C": "the number is 2 too far",
+   "D": "the second letter is 1 too early (miscount)"
   }
  },
  {
@@ -2605,20 +2605,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "kak",
-   "B": "lak",
-   "C": "jzk",
-   "D": "kaj",
-   "E": "jak"
+   "A": "kaj",
+   "B": "jak",
+   "C": "kak",
+   "D": "lak",
+   "E": "jzk"
   },
   "why": {
-   "A": "the first letter is 1 too far (miscount)",
-   "B": "the first letter is 2 too far",
-   "C": "the second letter goes on with the step before, which is not right here",
-   "D": "the right letters, but in the reverse order"
+   "A": "the right letters, but in the reverse order",
+   "C": "the first letter is 1 too far (miscount)",
+   "D": "the first letter is 2 too far",
+   "E": "the second letter goes on with the step before, which is not right here"
   }
  },
  {
@@ -2651,18 +2651,18 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "PR",
+   "A": "RP",
    "B": "RQ",
-   "C": "RP",
+   "C": "PR",
    "D": "DP",
    "E": "RX"
   },
   "why": {
-   "A": "the right letters, but in the reverse order",
    "B": "the second letter is 1 too far (miscount)",
+   "C": "the right letters, but in the reverse order",
    "D": "the first letter goes the wrong way",
    "E": "the second letter goes the wrong way"
   }
@@ -2700,16 +2700,16 @@
   "key": "B",
   "time": 75,
   "options": {
-   "A": "UD89",
+   "A": "UD88",
    "B": "UD87",
    "C": "ED87",
-   "D": "UD88",
+   "D": "UD89",
    "E": "UD98"
   },
   "why": {
-   "A": "the number is 2 too far",
+   "A": "the number is 1 too far (miscount)",
    "C": "the first letter goes the wrong way",
-   "D": "the number is 1 too far (miscount)",
+   "D": "the number is 2 too far",
    "E": "the number is not moved at all"
   }
  },
@@ -2743,18 +2743,18 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "IG63",
-   "B": "GG63",
-   "C": "II63",
+   "A": "GG63",
+   "B": "II63",
+   "C": "IG63",
    "D": "IG16",
    "E": "IG42"
   },
   "why": {
-   "B": "the first letter is not moved at all",
-   "C": "the second letter is 2 too far",
+   "A": "the first letter is not moved at all",
+   "B": "the second letter is 2 too far",
    "D": "adds the places instead of multiplying",
    "E": "the number is not moved at all"
   }

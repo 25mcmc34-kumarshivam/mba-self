@@ -29,18 +29,18 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "÷",
-   "B": "+",
-   "C": "No sign fits",
+   "A": "No sign fits",
+   "B": "÷",
+   "C": "+",
    "D": "−",
    "E": "×"
   },
   "why": {
-   "B": "gives 52",
-   "C": "÷ gives 11",
+   "A": "÷ gives 11",
+   "C": "gives 52",
    "D": "gives 30",
    "E": "gives 371"
   }
@@ -78,17 +78,17 @@
   "key": "E",
   "time": 25,
   "options": {
-   "A": "5",
+   "A": "7",
    "B": "8",
-   "C": "16",
-   "D": "7",
+   "C": "5",
+   "D": "16",
    "E": "6"
   },
   "why": {
    "A": "slip of 1",
    "B": "slip of 2",
-   "C": "slip of 10",
-   "D": "slip of 1"
+   "C": "slip of 1",
+   "D": "slip of 10"
   }
  },
  {
@@ -121,19 +121,19 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "19",
-   "B": "10",
-   "C": "9",
-   "D": "22",
+   "A": "10",
+   "B": "22",
+   "C": "19",
+   "D": "9",
    "E": "8"
   },
   "why": {
-   "A": "slip of 10",
-   "B": "slip of 1",
-   "D": "takes × for −",
+   "A": "slip of 1",
+   "B": "takes × for −",
+   "C": "slip of 10",
    "E": "slip of 1"
   }
  },
@@ -167,19 +167,19 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "C",
   "time": 25,
   "options": {
    "A": "× and ÷",
-   "B": "+ and ×",
-   "C": "+ and ÷",
-   "D": "+ and −",
+   "B": "+ and ÷",
+   "C": "+ and −",
+   "D": "+ and ×",
    "E": "− and ÷"
   },
   "why": {
    "A": "gives −565 instead of 9",
-   "B": "gives 4 instead of 9",
-   "C": "gives no whole number instead of 9",
+   "B": "gives no whole number instead of 9",
+   "D": "gives 4 instead of 9",
    "E": "gives no whole number instead of 9"
   }
  },
@@ -213,20 +213,20 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "×",
-   "B": "+",
-   "C": "No sign fits",
+   "A": "÷",
+   "B": "No sign fits",
+   "C": "+",
    "D": "−",
-   "E": "÷"
+   "E": "×"
   },
   "why": {
-   "B": "gives 33",
-   "C": "× gives 112",
-   "D": "gives 21",
-   "E": "gives 77/6"
+   "A": "gives 77/6",
+   "B": "× gives 112",
+   "C": "gives 33",
+   "D": "gives 21"
   }
  },
  {
@@ -259,20 +259,20 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "2",
+   "A": "26",
    "B": "45",
-   "C": "26",
-   "D": "1",
-   "E": "20"
+   "C": "20",
+   "D": "2",
+   "E": "1"
   },
   "why": {
-   "A": "slip of 1",
+   "A": "changes only the sign ×",
    "B": "calculates with the printed signs",
-   "C": "changes only the sign ×",
-   "E": "changes only the sign +"
+   "C": "changes only the sign +",
+   "D": "slip of 1"
   }
  },
  {
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "+ and ×",
-   "B": "+ and ÷",
-   "C": "− and ÷",
-   "D": "+ and −",
-   "E": "− and ×"
+   "A": "− and ÷",
+   "B": "− and ×",
+   "C": "+ and −",
+   "D": "+ and ×",
+   "E": "+ and ÷"
   },
   "why": {
-   "A": "gives 19 instead of 107",
-   "B": "gives −9 instead of 107",
-   "C": "gives no whole number instead of 107",
-   "D": "gives 68 instead of 107"
+   "A": "gives no whole number instead of 107",
+   "C": "gives 68 instead of 107",
+   "D": "gives 19 instead of 107",
+   "E": "gives −9 instead of 107"
   }
  },
  {
@@ -351,20 +351,20 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "90",
-   "B": "24",
-   "C": "73",
-   "D": "72",
-   "E": "71"
+   "A": "24",
+   "B": "73",
+   "C": "90",
+   "D": "71",
+   "E": "72"
   },
   "why": {
-   "A": "works from left to right without the order of × and ÷",
-   "B": "takes + for ×",
-   "C": "slip of 1",
-   "E": "slip of 1"
+   "A": "takes + for ×",
+   "B": "slip of 1",
+   "C": "works from left to right without the order of × and ÷",
+   "D": "slip of 1"
   }
  },
  {
@@ -401,16 +401,16 @@
   "time": 25,
   "options": {
    "A": "20",
-   "B": "21",
+   "B": "17",
    "C": "19",
-   "D": "17",
-   "E": "25"
+   "D": "25",
+   "E": "21"
   },
   "why": {
-   "B": "slip of 1",
+   "B": "changes only the sign −",
    "C": "slip of 1",
-   "D": "changes only the sign −",
-   "E": "takes × for +"
+   "D": "takes × for +",
+   "E": "slip of 1"
   }
  },
  {
@@ -446,17 +446,17 @@
   "key": "C",
   "time": 25,
   "options": {
-   "A": "1260",
-   "B": "285",
+   "A": "285",
+   "B": "34",
    "C": "99",
    "D": "117",
-   "E": "34"
+   "E": "1260"
   },
   "why": {
-   "A": "changes + to ×, but not × to +",
-   "B": "printed signs from left to right",
+   "A": "printed signs from left to right",
+   "B": "changes × to +, but not + to ×",
    "D": "calculates with the printed signs",
-   "E": "changes × to +, but not + to ×"
+   "E": "changes + to ×, but not × to +"
   }
  },
  {
@@ -489,20 +489,20 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "3 + 5 × 9",
-   "B": "15 + 8 − 19",
-   "C": "5 × 15 + 2",
-   "D": "40 ÷ 8 × 5",
-   "E": "16 − 39 ÷ 13"
+   "B": "16 − 39 ÷ 13",
+   "C": "40 ÷ 8 × 5",
+   "D": "15 + 8 − 19",
+   "E": "5 × 15 + 2"
   },
   "why": {
    "A": "gives 24",
-   "C": "gives 35; it is the largest only with the printed signs",
-   "D": "gives 10",
-   "E": "gives 13"
+   "B": "gives 13",
+   "C": "gives 10",
+   "E": "gives 35; it is the largest only with the printed signs"
   }
  },
  {
@@ -538,17 +538,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "+ and ×",
-   "B": "× and ÷",
-   "C": "+ and −",
-   "D": "+ and ÷",
+   "A": "+ and ÷",
+   "B": "+ and −",
+   "C": "× and ÷",
+   "D": "+ and ×",
    "E": "− and ×"
   },
   "why": {
-   "A": "gives −17 instead of 4",
-   "B": "gives no whole number instead of 4",
-   "C": "gives 16 instead of 4",
-   "D": "gives no whole number instead of 4"
+   "A": "gives no whole number instead of 4",
+   "B": "gives 16 instead of 4",
+   "C": "gives no whole number instead of 4",
+   "D": "gives −17 instead of 4"
   }
  },
  {
@@ -581,20 +581,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "68",
-   "B": "69",
+   "A": "69",
+   "B": "79",
    "C": "67",
    "D": "70",
-   "E": "79"
+   "E": "68"
   },
   "why": {
-   "A": "slip of 1",
+   "B": "slip of 10",
    "C": "takes + for −",
    "D": "slip of 1",
-   "E": "slip of 10"
+   "E": "slip of 1"
   }
  },
  {
@@ -627,20 +627,20 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "÷ + = ×",
-   "B": "÷ + = +",
+   "A": "÷ × = −",
+   "B": "÷ + = −",
    "C": "÷ + = ÷",
-   "D": "÷ + = −",
-   "E": "÷ × = −"
+   "D": "÷ + = +",
+   "E": "÷ + = ×"
   },
   "why": {
-   "A": "the two sides are 7 and 198",
-   "B": "the two sides are 7 and 29",
+   "A": "the two sides are 12 and 7",
    "C": "the two sides are 7 and 18/11",
-   "E": "the two sides are 12 and 7"
+   "D": "the two sides are 7 and 29",
+   "E": "the two sides are 7 and 198"
   }
  },
  {
@@ -673,20 +673,20 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "3",
-   "B": "272",
-   "C": "2",
+   "A": "2",
+   "B": "3",
+   "C": "137",
    "D": "135",
-   "E": "137"
+   "E": "272"
   },
   "why": {
-   "A": "slip of 1",
-   "B": "adds the two values",
+   "B": "slip of 1",
+   "C": "gives the new value, not the change",
    "D": "gives the old value, not the change",
-   "E": "gives the new value, not the change"
+   "E": "adds the two values"
   }
  },
  {
@@ -719,19 +719,19 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "+ − ÷",
-   "B": "− ÷ +",
+   "A": "+ ÷ −",
+   "B": "+ − ÷",
    "C": "− + ÷",
-   "D": "+ ÷ −",
+   "D": "− ÷ +",
    "E": "÷ − +"
   },
   "why": {
-   "A": "gives 93 instead of 21",
+   "A": "gives 9 instead of 21",
+   "B": "gives 93 instead of 21",
    "C": "gives −63 instead of 21",
-   "D": "gives 9 instead of 21",
    "E": "gives no whole number instead of 21"
   }
  },
@@ -765,18 +765,18 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "4",
-   "B": "5",
-   "C": "6",
+   "B": "6",
+   "C": "5",
    "D": "15",
    "E": "46"
   },
   "why": {
    "A": "slip of 1",
-   "C": "slip of 1",
+   "B": "slip of 1",
    "D": "slip of 10",
    "E": "changes ÷ to +, but not + to ÷"
   }
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "81",
-   "B": "120",
-   "C": "20",
-   "D": "171",
-   "E": "30"
+   "A": "20",
+   "B": "171",
+   "C": "30",
+   "D": "81",
+   "E": "120"
   },
   "why": {
-   "A": "takes − for +",
-   "B": "forgets the brackets",
-   "C": "takes − for ÷",
-   "E": "takes × for +"
+   "A": "takes − for ÷",
+   "C": "takes × for +",
+   "D": "takes − for +",
+   "E": "forgets the brackets"
   }
  },
  {
@@ -857,20 +857,20 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "82",
+   "A": "12",
    "B": "121",
-   "C": "31",
-   "D": "12",
-   "E": "49"
+   "C": "82",
+   "D": "49",
+   "E": "31"
   },
   "why": {
-   "A": "takes ÷ for −",
+   "A": "takes × for −",
    "B": "takes + for ×",
-   "D": "takes × for −",
-   "E": "changes only the sign ×"
+   "C": "takes ÷ for −",
+   "D": "changes only the sign ×"
   }
  },
  {
@@ -903,20 +903,20 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "21 ÷ 3 + 20 = 27",
+   "A": "11 − 3 × 12 = 31",
    "B": "5 + 8 − 2 = 11",
-   "C": "9 × 12 ÷ 3 = 36",
-   "D": "11 − 3 × 12 = 31",
-   "E": "3 − 10 + 8 = 1"
+   "C": "3 − 10 + 8 = 1",
+   "D": "21 ÷ 3 + 20 = 27",
+   "E": "9 × 12 ÷ 3 = 36"
   },
   "why": {
+   "A": "11 × 3 − 12 = 21, so it does not come out",
    "B": "5 + 8 × 2 = 21, so it is right only with the printed signs",
-   "C": "9 − 12 ÷ 3 = 5, so it is right only with the printed signs",
-   "D": "11 × 3 − 12 = 21, so it does not come out",
-   "E": "3 × 10 + 8 = 38, so it is right only with the printed signs"
+   "C": "3 × 10 + 8 = 38, so it is right only with the printed signs",
+   "E": "9 − 12 ÷ 3 = 5, so it is right only with the printed signs"
   }
  },
  {
@@ -949,20 +949,20 @@
   "img": null,
   "width": 60,
   "no": 21,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "133",
-   "B": "116",
-   "C": "115",
+   "A": "115",
+   "B": "117",
+   "C": "116",
    "D": "12",
-   "E": "117"
+   "E": "133"
   },
   "why": {
-   "A": "changes − to ×, but not × to −",
-   "C": "slip of 1",
+   "A": "slip of 1",
+   "B": "slip of 1",
    "D": "calculates with the printed signs",
-   "E": "slip of 1"
+   "E": "changes − to ×, but not × to −"
   }
  },
  {
@@ -995,19 +995,19 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "9 and 17",
-   "B": "9 and 42",
-   "C": "42 and 17",
-   "D": "17 and 6",
-   "E": "9 and 6"
+   "A": "9 and 6",
+   "B": "17 and 6",
+   "C": "9 and 17",
+   "D": "9 and 42",
+   "E": "42 and 17"
   },
   "why": {
    "A": "gives no whole number instead of 19",
-   "B": "gives no whole number instead of 19",
    "C": "gives no whole number instead of 19",
+   "D": "gives no whole number instead of 19",
    "E": "gives no whole number instead of 19"
   }
  },
@@ -1041,19 +1041,19 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "61",
-   "B": "6",
-   "C": "16",
-   "D": "185",
+   "A": "185",
+   "B": "61",
+   "C": "6",
+   "D": "16",
    "E": "86"
   },
   "why": {
-   "A": "works from left to right without the order of × and ÷",
-   "C": "takes + for −",
-   "D": "changes only the sign ÷",
+   "A": "changes only the sign ÷",
+   "B": "works from left to right without the order of × and ÷",
+   "D": "takes + for −",
    "E": "takes + for ×"
   }
  },
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "÷ × +",
-   "B": "× + ÷",
+   "A": "+ × ÷",
+   "B": "× ÷ +",
    "C": "+ ÷ ×",
-   "D": "× ÷ +",
-   "E": "+ × ÷"
+   "D": "÷ × +",
+   "E": "× + ÷"
   },
   "why": {
-   "A": "gives no whole number instead of 36",
-   "B": "gives 84 instead of 36",
+   "B": "gives no whole number instead of 36",
    "C": "gives no whole number instead of 36",
-   "D": "gives no whole number instead of 36"
+   "D": "gives no whole number instead of 36",
+   "E": "gives 84 instead of 36"
   }
  },
  {
@@ -1133,20 +1133,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "27",
-   "B": "20",
-   "C": "44",
-   "D": "50",
-   "E": "40"
+   "A": "40",
+   "B": "44",
+   "C": "50",
+   "D": "20",
+   "E": "27"
   },
   "why": {
-   "A": "uses the first rule twice",
-   "B": "starts with the second operation",
-   "D": "exchanges the two numbers in the second step",
-   "E": "exchanges the two numbers in the first step"
+   "A": "exchanges the two numbers in the first step",
+   "C": "exchanges the two numbers in the second step",
+   "D": "starts with the second operation",
+   "E": "uses the first rule twice"
   }
  },
  {
@@ -1179,20 +1179,20 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "273",
-   "B": "147",
-   "C": "189",
-   "D": "148",
-   "E": "146"
+   "A": "189",
+   "B": "148",
+   "C": "146",
+   "D": "273",
+   "E": "147"
   },
   "why": {
-   "A": "changes nothing",
-   "C": "works from left to right without the order of × and ÷",
-   "D": "slip of 1",
-   "E": "slip of 1"
+   "A": "works from left to right without the order of × and ÷",
+   "B": "slip of 1",
+   "C": "slip of 1",
+   "D": "changes nothing"
   }
  },
  {
@@ -1225,20 +1225,20 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "20 − 10 + 2",
-   "B": "6 × 11 + 9",
-   "C": "12 × 10 ÷ 7",
+   "A": "6 × 11 + 9",
+   "B": "20 − 10 + 2",
+   "C": "18 + 2 × 10",
    "D": "20 ÷ 27 − 3",
-   "E": "18 + 2 × 10"
+   "E": "12 × 10 ÷ 7"
   },
   "why": {
-   "B": "gives 75",
-   "C": "gives 113",
+   "A": "gives 75",
+   "C": "gives 38",
    "D": "gives 11; it is the smallest only with the printed signs",
-   "E": "gives 38"
+   "E": "gives 113"
   }
  },
  {
@@ -1274,16 +1274,16 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "14",
+   "A": "11",
    "B": "6",
    "C": "13",
-   "D": "11",
-   "E": "12"
+   "D": "12",
+   "E": "14"
   },
   "why": {
-   "A": "slip of 1",
+   "A": "changes only 4 to 2",
    "B": "works from left to right without the order of × and ÷",
-   "D": "changes only 4 to 2",
+   "D": "slip of 1",
    "E": "slip of 1"
   }
  },
@@ -1320,17 +1320,17 @@
   "key": "C",
   "time": 45,
   "options": {
-   "A": "336",
+   "A": "48",
    "B": "46",
    "C": "16",
-   "D": "5",
-   "E": "48"
+   "D": "336",
+   "E": "5"
   },
   "why": {
-   "A": "takes ÷ for ×",
+   "A": "takes + for ×",
    "B": "takes ÷ for −",
-   "D": "forgets the brackets",
-   "E": "takes + for ×"
+   "D": "takes ÷ for ×",
+   "E": "forgets the brackets"
   }
  },
  {
@@ -1363,20 +1363,20 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "12",
-   "B": "23",
+   "A": "13",
+   "B": "14",
    "C": "11",
-   "D": "13",
-   "E": "14"
+   "D": "23",
+   "E": "12"
   },
   "why": {
-   "A": "takes + for ÷",
-   "B": "slip of 10",
+   "B": "slip of 1",
    "C": "takes + for −",
-   "E": "slip of 1"
+   "D": "slip of 10",
+   "E": "takes + for ÷"
   }
  },
  {
@@ -1409,20 +1409,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "10 × 8 ÷ 6 = 88",
-   "B": "3 ÷ 13 × 7 = 112",
-   "C": "11 − 56 + 8 = 6",
+   "B": "10 × 4 − 12 = 28",
+   "C": "3 ÷ 13 × 7 = 112",
    "D": "56 + 8 ÷ 7 = 24",
-   "E": "10 × 4 − 12 = 28"
+   "E": "11 − 56 + 8 = 6"
   },
   "why": {
    "A": "10 × 8 + 6 = 86, so it does not come out",
-   "B": "3 + 13 × 7 = 94, so it is right only when one works from left to right",
-   "C": "11 − 56 ÷ 8 = 4, so it does not come out",
-   "D": "56 ÷ 8 + 7 = 14, so it does not come out"
+   "C": "3 + 13 × 7 = 94, so it is right only when one works from left to right",
+   "D": "56 ÷ 8 + 7 = 14, so it does not come out",
+   "E": "11 − 56 ÷ 8 = 4, so it does not come out"
   }
  },
  {
@@ -1455,19 +1455,19 @@
   "img": null,
   "width": 60,
   "no": 32,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
    "A": "39",
    "B": "17",
-   "C": "41",
-   "D": "116",
+   "C": "116",
+   "D": "41",
    "E": "98"
   },
   "why": {
    "A": "takes ÷ for +",
    "B": "takes × for −",
-   "D": "takes × for +",
+   "C": "takes × for +",
    "E": "works from left to right without the order of × and ÷"
   }
  },
@@ -1501,20 +1501,20 @@
   "img": null,
   "width": 60,
   "no": 33,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "− + ×",
-   "B": "× + ×",
-   "C": "÷ + +",
-   "D": "÷ × ×",
-   "E": "÷ + ×"
+   "A": "× + ×",
+   "B": "÷ + ×",
+   "C": "÷ × ×",
+   "D": "− + ×",
+   "E": "÷ + +"
   },
   "why": {
-   "A": "gives 71 instead of 65",
-   "B": "gives 89 instead of 65",
-   "C": "gives 30 instead of 65",
-   "D": "gives 456 instead of 65"
+   "A": "gives 89 instead of 65",
+   "C": "gives 456 instead of 65",
+   "D": "gives 71 instead of 65",
+   "E": "gives 30 instead of 65"
   }
  },
  {
@@ -1551,15 +1551,15 @@
   "time": 45,
   "options": {
    "A": "38",
-   "B": "1150",
-   "C": "163",
-   "D": "290",
+   "B": "163",
+   "C": "290",
+   "D": "1150",
    "E": "80"
   },
   "why": {
-   "B": "exchanges the two rules",
-   "C": "uses the first rule twice",
-   "D": "exchanges the two numbers in the first step",
+   "B": "uses the first rule twice",
+   "C": "exchanges the two numbers in the first step",
+   "D": "exchanges the two rules",
    "E": "uses the second rule twice"
   }
  },
@@ -1593,20 +1593,20 @@
   "img": null,
   "width": 60,
   "no": 35,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "× − = ÷",
+   "A": "× − = −",
    "B": "× − = ×",
-   "C": "× − = +",
+   "C": "× − = ÷",
    "D": "− − = +",
-   "E": "× − = −"
+   "E": "× − = +"
   },
   "why": {
-   "A": "the two sides are 28 and 17/11",
+   "A": "the two sides are 28 and 6",
    "B": "the two sides are 28 and 187",
-   "D": "the two sides are 6 and 28",
-   "E": "the two sides are 28 and 6"
+   "C": "the two sides are 28 and 17/11",
+   "D": "the two sides are 6 and 28"
   }
  },
  {
@@ -1639,19 +1639,19 @@
   "img": null,
   "width": 60,
   "no": 36,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "18 C 24 B 8 = 15",
-   "B": "16 A 4 D 15 = 78",
-   "C": "4 B 2 A 18 = 30",
-   "D": "5 D 19 C 15 = 83",
+   "A": "4 B 2 A 18 = 30",
+   "B": "5 D 19 C 15 = 83",
+   "C": "16 A 4 D 15 = 78",
+   "D": "18 C 24 B 8 = 15",
    "E": "15 D 4 A 12 = 74"
   },
   "why": {
-   "B": "16 + 4 × 15 = 76, so it does not come out",
-   "C": "4 ÷ 2 + 18 = 20, so it does not come out",
-   "D": "5 × 19 − 15 = 80, so it does not come out",
+   "A": "4 ÷ 2 + 18 = 20, so it does not come out",
+   "B": "5 × 19 − 15 = 80, so it does not come out",
+   "C": "16 + 4 × 15 = 76, so it does not come out",
    "E": "15 × 4 + 12 = 72, so it does not come out"
   }
  },
@@ -1685,20 +1685,20 @@
   "img": null,
   "width": 60,
   "no": 37,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "− − +",
-   "B": "× − −",
-   "C": "+ − +",
-   "D": "× − ×",
-   "E": "× − +"
+   "A": "× − ×",
+   "B": "− − +",
+   "C": "× − +",
+   "D": "+ − +",
+   "E": "× − −"
   },
   "why": {
-   "A": "gives −14 instead of 23",
-   "B": "gives −11 instead of 23",
-   "C": "gives 12 instead of 23",
-   "D": "gives −314 instead of 23"
+   "A": "gives −314 instead of 23",
+   "B": "gives −14 instead of 23",
+   "D": "gives 12 instead of 23",
+   "E": "gives −11 instead of 23"
   }
  },
  {
@@ -1731,20 +1731,20 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "14 × 70 + 10 = 17",
-   "B": "72 + 8 × 6 = 120",
-   "C": "11 ÷ 7 − 10 = 87",
-   "D": "7 ÷ 8 × 6 = 60",
-   "E": "3 − 4 ÷ 19 = 133"
+   "A": "7 ÷ 8 × 6 = 60",
+   "B": "14 × 70 + 10 = 17",
+   "C": "3 − 4 ÷ 19 = 133",
+   "D": "11 ÷ 7 − 10 = 87",
+   "E": "72 + 8 × 6 = 120"
   },
   "why": {
-   "A": "14 − 70 ÷ 10 = 7, so it does not come out",
-   "B": "72 ÷ 8 − 6 = 3, so it is right only with the printed signs",
-   "D": "7 × 8 − 6 = 50, so it does not come out",
-   "E": "3 + 4 × 19 = 79, so it is right only when one works from left to right"
+   "A": "7 × 8 − 6 = 50, so it does not come out",
+   "B": "14 − 70 ÷ 10 = 7, so it does not come out",
+   "C": "3 + 4 × 19 = 79, so it is right only when one works from left to right",
+   "E": "72 ÷ 8 − 6 = 3, so it is right only with the printed signs"
   }
  },
  {
@@ -1777,20 +1777,20 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "75",
-   "B": "27",
+   "A": "76",
+   "B": "15",
    "C": "107",
-   "D": "15",
-   "E": "76"
+   "D": "75",
+   "E": "27"
   },
   "why": {
-   "B": "changes nothing",
+   "A": "slip of 1",
+   "B": "exchanges only the signs",
    "C": "exchanges only the numbers",
-   "D": "exchanges only the signs",
-   "E": "slip of 1"
+   "E": "changes nothing"
   }
  },
  {
@@ -1823,20 +1823,20 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "19",
-   "B": "82",
+   "A": "82",
+   "B": "19",
    "C": "30",
-   "D": "20",
-   "E": "21"
+   "D": "21",
+   "E": "20"
   },
   "why": {
-   "A": "slip of 1",
-   "B": "takes − for ×",
+   "A": "takes − for ×",
+   "B": "slip of 1",
    "C": "slip of 10",
-   "E": "slip of 1"
+   "D": "slip of 1"
   }
  },
  {
@@ -1869,20 +1869,20 @@
   "img": null,
   "width": 60,
   "no": 41,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "4 × 3 + 5 = 19",
+   "A": "12 − 2 × 15 = 23",
    "B": "17 ÷ 18 − 9 = 15",
-   "C": "11 + 7 × 16 = 93",
-   "D": "12 − 2 × 15 = 23",
-   "E": "7 + 12 ÷ 16 = 68"
+   "C": "7 + 12 ÷ 16 = 68",
+   "D": "4 × 3 + 5 = 19",
+   "E": "11 + 7 × 16 = 93"
   },
   "why": {
-   "A": "4 + 3 × 5 = 19; so it is right",
    "B": "17 − 18 ÷ 9 = 15; so it is right",
-   "C": "11 × 7 + 16 = 93; so it is right",
-   "E": "7 × 12 − 16 = 68; so it is right"
+   "C": "7 × 12 − 16 = 68; so it is right",
+   "D": "4 + 3 × 5 = 19; so it is right",
+   "E": "11 × 7 + 16 = 93; so it is right"
   }
  },
  {
@@ -1915,20 +1915,20 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "10 and 2",
-   "B": "2 and 12",
+   "A": "12 and 11",
+   "B": "10 and 2",
    "C": "10 and 11",
-   "D": "2 and 11",
-   "E": "12 and 11"
+   "D": "2 and 12",
+   "E": "2 and 11"
   },
   "why": {
-   "A": "gives 21 instead of 111",
+   "A": "gives 19 instead of 111",
+   "B": "gives 21 instead of 111",
    "C": "gives 24 instead of 111",
-   "D": "gives 120 instead of 111",
-   "E": "gives 19 instead of 111"
+   "E": "gives 120 instead of 111"
   }
  },
  {
@@ -1965,16 +1965,16 @@
   "time": 45,
   "options": {
    "A": "9",
-   "B": "31",
+   "B": "23",
    "C": "425",
-   "D": "23",
-   "E": "26"
+   "D": "26",
+   "E": "31"
   },
   "why": {
-   "B": "takes − for ÷",
+   "B": "takes − for +",
    "C": "changes only the sign ÷",
-   "D": "takes − for +",
-   "E": "takes − for ×"
+   "D": "takes − for ×",
+   "E": "takes − for ÷"
   }
  },
  {
@@ -2007,20 +2007,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
    "A": "20",
-   "B": "83",
-   "C": "63",
-   "D": "76",
-   "E": "43"
+   "B": "43",
+   "C": "83",
+   "D": "63",
+   "E": "76"
   },
   "why": {
    "A": "gives only the second value",
-   "B": "adds the two values",
-   "C": "gives only the first value",
-   "D": "works from left to right without the order of × and ÷"
+   "C": "adds the two values",
+   "D": "gives only the first value",
+   "E": "works from left to right without the order of × and ÷"
   }
  },
  {
@@ -2053,20 +2053,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "12",
+   "A": "30",
    "B": "71",
-   "C": "13",
-   "D": "1",
-   "E": "30"
+   "C": "1",
+   "D": "13",
+   "E": "12"
   },
   "why": {
+   "A": "takes − for +",
    "B": "takes + for ÷",
-   "C": "slip of 1",
-   "D": "takes × for +",
-   "E": "takes − for +"
+   "C": "takes × for +",
+   "D": "slip of 1"
   }
  },
  {
@@ -2102,15 +2102,15 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "22",
-   "B": "19",
+   "A": "19",
+   "B": "22",
    "C": "1",
    "D": "20",
    "E": "21"
   },
   "why": {
-   "A": "adds the two values",
-   "B": "slip of 1",
+   "A": "slip of 1",
+   "B": "adds the two values",
    "C": "gives only the second value",
    "E": "gives only the first value"
   }
@@ -2145,18 +2145,18 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "− and ÷",
-   "B": "+ and −",
-   "C": "+ and ÷",
-   "D": "× and ÷",
-   "E": "− and ×"
+   "A": "+ and ÷",
+   "B": "− and ×",
+   "C": "− and ÷",
+   "D": "+ and −",
+   "E": "× and ÷"
   },
   "why": {
-   "A": "gives no whole number instead of 16",
    "B": "gives no whole number instead of 16",
+   "C": "gives no whole number instead of 16",
    "D": "gives no whole number instead of 16",
    "E": "gives no whole number instead of 16"
   }
@@ -2196,14 +2196,14 @@
   "options": {
    "A": "2 △ 16 □ 6 = 26",
    "B": "13 △ 5 ◇ 20 = 88",
-   "C": "19 ◇ 2 △ 4 = 27",
-   "D": "72 ○ 12 □ 2 = 4",
+   "C": "72 ○ 12 □ 2 = 4",
+   "D": "19 ◇ 2 △ 4 = 27",
    "E": "14 □ 6 ○ 2 = 11"
   },
   "why": {
    "A": "2 × 16 − 6 = 26; so it is right",
-   "C": "19 + 2 × 4 = 27; so it is right",
-   "D": "72 ÷ 12 − 2 = 4; so it is right",
+   "C": "72 ÷ 12 − 2 = 4; so it is right",
+   "D": "19 + 2 × 4 = 27; so it is right",
    "E": "14 − 6 ÷ 2 = 11; so it is right"
   }
  },
@@ -2237,20 +2237,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "58",
-   "B": "76",
-   "C": "34",
-   "D": "110",
-   "E": "42"
+   "A": "110",
+   "B": "58",
+   "C": "42",
+   "D": "34",
+   "E": "76"
   },
   "why": {
-   "A": "works from left to right without the order of × and ÷",
-   "B": "gives the old value, not the change",
-   "C": "gives the new value, not the change",
-   "D": "adds the two values"
+   "A": "adds the two values",
+   "B": "works from left to right without the order of × and ÷",
+   "D": "gives the new value, not the change",
+   "E": "gives the old value, not the change"
   }
  },
  {
@@ -2287,16 +2287,16 @@
   "time": 45,
   "options": {
    "A": "59",
-   "B": "61",
-   "C": "56",
+   "B": "56",
+   "C": "58",
    "D": "60",
-   "E": "58"
+   "E": "61"
   },
   "why": {
    "A": "slip of 1",
-   "B": "slip of 1",
-   "C": "changes nothing",
-   "E": "changes only 3 to 5"
+   "B": "changes nothing",
+   "C": "changes only 3 to 5",
+   "E": "slip of 1"
   }
  },
  {
@@ -2329,20 +2329,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "E",
   "time": 75,
   "options": {
    "A": "29",
    "B": "31",
-   "C": "40",
-   "D": "30",
-   "E": "58"
+   "C": "58",
+   "D": "40",
+   "E": "30"
   },
   "why": {
    "A": "slip of 1",
    "B": "slip of 1",
-   "C": "slip of 10",
-   "E": "takes + for ×"
+   "C": "takes + for ×",
+   "D": "slip of 10"
   }
  },
  {
@@ -2375,18 +2375,18 @@
   "img": null,
   "width": 60,
   "no": 52,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "+ and ×",
-   "B": "− and ×",
-   "C": "× and ÷",
+   "A": "× and ÷",
+   "B": "+ and ×",
+   "C": "− and ×",
    "D": "+ and ÷",
    "E": "+ and −"
   },
   "why": {
    "A": "no equation becomes true",
-   "C": "no equation becomes true",
+   "B": "no equation becomes true",
    "D": "no equation becomes true",
    "E": "no equation becomes true"
   }
@@ -2421,20 +2421,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "4",
-   "B": "7",
-   "C": "9",
-   "D": "25",
-   "E": "6"
+   "A": "25",
+   "B": "6",
+   "C": "7",
+   "D": "4",
+   "E": "9"
   },
   "why": {
-   "A": "slip of 2",
-   "B": "slip of 1",
-   "C": "slip of 3",
-   "D": "goes back only one step"
+   "A": "goes back only one step",
+   "C": "slip of 1",
+   "D": "slip of 2",
+   "E": "slip of 3"
   }
  },
  {
@@ -2473,14 +2473,14 @@
    "A": "82",
    "B": "83",
    "C": "124",
-   "D": "242",
-   "E": "81"
+   "D": "81",
+   "E": "242"
   },
   "why": {
    "B": "slip of 1",
    "C": "finds the signs, but works from left to right",
-   "D": "takes × for +",
-   "E": "slip of 1"
+   "D": "slip of 1",
+   "E": "takes × for +"
   }
  },
  {
@@ -2513,20 +2513,20 @@
   "img": null,
   "width": 60,
   "no": 55,
-  "key": "E",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "+ and ×, 6 and 3",
-   "B": "− and ×, 6 and 3",
-   "C": "+ and −, 17 and 12",
-   "D": "+ and −, 6 and 17",
-   "E": "+ and −, 6 and 3"
+   "A": "+ and −, 6 and 17",
+   "B": "+ and ×, 6 and 3",
+   "C": "+ and −, 6 and 3",
+   "D": "− and ×, 6 and 3",
+   "E": "+ and −, 17 and 12"
   },
   "why": {
-   "A": "gives −52 instead of 45",
-   "B": "gives −87 instead of 45",
-   "C": "gives 58 instead of 45",
-   "D": "gives 93 instead of 45"
+   "A": "gives 93 instead of 45",
+   "B": "gives −52 instead of 45",
+   "D": "gives −87 instead of 45",
+   "E": "gives 58 instead of 45"
   }
  },
  {
@@ -2559,20 +2559,20 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "E",
   "time": 75,
   "options": {
    "A": "41",
-   "B": "40",
-   "C": "58",
-   "D": "55",
-   "E": "48"
+   "B": "48",
+   "C": "55",
+   "D": "58",
+   "E": "40"
   },
   "why": {
    "A": "slip of 1",
-   "C": "takes − for ÷",
-   "D": "takes + for ×",
-   "E": "works from left to right without the order of × and ÷"
+   "B": "works from left to right without the order of × and ÷",
+   "C": "takes + for ×",
+   "D": "takes − for ÷"
   }
  },
  {
@@ -2605,20 +2605,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "− and ÷, 2 and 8",
-   "B": "− and ÷, 56 and 8",
-   "C": "× and ÷, 2 and 8",
-   "D": "− and ×, 56 and 3",
-   "E": "− and ×, 2 and 8"
+   "A": "− and ×, 2 and 8",
+   "B": "× and ÷, 2 and 8",
+   "C": "− and ×, 56 and 3",
+   "D": "− and ÷, 2 and 8",
+   "E": "− and ÷, 56 and 8"
   },
   "why": {
-   "A": "gives no whole number instead of 1",
-   "B": "gives no whole number instead of 1",
-   "C": "gives 221 instead of 1",
-   "D": "gives no whole number instead of 1"
+   "B": "gives 221 instead of 1",
+   "C": "gives no whole number instead of 1",
+   "D": "gives no whole number instead of 1",
+   "E": "gives no whole number instead of 1"
   }
  },
  {
@@ -2654,17 +2654,17 @@
   "key": "C",
   "time": 75,
   "options": {
-   "A": "16",
+   "A": "5",
    "B": "15",
    "C": "7",
    "D": "10",
-   "E": "5"
+   "E": "16"
   },
   "why": {
-   "A": "goes back only one step",
+   "A": "slip of 2",
    "B": "goes back only one step",
    "D": "slip of 3",
-   "E": "slip of 2"
+   "E": "goes back only one step"
   }
  },
  {
@@ -2697,20 +2697,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "11",
-   "B": "101",
-   "C": "149",
-   "D": "67",
-   "E": "102"
+   "A": "101",
+   "B": "67",
+   "C": "102",
+   "D": "11",
+   "E": "149"
   },
   "why": {
-   "A": "takes − for ×",
-   "C": "forgets to exchange the numbers",
-   "D": "takes + for −",
-   "E": "slip of 1"
+   "B": "takes + for −",
+   "C": "slip of 1",
+   "D": "takes − for ×",
+   "E": "forgets to exchange the numbers"
   }
  },
  {
@@ -2743,19 +2743,19 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "+ and ÷",
-   "B": "− and ×",
-   "C": "− and ÷",
-   "D": "+ and −",
-   "E": "+ and ×"
+   "A": "− and ÷",
+   "B": "+ and ×",
+   "C": "− and ×",
+   "D": "+ and ÷",
+   "E": "+ and −"
   },
   "why": {
+   "A": "no equation becomes true",
    "B": "no equation becomes true",
    "C": "no equation becomes true",
-   "D": "no equation becomes true",
    "E": "no equation becomes true"
   }
  }

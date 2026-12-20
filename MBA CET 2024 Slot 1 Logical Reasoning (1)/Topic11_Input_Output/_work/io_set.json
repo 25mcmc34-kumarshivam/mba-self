@@ -29,20 +29,20 @@
   "img": null,
   "width": 60,
   "no": 1,
-  "key": "A",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "computer market tree plant orange silver",
-   "B": "computer market orange tree plant silver",
-   "C": "computer market tree orange plant silver",
-   "D": "computer tree plant market orange silver",
-   "E": "computer market plant tree orange silver"
+   "A": "computer market plant tree orange silver",
+   "B": "computer tree plant market orange silver",
+   "C": "computer market orange tree plant silver",
+   "D": "computer market tree plant orange silver",
+   "E": "computer market tree orange plant silver"
   },
   "why": {
-   "B": "this is step III",
-   "C": "plant and orange stand in the wrong order",
-   "D": "this is step I",
-   "E": "exchanges two items instead of shifting the line"
+   "A": "exchanges two items instead of shifting the line",
+   "B": "this is step I",
+   "C": "this is step III",
+   "E": "plant and orange stand in the wrong order"
   }
  },
  {
@@ -75,20 +75,20 @@
   "img": null,
   "width": 60,
   "no": 2,
-  "key": "E",
+  "key": "C",
   "time": 25,
   "options": {
    "A": "plant",
-   "B": "market",
-   "C": "computer",
-   "D": "orange",
-   "E": "tree"
+   "B": "orange",
+   "C": "tree",
+   "D": "market",
+   "E": "computer"
   },
   "why": {
    "A": "reads step II",
-   "B": "stands in another place",
-   "C": "reads the input",
-   "D": "counts from the left"
+   "B": "counts from the left",
+   "D": "stands in another place",
+   "E": "reads the input"
   }
  },
  {
@@ -121,19 +121,19 @@
   "img": null,
   "width": 60,
   "no": 3,
-  "key": "C",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "3",
-   "B": "4",
-   "C": "5",
-   "D": "6",
+   "A": "4",
+   "B": "3",
+   "C": "6",
+   "D": "5",
    "E": "7"
   },
   "why": {
-   "A": "stops two steps too early",
-   "B": "stops one step too early",
-   "D": "counts the input or an empty step",
+   "A": "stops one step too early",
+   "B": "stops two steps too early",
+   "C": "counts the input or an empty step",
    "E": "counts two steps too many"
   }
  },
@@ -167,20 +167,20 @@
   "img": null,
   "width": 60,
   "no": 4,
-  "key": "D",
+  "key": "B",
   "time": 25,
   "options": {
-   "A": "Step II",
-   "B": "Step IV",
-   "C": "Step I",
-   "D": "Step III",
-   "E": "Step V"
+   "A": "Step I",
+   "B": "Step III",
+   "C": "Step IV",
+   "D": "Step V",
+   "E": "Step II"
   },
   "why": {
-   "A": "gives 'computer market tree plant orange silver'",
-   "B": "gives 'computer market orange plant tree silver'",
-   "C": "gives 'computer tree plant market orange silver'",
-   "E": "gives 'computer market orange plant silver tree'"
+   "A": "gives 'computer tree plant market orange silver'",
+   "C": "gives 'computer market orange plant tree silver'",
+   "D": "gives 'computer market orange plant silver tree'",
+   "E": "gives 'computer market tree plant orange silver'"
   }
  },
  {
@@ -213,19 +213,19 @@
   "img": null,
   "width": 60,
   "no": 5,
-  "key": "A",
+  "key": "D",
   "time": 25,
   "options": {
-   "A": "3rd",
+   "A": "2nd",
    "B": "4th",
    "C": "1st",
-   "D": "2nd",
+   "D": "3rd",
    "E": "5th"
   },
   "why": {
+   "A": "counts one place too few",
    "B": "counts from the right",
    "C": "counts two places too few",
-   "D": "counts one place too few",
    "E": "counts two places too many"
   }
  },
@@ -259,20 +259,20 @@
   "img": null,
   "width": 60,
   "no": 6,
-  "key": "D",
+  "key": "C",
   "time": 25,
   "options": {
    "A": "21 16 42 53 78 49",
-   "B": "16 21 42 49 53 78",
-   "C": "16 21 53 42 78 49",
-   "D": "16 21 42 53 78 49",
-   "E": "16 21 42 53 49 78"
+   "B": "16 21 42 53 49 78",
+   "C": "16 21 42 53 78 49",
+   "D": "16 21 42 49 53 78",
+   "E": "16 21 53 42 78 49"
   },
   "why": {
    "A": "16 and 21 stand in the wrong order",
-   "B": "this is step IV",
-   "C": "this is step II",
-   "E": "78 and 49 stand in the wrong order"
+   "B": "78 and 49 stand in the wrong order",
+   "D": "this is step IV",
+   "E": "this is step II"
   }
  },
  {
@@ -305,20 +305,20 @@
   "img": null,
   "width": 60,
   "no": 7,
-  "key": "E",
+  "key": "B",
   "time": 25,
   "options": {
    "A": "21",
-   "B": "49",
-   "C": "16",
+   "B": "78",
+   "C": "49",
    "D": "42",
-   "E": "78"
+   "E": "16"
   },
   "why": {
    "A": "counts from the right",
-   "B": "reads step I",
-   "C": "reads the input",
-   "D": "one place too far to the left"
+   "C": "reads step I",
+   "D": "one place too far to the left",
+   "E": "reads the input"
   }
  },
  {
@@ -351,20 +351,20 @@
   "img": null,
   "width": 60,
   "no": 8,
-  "key": "D",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "74",
-   "B": "65",
+   "A": "36",
+   "B": "74",
    "C": "38",
-   "D": "37",
-   "E": "36"
+   "D": "65",
+   "E": "37"
   },
   "why": {
-   "A": "reads the input",
-   "B": "reads step II",
+   "A": "slip of 1",
+   "B": "reads the input",
    "C": "slip of 1",
-   "E": "slip of 1"
+   "D": "reads step II"
   }
  },
  {
@@ -397,20 +397,20 @@
   "img": null,
   "width": 60,
   "no": 9,
-  "key": "A",
+  "key": "C",
   "time": 25,
   "options": {
-   "A": "16 21 42 49 53 78",
+   "A": "16 21 42 53 78 49",
    "B": "21 16 42 49 53 78",
-   "C": "16 21 42 49 78 53",
-   "D": "16 21 42 53 78 49",
-   "E": "16 21 42 53 49 78"
+   "C": "16 21 42 49 53 78",
+   "D": "16 21 42 53 49 78",
+   "E": "16 21 42 49 78 53"
   },
   "why": {
+   "A": "this is step III",
    "B": "16 and 21 stand in the wrong order",
-   "C": "53 and 78 stand in the wrong order",
-   "D": "this is step III",
-   "E": "49 and 53 stand in the wrong order"
+   "D": "49 and 53 stand in the wrong order",
+   "E": "53 and 78 stand in the wrong order"
   }
  },
  {
@@ -443,20 +443,20 @@
   "img": null,
   "width": 60,
   "no": 10,
-  "key": "C",
+  "key": "E",
   "time": 25,
   "options": {
-   "A": "Step III",
-   "B": "Step II",
-   "C": "Step IV",
+   "A": "Step VI",
+   "B": "Step III",
+   "C": "Step II",
    "D": "Step V",
-   "E": "Step VI"
+   "E": "Step IV"
   },
   "why": {
-   "A": "stops one step too early",
-   "B": "stops two steps too early",
-   "D": "counts a step for every item and forgets that some are already in place",
-   "E": "counts two steps too many"
+   "A": "counts two steps too many",
+   "B": "stops one step too early",
+   "C": "stops two steps too early",
+   "D": "counts a step for every item and forgets that some are already in place"
   }
  },
  {
@@ -489,20 +489,20 @@
   "img": null,
   "width": 60,
   "no": 11,
-  "key": "B",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "93 91 62 52 42 36 32",
-   "B": "93 91 62 52 36 32 42",
-   "C": "93 91 62 36 32 52 42",
+   "A": "93 62 91 52 36 32 42",
+   "B": "93 91 62 52 42 36 32",
+   "C": "93 91 62 52 36 32 42",
    "D": "93 91 62 52 32 42 36",
-   "E": "93 62 91 52 36 32 42"
+   "E": "93 91 62 36 32 52 42"
   },
   "why": {
-   "A": "this is step IV",
-   "C": "this is step II",
+   "A": "91 and 62 stand in the wrong order",
+   "B": "this is step IV",
    "D": "exchanges two items instead of shifting the line",
-   "E": "91 and 62 stand in the wrong order"
+   "E": "this is step II"
   }
  },
  {
@@ -535,20 +535,20 @@
   "img": null,
   "width": 60,
   "no": 12,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "5",
-   "B": "3",
-   "C": "2",
-   "D": "6",
-   "E": "4"
+   "A": "3",
+   "B": "5",
+   "C": "4",
+   "D": "2",
+   "E": "6"
   },
   "why": {
-   "A": "counts the input or an empty step",
-   "B": "stops one step too early",
-   "C": "stops two steps too early",
-   "D": "counts a step for every item and forgets that some are already in place"
+   "A": "stops one step too early",
+   "B": "counts the input or an empty step",
+   "D": "stops two steps too early",
+   "E": "counts a step for every item and forgets that some are already in place"
   }
  },
  {
@@ -581,20 +581,20 @@
   "img": null,
   "width": 60,
   "no": 13,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "3",
-   "B": "0",
-   "C": "1",
-   "D": "2",
-   "E": "4"
+   "A": "2",
+   "B": "1",
+   "C": "4",
+   "D": "0",
+   "E": "3"
   },
   "why": {
-   "A": "counts three too many",
-   "C": "reads step III",
-   "D": "counts both ends as well",
-   "E": "counts four too many"
+   "A": "counts both ends as well",
+   "B": "reads step III",
+   "C": "counts four too many",
+   "E": "counts three too many"
   }
  },
  {
@@ -627,20 +627,20 @@
   "img": null,
   "width": 60,
   "no": 14,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "57",
-   "B": "55",
-   "C": "60",
-   "D": "59",
-   "E": "49"
+   "A": "60",
+   "B": "59",
+   "C": "55",
+   "D": "49",
+   "E": "57"
   },
   "why": {
-   "A": "counts the places from the right",
-   "B": "reads the input",
-   "C": "slip of 1",
-   "E": "reads step III"
+   "A": "slip of 1",
+   "C": "reads the input",
+   "D": "reads step III",
+   "E": "counts the places from the right"
   }
  },
  {
@@ -673,20 +673,20 @@
   "img": null,
   "width": 60,
   "no": 15,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "5",
-   "B": "1",
-   "C": "2",
-   "D": "3",
-   "E": "4"
+   "A": "3",
+   "B": "4",
+   "C": "1",
+   "D": "5",
+   "E": "2"
   },
   "why": {
-   "A": "counts three steps too many",
-   "B": "stops one step too early",
-   "D": "counts the given step again",
-   "E": "gives the number of all steps, not of those still needed"
+   "A": "counts the given step again",
+   "B": "gives the number of all steps, not of those still needed",
+   "C": "stops one step too early",
+   "D": "counts three steps too many"
   }
  },
  {
@@ -719,20 +719,20 @@
   "img": null,
   "width": 60,
   "no": 16,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "candle engine hotel kettle flower river tree",
-   "B": "candle engine kettle hotel flower river tree",
-   "C": "candle engine river kettle hotel flower tree",
-   "D": "candle engine hotel flower kettle river tree",
-   "E": "candle engine flower hotel river kettle tree"
+   "A": "candle engine flower hotel river kettle tree",
+   "B": "candle engine hotel flower kettle river tree",
+   "C": "candle engine hotel kettle flower river tree",
+   "D": "candle engine kettle hotel flower river tree",
+   "E": "candle engine river kettle hotel flower tree"
   },
   "why": {
-   "A": "kettle and hotel stand in the wrong order",
-   "C": "this is step I",
-   "D": "this is step III",
-   "E": "starts at the wrong end"
+   "A": "starts at the wrong end",
+   "B": "this is step III",
+   "C": "kettle and hotel stand in the wrong order",
+   "E": "this is step I"
   }
  },
  {
@@ -765,20 +765,20 @@
   "img": null,
   "width": 60,
   "no": 17,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "kettle and candle",
-   "B": "kettle and tree",
-   "C": "flower and tree",
-   "D": "kettle and engine",
-   "E": "engine and kettle"
+   "A": "kettle and tree",
+   "B": "kettle and engine",
+   "C": "engine and kettle",
+   "D": "flower and tree",
+   "E": "kettle and candle"
   },
   "why": {
-   "A": "candle does not stand beside river",
-   "C": "reads step II",
-   "D": "engine does not stand beside river",
-   "E": "reads the input"
+   "B": "engine does not stand beside river",
+   "C": "reads the input",
+   "D": "reads step II",
+   "E": "candle does not stand beside river"
   }
  },
  {
@@ -811,20 +811,20 @@
   "img": null,
   "width": 60,
   "no": 18,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "Step II",
-   "B": "Step VI",
-   "C": "Step III",
-   "D": "Step IV",
-   "E": "Step V"
+   "B": "Step V",
+   "C": "Step IV",
+   "D": "Step VI",
+   "E": "Step III"
   },
   "why": {
    "A": "stops two steps too early",
-   "B": "counts a step for every item and forgets that some are already in place",
-   "C": "stops one step too early",
-   "E": "counts the input or an empty step"
+   "B": "counts the input or an empty step",
+   "D": "counts a step for every item and forgets that some are already in place",
+   "E": "stops one step too early"
   }
  },
  {
@@ -857,19 +857,19 @@
   "img": null,
   "width": 60,
   "no": 19,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "engine",
-   "B": "kettle",
-   "C": "hotel",
-   "D": "candle",
+   "A": "kettle",
+   "B": "candle",
+   "C": "engine",
+   "D": "hotel",
    "E": "flower"
   },
   "why": {
-   "A": "stands in another place",
-   "B": "one place too far to the right",
-   "D": "stands in another place",
+   "A": "one place too far to the right",
+   "B": "stands in another place",
+   "C": "stands in another place",
    "E": "reads step III"
   }
  },
@@ -903,20 +903,20 @@
   "img": null,
   "width": 60,
   "no": 20,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "engine candle daughter river school tree umbrella",
+   "A": "engine candle daughter river school umbrella tree",
    "B": "candle daughter engine river school tree umbrella",
-   "C": "engine candle daughter river school umbrella tree",
+   "C": "engine candle daughter river tree school umbrella",
    "D": "engine candle river daughter school tree umbrella",
-   "E": "engine candle daughter river tree school umbrella"
+   "E": "engine candle daughter river school tree umbrella"
   },
   "why": {
+   "A": "tree and umbrella stand in the wrong order",
    "B": "this is step V",
-   "C": "tree and umbrella stand in the wrong order",
-   "D": "this is step III",
-   "E": "school and tree stand in the wrong order"
+   "C": "school and tree stand in the wrong order",
+   "D": "this is step III"
   }
  },
  {
@@ -952,16 +952,16 @@
   "key": "B",
   "time": 45,
   "options": {
-   "A": "forest 83 needle pencil 69 17 zebra 56",
+   "A": "forest 83 needle 69 pencil 56 17 zebra",
    "B": "forest 83 needle 69 pencil 17 zebra 56",
    "C": "forest needle 83 69 pencil 17 zebra 56",
-   "D": "forest 83 needle 69 pencil 56 17 zebra",
+   "D": "forest 83 needle pencil 69 17 zebra 56",
    "E": "83 forest needle 69 pencil 17 zebra 56"
   },
   "why": {
-   "A": "this is step III",
+   "A": "this is step V",
    "C": "83 and needle stand in the wrong order",
-   "D": "this is step V",
+   "D": "this is step III",
    "E": "forest and 83 stand in the wrong order"
   }
  },
@@ -995,20 +995,20 @@
   "img": null,
   "width": 60,
   "no": 22,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "zebra",
-   "B": "needle",
-   "C": "forest",
-   "D": "17",
-   "E": "69"
+   "A": "17",
+   "B": "zebra",
+   "C": "69",
+   "D": "forest",
+   "E": "needle"
   },
   "why": {
-   "A": "one place too far to the right",
-   "B": "counts from the right",
-   "C": "stands in another place",
-   "E": "one place too far to the left"
+   "B": "one place too far to the right",
+   "C": "one place too far to the left",
+   "D": "stands in another place",
+   "E": "counts from the right"
   }
  },
  {
@@ -1041,19 +1041,19 @@
   "img": null,
   "width": 60,
   "no": 23,
-  "key": "B",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "3rd",
-   "B": "6th",
-   "C": "8th",
-   "D": "7th",
+   "A": "8th",
+   "B": "7th",
+   "C": "3rd",
+   "D": "6th",
    "E": "5th"
   },
   "why": {
-   "A": "counts from the left",
-   "C": "counts two places too many",
-   "D": "counts one place too many",
+   "A": "counts two places too many",
+   "B": "counts one place too many",
+   "C": "counts from the left",
    "E": "counts one place too few"
   }
  },
@@ -1087,20 +1087,20 @@
   "img": null,
   "width": 60,
   "no": 24,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "Step IV",
-   "B": "Step I",
-   "C": "Step III",
+   "B": "Step III",
+   "C": "Step II",
    "D": "Step V",
-   "E": "Step II"
+   "E": "Step I"
   },
   "why": {
    "A": "gives 'forest 83 needle 69 pencil 17 zebra 56'",
-   "B": "gives 'forest pencil 69 17 needle zebra 83 56'",
-   "C": "gives 'forest 83 needle pencil 69 17 zebra 56'",
-   "D": "gives 'forest 83 needle 69 pencil 56 17 zebra'"
+   "B": "gives 'forest 83 needle pencil 69 17 zebra 56'",
+   "D": "gives 'forest 83 needle 69 pencil 56 17 zebra'",
+   "E": "gives 'forest pencil 69 17 needle zebra 83 56'"
   }
  },
  {
@@ -1133,20 +1133,20 @@
   "img": null,
   "width": 60,
   "no": 25,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "4",
-   "B": "8",
-   "C": "6",
-   "D": "5",
-   "E": "7"
+   "A": "5",
+   "B": "6",
+   "C": "4",
+   "D": "7",
+   "E": "8"
   },
   "why": {
-   "A": "stops two steps too early",
-   "B": "counts two steps too many",
-   "D": "stops one step too early",
-   "E": "counts a step for every item and forgets that some are already in place"
+   "A": "stops one step too early",
+   "C": "stops two steps too early",
+   "D": "counts a step for every item and forgets that some are already in place",
+   "E": "counts two steps too many"
   }
  },
  {
@@ -1179,20 +1179,20 @@
   "img": null,
   "width": 60,
   "no": 26,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "14 market 42 jacket 49 54 bridge candle",
-   "B": "14 market 42 jacket 54 49 bridge candle",
-   "C": "14 market 42 54 49 bridge jacket candle",
-   "D": "14 market 42 jacket 54 49 candle bridge",
-   "E": "14 market 42 jacket 54 bridge 49 candle"
+   "A": "14 market 42 jacket 54 49 bridge candle",
+   "B": "14 market 42 jacket 49 54 bridge candle",
+   "C": "14 market 42 jacket 54 bridge 49 candle",
+   "D": "14 market 42 54 49 bridge jacket candle",
+   "E": "14 market 42 jacket 54 49 candle bridge"
   },
   "why": {
-   "A": "this is step IV",
-   "C": "this is step II",
-   "D": "bridge and candle stand in the wrong order",
-   "E": "49 and bridge stand in the wrong order"
+   "B": "this is step IV",
+   "C": "49 and bridge stand in the wrong order",
+   "D": "this is step II",
+   "E": "bridge and candle stand in the wrong order"
   }
  },
  {
@@ -1225,20 +1225,20 @@
   "img": null,
   "width": 60,
   "no": 27,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "14 and 42",
-   "B": "14 and 54",
-   "C": "jacket and 42",
-   "D": "candle and 42",
-   "E": "14 and 49"
+   "A": "14 and 54",
+   "B": "jacket and 42",
+   "C": "14 and 49",
+   "D": "14 and 42",
+   "E": "candle and 42"
   },
   "why": {
-   "B": "reads step I",
-   "C": "jacket does not stand beside market",
-   "D": "candle does not stand beside market",
-   "E": "49 does not stand beside market"
+   "A": "reads step I",
+   "B": "jacket does not stand beside market",
+   "C": "49 does not stand beside market",
+   "E": "candle does not stand beside market"
   }
  },
  {
@@ -1271,20 +1271,20 @@
   "img": null,
   "width": 60,
   "no": 28,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "14 market 42 jacket 49 54 candle bridge",
-   "B": "14 market 42 49 jacket candle 54 bridge",
-   "C": "14 market 42 jacket 49 candle 54 bridge",
+   "A": "14 market 42 jacket 49 candle 54 bridge",
+   "B": "14 market 42 jacket 49 54 candle bridge",
+   "C": "14 market 42 jacket 49 candle bridge 54",
    "D": "14 market 42 jacket 49 54 bridge candle",
-   "E": "14 market 42 jacket 49 candle bridge 54"
+   "E": "14 market 42 49 jacket candle 54 bridge"
   },
   "why": {
-   "A": "candle and 54 stand in the wrong order",
-   "B": "jacket and 49 stand in the wrong order",
+   "B": "candle and 54 stand in the wrong order",
+   "C": "54 and bridge stand in the wrong order",
    "D": "this is step IV",
-   "E": "54 and bridge stand in the wrong order"
+   "E": "jacket and 49 stand in the wrong order"
   }
  },
  {
@@ -1317,20 +1317,20 @@
   "img": null,
   "width": 60,
   "no": 29,
-  "key": "C",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "3",
-   "B": "4",
-   "C": "0",
-   "D": "2",
-   "E": "1"
+   "A": "2",
+   "B": "1",
+   "C": "3",
+   "D": "4",
+   "E": "0"
   },
   "why": {
-   "A": "counts three too many",
-   "B": "counts four too many",
-   "D": "reads the input",
-   "E": "reads step V"
+   "A": "reads the input",
+   "B": "reads step V",
+   "C": "counts three too many",
+   "D": "counts four too many"
   }
  },
  {
@@ -1363,20 +1363,20 @@
   "img": null,
   "width": 60,
   "no": 30,
-  "key": "D",
+  "key": "E",
   "time": 45,
   "options": {
    "A": "6",
-   "B": "3",
-   "C": "7",
-   "D": "5",
-   "E": "4"
+   "B": "7",
+   "C": "4",
+   "D": "3",
+   "E": "5"
   },
   "why": {
    "A": "counts the input or an empty step",
-   "B": "stops two steps too early",
-   "C": "counts a step for every item and forgets that some are already in place",
-   "E": "stops one step too early"
+   "B": "counts a step for every item and forgets that some are already in place",
+   "C": "stops one step too early",
+   "D": "stops two steps too early"
   }
  },
  {
@@ -1409,20 +1409,20 @@
   "img": null,
   "width": 60,
   "no": 31,
-  "key": "E",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "36 41 69 73 48 64 78 89",
-   "B": "36 73 78 41 69 48 64 89",
-   "C": "36 73 41 69 48 64 78 89",
-   "D": "36 41 48 69 64 73 78 89",
-   "E": "36 41 73 69 48 64 78 89"
+   "A": "36 73 78 41 69 48 64 89",
+   "B": "36 73 41 69 48 64 78 89",
+   "C": "36 41 73 69 48 64 78 89",
+   "D": "36 41 69 73 48 64 78 89",
+   "E": "36 41 48 69 64 73 78 89"
   },
   "why": {
-   "A": "73 and 69 stand in the wrong order",
-   "B": "this is step I",
-   "C": "41 and 73 stand in the wrong order",
-   "D": "this is step III"
+   "A": "this is step I",
+   "B": "41 and 73 stand in the wrong order",
+   "D": "73 and 69 stand in the wrong order",
+   "E": "this is step III"
   }
  },
  {
@@ -1455,20 +1455,20 @@
   "img": null,
   "width": 60,
   "no": 32,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "137",
-   "B": "122",
-   "C": "121",
-   "D": "120",
-   "E": "114"
+   "A": "121",
+   "B": "120",
+   "C": "122",
+   "D": "114",
+   "E": "137"
   },
   "why": {
-   "A": "reads step II",
    "B": "slip of 1",
-   "D": "slip of 1",
-   "E": "reads the input"
+   "C": "slip of 1",
+   "D": "reads the input",
+   "E": "reads step II"
   }
  },
  {
@@ -1501,20 +1501,20 @@
   "img": null,
   "width": 60,
   "no": 33,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "3rd",
-   "B": "6th",
-   "C": "2nd",
-   "D": "5th",
-   "E": "4th"
+   "A": "2nd",
+   "B": "4th",
+   "C": "6th",
+   "D": "3rd",
+   "E": "5th"
   },
   "why": {
-   "A": "counts one place too few",
-   "B": "counts two places too many",
-   "C": "reads step II",
-   "D": "counts from the right"
+   "A": "reads step II",
+   "C": "counts two places too many",
+   "D": "counts one place too few",
+   "E": "counts from the right"
   }
  },
  {
@@ -1547,20 +1547,20 @@
   "img": null,
   "width": 60,
   "no": 34,
-  "key": "A",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "48",
-   "B": "41",
-   "C": "64",
+   "A": "64",
+   "B": "36",
+   "C": "41",
    "D": "69",
-   "E": "36"
+   "E": "48"
   },
   "why": {
+   "A": "reads step III",
    "B": "stands in another place",
-   "C": "reads step III",
-   "D": "counts from the left",
-   "E": "stands in another place"
+   "C": "stands in another place",
+   "D": "counts from the left"
   }
  },
  {
@@ -1593,20 +1593,20 @@
   "img": null,
   "width": 60,
   "no": 35,
-  "key": "C",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "17 21 54 59 74 84 79 95",
-   "B": "17 54 21 59 74 79 84 95",
-   "C": "17 21 54 59 74 79 84 95",
+   "A": "17 54 21 59 74 79 84 95",
+   "B": "17 21 54 59 74 79 84 95",
+   "C": "17 21 59 54 74 79 84 95",
    "D": "17 21 54 59 79 74 84 95",
-   "E": "17 21 59 54 74 79 84 95"
+   "E": "17 21 54 59 74 84 79 95"
   },
   "why": {
-   "A": "79 and 84 stand in the wrong order",
-   "B": "21 and 54 stand in the wrong order",
+   "A": "21 and 54 stand in the wrong order",
+   "C": "this is step II",
    "D": "74 and 79 stand in the wrong order",
-   "E": "this is step II"
+   "E": "79 and 84 stand in the wrong order"
   }
  },
  {
@@ -1644,15 +1644,15 @@
   "options": {
    "A": "24 42 72 59 52 56 91",
    "B": "24 42 52 59 72 56 91",
-   "C": "42 24 72 59 52 56 91",
+   "C": "24 42 72 59 52 91 56",
    "D": "24 72 42 59 52 56 91",
-   "E": "24 42 72 59 52 91 56"
+   "E": "42 24 72 59 52 56 91"
   },
   "why": {
    "B": "this is step III",
-   "C": "24 and 42 stand in the wrong order",
+   "C": "56 and 91 stand in the wrong order",
    "D": "this is step I",
-   "E": "56 and 91 stand in the wrong order"
+   "E": "24 and 42 stand in the wrong order"
   }
  },
  {
@@ -1688,17 +1688,17 @@
   "key": "E",
   "time": 45,
   "options": {
-   "A": "1",
+   "A": "4",
    "B": "3",
-   "C": "0",
-   "D": "4",
+   "C": "1",
+   "D": "0",
    "E": "2"
   },
   "why": {
-   "A": "counts one item too few",
+   "A": "counts both ends as well",
    "B": "counts one item too many",
-   "C": "reads the input",
-   "D": "counts both ends as well"
+   "C": "counts one item too few",
+   "D": "reads the input"
   }
  },
  {
@@ -1731,20 +1731,20 @@
   "img": null,
   "width": 60,
   "no": 38,
-  "key": "C",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "7",
-   "B": "6",
-   "C": "5",
+   "A": "5",
+   "B": "4",
+   "C": "7",
    "D": "3",
-   "E": "4"
+   "E": "6"
   },
   "why": {
-   "A": "counts two steps too many",
-   "B": "counts a step for every item and forgets that some are already in place",
+   "B": "stops one step too early",
+   "C": "counts two steps too many",
    "D": "stops two steps too early",
-   "E": "stops one step too early"
+   "E": "counts a step for every item and forgets that some are already in place"
   }
  },
  {
@@ -1777,20 +1777,20 @@
   "img": null,
   "width": 60,
   "no": 39,
-  "key": "A",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "111",
-   "B": "110",
-   "C": "112",
-   "D": "131",
-   "E": "121"
+   "A": "112",
+   "B": "121",
+   "C": "131",
+   "D": "111",
+   "E": "110"
   },
   "why": {
-   "B": "slip of 1",
-   "C": "slip of 1",
-   "D": "reads step III",
-   "E": "slip of 10"
+   "A": "slip of 1",
+   "B": "slip of 10",
+   "C": "reads step III",
+   "E": "slip of 1"
   }
  },
  {
@@ -1823,20 +1823,20 @@
   "img": null,
   "width": 60,
   "no": 40,
-  "key": "D",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "Step II",
-   "B": "Step III",
-   "C": "Step I",
-   "D": "Step IV",
-   "E": "Step V"
+   "A": "Step IV",
+   "B": "Step II",
+   "C": "Step V",
+   "D": "Step I",
+   "E": "Step III"
   },
   "why": {
-   "A": "gives '24 42 72 59 52 56 91'",
-   "B": "gives '24 42 52 59 72 56 91'",
-   "C": "gives '24 72 42 59 52 56 91'",
-   "E": "gives '24 42 52 56 59 72 91'"
+   "B": "gives '24 42 72 59 52 56 91'",
+   "C": "gives '24 42 52 56 59 72 91'",
+   "D": "gives '24 72 42 59 52 56 91'",
+   "E": "gives '24 42 52 59 72 56 91'"
   }
  },
  {
@@ -1872,17 +1872,17 @@
   "key": "D",
   "time": 45,
   "options": {
-   "A": "fog tree hospital apple market chocolate",
-   "B": "tree fog apple hospital market chocolate",
-   "C": "fog tree apple hospital chocolate market",
+   "A": "tree fog apple hospital market chocolate",
+   "B": "fog tree apple market hospital chocolate",
+   "C": "fog tree hospital apple market chocolate",
    "D": "fog tree apple hospital market chocolate",
-   "E": "fog tree apple market hospital chocolate"
+   "E": "fog tree apple hospital chocolate market"
   },
   "why": {
-   "A": "this is step II",
-   "B": "fog and tree stand in the wrong order",
-   "C": "market and chocolate stand in the wrong order",
-   "E": "this is step IV"
+   "A": "fog and tree stand in the wrong order",
+   "B": "this is step IV",
+   "C": "this is step II",
+   "E": "market and chocolate stand in the wrong order"
   }
  },
  {
@@ -1915,20 +1915,20 @@
   "img": null,
   "width": 60,
   "no": 42,
-  "key": "B",
+  "key": "E",
   "time": 45,
   "options": {
-   "A": "tree",
-   "B": "apple",
-   "C": "market",
-   "D": "hospital",
-   "E": "fog"
+   "A": "market",
+   "B": "fog",
+   "C": "hospital",
+   "D": "tree",
+   "E": "apple"
   },
   "why": {
-   "A": "stands in another place",
-   "C": "one place too far to the right",
-   "D": "counts from the right",
-   "E": "reads the input"
+   "A": "one place too far to the right",
+   "B": "reads the input",
+   "C": "counts from the right",
+   "D": "stands in another place"
   }
  },
  {
@@ -1961,18 +1961,18 @@
   "img": null,
   "width": 60,
   "no": 43,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "fog tree apple market hospital chocolate",
+   "A": "fog tree apple hospital market chocolate",
    "B": "fog apple tree market hospital chocolate",
-   "C": "fog tree apple hospital market chocolate",
+   "C": "fog tree apple market hospital chocolate",
    "D": "fog tree market apple hospital chocolate",
    "E": "tree fog apple market hospital chocolate"
   },
   "why": {
+   "A": "this is step III",
    "B": "tree and apple stand in the wrong order",
-   "C": "this is step III",
    "D": "apple and market stand in the wrong order",
    "E": "fog and tree stand in the wrong order"
   }
@@ -2007,20 +2007,20 @@
   "img": null,
   "width": 60,
   "no": 44,
-  "key": "E",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "3rd",
+   "A": "2nd",
    "B": "1st",
-   "C": "5th",
-   "D": "4th",
-   "E": "2nd"
+   "C": "3rd",
+   "D": "5th",
+   "E": "4th"
   },
   "why": {
-   "A": "counts one place too many",
    "B": "counts one place too few",
-   "C": "counts from the left",
-   "D": "counts two places too many"
+   "C": "counts one place too many",
+   "D": "counts from the left",
+   "E": "counts two places too many"
   }
  },
  {
@@ -2053,20 +2053,20 @@
   "img": null,
   "width": 60,
   "no": 45,
-  "key": "A",
+  "key": "C",
   "time": 45,
   "options": {
-   "A": "2",
+   "A": "5",
    "B": "4",
-   "C": "5",
-   "D": "3",
-   "E": "1"
+   "C": "2",
+   "D": "1",
+   "E": "3"
   },
   "why": {
+   "A": "counts three steps too many",
    "B": "counts two steps too many",
-   "C": "counts three steps too many",
-   "D": "gives the number of all steps, not of those still needed",
-   "E": "stops one step too early"
+   "D": "stops one step too early",
+   "E": "gives the number of all steps, not of those still needed"
   }
  },
  {
@@ -2099,20 +2099,20 @@
   "img": null,
   "width": 60,
   "no": 46,
-  "key": "D",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "14 71 97 89 83 73 81",
-   "B": "14 71 97 73 89 83 81",
-   "C": "14 73 97 89 83 71 81",
-   "D": "14 71 73 97 89 83 81",
-   "E": "14 71 81 73 97 89 83"
+   "A": "14 71 81 73 97 89 83",
+   "B": "14 71 73 97 89 83 81",
+   "C": "14 71 97 73 89 83 81",
+   "D": "14 73 97 89 83 71 81",
+   "E": "14 71 97 89 83 73 81"
   },
   "why": {
-   "A": "exchanges two items instead of shifting the line",
-   "B": "73 and 97 stand in the wrong order",
-   "C": "this is step I",
-   "E": "this is step III"
+   "A": "this is step III",
+   "C": "73 and 97 stand in the wrong order",
+   "D": "this is step I",
+   "E": "exchanges two items instead of shifting the line"
   }
  },
  {
@@ -2145,20 +2145,20 @@
   "img": null,
   "width": 60,
   "no": 47,
-  "key": "C",
+  "key": "D",
   "time": 45,
   "options": {
-   "A": "97 and 14",
-   "B": "81 and 83",
-   "C": "97 and 83",
-   "D": "97 and 71",
-   "E": "73 and 83"
+   "A": "97 and 71",
+   "B": "97 and 14",
+   "C": "73 and 83",
+   "D": "97 and 83",
+   "E": "81 and 83"
   },
   "why": {
-   "A": "14 does not stand beside 89",
-   "B": "81 does not stand beside 89",
-   "D": "71 does not stand beside 89",
-   "E": "73 does not stand beside 89"
+   "A": "71 does not stand beside 89",
+   "B": "14 does not stand beside 89",
+   "C": "73 does not stand beside 89",
+   "E": "81 does not stand beside 89"
   }
  },
  {
@@ -2191,20 +2191,20 @@
   "img": null,
   "width": 60,
   "no": 48,
-  "key": "B",
+  "key": "A",
   "time": 45,
   "options": {
-   "A": "2",
-   "B": "4",
+   "A": "4",
+   "B": "2",
    "C": "5",
-   "D": "6",
-   "E": "3"
+   "D": "3",
+   "E": "6"
   },
   "why": {
-   "A": "stops two steps too early",
+   "B": "stops two steps too early",
    "C": "counts the input or an empty step",
-   "D": "counts a step for every item and forgets that some are already in place",
-   "E": "stops one step too early"
+   "D": "stops one step too early",
+   "E": "counts a step for every item and forgets that some are already in place"
   }
  },
  {
@@ -2237,20 +2237,20 @@
   "img": null,
   "width": 60,
   "no": 49,
-  "key": "E",
+  "key": "B",
   "time": 45,
   "options": {
-   "A": "112",
-   "B": "103",
-   "C": "144",
+   "A": "103",
+   "B": "111",
+   "C": "112",
    "D": "160",
-   "E": "111"
+   "E": "144"
   },
   "why": {
-   "A": "slip of 1",
-   "B": "reads step III",
-   "C": "reads the input",
-   "D": "counts the places from the right"
+   "A": "reads step III",
+   "C": "slip of 1",
+   "D": "counts the places from the right",
+   "E": "reads the input"
   }
  },
  {
@@ -2283,20 +2283,20 @@
   "img": null,
   "width": 60,
   "no": 50,
-  "key": "D",
+  "key": "C",
   "time": 45,
   "options": {
    "A": "Step V",
-   "B": "Step I",
-   "C": "Step II",
-   "D": "Step III",
-   "E": "Step IV"
+   "B": "Step II",
+   "C": "Step III",
+   "D": "Step IV",
+   "E": "Step I"
   },
   "why": {
    "A": "the arrangement is complete before this step",
-   "B": "gives '14 73 97 89 83 71 81'",
-   "C": "gives '14 71 73 97 89 83 81'",
-   "E": "gives '14 71 81 73 83 97 89'"
+   "B": "gives '14 71 73 97 89 83 81'",
+   "D": "gives '14 71 81 73 83 97 89'",
+   "E": "gives '14 73 97 89 83 71 81'"
   }
  },
  {
@@ -2329,20 +2329,20 @@
   "img": null,
   "width": 60,
   "no": 51,
-  "key": "D",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "95 87 81 76 72 45 39 29",
-   "B": "96 88 76 81 45 72 38 28",
-   "C": "96 88 82 76 72 38 44 28",
-   "D": "96 88 82 76 72 44 38 28",
-   "E": "96 88 82 77 71 44 38 28"
+   "A": "96 88 82 76 72 44 38 28",
+   "B": "96 88 82 76 72 38 44 28",
+   "C": "96 88 82 77 71 44 38 28",
+   "D": "96 88 76 81 45 72 38 28",
+   "E": "95 87 81 76 72 45 39 29"
   },
   "why": {
-   "A": "moves the items but does not change the numbers",
-   "B": "this is step II",
-   "C": "44 and 38 stand in the wrong order",
-   "E": "this is step IV"
+   "B": "44 and 38 stand in the wrong order",
+   "C": "this is step IV",
+   "D": "this is step II",
+   "E": "moves the items but does not change the numbers"
   }
  },
  {
@@ -2375,19 +2375,19 @@
   "img": null,
   "width": 60,
   "no": 52,
-  "key": "B",
+  "key": "C",
   "time": 75,
   "options": {
-   "A": "127",
-   "B": "126",
-   "C": "125",
-   "D": "148",
+   "A": "125",
+   "B": "148",
+   "C": "126",
+   "D": "127",
    "E": "111"
   },
   "why": {
    "A": "slip of 1",
-   "C": "slip of 1",
-   "D": "reads the input",
+   "B": "reads the input",
+   "D": "slip of 1",
    "E": "reads step I"
   }
  },
@@ -2421,20 +2421,20 @@
   "img": null,
   "width": 60,
   "no": 53,
-  "key": "E",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "44",
-   "B": "87",
-   "C": "72",
-   "D": "77",
-   "E": "71"
+   "A": "72",
+   "B": "71",
+   "C": "77",
+   "D": "87",
+   "E": "44"
   },
   "why": {
-   "A": "one place too far to the right",
-   "B": "reads the input",
-   "C": "reads step III",
-   "D": "counts from the right"
+   "A": "reads step III",
+   "C": "counts from the right",
+   "D": "reads the input",
+   "E": "one place too far to the right"
   }
  },
  {
@@ -2467,20 +2467,20 @@
   "img": null,
   "width": 60,
   "no": 54,
-  "key": "A",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "96 88 82 77 71 44 38 28",
-   "B": "96 88 82 77 71 38 44 28",
+   "A": "96 88 82 77 44 71 38 28",
+   "B": "96 88 82 71 77 44 38 28",
    "C": "96 88 82 76 72 44 38 28",
-   "D": "96 88 82 77 44 71 38 28",
-   "E": "96 88 82 71 77 44 38 28"
+   "D": "96 88 82 77 71 38 44 28",
+   "E": "96 88 82 77 71 44 38 28"
   },
   "why": {
-   "B": "44 and 38 stand in the wrong order",
+   "A": "71 and 44 stand in the wrong order",
+   "B": "77 and 71 stand in the wrong order",
    "C": "this is step III",
-   "D": "71 and 44 stand in the wrong order",
-   "E": "77 and 71 stand in the wrong order"
+   "D": "44 and 38 stand in the wrong order"
   }
  },
  {
@@ -2516,17 +2516,17 @@
   "key": "E",
   "time": 75,
   "options": {
-   "A": "28 and 45",
+   "A": "76 and 96",
    "B": "38 and 45",
-   "C": "76 and 96",
-   "D": "76 and 88",
+   "C": "76 and 88",
+   "D": "28 and 45",
    "E": "76 and 45"
   },
   "why": {
-   "A": "28 does not stand beside 81",
+   "A": "96 does not stand beside 81",
    "B": "38 does not stand beside 81",
-   "C": "96 does not stand beside 81",
-   "D": "88 does not stand beside 81"
+   "C": "88 does not stand beside 81",
+   "D": "28 does not stand beside 81"
   }
  },
  {
@@ -2559,20 +2559,20 @@
   "img": null,
   "width": 60,
   "no": 56,
-  "key": "B",
+  "key": "D",
   "time": 75,
   "options": {
-   "A": "chocolate daughter 63 16 river fog 19 18",
-   "B": "chocolate daughter 63 16 river fog 18 19",
+   "A": "chocolate daughter fog 16 river 36 18 19",
+   "B": "chocolate daughter 63 16 river fog 19 18",
    "C": "chocolate daughter 63 16 river fog 81 91",
-   "D": "chocolate 63 16 river fog daughter 81 19",
-   "E": "chocolate daughter fog 16 river 36 18 19"
+   "D": "chocolate daughter 63 16 river fog 18 19",
+   "E": "chocolate 63 16 river fog daughter 81 19"
   },
   "why": {
-   "A": "18 and 19 stand in the wrong order",
+   "A": "this is step III",
+   "B": "18 and 19 stand in the wrong order",
    "C": "moves the items but does not change the numbers",
-   "D": "this is step I",
-   "E": "this is step III"
+   "E": "this is step I"
   }
  },
  {
@@ -2605,20 +2605,20 @@
   "img": null,
   "width": 60,
   "no": 57,
-  "key": "E",
+  "key": "A",
   "time": 75,
   "options": {
-   "A": "fog",
+   "A": "36",
    "B": "chocolate",
-   "C": "river",
+   "C": "fog",
    "D": "18",
-   "E": "36"
+   "E": "river"
   },
   "why": {
-   "A": "counts from the left",
    "B": "stands in another place",
-   "C": "one place too far to the left",
-   "D": "one place too far to the right"
+   "C": "counts from the left",
+   "D": "one place too far to the right",
+   "E": "one place too far to the left"
   }
  },
  {
@@ -2651,19 +2651,19 @@
   "img": null,
   "width": 60,
   "no": 58,
-  "key": "C",
+  "key": "B",
   "time": 75,
   "options": {
    "A": "river and 18",
-   "B": "chocolate and daughter",
-   "C": "river and daughter",
-   "D": "river and chocolate",
+   "B": "river and daughter",
+   "C": "river and chocolate",
+   "D": "chocolate and daughter",
    "E": "river and 63"
   },
   "why": {
    "A": "reads step II",
-   "B": "reads the input",
-   "D": "chocolate does not stand beside fog",
+   "C": "chocolate does not stand beside fog",
+   "D": "reads the input",
    "E": "63 does not stand beside fog"
   }
  },
@@ -2697,20 +2697,20 @@
   "img": null,
   "width": 60,
   "no": 59,
-  "key": "B",
+  "key": "E",
   "time": 75,
   "options": {
-   "A": "chocolate daughter river fog 61 36 18 19",
-   "B": "chocolate daughter fog river 61 36 18 19",
-   "C": "chocolate daughter fog 16 river 36 18 19",
-   "D": "chocolate daughter fog river 16 63 81 91",
-   "E": "chocolate daughter fog river 36 61 18 19"
+   "A": "chocolate daughter fog 16 river 36 18 19",
+   "B": "chocolate daughter river fog 61 36 18 19",
+   "C": "chocolate daughter fog river 16 63 81 91",
+   "D": "chocolate daughter fog river 36 61 18 19",
+   "E": "chocolate daughter fog river 61 36 18 19"
   },
   "why": {
-   "A": "fog and river stand in the wrong order",
-   "C": "this is step III",
-   "D": "moves the items but does not change the numbers",
-   "E": "61 and 36 stand in the wrong order"
+   "A": "this is step III",
+   "B": "fog and river stand in the wrong order",
+   "C": "moves the items but does not change the numbers",
+   "D": "61 and 36 stand in the wrong order"
   }
  },
  {
@@ -2743,20 +2743,20 @@
   "img": null,
   "width": 60,
   "no": 60,
-  "key": "A",
+  "key": "B",
   "time": 75,
   "options": {
-   "A": "3",
-   "B": "2",
-   "C": "5",
-   "D": "4",
-   "E": "6"
+   "A": "5",
+   "B": "3",
+   "C": "4",
+   "D": "6",
+   "E": "2"
   },
   "why": {
-   "B": "counts one item too few",
-   "C": "counts both ends as well",
-   "D": "counts one item too many",
-   "E": "counts three too many"
+   "A": "counts both ends as well",
+   "C": "counts one item too many",
+   "D": "counts three too many",
+   "E": "counts one item too few"
   }
  }
 ]
