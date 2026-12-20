@@ -48,3 +48,17 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 - 20 'choose the diagram' questions, three figure sets of 5 (mixed shapes, two three-circle figures) and 25 word problems.
 - Limit of gate 1: for the diagram questions the members of each class were entered by hand, and the figure values come from the stored data that also draws the figure. The word problems are solved from the printed text alone.
 - Fixed while checking: one region of the mixed-shape figure was too small to read; diagram letters touched some circles.
+
+## Topic14_Dictionary_and_Word_Formation
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF |
+| 2. Template check (digits → #) | max 1 questions with the same wording |
+| 3. Similarity to all 75 PYQs | max 0.5 (Q13 vs PYQ Q72); none over 0.60. With the frame included: max 0.618 (Q13 vs PYQ Q66), 2 questions over 0.60 because the frame itself is the same. Frame: in this topic the stem is mostly the fixed question 'Which word will come … in the dictionary'; these fixed words are left out |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 16 pages viewed as images |
+
+- 24 of the 60 questions are dictionary-order questions as in the paper (middle, last, fourth …); the rest (word formation, common letters, arrangements) follow the syllabus.
+- Found and fixed while checking: in one 'letter for all the gaps' question a second option also fitted (TEAT is a word). The word list was extended and both questions of this type were changed.
+- Limit of gate 1: for 'gap' and 'one word from chosen letters' the solver uses a hand-made word list.

@@ -42,14 +42,27 @@ def rev(d, n, words, stem, concept):
     add(d, concept, stem, right, [(x, f"is {ordn(s.index(x)+1)} from the end" + (f": this is the answer if you count from the start" if sorted(w, key=str.lower)[n-1] == x else "")) for x in s if x != right], "Dictionary order: "+", ".join(s[::-1])+".", "words")
 rev("M", 2, "Commerce Comment Command Commit Common", "If the words are arranged in the reverse of dictionary order, which word will be second?", "order: reverse")
 rev("M", 4, "Physics Phrase Photo Phoenix Phonetic", "The words are written in the reverse of dictionary order. Which word will be fourth?", "order: reverse")
-for rx, f in ((r"stand first\?|read first\?|top of an alphabetical", 1), (r"be the last one|be written last|after the other four", 5), (r"reverse of dictionary order.*second\?", -2), (r"reverse of dictionary order.*fourth\?", -4), (r"second|only one word before", 2), (r"middle|third|Two words will come before|central place", 3), (r"fourth place|exactly three words before", 4)):
-    pass
 def nth(n):
     def f(m, o, d, data):
         s = sorted(o.values(), key=lambda x: x.lower()); return s[n-1] if n > 0 else s[n]
     return f
 for rx, n in ((r"^If the five words are arranged.*stand first\?|^A page of a dictionary.*read first\?|top of an alphabetical list", 1), (r"^Which of these words will be the last one|be written last|^In a dictionary, after the other four", 5), (r"reverse of dictionary order.*be second\?", -2), (r"reverse of dictionary order.*be fourth\?", -4),
-              (r"come second when|only one word before it|these words will be second\?", 2), (r"in the middle if|the middle word in|which one will be third|^Five words have to|^Two words will come before it|central place", 3), (r"at the fourth place|exactly three words before", 4)): K.rule(rx)(nth(n))
+              (r"come second when|only one word before it|these words will be second\?", 2), (r"of them is in the middle|in the middle if|the middle word in|which one will be third|^Five words have to|^Two words will come before it|central place", 3), (r"at the fourth place|exactly three words before", 4)): K.rule(rx)(nth(n))
+# ---------- a sixth word joins the list
+def after(d, g, words, side, concept):
+    w = words.split(); s = sorted(w+[g]); i = s.index(g); r = s[i+1] if side == "after" else s[i-1]; o = s[i-1] if side == "after" else s[i+1]
+    add(d, concept, f"The five words below and the word {g} are put in dictionary order. Which word comes just {side} {g}?", r, [(x, f"comes just {'before' if side == 'after' else 'after'} {g}" if x == o else f"is number {s.index(x)+1} in the list, and {g} is number {i+1}") for x in w if x != r], "Order: "+", ".join(s)+".", "words")
+after("M", "Station", "Statue Static Stature State Status", "after", "order: neighbour of a given word"); after("M", "Generous", "General Genetic Generate Genius Generic", "before", "order: neighbour of a given word")
+@K.rule(r"^The five words below and the word (\w+) are put .+ just (after|before)")
+def _(m, o, d, data): s = [x for x in o.values()]; s = [x for x in s if (x.lower() > m[1].lower()) == (m[2] == "after")]; return min(s, key=str.lower) if m[2] == "after" else max(s, key=str.lower)
+def place(d, g, words, concept):
+    w = words.split(); s = sorted(w+[g]); n = s.index(g)+1; P = [WORD[i].capitalize() for i in range(1, 6)]
+    add(d, concept, f"The words {', '.join(w[:-1])} and {w[-1]} are already in a list in dictionary order. At which place must the word {g} be added?", P[n-1], [(P[i], f"would put {g} in front of {s[i+1] if i >= n-1 else s[i]}" if i < n-1 else f"would put {g} behind {s[i]}") for i in range(5) if i != n-1], "Order: "+", ".join(s)+".", "places")
+place("M", "Proceed", "Procedure Process Proclaim Procure", "order: place of a new word"); place("M", "Concise", "Conceal Concert Conclude Concrete", "order: place of a new word")
+@K.rule(r"^The words (.+) are already in a list in dictionary order\. At which place must the word (\w+) be")
+def _(m, o, d, data): return WORD[1+sum(x.lower() < m[2].lower() for x in re.findall(r"[A-Z]\w+", m[1]))]
+order("M", 3, "Economic Ecology Economist Economy Economise", "Words of the same family are to be put in dictionary order. Which of them is in the middle?", "order: same family of words")
+order("M", 4, "Nationality National Nationalise Native Nationalist", "Words with nearly the same start are put in dictionary order. Which of them is at the fourth place?", "order: same family of words")
 # ---------- words from the letters of a word
 def can(w, src): return not Counter(w.upper())-Counter(src.upper())
 def missing(w, src): return Counter(w.upper())-Counter(src.upper())
@@ -61,15 +74,15 @@ def form(d, src, right, others, neg, concept, stem):
     o = others.split(); assert can(right, src) != neg and all(can(x, src) == neg for x in o), [(x, can(x, src)) for x in [right]+o]
     add(d, concept, stem.format(src), right, [(x, reason(x, src, neg)) for x in o], reason(right, src, neg)[0].upper()+reason(right, src, neg)[1:]+(". The other four use only letters of the word." if neg else ". Check the letters one by one, with their number."), "words")
 NO = "Which of the following words cannot be formed from the letters of the word {}?"; YES = "Which word can be formed from the letters of the word {}, using each letter only as often as it occurs?"
-form("E", "GARDEN", "READY", "GRADE RANGE DANGER GRAND".replace("GRAND", "DEAN"), True, "formation: cannot be formed, easy", "Which of the following words cannot be formed from the letters of the word {}?")
+form("E", "GARDEN", "READY", "GRADE RANGE DANGER DEAN", True, "formation: cannot be formed, easy", "Which of the following words cannot be formed from the letters of the word {}?")
 form("E", "THOUSAND", "SOUTH", "SOUTHERN HANDLE STOOD DUSTY", False, "formation: can be formed, easy", "Which word can be formed from the letters of the word {}?")
-form("M", "CONSTITUTION", "STATION", "SUCTION NOTION TUITION CUTTINGS".replace("CUTTINGS", "TONIC"), True, "formation: cannot be formed", "One of the five words cannot be made from the letters of {}. Which one is it?")
+form("M", "CONSTITUTION", "STATION", "SUCTION NOTION TUITION TONIC", True, "formation: cannot be formed", "One of the five words cannot be made from the letters of {}. Which one is it?")
 form("M", "ADMINISTRATION", "MINISTER", "STATION TRADITION MARTIAN RATION", True, "formation: cannot be formed", "Four of the words can be made from the letters of {}. Which one cannot?")
-form("M", "ENVIRONMENT", "MOVEMENT", "ENTER INVENTOR MINT REMOTE".replace("REMOTE", "VENOM"), True, "formation: letter used too often", "The letters of {} are printed on cards, one letter on each card. Which word cannot be made with these cards?")
-form("M", "PHARMACEUTICAL", "PRACTICE", "METAL CAPITAL HAMMER TEACHER".replace("CAPITAL", "PATIENT"), False, "formation: can be formed", "Which word can be formed from the letters of the word {}, using each letter only as often as it occurs?")
-form("M", "CONVERSATION", "RESERVATION".replace("RESERVATION", "OVATION"), "RESERVE CREATION VERSIONS NATIONAL".replace("CREATION", "SERVICES"), False, "formation: can be formed", "Only one of these words is made completely of letters of {}, no letter being used too often. Which one?")
-form("D", "INDEPENDENCE", "DEEPENED", "PENDING DEPENDENT INDEED DEEPEN".replace("INDEED", "DEFEND").replace("DEEPEN", "PENANCE"), False, "formation: repeated letters", "A child has letter blocks that spell {}, and nothing else. Which word can the child build?")
-form("D", "ACCOMMODATION", "COMMODITY", "COMMA ACTION MACADAM DOMAIN".replace("MACADAM", "AMMO"), True, "formation: repeated letters", "From the letters of {} four of these words can be built, one cannot. Which one cannot?")
+form("M", "ENVIRONMENT", "MOVEMENT", "ENTER INVENTOR MINT VENOM", True, "formation: letter used too often", "The letters of {} are printed on cards, one letter on each card. Which word cannot be made with these cards?")
+form("M", "PHARMACEUTICAL", "PRACTICE", "HEATER PATIENT HAMMER TEACHER", False, "formation: can be formed", "Which word can be formed from the letters of the word {}, using each letter only as often as it occurs?")
+form("M", "CONVERSATION", "OVATION", "RESERVE SERVICES VERSIONS NATIONAL", False, "formation: can be formed", "Only one of these words is made completely of letters of {}, no letter being used too often. Which one?")
+form("D", "INDEPENDENCE", "DEEPENED", "PENDING DEPENDENT DEFEND PENANCE", False, "formation: repeated letters", "A child has letter blocks that spell {}, and nothing else. Which word can the child build?")
+form("D", "ACCOMMODATION", "COMMODITY", "COMMA ACTION AMMO DOMAIN", True, "formation: repeated letters", "From the letters of {} four of these words can be built, one cannot. Which one cannot?")
 @K.rule(r"(cannot be formed|cannot be made|Which one cannot|which word cannot|Which word cannot)")
 def _(m, o, d, data):
     s = re.findall(r"\b[A-Z]{5,}\b", m.string)[0]; return [w for w in o.values() if Counter(w)-Counter(s)]
@@ -84,8 +97,8 @@ def pick(d, src, idx, word, concept):
     ps = ", ".join(ordn(i).replace("st", "^{st}").replace("nd", "^{nd}").replace("rd", "^{rd}").replace("th", "^{th}") for i in idx[:-1])+" and "+ordn(idx[-1]).replace("st", "^{st}").replace("nd", "^{nd}").replace("rd", "^{rd}").replace("th", "^{th}")
     add(d, concept, f"The {ps} letters of the word {src} are used, each once, to make one English word that names {HINT[word]}. What is the first letter of this word?", c, wr, f"The letters are {', '.join(L)}. They make {word}.", "letters", data=dict(word=word))
 HINT = {"TIGER": "an animal", "RIVER": "flowing water", "PLANET": "a body that goes round a star", "CAMEL": "an animal", "TABLE": "a piece of furniture", "MANGO": "a fruit", "ORANGE": "a fruit", "PARROT": "a bird"}
-pick("M", "REGISTRATION", [4, 1, 3, 2, 6], "TIGER", "one word from chosen letters") if sorted("".join("REGISTRATION"[i-1] for i in [4, 1, 3, 2, 6])) == sorted("TIGER") else None
-pick("M", "COMPLEMENTARY", [1, 11, 3, 6, 5], "CAMEL", "one word from chosen letters") if sorted("".join("COMPLEMENTARY"[i-1] for i in [1, 11, 3, 6, 5])) == sorted("CAMEL") else None
+pick("M", "REGISTRATION", [4, 1, 3, 2, 6], "TIGER", "one word from chosen letters")
+pick("M", "COMPLEMENTARY", [1, 11, 3, 6, 5], "CAMEL", "one word from chosen letters")
 pick("D", "INTERPOLATE", [9, 2, 6, 8, 3, 4], "PLANET", "one word from chosen letters, longer")
 pick("D", "DEMONSTRATING", [4, 8, 9, 12, 13, 2], "ORANGE", "one word from chosen letters, longer")
 BANK = "TIGER RIVER PLANET CAMEL TABLE MANGO ORANGE PARROT".split()
@@ -111,26 +124,25 @@ def common(d, ws, concept, stem):
     w = ws.split(); c = set(w[0]).intersection(*w[1:]); assert len(c) == 1, c; c = c.pop()
     cnt = Counter(x for a in w for x in set(a)); pool = [x for x, _ in cnt.most_common() if x != c]
     add(d, concept, stem.format(", ".join(w[:-1])+" and "+w[-1]), c, [(x, "is missing in "+next(a for a in w if x not in a)) for x in pool], f"{c} is the only letter that stands in all {'three' if len(w) == 3 else 'four' if len(w) == 4 else 'five'} words.", "letters")
-common("E", "BREAD MOUTH BUDGET".replace("MOUTH", "CLOUD").replace("BREAD", "BIRD").replace("BUDGET", "DANCE"), "letter common to words, easy", "Which letter is common to the words {}?")
+common("E", "BIRD CLOUD DANCE", "letter common to words, easy", "Which letter is common to the words {}?")
 common("E", "STONE GLOVE CROWD", "letter common to words, easy", "Which letter occurs in each of the words {}?")
-common("M", "PLASTIC MIRACLE CHAPTER SCANDAL".replace("SCANDAL", "SCHOOL"), "letter common to words", "Only one letter is used in all the words {}. Which letter is it?")
-common("M", "KITCHEN BLANKET MONKEY THINKER".replace("THINKER", "SKULL"), "letter common to words", "Which single letter can be found in every one of the words {}?")
+common("M", "PLASTIC MIRACLE CHAPTER SCHOOL", "letter common to words", "Only one letter is used in all the words {}. Which letter is it?")
+common("M", "KITCHEN BLANKET MONKEY SKULL", "letter common to words", "Which single letter can be found in every one of the words {}?")
 @K.rule(r"words ([A-Z]{3,}(?:, [A-Z]+)+ and [A-Z]+)[.?]")
 def _(m, o, d, data):
     w = re.findall(r"[A-Z]+", m[1]); return [x for x in o.values() if all(x in a for a in w)]
 # ---------- a letter that can stand at the gap
 def gap(d, parts, ans, wrong, concept, stem):
     add(d, concept, stem.format(", ".join(parts)), ans, wrong, "The words are "+", ".join(p.replace("_", ans) for p in parts)+".", "letters", data=dict(words=WORDS))
-WORDS = set("CRANE FLAME SHIRT SKIRT SPORT SHORT SNORT PLANT PLANE GRAPE DRAPE CRATE GRATE PLATE SLATE BRAIN TRAIN DRAIN GRAIN STONE ATONE CRIME PRIME GRIME PRICE SLICE SPICE CLOCK BLOCK FLOCK BLAME SHAME FRAME GRACE TRACE BRACE PLACE SPACE BRIDE PRIDE SLIDE GLIDE GRAIL TRAIL FRAIL BRICK TRICK PRICK CRICK CLICK SLICK FLICK BOAT COAT GOAT MOAT BOLD COLD GOLD HOLD FOLD MOLD SOLD TOLD BEAR DEAR FEAR GEAR HEAR NEAR PEAR REAR SEAR TEAR WEAR YEAR BEAT HEAT MEAT NEAT PEAT SEAT FEAT BOOK COOK HOOK LOOK NOOK TOOK ROOK BAKE CAKE FAKE LAKE MAKE RAKE TAKE WAKE SAKE BARK DARK HARK LARK MARK PARK BALL CALL FALL GALL HALL MALL TALL WALL BILL FILL GILL HILL KILL MILL PILL SILL TILL WILL TEN TIN TAN TON PAN PEN PIN PUN FAN FIN FUN FEN LAMP CAMP DAMP RAMP TAMP VAMP RICE DICE LICE MICE NICE VICE BEND FEND LEND MEND REND SEND TEND WEND DUST BUST GUST JUST LUST MUST RUST CORD FORD LORD WORD WARD CARD HARD LARD BAND HAND LAND SAND WAND TAIL FAIL HAIL JAIL MAIL NAIL PAIL RAIL SAIL BAIL WAIL".split())
-gap("M", ["_ICE", "_OOK", "_AMP", "_AKE"], "L", [("R", "gives RICE, ROOK, RAMP and RAKE? All four are words, so this would also fit")], "x", "{}") if 0 else None
+WORDS = set("TEAT LEAR BARD DUSK TUSK HUSK MUSK RUSK BUSK CRANE FLAME SHIRT SKIRT SPORT SHORT SNORT PLANT PLANE GRAPE DRAPE CRATE GRATE PLATE SLATE BRAIN TRAIN DRAIN GRAIN STONE ATONE CRIME PRIME GRIME PRICE SLICE SPICE CLOCK BLOCK FLOCK BLAME SHAME FRAME GRACE TRACE BRACE PLACE SPACE BRIDE PRIDE SLIDE GLIDE GRAIL TRAIL FRAIL BRICK TRICK PRICK CRICK CLICK SLICK FLICK BOAT COAT GOAT MOAT BOLD COLD GOLD HOLD FOLD MOLD SOLD TOLD BEAR DEAR FEAR GEAR HEAR NEAR PEAR REAR SEAR TEAR WEAR YEAR BEAT HEAT MEAT NEAT PEAT SEAT FEAT BOOK COOK HOOK LOOK NOOK TOOK ROOK BAKE CAKE FAKE LAKE MAKE RAKE TAKE WAKE SAKE BARK DARK HARK LARK MARK PARK BALL CALL FALL GALL HALL MALL TALL WALL BILL FILL GILL HILL KILL MILL PILL SILL TILL WILL TEN TIN TAN TON PAN PEN PIN PUN FAN FIN FUN FEN LAMP CAMP DAMP RAMP TAMP VAMP RICE DICE LICE MICE NICE VICE BEND FEND LEND MEND REND SEND TEND WEND DUST BUST GUST JUST LUST MUST RUST CORD FORD LORD WORD WARD CARD HARD LARD BAND HAND LAND SAND WAND TAIL FAIL HAIL JAIL MAIL NAIL PAIL RAIL SAIL BAIL WAIL".split())
 def gapset(d, ends, ans, concept, stem):
     """one letter that makes a word with every ending: checked with the word list above"""
     ok = lambda x, e: x+e in WORDS; assert all(ok(ans, e) for e in ends), ans
     good = [x for x in "ABCDEFGHIJKLMNOPRSTVWY" if all(ok(x, e) for e in ends)]
     c = sorted((x for x in "BCDFGHJLMNPRSTW" if x not in good), key=lambda x: -sum(ok(x, e) for e in ends))
     add(d, concept, stem.format(", ".join("_"+e for e in ends)), ans, [(x, f"{x}{next(e for e in ends if not ok(x, e))} is not a word") for x in c], "The words are "+", ".join(ans+e for e in ends)+".", "letters", data=dict(ok=True))
-gapset("M", ["ICE", "AMP", "EAR", "USK".replace("USK", "ARK")], "D", "one letter for several gaps", "One letter completes all the words {}. Which letter is it?")
-gapset("M", ["ALL", "EAT", "OLD", "ICE".replace("ICE", "AIL")], "H", "one letter for several gaps", "Which letter can be put before each of the endings {} to make a word every time?")
+gapset("M", ["ICE", "AMP", "USK", "ARK"], "D", "one letter for several gaps", "One letter completes all the words {}. Which letter is it?")
+gapset("M", ["ILL", "EAT", "OLD", "AND"], "H", "one letter for several gaps", "Which letter can be put before each of the endings {} to make a word every time?")
 @K.rule(r"(?:all the words|each of the endings) ((?:_ ?[A-Z]+(?:, )?)+)")
 def _(m, o, d, data): e = re.findall(r"[A-Z]+", m[1]); return [x for x in o.values() if all(x+z in WORDS for z in e)]
 # ---------- rank of a word among the arrangements of its letters
@@ -155,16 +167,15 @@ def _(m, o, d, data): L = re.findall("[A-Z]", m[1]); P = sorted("".join(p) for p
 def revword(d, words, n, concept):
     w = words.split(); s = sorted(w, key=lambda x: x[::-1]); r = s[n-1]; nd = sorted(w)
     add(d, concept, f"Each of the five words is read backwards, and the results are put in dictionary order. Which word gives the {WORD[n] if n != 3 else 'middle'} entry of the list?", r.capitalize(), [(x.capitalize(), f"read backwards it is {x[::-1]}, number {i+1} in the list" + ("; it has the asked place if the words are read forwards" if nd[n-1] == x else "")) for i, x in enumerate(s) if x != r], "Backwards, in order: "+", ".join(x[::-1] for x in s)+".", "words")
-revword("D", "GARLAND ISLAND HUSBAND ERRAND BRIGAND", 3, "order of reversed words") if 1 else None
+revword("D", "GARLAND ISLAND HUSBAND ERRAND BRIGAND", 3, "order of reversed words")
 revword("M", "RELATION POSITION EDITION CAUTION AMBITION", 2, "order of reversed words")
 @K.rule(r"^Each of the five words is read backwards.+ gives the (\w+) entry")
 def _(m, o, d, data): return sorted(o.values(), key=lambda x: x.lower()[::-1])[{"first": 0, "second": 1, "middle": 2, "fourth": 3, "last": 4}[m[1]]]
 def between(d, a, b, right, wrong, concept):
     assert a < right < b and not any(a < x < b for x in wrong)
     add(d, concept, f"The first word on a page of a dictionary is {a.capitalize()} and the last word is {b.capitalize()}. Which of these words is on this page?", right.capitalize(), [(x.capitalize(), f"comes {'before '+a.capitalize() if x < a else 'after '+b.capitalize()}") for x in wrong], f"{a.capitalize()} < {right.capitalize()} < {b.capitalize()}.", "words")
-between("M", "descend", "despair", "desk", ["dense", "desert", "desire", "destiny", "dessert"][:2]+["destiny", "dessert"], "word between two guide words") if 0 else None
 between("M", "harbour", "harmony", "harmful", ["harass", "haste", "harness", "happen"], "word between two guide words")
-between("M", "silence", "simple", "similar", ["signal", "since", "silica".replace("silica", "silent"), "sincere"], "word between two guide words") if "silent" < "silence" else between("M", "silence", "simple", "similar", ["signal", "since", "sight", "sincere"], "word between two guide words")
+between("M", "silence", "simple", "similar", ["signal", "since", "sight", "sincere"], "word between two guide words")
 @K.rule(r"^The first word on a page of a dictionary is (\w+) and the last word is (\w+)\.")
 def _(m, o, d, data): a, b = m[1].lower(), m[2].lower(); return [x for x in o.values() if a < x.lower() < b]
 # ---------- letter pairs and correct full order

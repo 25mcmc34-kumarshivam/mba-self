@@ -5,7 +5,7 @@ rule(): solver for one wording; it gets the regex match on the text printed in t
 import re, random
 FULL = {"E": "easy", "M": "medium", "D": "difficult"}
 def clean(t):
-    t = re.sub(r"<[^>]+>", " ", str(t)).replace("&nbsp;", " ").replace("“", '"').replace("”", '"').replace("’", "'").replace("‘", "'")
+    t = re.sub(r"<[^>]+>", " ", re.sub(r"[\^_]\{(.*?)\}", r"\1", str(t))).replace("&nbsp;", " ").replace("“", '"').replace("”", '"').replace("’", "'").replace("‘", "'")
     return re.sub(r"\s+", " ", t).strip()
 def val(t): return re.sub(r"\s+", "", clean(t)).lower().rstrip(".").replace("−", "-")
 class Kit:
@@ -36,3 +36,5 @@ def near(v, *d):
     return [v+x for x in d if v+x > 0]
 def plural(n, w): return f"{n} {w}" + ("" if n == 1 else "s")
 def ordn(n): return f"{n}" + ("th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th"))
+def sup(n): return re.sub(r"(\d+)(\w+)", r"\1^{\2}", ordn(n))
+def nums(s): return [int(x) for x in re.findall(r"\d+", clean(s))]
