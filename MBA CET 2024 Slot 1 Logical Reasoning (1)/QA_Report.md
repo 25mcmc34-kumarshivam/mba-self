@@ -223,3 +223,17 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 
 - 30 patterns with terms of one to four letters, letters with numbers and mixed series; lower-case terms of three letters keep the form of the PYQ.
 - Every option is put into the gap; exactly one makes all letter and number positions regular. Wrong options change one position (wrong step, wrong way, miscount) or reverse the letters.
+
+## Topic22_Clock_and_Calendar
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF; it finds weekdays with the Python calendar, counts days one by one, and runs the hands of the clock through the time in small steps |
+| 2. Template check (digits → #) | max 2 questions with the same wording |
+| 3. Similarity to all 75 PYQs | max 0.32 (Q2 vs PYQ Q73); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 16 pages viewed as images |
+
+- 30 question forms: weekdays after days, months and years, leap years, same calendar, dates, angles, mirror time, hands together, wrong clocks, striking clock.
+- Weekdays are checked with the Python calendar; hand positions by running the clock in steps of 1/11 minute.
+- While building, an older tool file of the QA Clock set (gen_clock.py) was overwritten for a few minutes and then restored from git; no PDF was touched. The tool of this set is gen_lclock.py.

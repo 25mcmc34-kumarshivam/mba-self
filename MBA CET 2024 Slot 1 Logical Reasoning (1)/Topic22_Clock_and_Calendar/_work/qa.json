@@ -1,0 +1,49 @@
+{
+ "topic": "Clock & Calendar",
+ "slug": "Topic22_Clock_and_Calendar",
+ "pdf": "Clock_and_Calendar_60_Practice.pdf",
+ "pages": 16,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  2,
+  0.32,
+  73
+ ],
+ "sim_over": [],
+ "sim_raw": [
+  54,
+  0.561,
+  49
+ ],
+ "sim_raw_over": 0,
+ "frame": "",
+ "rulewise": false,
+ "solver": "The solver gets only the text read back from the final PDF; it finds weekdays with the Python calendar, counts days one by one, and runs the hands of the clock through the time in small steps",
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "n_sets": 0,
+ "formats": {
+  "years": 4,
+  "angles": 8,
+  "weekdays": 22,
+  "times": 16,
+  "dates": 2,
+  "numbers": 4,
+  "seconds": 2,
+  "months": 2
+ }
+}

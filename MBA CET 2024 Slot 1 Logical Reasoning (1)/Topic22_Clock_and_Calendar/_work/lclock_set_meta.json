@@ -1,0 +1,11 @@
+{
+ "pattern": "2024 Slot 1 LR: one question: the weekday of one date is given, the weekday of a date in the next month is asked. Years, leap years, the same calendar, angles, mirror time and wrong clocks follow the syllabus. The longer QA sets on Clock and Calendar are Topics 25 and 26 of the QA folder.",
+ "times": {
+  "easy": 25,
+  "medium": 45,
+  "difficult": 75
+ },
+ "sets": {},
+ "easy_text": "Remove whole weeks, or use 30° and 6°.",
+ "note": ""
+}
