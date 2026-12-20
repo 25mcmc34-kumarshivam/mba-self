@@ -1,0 +1,84 @@
+{
+ "pattern": "2024 Slot 1 LR: one set of five questions on two rows of three (who is in one row, diagonally opposite, in between, after an exchange). Single rows, round and square tables and mixed facing follow the syllabus.",
+ "times": {
+  "easy": 25,
+  "medium": 45,
+  "difficult": 75
+ },
+ "sets": {
+  "S1": {
+   "directions": "Five friends (Anu, Bina, Chetan, Divya and Esha) sit in a row, all facing North. <b>Clues:</b> Esha sits second to the left of Anu. Divya sits immediately to the right of Anu. Chetan sits next to Divya.",
+   "diff": "easy",
+   "first": 1,
+   "last": 5
+  },
+  "S2": {
+   "directions": "Five children (Farah, Gopal, Hari, Isha and Jatin) sit in a circle, all facing the centre. <b>Clues:</b> Jatin sits second to the right of Hari. Gopal sits immediately to the left of Isha.",
+   "diff": "easy",
+   "first": 6,
+   "last": 10
+  },
+  "S3": {
+   "directions": "Six players (Kabir, Leela, Mohan, Nisha, Om and Pooja) sit in two rows of three. The rows face each other: one row faces South, the other faces North, and everyone sits opposite someone of the other row. <b>Clues:</b> Pooja faces South. Mohan does not sit at an end of a row. Om sits second to the left of Nisha. Nisha sits opposite Kabir. Pooja sits immediately to the right of Om.",
+   "diff": "medium",
+   "first": 11,
+   "last": 15
+  },
+  "S4": {
+   "directions": "Seven singers (Aman, Bela, Chirag, Dev, Eela, Feroz and Gita) sit in a row, all facing North. <b>Clues:</b> Exactly one person sits between Bela and Eela. Aman sits immediately to the left of Feroz. Gita sits next to both Chirag and Feroz. Gita sits third to the right of Eela.",
+   "diff": "medium",
+   "first": 16,
+   "last": 20
+  },
+  "S5": {
+   "directions": "Eight members (Harsh, Indu, Jaya, Kiran, Lalit, Meera, Nitin and Omkar) sit at a round table, all facing the centre, at equal distances. <b>Clues:</b> Harsh sits next to Omkar. Indu sits immediately to the left of Jaya. Meera sits second to the left of Harsh. Kiran sits next to both Harsh and Nitin. Kiran sits opposite Jaya.",
+   "diff": "medium",
+   "first": 21,
+   "last": 25
+  },
+  "S6": {
+   "directions": "Eight officers (Arun, Bhavna, Charu, Dinesh, Ekta, Firoz, Girish and Hema) sit in two rows of four. The rows face each other: one row faces South, the other faces North, and everyone sits opposite someone of the other row. <b>Clues:</b> Ekta sits third to the right of Dinesh. Arun sits next to Hema. Firoz sits second to the right of Dinesh. Charu sits immediately to the right of Girish. Charu sits opposite Dinesh. Arun sits at an end of a row. Hema faces North.",
+   "diff": "medium",
+   "first": 26,
+   "last": 30
+  },
+  "S7": {
+   "directions": "Six dancers (Jeevan, Kavita, Lokesh, Manju, Naveen and Olga) sit in a circle, all facing outside, at equal distances. <b>Clues:</b> Kavita sits third to the right of Naveen. Olga sits second to the right of Naveen. Lokesh sits immediately to the right of Manju.",
+   "diff": "medium",
+   "first": 31,
+   "last": 35
+  },
+  "S8": {
+   "directions": "Seven boys (Pankaj, Qasim, Rahul, Sagar, Tarun, Uday and Vivek) sit in a row, all facing South. <b>Clues:</b> Vivek sits second to the right of Pankaj. Uday sits immediately to the left of Rahul. Tarun sits immediately to the left of Vivek. Exactly two persons sit between Tarun and Qasim. Exactly three persons sit between Rahul and Vivek.",
+   "diff": "medium",
+   "first": 36,
+   "last": 40
+  },
+  "S9": {
+   "directions": "Eight guests (Anita, Bharat, Chhavi, Deepak, Elina, Farhan, Gauri and Himesh) sit at a square table, all facing the centre: four at the corners and four in the middle of the sides. <b>Clues:</b> Farhan sits third to the left of Bharat. Deepak sits opposite Anita. Gauri sits third to the right of Chhavi. Chhavi sits next to both Anita and Farhan. Deepak sits in the middle of a side. Himesh does not sit opposite Chhavi.",
+   "diff": "medium",
+   "first": 41,
+   "last": 45
+  },
+  "S10": {
+   "directions": "Seven teachers (Irfan, Juhi, Kunal, Lata, Mukesh, Neha and Parul) sit at a round table, all facing the centre, at equal distances. <b>Clues:</b> Kunal sits next to both Juhi and Parul. Neha sits third to the left of Mukesh. Lata sits second to the left of Mukesh. Juhi sits third to the left of Neha.",
+   "diff": "medium",
+   "first": 46,
+   "last": 50
+  },
+  "S11": {
+   "directions": "Six friends (Reena, Sahil, Tina, Umesh, Varun and Waheeda) sit at a round table at equal distances. Some of them face the centre, the others face outside. <b>Clues:</b> Sahil sits immediately to the left of Tina. Tina sits second to the left of Reena. Waheeda faces the centre. Reena sits third to the right of Varun. Umesh faces outside. Umesh sits third to the left of Tina. Tina and Varun face opposite directions. Umesh and Sahil face the same direction. Waheeda sits immediately to the left of Umesh.",
+   "diff": "difficult",
+   "first": 51,
+   "last": 55
+  },
+  "S12": {
+   "directions": "Six persons (Abhay, Binita, Cyrus, Dolly, Eshan and Falak) sit in a row. Some of them face North, the others face South. <b>Clues:</b> Cyrus sits third to the left of Binita. Eshan sits immediately to the right of Falak. Eshan faces South. Dolly sits at an end of the row. Binita faces South. Eshan sits third to the left of Dolly. Falak and Dolly face the same direction. Eshan and Cyrus face opposite directions. Cyrus sits immediately to the right of Abhay.",
+   "diff": "difficult",
+   "first": 56,
+   "last": 60
+  }
+ },
+ "easy_text": "Draw the seats and place the fixed clue first.",
+ "note": ""
+}

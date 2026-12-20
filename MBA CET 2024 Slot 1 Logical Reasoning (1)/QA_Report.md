@@ -157,3 +157,16 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 - 20 small number puzzles and 8 sets of five: halls in order, week days, floors with pets, months, town and job, stack of boxes, day + game + colour, seven speakers.
 - For every set the number of arrangements is proved: 5 sets have exactly one, 3 sets have several (for 'must be', 'except' and 'if … then' questions, as in the paper).
 - Questions that only repeat a clue are excluded by code.
+
+## Topic09_Seating_Arrangement
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF: it puts the persons on real coordinates, takes left and right from the direction each one faces, finds all arrangements by its own search and needs exactly one; then it tests every option |
+| 2. Template check (digits → #) | max 2 questions with the same wording |
+| 3. Similarity to all 75 PYQs | max 0.504 (Q2 vs PYQ Q70); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 21 pages viewed as images |
+
+- 12 sets of five: rows of 5 and 7 (North, South), circles of 5 to 8 (centre, outside), two rows of three (form of the paper) and of four, square table, and two difficult sets with mixed facing.
+- Found and fixed while checking: in the two mixed sets the clues first allowed 2 and 4 arrangements, because the generator assumed that at least two persons face each way. Now the clues alone give exactly one arrangement in all 12 sets.
