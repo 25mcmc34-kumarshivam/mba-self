@@ -1,5 +1,5 @@
 """Vector figures for Abstract Reasoning sets. A figure = list of element dicts drawn on a 100 x 100 box (y up).
-Element: id, k(kind), x, y, s(size), r(turn in 45 deg steps, clockwise), f(0 white, 1 black, 2 lined), fx, fy(flips), n(count), p(place) on path."""
+Element: id, k(kind), x, y, s(size), r(turn in 45 deg steps, clockwise), f(0 white, 1 black, 2 lined, 3 grey), fx, fy(flips), n(count), p(place) on path."""
 import math
 from reportlab.platypus import Flowable
 from reportlab.lib.units import mm
@@ -17,6 +17,8 @@ def poly_pts(n, s, start=90):
 
 SHAPES = {"tri": lambda s: poly_pts(3, s), "dia": lambda s: poly_pts(4, s), "sq": lambda s: [(-.8*s, .8*s), (.8*s, .8*s), (.8*s, -.8*s), (-.8*s, -.8*s)],
           "pent": lambda s: poly_pts(5, s), "hex": lambda s: poly_pts(6, s),
+          "ell": lambda s: [(a*s, b*s) for a, b in ((-.65, 1), (-.05, 1), (-.05, -.4), (.7, -.4), (.7, -1), (-.65, -1))],
+          "rtri": lambda s: [(-.55*s, -.95*s), (.65*s, -.95*s), (-.55*s, .95*s)],
           "star": lambda s: [q for i in range(5) for q in (poly_pts(5, s)[i], poly_pts(5, .42*s, 54)[i])]}
 
 
@@ -33,7 +35,7 @@ def _fill(c, p, f, s):
         while k < 2*s: c.line(k, -s*1.5, k+3*s, s*1.5); k += 7.5
         c.restoreState(); c.drawPath(p, stroke=1, fill=0)
     else:
-        c.setFillColor(colors.black if f == 1 else colors.white); c.drawPath(p, stroke=1, fill=1)
+        c.setFillColor(colors.black if f == 1 else colors.Color(.62, .62, .62) if f == 3 else colors.white); c.drawPath(p, stroke=1, fill=1)
 
 
 def _wedge(c, R, i, m, f):
@@ -61,6 +63,9 @@ def draw(c, e):
         c.setLineWidth(3.4); c.line(0, 0, 0, s-6); c.setFillColor(colors.white); c.circle(0, s-6, 6, stroke=1, fill=1)
     elif k == "pin": c.setLineWidth(3.4); c.line(0, -s, 0, .55*s); c.circle(0, .72*s, .27*s, stroke=1, fill=1)
     elif k == "flag": c.setLineWidth(3.4); c.line(0, -s, 0, s); _fill(c, _path(c, [(0, s), (.95*s, .55*s), (0, .1*s)]), f, s)
+    elif k == "key":
+        c.setLineWidth(3.4); c.line(0, -s, 0, .3*s); c.line(0, -.9*s, .5*s, -.9*s); c.line(0, -.5*s, .5*s, -.5*s)
+        p = c.beginPath(); p.circle(0, .64*s, .36*s); _fill(c, p, f, s)
     elif k == "dumb":
         c.setLineWidth(3.4); c.line(0, -s, 0, s)
         for sg, kk in ((1, e["e1"]), (-1, e["e2"])): draw(c, dict(k=kk, x=0, y=sg*s, s=.36*s, f=1 if kk == "cir" else 0, r=0 if sg > 0 else 4))
@@ -118,3 +123,33 @@ class Strip(Flowable):
             if self.log is not None:
                 ax, ay = c.absolutePosition(x, 10); self.log.append(dict(q=self.qno, kind="P" if j < len(self.prob) else "O", lab=lab, page=c.getPageNumber(), x=ax, y=ay, z=z))
             x += z
+
+
+class Cells(Flowable):
+    """General row: stem cells, then options of one or more cells. stem = [(label, figure or None for '?')], opts = [[figures]]. Positions are logged for QA."""
+    def __init__(self, stem, opts, size, gap=6*mm, log=None, qno=None, sub=("I", "II"), ogap=0):
+        super().__init__(); self.stem, self.opts, self.z, self.gap, self.log, self.qno, self.sub, self.ogap = stem, opts, size, gap, log, qno, sub, ogap
+        self.two = any(len(o) > 1 for o in opts); self.low = 18 if self.two else 10
+        self.width = size*(len(stem)+sum(len(o) for o in opts))+gap+ogap*(len(opts)-1); self.height = size+self.low
+
+    def wrap(self, aw, ah): assert self.width <= aw+1, (self.width, aw); return self.width, self.height
+
+    def _lab(self, x, y, t, b=False): self.canv.setFont("DV-B" if b else "DV", 7.5); self.canv.setFillColor(colors.black); self.canv.drawCentredString(x, y, t)
+
+    def _cell(self, fig, x, kind, lab):
+        c = self.canv
+        if fig is None:
+            c.setLineWidth(.8); c.rect(x, self.low, self.z, self.z); c.setFillColor(colors.black); c.setFont("DV-B", 16); c.drawCentredString(x+self.z/2, self.low+self.z/2-6, "?"); return
+        draw_figure(c, fig, x, self.low, self.z)
+        if self.log is not None:
+            ax, ay = c.absolutePosition(x, self.low); self.log.append(dict(q=self.qno, kind=kind, lab=lab, page=c.getPageNumber(), x=ax, y=ay, z=self.z))
+
+    def draw(self):
+        x = 0; z = self.z; yl = self.low-8.5
+        for j, (lab, fig) in enumerate(self.stem): self._cell(fig, x, "P", str(j)); self._lab(x+z/2, yl, lab); x += z
+        x += self.gap
+        for k, o in enumerate(self.opts, 1):
+            for j, fig in enumerate(o):
+                self._cell(fig, x+j*z, "O", f"{k}.{j}")
+                if self.two: self._lab(x+(j+.5)*z, yl, self.sub[j])
+            self._lab(x+len(o)*z/2, 1, str(k), self.two); x += len(o)*z+self.ogap

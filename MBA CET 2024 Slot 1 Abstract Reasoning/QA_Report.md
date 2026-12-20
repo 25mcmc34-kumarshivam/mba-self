@@ -38,3 +38,23 @@ Problems found and fixed during QA:
 - Nested shapes crossed each other (Q38) and the marker touched the polygon (Q60); sizes changed.
 - The line of choices stood directly under figures A-E and could be misread; it now starts with 'Choices:'.
 - In Q53 and Q58 a cycle of 3 and a cycle of 4 both fitted the shading of one symbol. The shading is fixed by the place in the stack, which leaves one answer; the solver now checks this link.
+
+## Topic02_Figure_Analogy
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. A separate solver lists every simple rule that fits the given change (970 readings in all, up to 36 for one option), draws the results and compares them with the options cut from the final PDF. Only the keyed option is ever reached. Worst match to the key 0.01 (0 = identical); nearest wrong option 1.26 (Q59) |
+| 2. Template check (by rule, because the wording is the same in every question) | max 2 questions per rule |
+| 3. Similarity to the PYQ questions of this type (by parts and changes) | max 0.5 (Q49 vs PYQ Q21); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 18 pages viewed as images; smallest difference between two options 2.1 (Q23) |
+
+Limit of gate 1: the solver reads the stored data of the question figures, not the printed picture of them. The options are compared as printed.
+
+Formats as in the paper (2 : 3): 24 questions A : B :: C : ?, 36 questions 'pair with the same relation'.
+
+Problems found and fixed during QA:
+
+- In 13 questions a second reasonable rule also led to a wrong option (for example 'the shape always becomes a pentagon', or a diagonal mirror instead of a turn). The figures were changed until only the keyed option fits.
+- The answer letters ran in the same order as in Topic 01; every topic now has its own shuffle.
+- Shapes that touched or crossed were made smaller; the innermost of three nested shapes was made larger.
