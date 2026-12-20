@@ -1,0 +1,11 @@
+{
+ "pattern": "No pattern in this paper: 2024 Slot 1 LR did not ask Data Sufficiency. The set follows the usual CET form: a reasoning question with two statements and the five standard answers, over ranking, seating, floors, days, codes, family, directions, rows, dates, classes and statements of truth-tellers. The number form is in the Quantitative Aptitude set (Topic 18).",
+ "times": {
+  "easy": 30,
+  "medium": 50,
+  "difficult": 80
+ },
+ "sets": {},
+ "easy_text": "Short facts; test each statement alone first.",
+ "note": "<b>All questions:</b> decide which statements are enough to answer the question. Directions are straight north, south, east or west unless only the direction of a place is asked; in a family question every relation is by birth or marriage inside one family."
+}

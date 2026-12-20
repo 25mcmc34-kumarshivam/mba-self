@@ -293,3 +293,17 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 - No pattern in this paper: the 2024 Slot 1 paper did not ask this topic; the set follows the usual CET form.
 - 12 machines with 5 questions each: words, numbers and mixed lines; one or two items a step; left end, right end, both ends, exchange of two items, steps that also change the numbers.
 - The example fixes the rule: about 70 rules were tested on each example, and all that fit it give the same steps for the new input.
+
+## Topic12_Data_Sufficiency
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF, turns every statement into a condition, lists all situations that fit (orders, seats, families, codes, dates) and tests if the asked value is the same in all of them; the key of each item was set separately by hand |
+| 2. Template check (digits → #) | max 1 questions with the same wording |
+| 3. Similarity to all 75 PYQs | max 0.493 (Q10 vs PYQ Q24); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 26 pages viewed as images |
+
+- No pattern in this paper: the 2024 Slot 1 paper did not ask this topic; the set follows the usual CET form with the five standard answers (each answer is right 12 times).
+- The key of every item was set by hand; the solver reads the printed statements, lists all situations that fit and tests whether the asked value is the same in all of them. Both agree on all 60.
+- The number form of Data Sufficiency is in the Quantitative Aptitude folder (Topic 18).
