@@ -10,7 +10,7 @@ Syllabus used: `MAH_MBA_CET_Syllabus.pdf` (this folder). Maths has 24 topics; 'M
 |---|---|---|---|
 | 1 | MBA CET 2024 Slot 1 Quantitative Aptitude (1).pdf | done (28 of 28 topic sets, QA passed; see QA_Report.md) | MBA CET 2024 Slot 1 Quantitative Aptitude (1)/ |
 | 2 | MBA CET 2024 Slot 1 Logical Reasoning (1).pdf | todo |  |
-| 3 | MBA CET 2024 Slot 1 Abstract Reasoning.pdf | in progress (5 of 10 topic sets) | MBA CET 2024 Slot 1 Abstract Reasoning/ |
+| 3 | MBA CET 2024 Slot 1 Abstract Reasoning.pdf | in progress (6 of 10 topic sets) | MBA CET 2024 Slot 1 Abstract Reasoning/ |
 | 4 | MBA CET 2024 Slot 1 Verbal Ability.pdf | todo |  |
 | 5 | MBA CET 2024 Slot 2 Quantitative Aptitude (1).pdf | todo |  |
 | 6 | MBA CET 2024 Slot 2 Logical Reasoning (1).pdf | todo |  |
@@ -123,7 +123,7 @@ Topics 1-7 are the figure types of this paper (the syllabus has one line, 'Abstr
 | Topic02_Figure_Analogy | 5 | done, QA passed | 60 (10/40/10) | Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf |
 | Topic03_Odd_One_Out | 5 | done, QA passed | 60 (10/40/10) | Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf |
 | Topic04_Mirror_Image | 3 | done, QA passed | 60 (10/40/10) | Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf |
-| Topic05_Pattern_Completion | 3 | todo |  |  |
+| Topic05_Pattern_Completion | 3 | done, QA passed | 60 (10/40/10) | Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf |
 | Topic06_Water_Image | 2 | done, QA passed | 60 (10/40/10) | Topic06_Water_Image/Water_Image_60_Practice.pdf |
 | Topic07_Embedded_Figure | 2 | todo |  |  |
 | Topic08_Figure_Matrix | 0 | todo |  |  |
@@ -132,4 +132,4 @@ Topics 1-7 are the figure types of this paper (the syllabus has one line, 'Abstr
 
 ## Resume point
 
-PDF #1 done. PDF #3 (Abstract Reasoning), started before #2 at the user's request: 5 of 10 topic sets done. Next: Topic05_Pattern_Completion. PDF #2 (Logical Reasoning) is still todo. Each finished set is committed and pushed. Tools: _tools/figkit.py (drawing), gen_*.py (rules), run_fig_topic.py (series), run_fig2.py <gen> <solver> (analogy and later types), mark_ar.py <no> (report and checklist), topics_ar.py, build_ar_docs.py.
+PDF #1 done. PDF #3 (Abstract Reasoning), started before #2 at the user's request: 6 of 10 topic sets done. Next: Topic07_Embedded_Figure. PDF #2 (Logical Reasoning) is still todo. Each finished set is committed and pushed. Tools: _tools/figkit.py (drawing), gen_*.py (rules), run_fig_topic.py (series), run_fig2.py <gen> <solver> (analogy and later types), mark_ar.py <no> (report and checklist), topics_ar.py, build_ar_docs.py.

@@ -68,7 +68,7 @@ for x in order:
     if x["fmt"] != fm:
         fm = x["fmt"]; g = [y["no"] for y in order if y["diff"] == cur and y["fmt"] == fm]; head += [P(f"<b>Directions (Q{g[0]}{'–Q'+str(g[-1]) if len(g) > 1 else ''}):</b> {M.DIRS[fm]}", "dir"), Spacer(1, 2.5*mm)]
     s0, o0 = x["size"] or (S0, O0); body = [P(x["text"], "q"), Spacer(1, 1*mm)] if x["text"] else []
-    if x["stem"] or x["kind"] != "T": body += [Row(x["stem"], x["opts"] if x["kind"] != "T" else [], s0*mm, o0*mm, log=log, qno=x["no"], labs=["(a)", "(b)", "(c)", "(d)"] if x["kind"] == "N" else list("12345")), Spacer(1, .4*mm)]
+    if x["stem"] or x["kind"] != "T": body += [Row(x["stem"], x["opts"] if x["kind"] != "T" else [], s0*mm, o0*mm, log=log, qno=x["no"], labs=["(a)", "(b)", "(c)", "(d)"] if x["kind"] == "N" else list("12345"), ogap=getattr(M, "OGAP", 0)*mm), Spacer(1, .4*mm)]
     st.append(KeepTogether(head+[Table([[P(f"<b>Q{x['no']}.</b>", "q"), body+[P(optline(x), "opt")]]], colWidths=[12*mm, 168*mm],
         style=[("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0), ("TOPPADDING", (0, 0), (-1, -1), 1), ("BOTTOMPADDING", (0, 0), (-1, -1), 1)]), Spacer(1, 1.6*mm)]))
 st += [PageBreak(), band("Answer key"), Spacer(1, 3*mm), table([[f"<b>Q{x['no']}</b>  {x['key']}" for x in order[r:r+10]] for r in range(0, 60, 10)], [18]*10, header=False, font_size=9), Spacer(1, 2*mm),
@@ -103,6 +103,14 @@ class View:
             for it in d["items"]:
                 if it[0] == "l": out.append((f(it[1]), f(it[2]), d.get("width")))
                 elif it[0] == "re": a = it[1]; c = [f(p) for p in (a.tl, a.tr, a.br, a.bl)]; out += [(c[i], c[(i+1) % 4], d.get("width")) for i in range(4)]
+        return out
+    def shapes(s, kind, j, sub=(0, 0, 100, 100)):   # every drawn shape in (part of) a cell: points on a 0-100 box (y up) and fill 0 white, 1 black, None line
+        page, r, R = s.rect(kind, j); z = r["z"]/100; q = pymupdf.Rect(R.x0+sub[0]*z, R.y0+sub[1]*z, R.x0+sub[2]*z, R.y0+sub[3]*z); out = []; s.lines(kind, j)
+        for d in View.cache[page.number]:
+            if not (q+(-.4, -.4, .4, .4)).contains(d["rect"]) or d["rect"].width > .99*q.width and d["rect"].height > .99*q.height and len(d["items"]) == 1 and d["items"][0][0] == "re": continue
+            P = [(100*(p.x-q.x0)/q.width, 100*(q.y1-p.y)/q.height) for it in d["items"] for p in (it[1:] if it[0] != "re" else (it[1].tl, it[1].tr, it[1].br, it[1].bl)) if isinstance(p, pymupdf.Point)]
+            if max(p[0] for p in P) > 99.5 and min(p[0] for p in P) > 99.2 or max(p[0] for p in P) < .8 or min(p[1] for p in P) > 99.2 or max(p[1] for p in P) < .8: continue   # middle lines
+            f = d.get("fill"); out.append((P, None if f is None else 1 if f[0] < .1 else 0 if f[0] > .9 else 3))
         return out
 dist = lambda a, b: float(np.abs(a-b).mean())
 full = "\n".join(p.get_text() for p in pdf); ktxt = full[full.index("\nAnswer key\n"):full.index("\nExplanations\n")]; KEY = {int(a): b for a, b in re.findall(r"Q(\d+)\s+([A-E])", ktxt)}

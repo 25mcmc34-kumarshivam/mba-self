@@ -116,3 +116,23 @@ Problems found and fixed during QA:
 - Some wrong figures had parts lying on top of each other, which gave them away. Such figures are now rejected.
 - The hatched triangles and the box with an arm were too close to Q10 and Q22 of the paper; both scenes were redesigned.
 - Letters were printed in lower case in some explanations; corrected.
+
+## Topic05_Pattern_Completion
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key read from the PDF. The printed square was cut into quarters; every rule of the kind 'this quarter is that one turned or flipped' (8 turns and flips, colours kept or exchanged, along rows, columns, diagonals and round the centre) that fits the three given quarters was used to fill the blank. No rule leads to a wrong option; where 'None of these' is the key, no option is reached |
+| 2. Template check (by rule, because the wording is the same in every question) | max 2 questions per rule |
+| 3. Similarity to the PYQ questions of this type (by parts and changes) | max 0.38 (Q40 vs PYQ Q15); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 23 pages viewed as images; smallest difference between two options 3.41 (Q56) |
+
+Limit of gate 1: none for the figures; both the pattern and the options were read from the final page.
+
+Formats as in the paper: a square with one blank quarter, four small figures and 'None of these' (right in 12 of 60). Rules: mirror across the upright line, the level line or both, quarter turns, half turn, repeated squares, and black/white exchange.
+
+Problems found and fixed during QA:
+
+- Some wrong figures had lost their main lines and were nearly blank, so they could be rejected at a glance; replaced by closer mistakes.
+- Parts called 'lower' or 'upper' were no longer lower or upper after a turn; they are now named by what they stand next to.
+- A quarter-turn pattern can also be read as 'right square = left square turned', which gives another figure. That figure is never printed as an option.
