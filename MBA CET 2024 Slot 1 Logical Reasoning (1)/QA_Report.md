@@ -34,3 +34,17 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 - Found and fixed while building: 19 statements were too close to PYQs (the worst was one word away from PYQ Q56) and were reworded; the solver missed cases where an unnamed parent is the speaker, so it was corrected and all 60 were solved again.
 - Limit of gate 1: the solver uses the same conventions as the set (a couple is one man and one woman, children belong to both, no second marriages).
 - This paper asked no coded relations, letter chains or 'Cannot be determined'; those questions follow the syllabus.
+
+## Topic21_Logical_Venn_Diagram
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. Word problems are solved from the printed text. For 'choose the diagram' the regions of every drawn diagram are found by testing points of the stored drawing and compared with example members of the three classes (entered by hand). For the number figures the solver uses the stored region values that are printed in the figure |
+| 2. Template check (digits → #) | max 2 questions with the same wording |
+| 3. Similarity to all 75 PYQs | max 0.588 (Q17 vs PYQ Q52); none over 0.60. With the frame included: max 0.488 (Q46 vs PYQ Q74), 0 questions over 0.60 because the frame itself is the same. Frame: the fixed direction 'Choose the Venn diagram …' is left out |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 20 pages viewed as images |
+
+- 20 'choose the diagram' questions, three figure sets of 5 (mixed shapes, two three-circle figures) and 25 word problems.
+- Limit of gate 1: for the diagram questions the members of each class were entered by hand, and the figure values come from the stored data that also draws the figure. The word problems are solved from the printed text alone.
+- Fixed while checking: one region of the mixed-shape figure was too small to read; diagram letters touched some circles.

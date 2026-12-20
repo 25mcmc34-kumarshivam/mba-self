@@ -11,8 +11,8 @@ sec = f"""## {slug}
 
 | Gate | Result |
 |---|---|
-| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF |
-| 2. Template check (digits → #) | max {q['skeleton_max']} questions with the same wording |
+| 1. Re-solve | 60/60 match the key. {q.get('solver') or 'The solver gets only the text read back from the final PDF'} |
+| 2. Template check ({'by rule, because the wording is fixed' if q.get('rulewise') else 'digits → #'}) | max {q['skeleton_max']} questions {'per rule' if q.get('rulewise') else 'with the same wording'} |
 | 3. Similarity to all 75 PYQs | max {m[1]} (Q{m[0]} vs PYQ Q{m[2]}); none over 0.60{raw} |
 | 4. Counts | {j(q['diff_counts'])}; keys {j(q['key_counts'])}; longest run {q['max_run']} |
 | 5. Rendered pages checked | all {q['pages']} pages viewed as images |

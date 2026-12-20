@@ -79,9 +79,11 @@ for q in Q:
     if q.get("set") and q["set"] != cur_set:
         if cur_set is not None and not new_sec: st.append(PageBreak())
         cur_set = q["set"]; head = set_block(cur_set)
+    pic = [Table([["", img(os.path.join(folder, "_work", q["img"]), q.get("width", 60))]], colWidths=[13*mm, 167*mm], style=[("LEFTPADDING", (0, 0), (-1, -1), 0)])] if q.get("img") else []
+    if pic: pic[0]._argW[1] = 167*mm; pic[0].hAlign = "LEFT"
     blk = head + [Table([[Paragraph(f"<b>Q{q['no']}.</b>", ST["q"]), P(q["stem"], "q")]], colWidths=[13*mm, 167*mm],
                  style=[("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0)]),
-           Table([["", opts_block(q)]], colWidths=[13*mm, 167*mm], style=[("LEFTPADDING", (0, 0), (-1, -1), 0)]),
+           *pic, Table([["", opts_block(q)]], colWidths=[13*mm, 167*mm], style=[("LEFTPADDING", (0, 0), (-1, -1), 0)]),
            Spacer(1, 4.5*mm)]
     st.append(KeepTogether(blk))
 
@@ -99,6 +101,7 @@ st += [Spacer(1, 6*mm), band("Explanations"), Spacer(1, 2*mm),
        P("Each explanation gives the correct method, then the mistake behind every wrong option.", "note"), Spacer(1, 2*mm)]
 for q in Q:
     wrong = "<br/>".join(f"<b>({L})</b> {q['options'][L].rstrip('.')}: {q['why'][L]}" for L in "ABCDE" if L != q["key"])
+    if q.get("ximg"): pass
     blk = [P(f"<b>Q{q['no']}</b> · <font color='#0f766e'><b>Answer ({q['key']}) {q['options'][q['key']]}</b></font> "
              f"<font color='#555555' size='8'>· {q['diff']} · {q['concept']}</font>", "body"),
            P(f"<b>Method:</b> {q['method']}", "small"),

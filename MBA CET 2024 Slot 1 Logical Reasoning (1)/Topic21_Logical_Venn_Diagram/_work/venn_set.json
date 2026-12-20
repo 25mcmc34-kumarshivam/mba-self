@@ -1,0 +1,5993 @@
+[
+ {
+  "diff": "easy",
+  "concept": "two sets: neither",
+  "fmt": "numbers",
+  "stem": "Out of 80 guests at a party, 46 like tea, 33 like coffee and 15 like both. How many of them like neither?",
+  "correct": "16",
+  "wrong": [
+   [
+    "64",
+    "gives those who like at least one"
+   ],
+   [
+    "34",
+    "takes only the tea group away"
+   ],
+   [
+    "47",
+    "takes only the coffee group away"
+   ],
+   [
+    "15",
+    "gives those who like both"
+   ]
+  ],
+  "method": "At least one: 46 + 33 − 15 = 64. Neither: 80 − 64 = 16.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "16",
+   "B": "64",
+   "C": "15",
+   "D": "34",
+   "E": "47"
+  },
+  "why": {
+   "B": "gives those who like at least one",
+   "C": "gives those who like both",
+   "D": "takes only the tea group away",
+   "E": "takes only the coffee group away"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "diagram: lions",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Lions, Mammals, Parrots</b>.",
+  "correct": "(e)",
+  "wrong": [
+   [
+    "(a)",
+    "shows three circles apart from each other; that does not match the pairs"
+   ],
+   [
+    "(b)",
+    "shows one circle cut by two circles that do not meet; that does not match the pairs"
+   ],
+   [
+    "(c)",
+    "shows two separate circles inside a big one; that does not match the pairs"
+   ],
+   [
+    "(d)",
+    "shows two overlapping circles, and a third one apart; that does not match the pairs"
+   ]
+  ],
+  "method": "Lions are mammals; parrots are birds, so they stay outside. Diagram: one circle inside another, and a third one apart.",
+  "set": null,
+  "data": {
+   "classes": "Lions, Mammals, Parrots",
+   "members": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      -0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0,
+      0.65,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.8,
+      0,
+      0.42
+     ],
+     [
+      "c",
+      0.8,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.35
+     ],
+     [
+      "c",
+      0.45,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.65,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      -0.15,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.75,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ]
+   ]
+  },
+  "img": "d02.png",
+  "width": 120,
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "(b)",
+   "B": "(d)",
+   "C": "(c)",
+   "D": "(a)",
+   "E": "(e)"
+  },
+  "why": {
+   "A": "shows one circle cut by two circles that do not meet; that does not match the pairs",
+   "B": "shows two overlapping circles, and a third one apart; that does not match the pairs",
+   "C": "shows two separate circles inside a big one; that does not match the pairs",
+   "D": "shows three circles apart from each other; that does not match the pairs"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "diagram: things",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Buses, Mangoes, Shirts</b>.",
+  "correct": "(e)",
+  "wrong": [
+   [
+    "(a)",
+    "shows one circle inside another, and a third one apart; that does not match the pairs"
+   ],
+   [
+    "(b)",
+    "shows a circle inside another, and a third one cutting only the bigger one; that does not match the pairs"
+   ],
+   [
+    "(c)",
+    "shows one inside the other, three levels; but nothing belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows two overlapping circles inside a big one; but nothing belongs to all three classes"
+   ]
+  ],
+  "method": "No two of these classes have a common member. Diagram: three circles apart from each other.",
+  "set": null,
+  "data": {
+   "classes": "Buses, Mangoes, Shirts",
+   "members": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.2,
+      0,
+      0.75
+     ],
+     [
+      "c",
+      -0.5,
+      0,
+      0.33
+     ],
+     [
+      "c",
+      0.65,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.25,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.25,
+      0,
+      0.45
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0,
+      0.65,
+      0.42
+     ]
+    ]
+   ]
+  },
+  "img": "d03.png",
+  "width": 120,
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "(d)",
+   "B": "(b)",
+   "C": "(e)",
+   "D": "(a)",
+   "E": "(c)"
+  },
+  "why": {
+   "A": "shows two overlapping circles inside a big one; but nothing belongs to all three classes",
+   "B": "shows a circle inside another, and a third one cutting only the bigger one; that does not match the pairs",
+   "D": "shows one circle inside another, and a third one apart; that does not match the pairs",
+   "E": "shows one inside the other, three levels; but nothing belongs to all three classes"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "two sets: both",
+  "fmt": "numbers",
+  "stem": "Each of the 95 children at a camp plays football or kabaddi or both. If 58 play football and 64 play kabaddi, how many play both?",
+  "correct": "27",
+  "wrong": [
+   [
+    "68",
+    "gives those who play exactly one"
+   ],
+   [
+    "37",
+    "gives those who play only kabaddi"
+   ],
+   [
+    "31",
+    "gives those who play only football"
+   ],
+   [
+    "6",
+    "subtracts the two groups"
+   ]
+  ],
+  "method": "58 + 64 − 95 = 27 are counted twice, so they play both.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "68",
+   "B": "37",
+   "C": "31",
+   "D": "27",
+   "E": "6"
+  },
+  "why": {
+   "A": "gives those who play exactly one",
+   "B": "gives those who play only kabaddi",
+   "C": "gives those who play only football",
+   "E": "subtracts the two groups"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "two sets: neither",
+  "fmt": "numbers",
+  "stem": "Out of 120 tourists, 72 like mangoes, 54 like grapes and 26 like both. How many of them like neither?",
+  "correct": "20",
+  "wrong": [
+   [
+    "100",
+    "gives those who like at least one"
+   ],
+   [
+    "48",
+    "takes only the mangoes group away"
+   ],
+   [
+    "66",
+    "takes only the grapes group away"
+   ],
+   [
+    "26",
+    "gives those who like both"
+   ]
+  ],
+  "method": "At least one: 72 + 54 − 26 = 100. Neither: 120 − 100 = 20.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "20",
+   "B": "100",
+   "C": "26",
+   "D": "48",
+   "E": "66"
+  },
+  "why": {
+   "B": "gives those who like at least one",
+   "C": "gives those who like both",
+   "D": "takes only the mangoes group away",
+   "E": "takes only the grapes group away"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "diagram: vegetables",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Carrots, Potatoes, Vegetables</b>.",
+  "correct": "(c)",
+  "wrong": [
+   [
+    "(a)",
+    "shows one circle cut by two circles that do not meet; that does not match the pairs"
+   ],
+   [
+    "(b)",
+    "shows one circle inside another, and a third one apart; that does not match the pairs"
+   ],
+   [
+    "(d)",
+    "shows three circles apart from each other; that does not match the pairs"
+   ],
+   [
+    "(e)",
+    "shows one inside the other, three levels; but nothing belongs to all three classes"
+   ]
+  ],
+  "method": "Carrots and potatoes are two different kinds of vegetables. Diagram: two separate circles inside a big one.",
+  "set": null,
+  "data": {
+   "classes": "Carrots, Potatoes, Vegetables",
+   "members": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      0,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.8,
+      0,
+      0.42
+     ],
+     [
+      "c",
+      0.8,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.35
+     ],
+     [
+      "c",
+      0.45,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0,
+      0.65,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ]
+   ]
+  },
+  "img": "d06.png",
+  "width": 120,
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "(e)",
+   "B": "(a)",
+   "C": "(b)",
+   "D": "(c)",
+   "E": "(d)"
+  },
+  "why": {
+   "A": "shows one inside the other, three levels; but nothing belongs to all three classes",
+   "B": "shows one circle cut by two circles that do not meet; that does not match the pairs",
+   "C": "shows one circle inside another, and a third one apart; that does not match the pairs",
+   "E": "shows three circles apart from each other; that does not match the pairs"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "two sets: both",
+  "fmt": "numbers",
+  "stem": "Each of the 60 members of a club plays chess or carrom or both. If 42 play chess and 35 play carrom, how many play both?",
+  "correct": "17",
+  "wrong": [
+   [
+    "43",
+    "gives those who play exactly one"
+   ],
+   [
+    "18",
+    "gives those who play only carrom"
+   ],
+   [
+    "25",
+    "gives those who play only chess"
+   ],
+   [
+    "7",
+    "subtracts the two groups"
+   ]
+  ],
+  "method": "42 + 35 − 60 = 17 are counted twice, so they play both.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "43",
+   "B": "18",
+   "C": "7",
+   "D": "25",
+   "E": "17"
+  },
+  "why": {
+   "A": "gives those who play exactly one",
+   "B": "gives those who play only carrom",
+   "C": "subtracts the two groups",
+   "D": "gives those who play only chess"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "diagram: shapes",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Squares, Quadrilaterals, Polygons</b>.",
+  "correct": "(e)",
+  "wrong": [
+   [
+    "(a)",
+    "shows three circles apart from each other; but something belongs to all three classes"
+   ],
+   [
+    "(b)",
+    "shows a circle inside another, and a third one cutting both; that does not match the pairs"
+   ],
+   [
+    "(c)",
+    "shows one circle inside another, and a third one apart; but something belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows two overlapping circles with a small one in the common part; that does not match the pairs"
+   ]
+  ],
+  "method": "A square is a quadrilateral, and a quadrilateral is a polygon. Diagram: one inside the other, three levels.",
+  "set": null,
+  "data": {
+   "classes": "Squares, Quadrilaterals, Polygons",
+   "members": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      -0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0,
+      0.65,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.3,
+      0,
+      0.72
+     ],
+     [
+      "c",
+      -0.1,
+      0,
+      0.36
+     ],
+     [
+      "c",
+      0.55,
+      0,
+      0.6
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.35,
+      0,
+      0.7
+     ],
+     [
+      "c",
+      0.35,
+      0,
+      0.7
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.2
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ]
+   ]
+  },
+  "img": "d08.png",
+  "width": 120,
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "(a)",
+   "B": "(b)",
+   "C": "(c)",
+   "D": "(e)",
+   "E": "(d)"
+  },
+  "why": {
+   "A": "shows three circles apart from each other; but something belongs to all three classes",
+   "B": "shows a circle inside another, and a third one cutting both; that does not match the pairs",
+   "C": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
+   "E": "shows two overlapping circles with a small one in the common part; that does not match the pairs"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "diagram: birds",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Sparrows, Birds, Animals</b>.",
+  "correct": "(c)",
+  "wrong": [
+   [
+    "(a)",
+    "shows three circles apart from each other; but something belongs to all three classes"
+   ],
+   [
+    "(b)",
+    "shows two separate circles inside a big one; but something belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes"
+   ],
+   [
+    "(e)",
+    "shows two overlapping circles inside a big one; that does not match the pairs"
+   ]
+  ],
+  "method": "All sparrows are birds and all birds are animals. Diagram: one inside the other, three levels.",
+  "set": null,
+  "data": {
+   "classes": "Sparrows, Birds, Animals",
+   "members": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      -0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0,
+      0.65,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.35
+     ],
+     [
+      "c",
+      0.45,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.2,
+      0,
+      0.75
+     ],
+     [
+      "c",
+      -0.5,
+      0,
+      0.33
+     ],
+     [
+      "c",
+      0.65,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.25,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.25,
+      0,
+      0.45
+     ]
+    ]
+   ]
+  },
+  "img": "d09.png",
+  "width": 120,
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "(c)",
+   "B": "(d)",
+   "C": "(e)",
+   "D": "(a)",
+   "E": "(b)"
+  },
+  "why": {
+   "B": "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes",
+   "C": "shows two overlapping circles inside a big one; that does not match the pairs",
+   "D": "shows three circles apart from each other; but something belongs to all three classes",
+   "E": "shows two separate circles inside a big one; but something belongs to all three classes"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "diagram: metals",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Gold, Silver, Metals</b>.",
+  "correct": "(a)",
+  "wrong": [
+   [
+    "(b)",
+    "shows one inside the other, three levels; but nothing belongs to all three classes"
+   ],
+   [
+    "(c)",
+    "shows three circles that all overlap each other; but nothing belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows one circle cut by two circles that do not meet; that does not match the pairs"
+   ],
+   [
+    "(e)",
+    "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes"
+   ]
+  ],
+  "method": "Gold and silver are two different metals. Diagram: two separate circles inside a big one.",
+  "set": null,
+  "data": {
+   "classes": "Gold, Silver, Metals",
+   "members": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.35
+     ],
+     [
+      "c",
+      0.45,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.35,
+      -0.25,
+      0.6
+     ],
+     [
+      "c",
+      0.35,
+      -0.25,
+      0.6
+     ],
+     [
+      "c",
+      0,
+      0.35,
+      0.6
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.8,
+      0,
+      0.42
+     ],
+     [
+      "c",
+      0.8,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.3,
+      0,
+      0.72
+     ],
+     [
+      "c",
+      -0.1,
+      0,
+      0.36
+     ],
+     [
+      "c",
+      0.55,
+      0,
+      0.6
+     ]
+    ]
+   ]
+  },
+  "img": "d10.png",
+  "width": 120,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "(c)",
+   "B": "(e)",
+   "C": "(a)",
+   "D": "(b)",
+   "E": "(d)"
+  },
+  "why": {
+   "A": "shows three circles that all overlap each other; but nothing belongs to all three classes",
+   "B": "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes",
+   "D": "shows one inside the other, three levels; but nothing belongs to all three classes",
+   "E": "shows one circle cut by two circles that do not meet; that does not match the pairs"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "percentages: first but not second",
+  "fmt": "numbers",
+  "stem": "55% of 400 readers read novels, 45% read poems and 20% read both. How many read novels but not poems?",
+  "correct": "140",
+  "wrong": [
+   [
+    "220",
+    "gives all who read novels"
+   ],
+   [
+    "100",
+    "gives those who read poems but not novels"
+   ],
+   [
+    "80",
+    "gives those who do both"
+   ],
+   [
+    "240",
+    "gives those who do exactly one"
+   ]
+  ],
+  "method": "55% − 20% = 35% of 400 = 140.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "220",
+   "B": "140",
+   "C": "100",
+   "D": "80",
+   "E": "240"
+  },
+  "why": {
+   "A": "gives all who read novels",
+   "C": "gives those who read poems but not novels",
+   "D": "gives those who do both",
+   "E": "gives those who do exactly one"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: multiples 2",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Multiples of 20, Multiples of 2, Multiples of 5</b>.",
+  "correct": "(a)",
+  "wrong": [
+   [
+    "(b)",
+    "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes"
+   ],
+   [
+    "(c)",
+    "shows two overlapping circles, and a third one apart; but something belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows one circle inside another, and a third one apart; but something belongs to all three classes"
+   ],
+   [
+    "(e)",
+    "shows a circle inside another, and a third one cutting both; that does not match the pairs"
+   ]
+  ],
+  "method": "A multiple of 20 is a multiple of 2 and of 5. 10 is in the last two classes but not in the first. Diagram: two overlapping circles with a small one in the common part.",
+  "set": null,
+  "data": {
+   "classes": "Multiples of 20, Multiples of 2, Multiples of 5",
+   "members": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      -0.35,
+      0,
+      0.7
+     ],
+     [
+      "c",
+      0.35,
+      0,
+      0.7
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.2
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.2,
+      0,
+      0.75
+     ],
+     [
+      "c",
+      -0.5,
+      0,
+      0.33
+     ],
+     [
+      "c",
+      0.65,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.65,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      -0.15,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.75,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.3,
+      0,
+      0.72
+     ],
+     [
+      "c",
+      -0.1,
+      0,
+      0.36
+     ],
+     [
+      "c",
+      0.55,
+      0,
+      0.6
+     ]
+    ]
+   ]
+  },
+  "img": "d12.png",
+  "width": 120,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "(c)",
+   "B": "(d)",
+   "C": "(e)",
+   "D": "(b)",
+   "E": "(a)"
+  },
+  "why": {
+   "A": "shows two overlapping circles, and a third one apart; but something belongs to all three classes",
+   "B": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
+   "C": "shows a circle inside another, and a third one cutting both; that does not match the pairs",
+   "D": "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two sets: one part is a multiple of another",
+  "fmt": "numbers",
+  "stem": "All of the 79 employees of a group use a laptop or a tablet or both. The number who use only a laptop is twice the number who use both, and 25 use only a tablet. How many use a laptop?",
+  "correct": "54",
+  "wrong": [
+   [
+    "36",
+    "gives only a laptop"
+   ],
+   [
+    "18",
+    "gives the 'both' group"
+   ],
+   [
+    "43",
+    "gives those who use a tablet"
+   ],
+   [
+    "61",
+    "takes the 'both' group away from all"
+   ]
+  ],
+  "method": "79 − 25 = 54 = 2b + b, so b = 18. A laptop: 36 + 18 = 54.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "43",
+   "B": "54",
+   "C": "36",
+   "D": "18",
+   "E": "61"
+  },
+  "why": {
+   "A": "gives those who use a tablet",
+   "C": "gives only a laptop",
+   "D": "gives the 'both' group",
+   "E": "takes the 'both' group away from all"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: rectangles",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Rectangles, Rhombuses, Quadrilaterals</b>.",
+  "correct": "(b)",
+  "wrong": [
+   [
+    "(a)",
+    "shows one circle cut by two circles that do not meet; but something belongs to all three classes"
+   ],
+   [
+    "(c)",
+    "shows one circle inside another, and a third one apart; but something belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows a circle inside another, and a third one cutting both; that does not match the pairs"
+   ],
+   [
+    "(e)",
+    "shows one inside the other, three levels; that does not match the pairs"
+   ]
+  ],
+  "method": "Both are quadrilaterals, and a square is both a rectangle and a rhombus. Diagram: two overlapping circles inside a big one.",
+  "set": null,
+  "data": {
+   "classes": "Rectangles, Rhombuses, Quadrilaterals",
+   "members": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      0,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.8,
+      0,
+      0.42
+     ],
+     [
+      "c",
+      0.8,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.25,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.25,
+      0,
+      0.45
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.3,
+      0,
+      0.72
+     ],
+     [
+      "c",
+      -0.1,
+      0,
+      0.36
+     ],
+     [
+      "c",
+      0.55,
+      0,
+      0.6
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ]
+   ]
+  },
+  "img": "d14.png",
+  "width": 120,
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "(d)",
+   "B": "(a)",
+   "C": "(e)",
+   "D": "(b)",
+   "E": "(c)"
+  },
+  "why": {
+   "A": "shows a circle inside another, and a third one cutting both; that does not match the pairs",
+   "B": "shows one circle cut by two circles that do not meet; but something belongs to all three classes",
+   "C": "shows one inside the other, three levels; that does not match the pairs",
+   "E": "shows one circle inside another, and a third one apart; but something belongs to all three classes"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two sets: exactly one",
+  "fmt": "numbers",
+  "stem": "In a colony 64 families buy a magazine, 53 families buy a newspaper and 21 families buy both. How many families buy exactly one of the two?",
+  "correct": "75",
+  "wrong": [
+   [
+    "96",
+    "gives 'at least one': the 'both' group is taken away only once"
+   ],
+   [
+    "117",
+    "adds without taking the 'both' group away"
+   ],
+   [
+    "43",
+    "counts only the first group"
+   ],
+   [
+    "32",
+    "counts only the second group"
+   ]
+  ],
+  "method": "(64 − 21) + (53 − 21) = 43 + 32 = 75.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "32",
+   "B": "43",
+   "C": "75",
+   "D": "117",
+   "E": "96"
+  },
+  "why": {
+   "A": "counts only the second group",
+   "B": "counts only the first group",
+   "D": "adds without taking the 'both' group away",
+   "E": "gives 'at least one': the 'both' group is taken away only once"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "fail percentages: passed in both",
+  "fmt": "percentages",
+  "stem": "In an examination 45% of the candidates failed in Physics, 40% failed in Chemistry and 25% failed in both. What percentage passed in both subjects?",
+  "correct": "40%",
+  "wrong": [
+   [
+    "60%",
+    "gives those who failed in at least one"
+   ],
+   [
+    "15%",
+    "does not add the 'both' group back"
+   ],
+   [
+    "75%",
+    "takes away only those who failed in both"
+   ],
+   [
+    "55%",
+    "gives those who passed in Physics"
+   ]
+  ],
+  "method": "Failed in at least one: 45 + 40 − 25 = 60%. Passed in both: 40%.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "55%",
+   "B": "40%",
+   "C": "15%",
+   "D": "60%",
+   "E": "75%"
+  },
+  "why": {
+   "A": "gives those who passed in Physics",
+   "C": "does not add the 'both' group back",
+   "D": "gives those who failed in at least one",
+   "E": "takes away only those who failed in both"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: men",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Men, Pilots, Triangles</b>.",
+  "correct": "(b)",
+  "wrong": [
+   [
+    "(a)",
+    "shows one circle inside another, and a third one apart; that does not match the pairs"
+   ],
+   [
+    "(c)",
+    "shows two overlapping circles inside a big one; but nothing belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows two separate circles inside a big one; that does not match the pairs"
+   ],
+   [
+    "(e)",
+    "shows three circles apart from each other; that does not match the pairs"
+   ]
+  ],
+  "method": "Some men are pilots; a triangle is neither. Diagram: two overlapping circles, and a third one apart.",
+  "set": null,
+  "data": {
+   "classes": "Men, Pilots, Triangles",
+   "members": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.65,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      -0.15,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.75,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.25,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.25,
+      0,
+      0.45
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.35
+     ],
+     [
+      "c",
+      0.45,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0,
+      0.65,
+      0.42
+     ]
+    ]
+   ]
+  },
+  "img": "d17.png",
+  "width": 120,
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "(d)",
+   "B": "(b)",
+   "C": "(c)",
+   "D": "(e)",
+   "E": "(a)"
+  },
+  "why": {
+   "A": "shows two separate circles inside a big one; that does not match the pairs",
+   "C": "shows two overlapping circles inside a big one; but nothing belongs to all three classes",
+   "D": "shows three circles apart from each other; that does not match the pairs",
+   "E": "shows one circle inside another, and a third one apart; that does not match the pairs"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three sets: none",
+  "fmt": "numbers",
+  "stem": "Of 200 students, 90 learn dance, 75 learn music and 60 learn painting; 32 learn dance and music, 24 learn music and painting, 21 learn painting and dance, and 12 learn all three. How many learn none of them?",
+  "correct": "40",
+  "wrong": [
+   [
+    "160",
+    "gives those who learn at least one"
+   ],
+   [
+    "52",
+    "forgets to add the 'all three' group"
+   ],
+   [
+    "28",
+    "adds the 'all three' group twice"
+   ],
+   [
+    "64",
+    "subtracts the 'all three' group"
+   ]
+  ],
+  "method": "At least one: 90 + 75 + 60 − 32 − 24 − 21 + 12 = 160. None: 200 − 160 = 40.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "64",
+   "B": "160",
+   "C": "28",
+   "D": "40",
+   "E": "52"
+  },
+  "why": {
+   "A": "subtracts the 'all three' group",
+   "B": "gives those who learn at least one",
+   "C": "adds the 'all three' group twice",
+   "E": "forgets to add the 'all three' group"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: pilots",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Women who are pilots and mothers, Women, Pilots</b>.",
+  "correct": "(d)",
+  "wrong": [
+   [
+    "(a)",
+    "shows two overlapping circles inside a big one; that does not match the pairs"
+   ],
+   [
+    "(b)",
+    "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes"
+   ],
+   [
+    "(c)",
+    "shows one inside the other, three levels; that does not match the pairs"
+   ],
+   [
+    "(e)",
+    "shows two overlapping circles, and a third one apart; but something belongs to all three classes"
+   ]
+  ],
+  "method": "The first class lies in the common part of women and pilots, but does not fill it. Diagram: two overlapping circles with a small one in the common part.",
+  "set": null,
+  "data": {
+   "classes": "Women who are pilots and mothers, Women, Pilots",
+   "members": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.25,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.25,
+      0,
+      0.45
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.2,
+      0,
+      0.75
+     ],
+     [
+      "c",
+      -0.5,
+      0,
+      0.33
+     ],
+     [
+      "c",
+      0.65,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.35,
+      0,
+      0.7
+     ],
+     [
+      "c",
+      0.35,
+      0,
+      0.7
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.2
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.65,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      -0.15,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.75,
+      0,
+      0.35
+     ]
+    ]
+   ]
+  },
+  "img": "d19.png",
+  "width": 120,
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "(e)",
+   "B": "(b)",
+   "C": "(d)",
+   "D": "(c)",
+   "E": "(a)"
+  },
+  "why": {
+   "A": "shows two overlapping circles, and a third one apart; but something belongs to all three classes",
+   "B": "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes",
+   "D": "shows one inside the other, three levels; that does not match the pairs",
+   "E": "shows two overlapping circles inside a big one; that does not match the pairs"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "percentages: first but not second",
+  "fmt": "numbers",
+  "stem": "48% of 600 viewers watch films, 62% watch serials and 24% watch both. How many watch films but not serials?",
+  "correct": "144",
+  "wrong": [
+   [
+    "288",
+    "gives all who watch films"
+   ],
+   [
+    "228",
+    "gives those who watch serials but not films"
+   ],
+   [
+    "84",
+    "gives those who do neither"
+   ],
+   [
+    "372",
+    "gives those who do exactly one"
+   ]
+  ],
+  "method": "48% − 24% = 24% of 600 = 144.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "144",
+   "B": "228",
+   "C": "84",
+   "D": "288",
+   "E": "372"
+  },
+  "why": {
+   "B": "gives those who watch serials but not films",
+   "C": "gives those who do neither",
+   "D": "gives all who watch films",
+   "E": "gives those who do exactly one"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: students",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Boys, Students, Girls</b>.",
+  "correct": "(c)",
+  "wrong": [
+   [
+    "(a)",
+    "shows one circle inside another, and a third one apart; that does not match the pairs"
+   ],
+   [
+    "(b)",
+    "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows two separate circles inside a big one; that does not match the pairs"
+   ],
+   [
+    "(e)",
+    "shows two overlapping circles with a small one in the common part; but nothing belongs to all three classes"
+   ]
+  ],
+  "method": "Some boys and some girls are students; Other boys, girls and students (grown-ups) are outside. No boy is a girl. Diagram: one circle cut by two circles that do not meet.",
+  "set": null,
+  "data": {
+   "classes": "Boys, Students, Girls",
+   "members": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.3,
+      0,
+      0.72
+     ],
+     [
+      "c",
+      -0.1,
+      0,
+      0.36
+     ],
+     [
+      "c",
+      0.55,
+      0,
+      0.6
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.8,
+      0,
+      0.42
+     ],
+     [
+      "c",
+      0.8,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.35
+     ],
+     [
+      "c",
+      0.45,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.35,
+      0,
+      0.7
+     ],
+     [
+      "c",
+      0.35,
+      0,
+      0.7
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.2
+     ]
+    ]
+   ]
+  },
+  "img": "d21.png",
+  "width": 120,
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "(b)",
+   "B": "(c)",
+   "C": "(e)",
+   "D": "(a)",
+   "E": "(d)"
+  },
+  "why": {
+   "A": "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes",
+   "C": "shows two overlapping circles with a small one in the common part; but nothing belongs to all three classes",
+   "D": "shows one circle inside another, and a third one apart; that does not match the pairs",
+   "E": "shows two separate circles inside a big one; that does not match the pairs"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two sets: exactly one",
+  "fmt": "numbers",
+  "stem": "In a colony 87 families own a car, 76 families own a scooter and 38 families own both. How many families own exactly one of the two?",
+  "correct": "87",
+  "wrong": [
+   [
+    "125",
+    "gives 'at least one': the 'both' group is taken away only once"
+   ],
+   [
+    "163",
+    "adds without taking the 'both' group away"
+   ],
+   [
+    "49",
+    "counts only the first group"
+   ],
+   [
+    "38",
+    "counts only the second group"
+   ]
+  ],
+  "method": "(87 − 38) + (76 − 38) = 49 + 38 = 87.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "163",
+   "B": "125",
+   "C": "38",
+   "D": "87",
+   "E": "49"
+  },
+  "why": {
+   "A": "adds without taking the 'both' group away",
+   "B": "gives 'at least one': the 'both' group is taken away only once",
+   "C": "counts only the second group",
+   "E": "counts only the first group"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: jobs",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Teachers, Singers, Women</b>.",
+  "correct": "(d)",
+  "wrong": [
+   [
+    "(a)",
+    "shows two overlapping circles, and a third one apart; but something belongs to all three classes"
+   ],
+   [
+    "(b)",
+    "shows two overlapping circles inside a big one; that does not match the pairs"
+   ],
+   [
+    "(c)",
+    "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes"
+   ],
+   [
+    "(e)",
+    "shows two separate circles inside a big one; but something belongs to all three classes"
+   ]
+  ],
+  "method": "Each pair can have common members, and a woman can be both a teacher and a singer. Diagram: three circles that all overlap each other.",
+  "set": null,
+  "data": {
+   "classes": "Teachers, Singers, Women",
+   "members": [
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      -0.65,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      -0.15,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.75,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.25,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.25,
+      0,
+      0.45
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.2,
+      0,
+      0.75
+     ],
+     [
+      "c",
+      -0.5,
+      0,
+      0.33
+     ],
+     [
+      "c",
+      0.65,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.35,
+      -0.25,
+      0.6
+     ],
+     [
+      "c",
+      0.35,
+      -0.25,
+      0.6
+     ],
+     [
+      "c",
+      0,
+      0.35,
+      0.6
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.35
+     ],
+     [
+      "c",
+      0.45,
+      0,
+      0.35
+     ]
+    ]
+   ]
+  },
+  "img": "d23.png",
+  "width": 120,
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "(a)",
+   "B": "(d)",
+   "C": "(e)",
+   "D": "(b)",
+   "E": "(c)"
+  },
+  "why": {
+   "A": "shows two overlapping circles, and a third one apart; but something belongs to all three classes",
+   "C": "shows two separate circles inside a big one; but something belongs to all three classes",
+   "D": "shows two overlapping circles inside a big one; that does not match the pairs",
+   "E": "shows a circle inside another, and a third one cutting only the bigger one; but something belongs to all three classes"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two sets: from 'only' groups",
+  "fmt": "numbers",
+  "stem": "In a survey of 90 villagers, 31 speak only Hindi, 27 speak only Marathi and 8 speak neither language. How many speak Hindi?",
+  "correct": "55",
+  "wrong": [
+   [
+    "31",
+    "gives those who speak only Hindi"
+   ],
+   [
+    "24",
+    "gives those who speak both"
+   ],
+   [
+    "51",
+    "gives those who speak Marathi"
+   ],
+   [
+    "63",
+    "adds those who speak neither"
+   ]
+  ],
+  "method": "Both: 90 − 31 − 27 − 8 = 24. Hindi: 31 + 24 = 55.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "51",
+   "B": "31",
+   "C": "24",
+   "D": "63",
+   "E": "55"
+  },
+  "why": {
+   "A": "gives those who speak Marathi",
+   "B": "gives those who speak only Hindi",
+   "C": "gives those who speak both",
+   "D": "adds those who speak neither"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three sets: none",
+  "fmt": "numbers",
+  "stem": "Of 150 students, 68 learn yoga, 57 learn swimming and 49 learn cycling; 25 learn yoga and swimming, 18 learn swimming and cycling, 20 learn cycling and yoga, and 9 learn all three. How many learn none of them?",
+  "correct": "30",
+  "wrong": [
+   [
+    "120",
+    "gives those who learn at least one"
+   ],
+   [
+    "39",
+    "forgets to add the 'all three' group"
+   ],
+   [
+    "21",
+    "adds the 'all three' group twice"
+   ],
+   [
+    "48",
+    "subtracts the 'all three' group"
+   ]
+  ],
+  "method": "At least one: 68 + 57 + 49 − 25 − 18 − 20 + 9 = 120. None: 150 − 120 = 30.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "48",
+   "B": "21",
+   "C": "30",
+   "D": "39",
+   "E": "120"
+  },
+  "why": {
+   "A": "subtracts the 'all three' group",
+   "B": "adds the 'all three' group twice",
+   "D": "forgets to add the 'all three' group",
+   "E": "gives those who learn at least one"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: multiples 1",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Multiples of 4, Multiples of 2, Multiples of 3</b>.",
+  "correct": "(b)",
+  "wrong": [
+   [
+    "(a)",
+    "shows one inside the other, three levels; that does not match the pairs"
+   ],
+   [
+    "(c)",
+    "shows one circle inside another, and a third one apart; but something belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows three circles apart from each other; but something belongs to all three classes"
+   ],
+   [
+    "(e)",
+    "shows two overlapping circles, and a third one apart; but something belongs to all three classes"
+   ]
+  ],
+  "method": "4 is in both 'multiples of 4' and 'multiples of 2'; 2 only in the second; 12 in all three; 6 in the last two; 3 only in the last. Diagram: a circle inside another, and a third one cutting both.",
+  "set": null,
+  "data": {
+   "classes": "Multiples of 4, Multiples of 2, Multiples of 3",
+   "members": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.3,
+      0,
+      0.72
+     ],
+     [
+      "c",
+      -0.1,
+      0,
+      0.36
+     ],
+     [
+      "c",
+      0.55,
+      0,
+      0.6
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0,
+      0.65,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.65,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      -0.15,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.75,
+      0,
+      0.35
+     ]
+    ]
+   ]
+  },
+  "img": "d26.png",
+  "width": 120,
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "(a)",
+   "B": "(b)",
+   "C": "(c)",
+   "D": "(d)",
+   "E": "(e)"
+  },
+  "why": {
+   "A": "shows one inside the other, three levels; that does not match the pairs",
+   "C": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
+   "D": "shows three circles apart from each other; but something belongs to all three classes",
+   "E": "shows two overlapping circles, and a third one apart; but something belongs to all three classes"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three sets: exactly two",
+  "fmt": "numbers",
+  "stem": "Every one of the 100 visitors to a fair bought a toy, a book or a lamp. 58 bought a toy, 52 bought a book, 43 bought a lamp and 15 did so with all three. How many did so with exactly two?",
+  "correct": "23",
+  "wrong": [
+   [
+    "38",
+    "takes the 'all three' group away only once"
+   ],
+   [
+    "53",
+    "does not take the 'all three' group away"
+   ],
+   [
+    "62",
+    "gives those with exactly one"
+   ],
+   [
+    "85",
+    "takes the 'all three' group away from all"
+   ]
+  ],
+  "method": "58 + 52 + 43 = 153 counts 'two' twice and 'three' three times. 153 − 100 = 53 = e + 2 × 15, so e = 23.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "23",
+   "B": "38",
+   "C": "85",
+   "D": "62",
+   "E": "53"
+  },
+  "why": {
+   "B": "takes the 'all three' group away only once",
+   "C": "takes the 'all three' group away from all",
+   "D": "gives those with exactly one",
+   "E": "does not take the 'all three' group away"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: colours",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Lakes, Blue things, Ties</b>.",
+  "correct": "(a)",
+  "wrong": [
+   [
+    "(b)",
+    "shows one circle inside another, and a third one apart; that does not match the pairs"
+   ],
+   [
+    "(c)",
+    "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows three circles apart from each other; that does not match the pairs"
+   ],
+   [
+    "(e)",
+    "shows three circles that all overlap each other; but nothing belongs to all three classes"
+   ]
+  ],
+  "method": "Some lakes and some ties are blue. No lake is a tie. Diagram: one circle cut by two circles that do not meet.",
+  "set": null,
+  "data": {
+   "classes": "Lakes, Blue things, Ties",
+   "members": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      0,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.8,
+      0,
+      0.42
+     ],
+     [
+      "c",
+      0.8,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.3,
+      0,
+      0.72
+     ],
+     [
+      "c",
+      -0.1,
+      0,
+      0.36
+     ],
+     [
+      "c",
+      0.55,
+      0,
+      0.6
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0,
+      0.65,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.35,
+      -0.25,
+      0.6
+     ],
+     [
+      "c",
+      0.35,
+      -0.25,
+      0.6
+     ],
+     [
+      "c",
+      0,
+      0.35,
+      0.6
+     ]
+    ]
+   ]
+  },
+  "img": "d28.png",
+  "width": 120,
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "(d)",
+   "B": "(c)",
+   "C": "(a)",
+   "D": "(b)",
+   "E": "(e)"
+  },
+  "why": {
+   "A": "shows three circles apart from each other; that does not match the pairs",
+   "B": "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes",
+   "D": "shows one circle inside another, and a third one apart; that does not match the pairs",
+   "E": "shows three circles that all overlap each other; but nothing belongs to all three classes"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: writers",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Writers, Husbands, Tables</b>.",
+  "correct": "(d)",
+  "wrong": [
+   [
+    "(a)",
+    "shows one circle inside another, and a third one apart; that does not match the pairs"
+   ],
+   [
+    "(b)",
+    "shows two separate circles inside a big one; that does not match the pairs"
+   ],
+   [
+    "(c)",
+    "shows one inside the other, three levels; but nothing belongs to all three classes"
+   ],
+   [
+    "(e)",
+    "shows two overlapping circles with a small one in the common part; but nothing belongs to all three classes"
+   ]
+  ],
+  "method": "Some husbands are writers; tables are things. Diagram: two overlapping circles, and a third one apart.",
+  "set": null,
+  "data": {
+   "classes": "Writers, Husbands, Tables",
+   "members": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.35
+     ],
+     [
+      "c",
+      0.45,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.65,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      -0.15,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.75,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.35,
+      0,
+      0.7
+     ],
+     [
+      "c",
+      0.35,
+      0,
+      0.7
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.2
+     ]
+    ]
+   ]
+  },
+  "img": "d29.png",
+  "width": 120,
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "(c)",
+   "B": "(e)",
+   "C": "(d)",
+   "D": "(a)",
+   "E": "(b)"
+  },
+  "why": {
+   "A": "shows one inside the other, three levels; but nothing belongs to all three classes",
+   "B": "shows two overlapping circles with a small one in the common part; but nothing belongs to all three classes",
+   "D": "shows one circle inside another, and a third one apart; that does not match the pairs",
+   "E": "shows two separate circles inside a big one; that does not match the pairs"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two sets: one part is a multiple of another",
+  "fmt": "numbers",
+  "stem": "All of the 79 farmers of a group grow wheat or cotton or both. The number who grow only wheat is three times the number who grow both, and 23 grow only cotton. How many grow wheat?",
+  "correct": "56",
+  "wrong": [
+   [
+    "42",
+    "gives only wheat"
+   ],
+   [
+    "14",
+    "gives the 'both' group"
+   ],
+   [
+    "37",
+    "gives those who grow cotton"
+   ],
+   [
+    "65",
+    "takes the 'both' group away from all"
+   ]
+  ],
+  "method": "79 − 23 = 56 = 3b + b, so b = 14. Wheat: 42 + 14 = 56.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "14",
+   "B": "65",
+   "C": "42",
+   "D": "56",
+   "E": "37"
+  },
+  "why": {
+   "A": "gives the 'both' group",
+   "B": "takes the 'both' group away from all",
+   "C": "gives only wheat",
+   "E": "gives those who grow cotton"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two sets: from 'only' groups",
+  "fmt": "numbers",
+  "stem": "In a survey of 160 engineers, 54 speak only French, 47 speak only German and 23 speak neither language. How many speak French?",
+  "correct": "90",
+  "wrong": [
+   [
+    "54",
+    "gives those who speak only French"
+   ],
+   [
+    "36",
+    "gives those who speak both"
+   ],
+   [
+    "83",
+    "gives those who speak German"
+   ],
+   [
+    "113",
+    "adds those who speak neither"
+   ]
+  ],
+  "method": "Both: 160 − 54 − 47 − 23 = 36. French: 54 + 36 = 90.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "113",
+   "B": "36",
+   "C": "83",
+   "D": "54",
+   "E": "90"
+  },
+  "why": {
+   "A": "adds those who speak neither",
+   "B": "gives those who speak both",
+   "C": "gives those who speak German",
+   "D": "gives those who speak only French"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "fail percentages: passed in both",
+  "fmt": "percentages",
+  "stem": "In an examination 34% of the candidates failed in Mathematics, 28% failed in English and 12% failed in both. What percentage passed in both subjects?",
+  "correct": "50%",
+  "wrong": [
+   [
+    "38%",
+    "does not add the 'both' group back"
+   ],
+   [
+    "88%",
+    "takes away only those who failed in both"
+   ],
+   [
+    "66%",
+    "gives those who passed in Mathematics"
+   ],
+   [
+    "72%",
+    "gives those who passed in English"
+   ]
+  ],
+  "method": "Failed in at least one: 34 + 28 − 12 = 50%. Passed in both: 50%.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "88%",
+   "B": "66%",
+   "C": "50%",
+   "D": "72%",
+   "E": "38%"
+  },
+  "why": {
+   "A": "takes away only those who failed in both",
+   "B": "gives those who passed in Mathematics",
+   "D": "gives those who passed in English",
+   "E": "does not add the 'both' group back"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: family and job",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Mothers, Women, Doctors</b>.",
+  "correct": "(c)",
+  "wrong": [
+   [
+    "(a)",
+    "shows one inside the other, three levels; that does not match the pairs"
+   ],
+   [
+    "(b)",
+    "shows one circle inside another, and a third one apart; but something belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows one circle cut by two circles that do not meet; but something belongs to all three classes"
+   ],
+   [
+    "(e)",
+    "shows two overlapping circles inside a big one; that does not match the pairs"
+   ]
+  ],
+  "method": "All mothers are women. Doctors can be mothers, other women or men. Diagram: a circle inside another, and a third one cutting both.",
+  "set": null,
+  "data": {
+   "classes": "Mothers, Women, Doctors",
+   "members": [
+    [
+     0,
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.3,
+      0,
+      0.72
+     ],
+     [
+      "c",
+      -0.1,
+      0,
+      0.36
+     ],
+     [
+      "c",
+      0.55,
+      0,
+      0.6
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.8,
+      0,
+      0.42
+     ],
+     [
+      "c",
+      0.8,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.25,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.25,
+      0,
+      0.45
+     ]
+    ]
+   ]
+  },
+  "img": "d33.png",
+  "width": 120,
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "(d)",
+   "B": "(e)",
+   "C": "(b)",
+   "D": "(a)",
+   "E": "(c)"
+  },
+  "why": {
+   "A": "shows one circle cut by two circles that do not meet; but something belongs to all three classes",
+   "B": "shows two overlapping circles inside a big one; that does not match the pairs",
+   "C": "shows one circle inside another, and a third one apart; but something belongs to all three classes",
+   "D": "shows one inside the other, three levels; that does not match the pairs"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: even",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Even numbers, Multiples of 4, Prime numbers</b>.",
+  "correct": "(b)",
+  "wrong": [
+   [
+    "(a)",
+    "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes"
+   ],
+   [
+    "(c)",
+    "shows one circle inside another, and a third one apart; that does not match the pairs"
+   ],
+   [
+    "(d)",
+    "shows two overlapping circles with a small one in the common part; but nothing belongs to all three classes"
+   ],
+   [
+    "(e)",
+    "shows two overlapping circles inside a big one; but nothing belongs to all three classes"
+   ]
+  ],
+  "method": "Multiples of 4 are even. The only even prime is 2, and it is not a multiple of 4. Diagram: a circle inside another, and a third one cutting only the bigger one.",
+  "set": null,
+  "data": {
+   "classes": "Even numbers, Multiples of 4, Prime numbers",
+   "members": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      -0.3,
+      0,
+      0.72
+     ],
+     [
+      "c",
+      -0.1,
+      0,
+      0.36
+     ],
+     [
+      "c",
+      0.55,
+      0,
+      0.6
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.2,
+      0,
+      0.75
+     ],
+     [
+      "c",
+      -0.5,
+      0,
+      0.33
+     ],
+     [
+      "c",
+      0.65,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.45,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.3
+     ],
+     [
+      "c",
+      0.7,
+      0,
+      0.4
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.35,
+      0,
+      0.7
+     ],
+     [
+      "c",
+      0.35,
+      0,
+      0.7
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.2
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.25,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.25,
+      0,
+      0.45
+     ]
+    ]
+   ]
+  },
+  "img": "d34.png",
+  "width": 120,
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "(b)",
+   "B": "(e)",
+   "C": "(c)",
+   "D": "(a)",
+   "E": "(d)"
+  },
+  "why": {
+   "B": "shows two overlapping circles inside a big one; but nothing belongs to all three classes",
+   "C": "shows one circle inside another, and a third one apart; that does not match the pairs",
+   "D": "shows a circle inside another, and a third one cutting both; but nothing belongs to all three classes",
+   "E": "shows two overlapping circles with a small one in the common part; but nothing belongs to all three classes"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "percentages: total from 'failed in both'",
+  "fmt": "numbers",
+  "stem": "In a test 80% of the students passed in Biology, 72% passed in Geography and 60% passed in both. If 20 students failed in both subjects, how many students took the test?",
+  "correct": "250",
+  "wrong": [
+   [
+    "33",
+    "takes the failed students as the 'passed in both' group"
+   ],
+   [
+    "100",
+    "uses those who failed in Biology"
+   ],
+   [
+    "71",
+    "uses those who failed in Geography"
+   ],
+   [
+    "230",
+    "gives those who passed in at least one"
+   ]
+  ],
+  "method": "Passed in at least one: 80 + 72 − 60 = 92%. So 8% failed in both: 20 ÷ 8% = 250.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "71",
+   "B": "230",
+   "C": "250",
+   "D": "100",
+   "E": "33"
+  },
+  "why": {
+   "A": "uses those who failed in Geography",
+   "B": "gives those who passed in at least one",
+   "D": "uses those who failed in Biology",
+   "E": "takes the failed students as the 'passed in both' group"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: places",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Residents of Pune, Residents of Maharashtra, Residents of India</b>.",
+  "correct": "(c)",
+  "wrong": [
+   [
+    "(a)",
+    "shows one circle cut by two circles that do not meet; but something belongs to all three classes"
+   ],
+   [
+    "(b)",
+    "shows three circles apart from each other; but something belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows two overlapping circles inside a big one; that does not match the pairs"
+   ],
+   [
+    "(e)",
+    "shows a circle inside another, and a third one cutting both; that does not match the pairs"
+   ]
+  ],
+  "method": "Pune is in Maharashtra and Maharashtra is in India. Diagram: one inside the other, three levels.",
+  "set": null,
+  "data": {
+   "classes": "Residents of Pune, Residents of Maharashtra, Residents of India",
+   "members": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      0,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.8,
+      0,
+      0.42
+     ],
+     [
+      "c",
+      0.8,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0.6,
+      -0.35,
+      0.42
+     ],
+     [
+      "c",
+      0,
+      0.65,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.25,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.25,
+      0,
+      0.45
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.3,
+      0,
+      0.72
+     ],
+     [
+      "c",
+      -0.1,
+      0,
+      0.36
+     ],
+     [
+      "c",
+      0.55,
+      0,
+      0.6
+     ]
+    ]
+   ]
+  },
+  "img": "d36.png",
+  "width": 120,
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "(c)",
+   "B": "(a)",
+   "C": "(d)",
+   "D": "(b)",
+   "E": "(e)"
+  },
+  "why": {
+   "B": "shows one circle cut by two circles that do not meet; but something belongs to all three classes",
+   "C": "shows two overlapping circles inside a big one; that does not match the pairs",
+   "D": "shows three circles apart from each other; but something belongs to all three classes",
+   "E": "shows a circle inside another, and a third one cutting both; that does not match the pairs"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three sets: exactly two",
+  "fmt": "numbers",
+  "stem": "Every one of the 140 shops in a market sells sugar, rice or oil. 85 sell sugar, 70 sell rice, 62 sell oil and 22 did so with all three. How many did so with exactly two?",
+  "correct": "33",
+  "wrong": [
+   [
+    "55",
+    "takes the 'all three' group away only once"
+   ],
+   [
+    "77",
+    "does not take the 'all three' group away"
+   ],
+   [
+    "85",
+    "gives those with exactly one"
+   ],
+   [
+    "118",
+    "takes the 'all three' group away from all"
+   ]
+  ],
+  "method": "85 + 70 + 62 = 217 counts 'two' twice and 'three' three times. 217 − 140 = 77 = e + 2 × 22, so e = 33.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "85",
+   "B": "77",
+   "C": "55",
+   "D": "118",
+   "E": "33"
+  },
+  "why": {
+   "A": "gives those with exactly one",
+   "B": "does not take the 'all three' group away",
+   "C": "takes the 'all three' group away only once",
+   "D": "takes the 'all three' group away from all"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: people",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Vegetarians, Swimmers, Human beings</b>.",
+  "correct": "(c)",
+  "wrong": [
+   [
+    "(a)",
+    "shows two overlapping circles, and a third one apart; but something belongs to all three classes"
+   ],
+   [
+    "(b)",
+    "shows two separate circles inside a big one; but something belongs to all three classes"
+   ],
+   [
+    "(d)",
+    "shows one circle cut by two circles that do not meet; but something belongs to all three classes"
+   ],
+   [
+    "(e)",
+    "shows one inside the other, three levels; that does not match the pairs"
+   ]
+  ],
+  "method": "Both groups are human beings, and some vegetarians can swim. Diagram: two overlapping circles inside a big one.",
+  "set": null,
+  "data": {
+   "classes": "Vegetarians, Swimmers, Human beings",
+   "members": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      -0.65,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      -0.15,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.75,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.35
+     ],
+     [
+      "c",
+      0.45,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.25,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.25,
+      0,
+      0.45
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.8,
+      0,
+      0.42
+     ],
+     [
+      "c",
+      0.8,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ]
+   ]
+  },
+  "img": "d38.png",
+  "width": 120,
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "(d)",
+   "B": "(a)",
+   "C": "(c)",
+   "D": "(e)",
+   "E": "(b)"
+  },
+  "why": {
+   "A": "shows one circle cut by two circles that do not meet; but something belongs to all three classes",
+   "B": "shows two overlapping circles, and a third one apart; but something belongs to all three classes",
+   "D": "shows one inside the other, three levels; that does not match the pairs",
+   "E": "shows two separate circles inside a big one; but something belongs to all three classes"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "diagram: wives",
+  "fmt": "diagram letters",
+  "stem": "Choose the Venn diagram which best illustrates the three given classes: <b>Women, Wives, Unmarried persons</b>.",
+  "correct": "(c)",
+  "wrong": [
+   [
+    "(a)",
+    "shows one inside the other, three levels; but nothing belongs to all three classes"
+   ],
+   [
+    "(b)",
+    "shows two separate circles inside a big one; that does not match the pairs"
+   ],
+   [
+    "(d)",
+    "shows one circle cut by two circles that do not meet; that does not match the pairs"
+   ],
+   [
+    "(e)",
+    "shows two overlapping circles inside a big one; but nothing belongs to all three classes"
+   ]
+  ],
+  "method": "All wives are women. Some women are unmarried, but no wife is. Diagram: a circle inside another, and a third one cutting only the bigger one.",
+  "set": null,
+  "data": {
+   "classes": "Women, Wives, Unmarried persons",
+   "members": [
+    [
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2
+    ]
+   ],
+   "strip": [
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.65
+     ],
+     [
+      "c",
+      0,
+      0,
+      0.3
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.45,
+      0,
+      0.35
+     ],
+     [
+      "c",
+      0.45,
+      0,
+      0.35
+     ]
+    ],
+    [
+     [
+      "c",
+      -0.2,
+      0,
+      0.75
+     ],
+     [
+      "c",
+      -0.5,
+      0,
+      0.33
+     ],
+     [
+      "c",
+      0.65,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      0.6
+     ],
+     [
+      "c",
+      -0.8,
+      0,
+      0.42
+     ],
+     [
+      "c",
+      0.8,
+      0,
+      0.42
+     ]
+    ],
+    [
+     [
+      "c",
+      0,
+      0,
+      1
+     ],
+     [
+      "c",
+      -0.25,
+      0,
+      0.45
+     ],
+     [
+      "c",
+      0.25,
+      0,
+      0.45
+     ]
+    ]
+   ]
+  },
+  "img": "d39.png",
+  "width": 120,
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "(c)",
+   "B": "(d)",
+   "C": "(b)",
+   "D": "(a)",
+   "E": "(e)"
+  },
+  "why": {
+   "B": "shows one circle cut by two circles that do not meet; that does not match the pairs",
+   "C": "shows two separate circles inside a big one; that does not match the pairs",
+   "D": "shows one inside the other, three levels; but nothing belongs to all three classes",
+   "E": "shows two overlapping circles inside a big one; but nothing belongs to all three classes"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "percentages: total from 'failed in both'",
+  "fmt": "numbers",
+  "stem": "In a test 70% of the students passed in History, 65% passed in Civics and 55% passed in both. If 60 students failed in both subjects, how many students took the test?",
+  "correct": "300",
+  "wrong": [
+   [
+    "109",
+    "takes the failed students as the 'passed in both' group"
+   ],
+   [
+    "200",
+    "uses those who failed in History"
+   ],
+   [
+    "171",
+    "uses those who failed in Civics"
+   ],
+   [
+    "240",
+    "gives those who passed in at least one"
+   ]
+  ],
+  "method": "Passed in at least one: 70 + 65 − 55 = 80%. So 20% failed in both: 60 ÷ 20% = 300.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "171",
+   "B": "109",
+   "C": "240",
+   "D": "300",
+   "E": "200"
+  },
+  "why": {
+   "A": "uses those who failed in Civics",
+   "B": "takes the failed students as the 'passed in both' group",
+   "C": "gives those who passed in at least one",
+   "E": "uses those who failed in History"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "regions: women who are lawyers but not doctors",
+  "fmt": "numbers",
+  "stem": "Which number represents the women who are lawyers but not doctors?",
+  "correct": "3",
+  "wrong": [
+   [
+    "5",
+    "this region is for women only"
+   ],
+   [
+    "1",
+    "this region is for lawyers only"
+   ],
+   [
+    "4",
+    "this region is for women and lawyers and doctors"
+   ],
+   [
+    "6",
+    "this region is for women and doctors only"
+   ]
+  ],
+  "method": "Inside the triangle and the circle, outside the box.",
+  "set": "R",
+  "data": {
+   "num": [
+    [
+     [
+      0
+     ],
+     5
+    ],
+    [
+     [
+      1
+     ],
+     1
+    ],
+    [
+     [
+      2
+     ],
+     7
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     3
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     6
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     2
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     4
+    ]
+   ]
+  },
+  "img": null,
+  "width": 60,
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "1",
+   "B": "4",
+   "C": "6",
+   "D": "3",
+   "E": "5"
+  },
+  "why": {
+   "A": "this region is for lawyers only",
+   "B": "this region is for women and lawyers and doctors",
+   "C": "this region is for women and doctors only",
+   "E": "this region is for women only"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "regions: doctors who are neither women nor lawyers",
+  "fmt": "numbers",
+  "stem": "Which number represents the doctors who are neither women nor lawyers?",
+  "correct": "7",
+  "wrong": [
+   [
+    "6",
+    "this region is for women and doctors only"
+   ],
+   [
+    "2",
+    "this region is for lawyers and doctors only"
+   ],
+   [
+    "5",
+    "this region is for women only"
+   ],
+   [
+    "1",
+    "this region is for lawyers only"
+   ]
+  ],
+  "method": "Inside the box only.",
+  "set": "R",
+  "data": {
+   "num": [
+    [
+     [
+      0
+     ],
+     5
+    ],
+    [
+     [
+      1
+     ],
+     1
+    ],
+    [
+     [
+      2
+     ],
+     7
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     3
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     6
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     2
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     4
+    ]
+   ]
+  },
+  "img": null,
+  "width": 60,
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "1",
+   "B": "7",
+   "C": "2",
+   "D": "6",
+   "E": "5"
+  },
+  "why": {
+   "A": "this region is for lawyers only",
+   "C": "this region is for lawyers and doctors only",
+   "D": "this region is for women and doctors only",
+   "E": "this region is for women only"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "regions: women who are both lawyers and doctors",
+  "fmt": "numbers",
+  "stem": "Which number represents the women who are both lawyers and doctors?",
+  "correct": "4",
+  "wrong": [
+   [
+    "3",
+    "this region is for women and lawyers only"
+   ],
+   [
+    "6",
+    "this region is for women and doctors only"
+   ],
+   [
+    "2",
+    "this region is for lawyers and doctors only"
+   ],
+   [
+    "5",
+    "this region is for women only"
+   ]
+  ],
+  "method": "Inside all three shapes.",
+  "set": "R",
+  "data": {
+   "num": [
+    [
+     [
+      0
+     ],
+     5
+    ],
+    [
+     [
+      1
+     ],
+     1
+    ],
+    [
+     [
+      2
+     ],
+     7
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     3
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     6
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     2
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     4
+    ]
+   ]
+  },
+  "img": null,
+  "width": 60,
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "4",
+   "B": "5",
+   "C": "3",
+   "D": "6",
+   "E": "2"
+  },
+  "why": {
+   "B": "this region is for women only",
+   "C": "this region is for women and lawyers only",
+   "D": "this region is for women and doctors only",
+   "E": "this region is for lawyers and doctors only"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "regions: lawyers who are doctors but not women",
+  "fmt": "numbers",
+  "stem": "Which number represents the lawyers who are doctors but not women?",
+  "correct": "2",
+  "wrong": [
+   [
+    "1",
+    "this region is for lawyers only"
+   ],
+   [
+    "7",
+    "this region is for doctors only"
+   ],
+   [
+    "4",
+    "this region is for women and lawyers and doctors"
+   ],
+   [
+    "3",
+    "this region is for women and lawyers only"
+   ]
+  ],
+  "method": "Inside the circle and the box, outside the triangle.",
+  "set": "R",
+  "data": {
+   "num": [
+    [
+     [
+      0
+     ],
+     5
+    ],
+    [
+     [
+      1
+     ],
+     1
+    ],
+    [
+     [
+      2
+     ],
+     7
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     3
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     6
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     2
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     4
+    ]
+   ]
+  },
+  "img": null,
+  "width": 60,
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "7",
+   "B": "4",
+   "C": "1",
+   "D": "3",
+   "E": "2"
+  },
+  "why": {
+   "A": "this region is for doctors only",
+   "B": "this region is for women and lawyers and doctors",
+   "C": "this region is for lawyers only",
+   "D": "this region is for women and lawyers only"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "regions: women who are neither lawyers nor doctors",
+  "fmt": "numbers",
+  "stem": "Which number represents the women who are neither lawyers nor doctors?",
+  "correct": "5",
+  "wrong": [
+   [
+    "3",
+    "this region is for women and lawyers only"
+   ],
+   [
+    "6",
+    "this region is for women and doctors only"
+   ],
+   [
+    "1",
+    "this region is for lawyers only"
+   ],
+   [
+    "7",
+    "this region is for doctors only"
+   ]
+  ],
+  "method": "Inside the triangle only.",
+  "set": "R",
+  "data": {
+   "num": [
+    [
+     [
+      0
+     ],
+     5
+    ],
+    [
+     [
+      1
+     ],
+     1
+    ],
+    [
+     [
+      2
+     ],
+     7
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     3
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     6
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     2
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     4
+    ]
+   ]
+  },
+  "img": null,
+  "width": 60,
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "5",
+   "B": "1",
+   "C": "7",
+   "D": "3",
+   "E": "6"
+  },
+  "why": {
+   "B": "this region is for lawyers only",
+   "C": "this region is for doctors only",
+   "D": "this region is for women and lawyers only",
+   "E": "this region is for women and doctors only"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three circles: at least two",
+  "fmt": "numbers",
+  "stem": "How many students play at least two games?",
+  "correct": "60",
+  "wrong": [
+   [
+    "49",
+    "leaves out the students who play all three"
+   ],
+   [
+    "11",
+    "counts all three only"
+   ],
+   [
+    "125",
+    "counts those with one game"
+   ],
+   [
+    "185",
+    "counts everybody who plays"
+   ]
+  ],
+  "method": "17 + 13 + 19 + 11 = 60.",
+  "set": "G",
+  "data": {
+   "names": [
+    "cricket",
+    "hockey",
+    "tennis"
+   ],
+   "N": 250,
+   "v": [
+    [
+     [
+      0
+     ],
+     48
+    ],
+    [
+     [
+      1
+     ],
+     36
+    ],
+    [
+     [
+      2
+     ],
+     41
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     17
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     13
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     19
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     11
+    ]
+   ],
+   "sid": "G"
+  },
+  "img": null,
+  "width": 60,
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "125",
+   "B": "185",
+   "C": "11",
+   "D": "60",
+   "E": "49"
+  },
+  "why": {
+   "A": "counts those with one game",
+   "B": "counts everybody who plays",
+   "C": "counts all three only",
+   "E": "leaves out the students who play all three"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three circles: none",
+  "fmt": "numbers",
+  "stem": "How many students play none of the three games?",
+  "correct": "65",
+  "wrong": [
+   [
+    "76",
+    "forgets to take away the 11 in the middle"
+   ],
+   [
+    "125",
+    "takes away only the students with one game"
+   ],
+   [
+    "185",
+    "gives the students who play"
+   ],
+   [
+    "114",
+    "takes away the outer numbers and the middle only"
+   ]
+  ],
+  "method": "All numbers in the circles add up to 185, and 250 − 185 = 65.",
+  "set": "G",
+  "data": {
+   "names": [
+    "cricket",
+    "hockey",
+    "tennis"
+   ],
+   "N": 250,
+   "v": [
+    [
+     [
+      0
+     ],
+     48
+    ],
+    [
+     [
+      1
+     ],
+     36
+    ],
+    [
+     [
+      2
+     ],
+     41
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     17
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     13
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     19
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     11
+    ]
+   ],
+   "sid": "G"
+  },
+  "img": null,
+  "width": 60,
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "76",
+   "B": "114",
+   "C": "65",
+   "D": "125",
+   "E": "185"
+  },
+  "why": {
+   "A": "forgets to take away the 11 in the middle",
+   "B": "takes away the outer numbers and the middle only",
+   "D": "takes away only the students with one game",
+   "E": "gives the students who play"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three circles: two but not the third",
+  "fmt": "numbers",
+  "stem": "How many students play cricket and tennis but not hockey?",
+  "correct": "13",
+  "wrong": [
+   [
+    "24",
+    "includes the 11 who also play hockey"
+   ],
+   [
+    "17",
+    "reads the part between cricket and hockey"
+   ],
+   [
+    "19",
+    "reads the part between hockey and tennis"
+   ],
+   [
+    "41",
+    "reads tennis alone"
+   ]
+  ],
+  "method": "The part common to cricket and tennis, outside hockey: 13.",
+  "set": "G",
+  "data": {
+   "names": [
+    "cricket",
+    "hockey",
+    "tennis"
+   ],
+   "N": 250,
+   "v": [
+    [
+     [
+      0
+     ],
+     48
+    ],
+    [
+     [
+      1
+     ],
+     36
+    ],
+    [
+     [
+      2
+     ],
+     41
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     17
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     13
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     19
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     11
+    ]
+   ],
+   "sid": "G"
+  },
+  "img": null,
+  "width": 60,
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "41",
+   "B": "13",
+   "C": "17",
+   "D": "24",
+   "E": "19"
+  },
+  "why": {
+   "A": "reads tennis alone",
+   "C": "reads the part between cricket and hockey",
+   "D": "includes the 11 who also play hockey",
+   "E": "reads the part between hockey and tennis"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three circles: one whole circle",
+  "fmt": "numbers",
+  "stem": "How many students play hockey?",
+  "correct": "83",
+  "wrong": [
+   [
+    "36",
+    "counts hockey alone"
+   ],
+   [
+    "72",
+    "forgets the middle part"
+   ],
+   [
+    "94",
+    "counts the middle part twice"
+   ],
+   [
+    "89",
+    "adds the cricket circle"
+   ]
+  ],
+  "method": "36 + 17 + 19 + 11 = 83.",
+  "set": "G",
+  "data": {
+   "names": [
+    "cricket",
+    "hockey",
+    "tennis"
+   ],
+   "N": 250,
+   "v": [
+    [
+     [
+      0
+     ],
+     48
+    ],
+    [
+     [
+      1
+     ],
+     36
+    ],
+    [
+     [
+      2
+     ],
+     41
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     17
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     13
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     19
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     11
+    ]
+   ],
+   "sid": "G"
+  },
+  "img": null,
+  "width": 60,
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "89",
+   "B": "72",
+   "C": "36",
+   "D": "94",
+   "E": "83"
+  },
+  "why": {
+   "A": "adds the cricket circle",
+   "B": "forgets the middle part",
+   "C": "counts hockey alone",
+   "D": "counts the middle part twice"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three circles: difference",
+  "fmt": "numbers",
+  "stem": "How many more students play only cricket than only hockey?",
+  "correct": "12",
+  "wrong": [
+   [
+    "7",
+    "compares cricket with tennis"
+   ],
+   [
+    "6",
+    "compares the whole circles"
+   ],
+   [
+    "5",
+    "compares tennis with hockey"
+   ],
+   [
+    "84",
+    "adds instead of subtracting"
+   ]
+  ],
+  "method": "48 − 36 = 12.",
+  "set": "G",
+  "data": {
+   "names": [
+    "cricket",
+    "hockey",
+    "tennis"
+   ],
+   "N": 250,
+   "v": [
+    [
+     [
+      0
+     ],
+     48
+    ],
+    [
+     [
+      1
+     ],
+     36
+    ],
+    [
+     [
+      2
+     ],
+     41
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     17
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     13
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     19
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     11
+    ]
+   ],
+   "sid": "G"
+  },
+  "img": null,
+  "width": 60,
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "84",
+   "B": "5",
+   "C": "7",
+   "D": "12",
+   "E": "6"
+  },
+  "why": {
+   "A": "adds instead of subtracting",
+   "B": "compares tennis with hockey",
+   "C": "compares cricket with tennis",
+   "E": "compares the whole circles"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three sets: find all three",
+  "fmt": "numbers",
+  "stem": "Of 240 people, 35 grow none of the three: rice, maize and pulses. 110 grow rice, 95 grow maize, 88 grow pulses, 42 grow rice and maize, 38 grow maize and pulses, and 34 grow pulses and rice. How many grow only rice?",
+  "correct": "60",
+  "wrong": [
+   [
+    "26",
+    "gives those in all three groups"
+   ],
+   [
+    "34",
+    "takes the 'all three' group away twice"
+   ],
+   [
+    "86",
+    "adds the 'all three' group twice"
+   ],
+   [
+    "41",
+    "gives those who grow only maize"
+   ]
+  ],
+  "method": "At least one: 205. 293 − 114 + t = 205, so t = 26. Only rice: 110 − 42 − 34 + 26 = 60.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "86",
+   "B": "34",
+   "C": "41",
+   "D": "60",
+   "E": "26"
+  },
+  "why": {
+   "A": "adds the 'all three' group twice",
+   "B": "takes the 'all three' group away twice",
+   "C": "gives those who grow only maize",
+   "E": "gives those in all three groups"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two sets: least and greatest",
+  "fmt": "pairs of numbers",
+  "stem": "Among 130 nurses, 94 know Hindi and 81 know English. What are the least and the greatest possible numbers of those who know both?",
+  "correct": "45 and 81",
+  "wrong": [
+   [
+    "0 and 81",
+    "thinks the two groups can be fully separate, but there are too many people"
+   ],
+   [
+    "45 and 94",
+    "takes the larger group as the greatest value"
+   ],
+   [
+    "36 and 81",
+    "takes those who do not know the first as the least value"
+   ],
+   [
+    "45 and 130",
+    "takes everybody as the greatest value"
+   ]
+  ],
+  "method": "Least: 94 + 81 − 130 = 45. Greatest: the smaller group, 81.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 52,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "36 and 81",
+   "B": "45 and 81",
+   "C": "45 and 130",
+   "D": "0 and 81",
+   "E": "45 and 94"
+  },
+  "why": {
+   "A": "takes those who do not know the first as the least value",
+   "C": "takes everybody as the greatest value",
+   "D": "thinks the two groups can be fully separate, but there are too many people",
+   "E": "takes the larger group as the greatest value"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three sets: find all three",
+  "fmt": "numbers",
+  "stem": "Of 180 people, 20 play none of the three: tennis, chess and golf. 84 play tennis, 76 play chess, 70 play golf, 36 play tennis and chess, 30 play chess and golf, and 28 play golf and tennis. How many play only tennis?",
+  "correct": "44",
+  "wrong": [
+   [
+    "24",
+    "gives those in all three groups"
+   ],
+   [
+    "20",
+    "takes the 'all three' group away twice"
+   ],
+   [
+    "68",
+    "adds the 'all three' group twice"
+   ],
+   [
+    "34",
+    "gives those who play only chess"
+   ]
+  ],
+  "method": "At least one: 160. 230 − 94 + t = 160, so t = 24. Only tennis: 84 − 36 − 28 + 24 = 44.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 53,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "68",
+   "B": "34",
+   "C": "20",
+   "D": "24",
+   "E": "44"
+  },
+  "why": {
+   "A": "adds the 'all three' group twice",
+   "B": "gives those who play only chess",
+   "C": "takes the 'all three' group away twice",
+   "D": "gives those in all three groups"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three sets: least common part",
+  "fmt": "percentages",
+  "stem": "In a locality 85% of the houses have a fridge, 75% have a computer and 70% have a car. What is the least percentage of houses that must have all three?",
+  "correct": "30%",
+  "wrong": [
+   [
+    "45%",
+    "takes only the computer and the car (75 + 70 − 100)"
+   ],
+   [
+    "70%",
+    "gives the largest possible value (the smallest of the three)"
+   ],
+   [
+    "60%",
+    "takes only the fridge and the computer"
+   ],
+   [
+    "55%",
+    "takes only the fridge and the car"
+   ]
+  ],
+  "method": "Without a fridge 15%, without a computer 25%, without a car 30%. At most 15 + 25 + 30 = 70% miss something, so at least 30% have all three.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 54,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "30%",
+   "B": "60%",
+   "C": "45%",
+   "D": "70%",
+   "E": "55%"
+  },
+  "why": {
+   "B": "takes only the fridge and the computer",
+   "C": "takes only the computer and the car (75 + 70 − 100)",
+   "D": "gives the largest possible value (the smallest of the three)",
+   "E": "takes only the fridge and the car"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two sets: least and greatest",
+  "fmt": "pairs of numbers",
+  "stem": "Among 75 trainees, 52 know typing and 44 know driving. What are the least and the greatest possible numbers of those who know both?",
+  "correct": "21 and 44",
+  "wrong": [
+   [
+    "0 and 44",
+    "thinks the two groups can be fully separate, but there are too many people"
+   ],
+   [
+    "21 and 52",
+    "takes the larger group as the greatest value"
+   ],
+   [
+    "23 and 44",
+    "takes those who do not know the first as the least value"
+   ],
+   [
+    "21 and 75",
+    "takes everybody as the greatest value"
+   ]
+  ],
+  "method": "Least: 52 + 44 − 75 = 21. Greatest: the smaller group, 44.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 55,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "23 and 44",
+   "B": "21 and 75",
+   "C": "0 and 44",
+   "D": "21 and 52",
+   "E": "21 and 44"
+  },
+  "why": {
+   "A": "takes those who do not know the first as the least value",
+   "B": "takes everybody as the greatest value",
+   "C": "thinks the two groups can be fully separate, but there are too many people",
+   "D": "takes the larger group as the greatest value"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three circles: percentage of a whole circle",
+  "fmt": "percentages",
+  "stem": "What percentage of the families read Marathi?",
+  "correct": "34%",
+  "wrong": [
+   [
+    "14.5%",
+    "uses Marathi alone"
+   ],
+   [
+    "29.5%",
+    "forgets the middle part"
+   ],
+   [
+    "38.5%",
+    "counts the middle part twice"
+   ],
+   [
+    "36.5%",
+    "uses the Hindi circle"
+   ]
+  ],
+  "method": "58 + 34 + 26 + 18 = 136, and 136 ÷ 400 = 34%.",
+  "set": "N",
+  "data": {
+   "names": [
+    "Hindi",
+    "Marathi",
+    "English"
+   ],
+   "N": 400,
+   "v": [
+    [
+     [
+      0
+     ],
+     72
+    ],
+    [
+     [
+      1
+     ],
+     58
+    ],
+    [
+     [
+      2
+     ],
+     46
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     34
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     22
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     26
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     18
+    ]
+   ],
+   "sid": "N"
+  },
+  "img": null,
+  "width": 60,
+  "no": 56,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "36.5%",
+   "B": "34%",
+   "C": "38.5%",
+   "D": "29.5%",
+   "E": "14.5%"
+  },
+  "why": {
+   "A": "uses the Hindi circle",
+   "C": "counts the middle part twice",
+   "D": "forgets the middle part",
+   "E": "uses Marathi alone"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three circles: percentage with none",
+  "fmt": "percentages",
+  "stem": "What percentage of the families read none of the three papers?",
+  "correct": "31%",
+  "wrong": [
+   [
+    "69%",
+    "gives the families that read a paper"
+   ],
+   [
+    "35.5%",
+    "leaves the middle part out of the sum"
+   ],
+   [
+    "44%",
+    "gives the families with one paper"
+   ],
+   [
+    "20.5%",
+    "gives the families with two papers"
+   ]
+  ],
+  "method": "The circles hold 276 families. 400 − 276 = 124, and 124 ÷ 400 = 31%.",
+  "set": "N",
+  "data": {
+   "names": [
+    "Hindi",
+    "Marathi",
+    "English"
+   ],
+   "N": 400,
+   "v": [
+    [
+     [
+      0
+     ],
+     72
+    ],
+    [
+     [
+      1
+     ],
+     58
+    ],
+    [
+     [
+      2
+     ],
+     46
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     34
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     22
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     26
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     18
+    ]
+   ],
+   "sid": "N"
+  },
+  "img": null,
+  "width": 60,
+  "no": 57,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "69%",
+   "B": "20.5%",
+   "C": "44%",
+   "D": "35.5%",
+   "E": "31%"
+  },
+  "why": {
+   "A": "gives the families that read a paper",
+   "B": "gives the families with two papers",
+   "C": "gives the families with one paper",
+   "D": "leaves the middle part out of the sum"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three circles: ratio",
+  "fmt": "ratios",
+  "stem": "What is the ratio of the families that read exactly two papers to the families that read exactly one paper?",
+  "correct": "41 : 88",
+  "wrong": [
+   [
+    "88 : 41",
+    "turns the ratio round"
+   ],
+   [
+    "25 : 44",
+    "adds the middle part to 'exactly two'"
+   ],
+   [
+    "41 : 97",
+    "adds the middle part to 'exactly one'"
+   ],
+   [
+    "9 : 41",
+    "compares all three with exactly two"
+   ]
+  ],
+  "method": "Exactly two: 34 + 22 + 26 = 82. Exactly one: 72 + 58 + 46 = 176. 82 : 176 = 41 : 88.",
+  "set": "N",
+  "data": {
+   "names": [
+    "Hindi",
+    "Marathi",
+    "English"
+   ],
+   "N": 400,
+   "v": [
+    [
+     [
+      0
+     ],
+     72
+    ],
+    [
+     [
+      1
+     ],
+     58
+    ],
+    [
+     [
+      2
+     ],
+     46
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     34
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     22
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     26
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     18
+    ]
+   ],
+   "sid": "N"
+  },
+  "img": null,
+  "width": 60,
+  "no": 58,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "25 : 44",
+   "B": "88 : 41",
+   "C": "41 : 88",
+   "D": "41 : 97",
+   "E": "9 : 41"
+  },
+  "why": {
+   "A": "adds the middle part to 'exactly two'",
+   "B": "turns the ratio round",
+   "D": "adds the middle part to 'exactly one'",
+   "E": "compares all three with exactly two"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three circles: either of two",
+  "fmt": "numbers",
+  "stem": "How many families read Hindi or English or both?",
+  "correct": "218",
+  "wrong": [
+   [
+    "258",
+    "counts the families with both papers twice"
+   ],
+   [
+    "200",
+    "forgets the middle part"
+   ],
+   [
+    "118",
+    "adds the outer numbers only"
+   ],
+   [
+    "276",
+    "counts the Marathi-only families too"
+   ]
+  ],
+  "method": "All circles without the Marathi-only part: 276 − 58 = 218.",
+  "set": "N",
+  "data": {
+   "names": [
+    "Hindi",
+    "Marathi",
+    "English"
+   ],
+   "N": 400,
+   "v": [
+    [
+     [
+      0
+     ],
+     72
+    ],
+    [
+     [
+      1
+     ],
+     58
+    ],
+    [
+     [
+      2
+     ],
+     46
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     34
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     22
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     26
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     18
+    ]
+   ],
+   "sid": "N"
+  },
+  "img": null,
+  "width": 60,
+  "no": 59,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "118",
+   "B": "218",
+   "C": "258",
+   "D": "200",
+   "E": "276"
+  },
+  "why": {
+   "A": "adds the outer numbers only",
+   "C": "counts the families with both papers twice",
+   "D": "forgets the middle part",
+   "E": "counts the Marathi-only families too"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three circles: percentage of a part",
+  "fmt": "percentages",
+  "stem": "What percentage of the families that read Hindi do not read English?",
+  "correct": "72.6%",
+  "wrong": [
+   [
+    "49.3%",
+    "uses Hindi alone and forgets Hindi with Marathi"
+   ],
+   [
+    "27.4%",
+    "gives those who do read English"
+   ],
+   [
+    "26.5%",
+    "divides by all 400 families"
+   ],
+   [
+    "84.9%",
+    "leaves only the part with two papers out"
+   ]
+  ],
+  "method": "Hindi readers: 72 + 34 + 22 + 18 = 146. Without English: 72 + 34 = 106. 106 ÷ 146 = 72.6%.",
+  "set": "N",
+  "data": {
+   "names": [
+    "Hindi",
+    "Marathi",
+    "English"
+   ],
+   "N": 400,
+   "v": [
+    [
+     [
+      0
+     ],
+     72
+    ],
+    [
+     [
+      1
+     ],
+     58
+    ],
+    [
+     [
+      2
+     ],
+     46
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     34
+    ],
+    [
+     [
+      0,
+      2
+     ],
+     22
+    ],
+    [
+     [
+      1,
+      2
+     ],
+     26
+    ],
+    [
+     [
+      0,
+      1,
+      2
+     ],
+     18
+    ]
+   ],
+   "sid": "N"
+  },
+  "img": null,
+  "width": 60,
+  "no": 60,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "72.6%",
+   "B": "27.4%",
+   "C": "26.5%",
+   "D": "49.3%",
+   "E": "84.9%"
+  },
+  "why": {
+   "B": "gives those who do read English",
+   "C": "divides by all 400 families",
+   "D": "uses Hindi alone and forgets Hindi with Marathi",
+   "E": "leaves only the part with two papers out"
+  }
+ }
+]
