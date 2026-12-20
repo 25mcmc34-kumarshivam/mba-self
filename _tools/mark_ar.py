@@ -7,7 +7,8 @@ A = "MBA CET 2024 Slot 1 Abstract Reasoning"; no = int(sys.argv[1]); T = next(t 
 q = json.load(open(f"{A}/{slug}/_work/qa.json", encoding="utf-8"))
 assert not q["fails"] and not q["sim_over"] and not q["skeleton_over"] and q["max_run"] <= 2 and q["n_keys"] == 60, "QA not passed"
 notes = open(sys.argv[2], encoding="utf-8").read().strip() if len(sys.argv) > 2 else ""
-if q.get("pixel_rotation"):   # odd one out
+if q.get("g1"): g1, lim = f"| 1. Re-solve | {q['g1']} |", "Limit of gate 1: "+q["lim"]
+elif q.get("pixel_rotation"):   # odd one out
     g1 = f"| 1. Re-solve | 60/60 match the key read from the PDF. A separate property search measures counts, shapes, colours, directions, places, order and turned copies in all five figures and lists every property that four share and one lacks ({q['rules_tried'][0]} found, up to {q['rules_tried'][1]} in one question). All of them point to the keyed figure. The {len(q['pixel_rotation'])} rotation questions (Q{', Q'.join(q['pixel_rotation'])}) were also solved from the printed pixels alone |"
     lim = "Limit of gate 1: except for the rotation questions, the search reads the stored data of the figures, not the printed picture. The same search was used while building, to reject figures with a second possible answer, so it cannot show a property that is not on its list."
 else:
@@ -19,9 +20,9 @@ sec = f"""## {slug}
 |---|---|
 {g1}
 | 2. Template check (by rule, because the wording is the same in every question) | max {q['skeleton_max']} questions per rule |
-| 3. Similarity to the PYQ questions of this type (by parts and changes) | max {q['sim_max'][0]} (Q{q['sim_max'][1]} vs PYQ Q{q['sim_max'][2]}); none over 0.60 |
+| 3. Similarity to the PYQ questions of this type (by parts and changes) | {f"max {q['sim_max'][0]} (Q{q['sim_max'][1]} vs PYQ Q{q['sim_max'][2]}); none over 0.60" if q['sim_max'] else 'this paper has no question of this type, so there is nothing to copy'} |
 | 4. Counts | {' · '.join(f'{k} {v}' for k, v in q['diff_counts'].items())}; keys {' · '.join(f'{k} {v}' for k, v in q['key_counts'].items())}; longest run {q['max_run']} |
-| 5. Rendered pages checked | all {q['pages']} pages viewed as images; smallest difference between two options {q['min_option_difference'][0]} (Q{q['min_option_difference'][1]}) |
+| 5. Rendered pages checked | all {q['pages']} pages viewed as images{f"; smallest difference between two options {q['min_option_difference'][0]} (Q{q['min_option_difference'][1]})" if q['min_option_difference'] else ''} |
 
 {lim}
 {chr(10)+notes+chr(10) if notes else ''}"""

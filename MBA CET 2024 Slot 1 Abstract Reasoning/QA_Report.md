@@ -76,3 +76,23 @@ Problems found and fixed during QA:
 - Only one figure had its circle on the left side (Q54), which gave a second possible answer. The search now also tests left, right, upper and lower half and shapes shared by four figures; the questions concerned were redrawn.
 - The inner pentagon could hardly be read inside its triangle (Q19, Q49); sizes changed.
 - Arrows, flags and stacked shapes that touched each other (Q33, Q36, Q45, Q50) were made smaller.
+
+## Topic04_Mirror_Image
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key read from the PDF. The printed picture of (X) was flipped left to right, pixel by pixel, and compared with the four printed figures. Where 'None of these' is the key, no figure matches |
+| 2. Template check (by rule, because the wording is the same in every question) | max 2 questions per rule |
+| 3. Similarity to the PYQ questions of this type (by parts and changes) | max 0.5 (Q18 vs PYQ Q13); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 20 pages viewed as images; smallest difference between two options 1.83 (Q43) |
+
+Limit of gate 1: none for the figures; both the question and the options were read from the final page.
+
+Formats as in the paper: figure (X), four figures and 'None of these'. 'None of these' is right in 12 of 60 questions, so that all letters are equally frequent; in this paper it was never the key.
+
+Problems found and fixed during QA:
+
+- Some wrong figures had parts lying on top of each other, which gave them away. Such figures are now rejected.
+- Two scenes were too close to questions of the paper (a double curved arrow, crossing arrows with a dot and a cross); they were replaced.
+- Letters were printed in lower case in some explanations; corrected.

@@ -100,8 +100,40 @@ def draw(c, e):
     elif k == "rowof":
         g = e.get("g", 18); w = e.get("w2", 5)
         for i in range(n): draw(c, dict(k=e["sub"], x=(i-(w-1)/2)*g, y=0, s=s, f=f))
+    elif k == "prim":
+        for q in e["d"]: _prim(c, q)
+    elif k == "sub":   # a whole figure drawn small, its lower left corner at (x, y), s = its size
+        z = s/100; p = c.beginPath(); p.rect(0, 0, s, s); c.clipPath(p, stroke=0, fill=0); c.scale(z, z)
+        for q in e["fig"]: draw(c, q)
     else: raise ValueError(k)
     c.restoreState()
+
+
+def _head(c, x, y, a, h=10):   # arrowhead with its tip at (x, y), pointing at angle a (degrees, 0 = right)
+    c.saveState(); c.translate(x, y); c.rotate(a); c.drawPath(_path(c, [(0, 0), (-h, .42*h), (-h, -.42*h)]), stroke=0, fill=1); c.restoreState()
+
+
+def _prim(c, q):
+    """Free drawing: l line, p polygon, c circle, a arc with heads, ar straight arrow, hp hatched polygon, t text."""
+    t = q[0]; c.setStrokeColor(colors.black); c.setFillColor(colors.black)
+    if t == "l": c.setLineWidth(q[5] if len(q) > 5 else 2.6); c.line(*q[1:5])
+    elif t == "p": c.setLineWidth(q[3] if len(q) > 3 else 2.4); _fill(c, _path(c, q[1]), q[2], 50)
+    elif t == "c": c.setLineWidth(2.6); p = c.beginPath(); p.circle(q[1], q[2], q[3]); _fill(c, p, q[4], q[3])
+    elif t == "a":
+        x, y, R, a, x1, h1, h2 = q[1:]; c.setLineWidth(3); p = c.beginPath(); p.arc(x-R, y-R, x+R, y+R, a, x1); c.drawPath(p, stroke=1, fill=0)
+        for h, b, sg in ((h1, a, -1), (h2, a+x1, 1)):
+            if h: k = math.radians(b); _head(c, x+R*math.cos(k)-sg*4*math.sin(k), y+R*math.sin(k)+sg*4*math.cos(k), b+90*sg)
+    elif t == "ar":
+        x1, y1, x2, y2, h1, h2 = q[1:]; an = math.degrees(math.atan2(y2-y1, x2-x1)); c.setLineWidth(3.2); u = math.hypot(x2-x1, y2-y1); dx, dy = 5*(x2-x1)/u, 5*(y2-y1)/u
+        c.line(x1+dx*h1, y1+dy*h1, x2-dx*h2, y2-dy*h2)
+        if h1: _head(c, x1, y1, an+180)
+        if h2: _head(c, x2, y2, an)
+    elif t == "hp":
+        p = _path(c, q[1]); c.saveState(); c.clipPath(p, stroke=0, fill=0); c.setLineWidth(1.5)
+        for i in range(-60, 61, 6): c.line(*((i, -60, i, 60) if q[2] == "v" else (-60, i, 60, i)))
+        c.restoreState(); c.setLineWidth(2.6); c.drawPath(_path(c, q[1]), stroke=1, fill=0)
+    elif t == "t": c.setFont("DV-B", q[3]); c.drawCentredString(q[1], q[2]-.36*q[3], q[4])
+    else: raise ValueError(t)
 
 
 def draw_figure(c, fig, x, y, size):
@@ -157,3 +189,21 @@ class Cells(Flowable):
                 self._cell(fig, x+j*z, "O", f"{k}.{j}")
                 if self.two: self._lab(x+(j+.5)*z, yl, self.sub[j])
             self._lab(x+len(o)*z/2, 1, self.optlab[k-1], self.two); x += len(o)*z+self.ogap
+
+
+class Row(Flowable):
+    """Stem cells (any size), a gap, then one-cell options of another size, all standing on one base line and labelled. Positions are logged: P0, P1 .. and O1, O2 .."""
+    def __init__(self, stem, opts, size, osize, gap=9*mm, log=None, qno=None, labs=(), ogap=0):
+        super().__init__(); self.a = (stem, opts, size, osize, gap, log, qno, labs, ogap); self.width = size*len(stem)+(gap if stem and opts else 0)+(osize+ogap)*len(opts); self.height = max(size if stem else 0, osize if opts else 0)+10
+
+    def wrap(self, aw, ah): assert self.width <= aw+1, (self.width, aw); return self.width, self.height
+
+    def draw(self):
+        stem, opts, size, osize, gap, log, qno, labs, ogap = self.a; c = self.canv; x = 0; H = self.height-10
+        for j, (lab, fig) in enumerate(stem): self.cell(fig, x, 10+(H-size)/2, size, lab, "P", str(j)); x += size
+        if stem: x += gap
+        for j, fig in enumerate(opts): self.cell(fig, x, 10+(H-osize)/2, osize, labs[j], "O", str(j+1)); x += osize+ogap
+
+    def cell(self, fig, x, y, z, lab, kind, key):
+        c = self.canv; log, qno = self.a[5:7]; draw_figure(c, fig, x, y, z); c.setFont("DV", 7.5); c.setFillColor(colors.black); c.drawCentredString(x+z/2, y-8.5, lab)
+        if log is not None: ax, ay = c.absolutePosition(x, y); log.append(dict(q=qno, kind=kind, lab=key, page=c.getPageNumber(), x=ax, y=ay, z=z))
