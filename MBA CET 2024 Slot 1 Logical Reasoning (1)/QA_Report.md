@@ -75,3 +75,16 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 
 - 30 question types, two of each with different numbers and scenes. The solver reads the printed text and counts on a real row of places (or tries all orders), not with the formulas of the explanations.
 - Fixed while checking: five stems were too close to PYQ Q11 (up to 0.68) and were reworded.
+
+## Topic02_Direction_and_Distance
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF |
+| 2. Template check (digits → #) | max 2 questions with the same wording |
+| 3. Similarity to all 75 PYQs | max 0.586 (Q34 vs PYQ Q4); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 16 pages viewed as images |
+
+- 30 question types, two of each. The solver reads the directions and lengths from the printed text and adds them up as complex numbers; the generator uses a table of turns.
+- Fixed while checking: three stems were too close to PYQ Q4 and Q57 (up to 0.68) and were reworded.

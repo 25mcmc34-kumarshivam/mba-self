@@ -1,0 +1,2762 @@
+[
+ {
+  "diff": "easy",
+  "concept": "direction the other way round",
+  "fmt": "directions",
+  "stem": "The temple is to the North-East of the school. In which direction is the school from the temple?",
+  "correct": "South-West",
+  "wrong": [
+   [
+    "North-East",
+    "repeats the given direction"
+   ],
+   [
+    "South-East",
+    "turns only 90°"
+   ],
+   [
+    "North-West",
+    "turns only 90°"
+   ],
+   [
+    "South",
+    "turns 135° instead of 180°"
+   ]
+  ],
+  "method": "The opposite of North-East is South-West.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "South-West",
+   "B": "North-East",
+   "C": "South",
+   "D": "South-East",
+   "E": "North-West"
+  },
+  "why": {
+   "B": "repeats the given direction",
+   "C": "turns 135° instead of 180°",
+   "D": "turns only 90°",
+   "E": "turns only 90°"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "one right triangle",
+  "fmt": "distances",
+  "stem": "A boat sails 20 km towards the West and then 21 km towards the South. How far is it from the port in a straight line?",
+  "correct": "29 km",
+  "wrong": [
+   [
+    "41 km",
+    "adds the two legs"
+   ],
+   [
+    "1 km",
+    "subtracts the two legs"
+   ],
+   [
+    "30 km",
+    "root slip"
+   ],
+   [
+    "27 km",
+    "root slip"
+   ]
+  ],
+  "method": "√(20² + 21²) = √841 = 29 km.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "1 km",
+   "B": "27 km",
+   "C": "30 km",
+   "D": "41 km",
+   "E": "29 km"
+  },
+  "why": {
+   "A": "subtracts the two legs",
+   "B": "root slip",
+   "C": "root slip",
+   "D": "adds the two legs"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "there and back",
+  "fmt": "distances",
+  "stem": "A bus drives 35 km towards the East, then turns back and drives 12 km. How far is it from the depot where it started?",
+  "correct": "23 km",
+  "wrong": [
+   [
+    "47 km",
+    "adds the two distances"
+   ],
+   [
+    "12 km",
+    "gives the way back"
+   ],
+   [
+    "35 km",
+    "ignores the way back"
+   ],
+   [
+    "24 km",
+    "subtraction slip"
+   ]
+  ],
+  "method": "35 − 12 = 23 km.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "24 km",
+   "B": "12 km",
+   "C": "23 km",
+   "D": "47 km",
+   "E": "35 km"
+  },
+  "why": {
+   "A": "subtraction slip",
+   "B": "gives the way back",
+   "D": "adds the two distances",
+   "E": "ignores the way back"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "shadow: basic",
+  "fmt": "directions",
+  "stem": "A temple flag casts a long shadow just before sunset. Towards which direction does the shadow point?",
+  "correct": "East",
+  "wrong": [
+   [
+    "West",
+    "is the side of the sun, not of the shadow"
+   ],
+   [
+    "North",
+    "near sunrise and sunset the shadow lies on the East–West line"
+   ],
+   [
+    "South",
+    "near sunrise and sunset the shadow lies on the East–West line"
+   ],
+   [
+    "North-West",
+    "mixes the side of the sun with the midday side"
+   ]
+  ],
+  "method": "The sun is in the West just before sunset; the shadow falls on the other side.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "West",
+   "B": "North",
+   "C": "South",
+   "D": "East",
+   "E": "North-West"
+  },
+  "why": {
+   "A": "is the side of the sun, not of the shadow",
+   "B": "near sunrise and sunset the shadow lies on the East–West line",
+   "C": "near sunrise and sunset the shadow lies on the East–West line",
+   "E": "mixes the side of the sun with the midday side"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "direction the other way round",
+  "fmt": "directions",
+  "stem": "The well is to the South-West of the mill. In which direction is the mill from the well?",
+  "correct": "North-East",
+  "wrong": [
+   [
+    "South-West",
+    "repeats the given direction"
+   ],
+   [
+    "North-West",
+    "turns only 90°"
+   ],
+   [
+    "South-East",
+    "turns only 90°"
+   ],
+   [
+    "North",
+    "turns 135° instead of 180°"
+   ]
+  ],
+  "method": "The opposite of South-West is North-East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "North-East",
+   "B": "South-West",
+   "C": "North",
+   "D": "North-West",
+   "E": "South-East"
+  },
+  "why": {
+   "B": "repeats the given direction",
+   "C": "turns 135° instead of 180°",
+   "D": "turns only 90°",
+   "E": "turns only 90°"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "facing after turns",
+  "fmt": "directions",
+  "stem": "A soldier facing South gets three orders: turn left, turn right, turn left. Which way does he face at the end?",
+  "correct": "East",
+  "wrong": [
+   [
+    "North",
+    "is 90° off: one turn was read wrongly"
+   ],
+   [
+    "South",
+    "is the starting direction"
+   ],
+   [
+    "West",
+    "comes from taking left for right"
+   ],
+   [
+    "North-East",
+    "quarter turns from a main direction always end in a main direction"
+   ]
+  ],
+  "method": "Turn by turn: South → East → South → East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "North-East",
+   "B": "North",
+   "C": "South",
+   "D": "East",
+   "E": "West"
+  },
+  "why": {
+   "A": "quarter turns from a main direction always end in a main direction",
+   "B": "is 90° off: one turn was read wrongly",
+   "C": "is the starting direction",
+   "E": "comes from taking left for right"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "shadow: basic",
+  "fmt": "directions",
+  "stem": "Early in the morning, just after sunrise, a pole stands in a field. On which side of the pole does its shadow fall?",
+  "correct": "West",
+  "wrong": [
+   [
+    "East",
+    "is the side of the sun, not of the shadow"
+   ],
+   [
+    "North",
+    "near sunrise and sunset the shadow lies on the East–West line"
+   ],
+   [
+    "South",
+    "near sunrise and sunset the shadow lies on the East–West line"
+   ],
+   [
+    "North-East",
+    "mixes the side of the sun with the midday side"
+   ]
+  ],
+  "method": "The sun is in the East just after sunrise; the shadow falls on the other side.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "East",
+   "B": "North",
+   "C": "North-East",
+   "D": "South",
+   "E": "West"
+  },
+  "why": {
+   "A": "is the side of the sun, not of the shadow",
+   "B": "near sunrise and sunset the shadow lies on the East–West line",
+   "C": "mixes the side of the sun with the midday side",
+   "D": "near sunrise and sunset the shadow lies on the East–West line"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "there and back",
+  "fmt": "distances",
+  "stem": "Leena walks 18 m towards the North, then turns back and walks 7 m. How far is she from her starting point?",
+  "correct": "11 m",
+  "wrong": [
+   [
+    "25 m",
+    "adds the two distances"
+   ],
+   [
+    "7 m",
+    "gives the way back"
+   ],
+   [
+    "18 m",
+    "ignores the way back"
+   ],
+   [
+    "12 m",
+    "subtraction slip"
+   ]
+  ],
+  "method": "18 − 7 = 11 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "25 m",
+   "B": "7 m",
+   "C": "18 m",
+   "D": "11 m",
+   "E": "12 m"
+  },
+  "why": {
+   "A": "adds the two distances",
+   "B": "gives the way back",
+   "C": "ignores the way back",
+   "E": "subtraction slip"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "facing after turns",
+  "fmt": "directions",
+  "stem": "Ravi faces West. He turns right and then right again. Which way does he face now?",
+  "correct": "East",
+  "wrong": [
+   [
+    "North",
+    "stops one turn early"
+   ],
+   [
+    "South",
+    "is 90° off: one turn was read wrongly"
+   ],
+   [
+    "West",
+    "is the starting direction"
+   ],
+   [
+    "North-East",
+    "quarter turns from a main direction always end in a main direction"
+   ]
+  ],
+  "method": "Turn by turn: West → North → East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "East",
+   "B": "West",
+   "C": "North-East",
+   "D": "North",
+   "E": "South"
+  },
+  "why": {
+   "B": "is the starting direction",
+   "C": "quarter turns from a main direction always end in a main direction",
+   "D": "stops one turn early",
+   "E": "is 90° off: one turn was read wrongly"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "one right triangle",
+  "fmt": "distances",
+  "stem": "From his tent a scout walks 9 m towards the East and then 12 m towards the North. What is the shortest distance back to the tent?",
+  "correct": "15 m",
+  "wrong": [
+   [
+    "21 m",
+    "adds the two legs"
+   ],
+   [
+    "3 m",
+    "subtracts the two legs"
+   ],
+   [
+    "16 m",
+    "root slip"
+   ],
+   [
+    "13 m",
+    "root slip"
+   ]
+  ],
+  "method": "√(9² + 12²) = √225 = 15 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "3 m",
+   "B": "13 m",
+   "C": "15 m",
+   "D": "21 m",
+   "E": "16 m"
+  },
+  "why": {
+   "A": "subtracts the two legs",
+   "B": "root slip",
+   "D": "adds the two legs",
+   "E": "root slip"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "triangle after four legs",
+  "fmt": "distances",
+  "stem": "A jogger leaves the stadium and walks 23 m towards the North, and then turns right and walks 12 m. He turns right and walks 8 m, and then turns left and walks 24 m. How far is he from the stadium at the end?",
+  "correct": "39 m",
+  "wrong": [
+   [
+    "51 m",
+    "adds the two net shifts"
+   ],
+   [
+    "67 m",
+    "gives the whole way walked"
+   ],
+   [
+    "21 m",
+    "subtracts the two net shifts"
+   ],
+   [
+    "63 m",
+    "adds the last leg once more"
+   ]
+  ],
+  "method": "Net shift: 36 East and 15 North. √(36² + 15²) = 39 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "51 m",
+   "B": "39 m",
+   "C": "67 m",
+   "D": "21 m",
+   "E": "63 m"
+  },
+  "why": {
+   "A": "adds the two net shifts",
+   "C": "gives the whole way walked",
+   "D": "subtracts the two net shifts",
+   "E": "adds the last leg once more"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "direction of one place from another",
+  "fmt": "directions",
+  "stem": "M is 15 km West of L. N is 6 km South of M. O is 4 km East of N. P is 11 km North of O. In which direction is P from L?",
+  "correct": "North-West",
+  "wrong": [
+   [
+    "South-East",
+    "gives the direction of L from P"
+   ],
+   [
+    "North-East",
+    "mixes up one of the two net shifts"
+   ],
+   [
+    "South-West",
+    "mixes up the other net shift"
+   ],
+   [
+    "West",
+    "uses only the East–West shift"
+   ]
+  ],
+  "method": "Net shift: 11 West and 5 North: North-West.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "North-East",
+   "B": "South-West",
+   "C": "West",
+   "D": "South-East",
+   "E": "North-West"
+  },
+  "why": {
+   "A": "mixes up one of the two net shifts",
+   "B": "mixes up the other net shift",
+   "C": "uses only the East–West shift",
+   "D": "gives the direction of L from P"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "distance and direction: back on the line",
+  "fmt": "distance with direction",
+  "stem": "A drone is at a bus stop. It is told to fly 35 m towards the North, and then turns right and walks 40 m. It turns right and walks 35 m, and then turns right and walks 15 m. Where is it now, seen from the bus stop?",
+  "correct": "25 m East",
+  "wrong": [
+   [
+    "25 m West",
+    "gives the direction of the start from the end"
+   ],
+   [
+    "25 m South",
+    "right distance, wrong direction"
+   ],
+   [
+    "40 m East",
+    "adds the last leg wrongly"
+   ],
+   [
+    "125 m East",
+    "gives the whole way walked"
+   ]
+  ],
+  "method": "Net shift: 25 East. Distance 25 m, direction East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "40 m East",
+   "B": "25 m East",
+   "C": "25 m West",
+   "D": "25 m South",
+   "E": "125 m East"
+  },
+  "why": {
+   "A": "adds the last leg wrongly",
+   "C": "gives the direction of the start from the end",
+   "D": "right distance, wrong direction",
+   "E": "gives the whole way walked"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "coded places: direction",
+  "fmt": "directions",
+  "stem": "'A # B' means A is 4 m North of B, 'A @ B' means A is 4 m South of B, 'A $ B' means A is 3 m East of B and 'A % B' means A is 3 m West of B. If K % L @ M @ N is true, in which direction is K from N?",
+  "correct": "South-West",
+  "wrong": [
+   [
+    "North-East",
+    "gives the direction of N from K"
+   ],
+   [
+    "North-West",
+    "takes one sign the wrong way round"
+   ],
+   [
+    "South-East",
+    "takes the other sign the wrong way round"
+   ],
+   [
+    "South",
+    "leaves one sign out"
+   ]
+  ],
+  "method": "Net shift: 3 West and 8 South of N: South-West.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "South-East",
+   "B": "North-East",
+   "C": "South",
+   "D": "South-West",
+   "E": "North-West"
+  },
+  "why": {
+   "A": "takes the other sign the wrong way round",
+   "B": "gives the direction of N from K",
+   "C": "leaves one sign out",
+   "E": "takes one sign the wrong way round"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "places given one after the other",
+  "fmt": "distances",
+  "stem": "Q is 8 km East of P. R is 10 km North of Q. S is 16 km West of R. T is 4 km South of S. What is the straight distance between P and T?",
+  "correct": "10 km",
+  "wrong": [
+   [
+    "14 km",
+    "adds the two net shifts"
+   ],
+   [
+    "38 km",
+    "adds all the distances"
+   ],
+   [
+    "2 km",
+    "subtracts the two net shifts"
+   ],
+   [
+    "13 km",
+    "leaves one leg out"
+   ]
+  ],
+  "method": "Net shift: 8 West and 6 North. √(64 + 36) = 10 km.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "13 km",
+   "B": "2 km",
+   "C": "10 km",
+   "D": "38 km",
+   "E": "14 km"
+  },
+  "why": {
+   "A": "leaves one leg out",
+   "B": "subtracts the two net shifts",
+   "D": "adds all the distances",
+   "E": "adds the two net shifts"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two persons from one point",
+  "fmt": "distances",
+  "stem": "Two friends start from the same gate. Amar walks 14 m towards the East and then 25 m towards the North. Bipin walks 10 m towards the West and then 7 m towards the North. How far apart are they now?",
+  "correct": "30 m",
+  "wrong": [
+   [
+    "42 m",
+    "adds the two differences"
+   ],
+   [
+    "24 m",
+    "uses only the first legs"
+   ],
+   [
+    "22 m",
+    "subtracts the opposite legs"
+   ],
+   [
+    "56 m",
+    "adds all the distances"
+   ]
+  ],
+  "method": "Opposite legs add up: 14 + 10 = 24. Equal directions are subtracted: 25 − 7 = 18. √(24² + 18²) = 30 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "56 m",
+   "B": "30 m",
+   "C": "24 m",
+   "D": "42 m",
+   "E": "22 m"
+  },
+  "why": {
+   "A": "adds all the distances",
+   "C": "uses only the first legs",
+   "D": "adds the two differences",
+   "E": "subtracts the opposite legs"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "shadow: facing from the side",
+  "fmt": "directions",
+  "stem": "One morning after sunrise Gopal sees that his shadow falls exactly to his left. Which direction is he facing?",
+  "correct": "North",
+  "wrong": [
+   [
+    "South",
+    "takes the side of the sun (East) for the side of the shadow"
+   ],
+   [
+    "West",
+    "gives the direction of the shadow"
+   ],
+   [
+    "East",
+    "gives the direction of the sun"
+   ],
+   [
+    "North-East",
+    "a shadow exactly at the side needs a main direction"
+   ]
+  ],
+  "method": "The sun is in the East, so the shadow points West. If West is on the left, the person faces North.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "East",
+   "B": "North",
+   "C": "West",
+   "D": "North-East",
+   "E": "South"
+  },
+  "why": {
+   "A": "gives the direction of the sun",
+   "C": "gives the direction of the shadow",
+   "D": "a shadow exactly at the side needs a main direction",
+   "E": "takes the side of the sun (East) for the side of the shadow"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "turns through angles",
+  "fmt": "directions",
+  "stem": "The gun of a toy tank points to the South-West. It turns 135° clockwise, then 90° anticlockwise and at last 180° clockwise. Which direction is the gun pointing to at the end?",
+  "correct": "East",
+  "wrong": [
+   [
+    "North",
+    "takes clockwise for anticlockwise"
+   ],
+   [
+    "West",
+    "adds all the angles"
+   ],
+   [
+    "South-West",
+    "repeats the starting direction"
+   ],
+   [
+    "South-East",
+    "turns 45° too far"
+   ]
+  ],
+  "method": "Net turn: 225° clockwise. South-West → East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "South-East",
+   "B": "North",
+   "C": "South-West",
+   "D": "East",
+   "E": "West"
+  },
+  "why": {
+   "A": "turns 45° too far",
+   "B": "takes clockwise for anticlockwise",
+   "C": "repeats the starting direction",
+   "E": "adds all the angles"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "facing after five turns",
+  "fmt": "directions",
+  "stem": "A cyclist rides towards the East and then turns left, right, right, left and left. In which direction is he riding now?",
+  "correct": "North",
+  "wrong": [
+   [
+    "East",
+    "stops before the last turn"
+   ],
+   [
+    "South",
+    "makes the last turn the wrong way"
+   ],
+   [
+    "West",
+    "loses two turns on the way"
+   ],
+   [
+    "North-East",
+    "quarter turns never end in a middle direction"
+   ]
+  ],
+  "method": "Turn by turn: East → North → East → South → East → North.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "North-East",
+   "B": "South",
+   "C": "North",
+   "D": "West",
+   "E": "East"
+  },
+  "why": {
+   "A": "quarter turns never end in a middle direction",
+   "B": "makes the last turn the wrong way",
+   "D": "loses two turns on the way",
+   "E": "stops before the last turn"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "way saved by the straight line",
+  "fmt": "numbers",
+  "stem": "Yamini goes 10 m towards the South, then turns right and walks 24 m to reach the market. How many metres would a straight path save?",
+  "correct": "8",
+  "wrong": [
+   [
+    "26",
+    "gives the length of the straight path"
+   ],
+   [
+    "34",
+    "gives the length of the way walked"
+   ],
+   [
+    "14",
+    "subtracts the two legs"
+   ],
+   [
+    "10",
+    "root slip"
+   ]
+  ],
+  "method": "Straight: √(24² + 10²) = 26. Saved: 34 − 26 = 8 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "8",
+   "B": "34",
+   "C": "14",
+   "D": "26",
+   "E": "10"
+  },
+  "why": {
+   "B": "gives the length of the way walked",
+   "C": "subtracts the two legs",
+   "D": "gives the length of the straight path",
+   "E": "root slip"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "shadow: facing from the side",
+  "fmt": "directions",
+  "stem": "One evening before sunset Hema notices her shadow exactly to her right. Which direction is she facing?",
+  "correct": "North",
+  "wrong": [
+   [
+    "South",
+    "takes the side of the sun (West) for the side of the shadow"
+   ],
+   [
+    "East",
+    "gives the direction of the shadow"
+   ],
+   [
+    "West",
+    "gives the direction of the sun"
+   ],
+   [
+    "North-East",
+    "a shadow exactly at the side needs a main direction"
+   ]
+  ],
+  "method": "The sun is in the West, so the shadow points East. If East is on the right, the person faces North.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "East",
+   "B": "North",
+   "C": "North-East",
+   "D": "South",
+   "E": "West"
+  },
+  "why": {
+   "A": "gives the direction of the shadow",
+   "C": "a shadow exactly at the side needs a main direction",
+   "D": "takes the side of the sun (West) for the side of the shadow",
+   "E": "gives the direction of the sun"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "map with changed directions",
+  "fmt": "directions",
+  "stem": "A map is printed in a wrong way: North-West is marked as East, and all the other directions are turned in the same way. How is South marked on this map?",
+  "correct": "North-West",
+  "wrong": [
+   [
+    "North-East",
+    "turns the wrong way round"
+   ],
+   [
+    "South-East",
+    "half a turn off"
+   ],
+   [
+    "North",
+    "counts 45° too much"
+   ],
+   [
+    "West",
+    "counts 45° too little"
+   ]
+  ],
+  "method": "North-West → East is a turn of 135° clockwise. South turned by 135° is North-West.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "South-East",
+   "B": "North-East",
+   "C": "West",
+   "D": "North-West",
+   "E": "North"
+  },
+  "why": {
+   "A": "half a turn off",
+   "B": "turns the wrong way round",
+   "C": "counts 45° too little",
+   "E": "counts 45° too much"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "facing after five turns",
+  "fmt": "directions",
+  "stem": "A delivery van goes North and then turns right, right, left, right and right. In which direction is it going now?",
+  "correct": "West",
+  "wrong": [
+   [
+    "North",
+    "is the starting direction"
+   ],
+   [
+    "East",
+    "makes the last turn the wrong way"
+   ],
+   [
+    "South",
+    "stops before the last turn"
+   ],
+   [
+    "North-West",
+    "quarter turns never end in a middle direction"
+   ]
+  ],
+  "method": "Turn by turn: North → East → South → East → South → West.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "North",
+   "B": "West",
+   "C": "North-West",
+   "D": "East",
+   "E": "South"
+  },
+  "why": {
+   "A": "is the starting direction",
+   "C": "quarter turns never end in a middle direction",
+   "D": "makes the last turn the wrong way",
+   "E": "stops before the last turn"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two persons from one point",
+  "fmt": "distances",
+  "stem": "Two cars leave the same square. The first goes 7 km towards the North and then 19 km towards the East. The second goes 8 km towards the South and then 11 km towards the East. How far apart are they now?",
+  "correct": "17 km",
+  "wrong": [
+   [
+    "23 km",
+    "adds the two differences"
+   ],
+   [
+    "15 km",
+    "uses only the first legs"
+   ],
+   [
+    "9 km",
+    "subtracts the opposite legs"
+   ],
+   [
+    "45 km",
+    "adds all the distances"
+   ]
+  ],
+  "method": "Opposite legs add up: 7 + 8 = 15. Equal directions are subtracted: 19 − 11 = 8. √(15² + 8²) = 17 km.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "9 km",
+   "B": "23 km",
+   "C": "15 km",
+   "D": "45 km",
+   "E": "17 km"
+  },
+  "why": {
+   "A": "subtracts the opposite legs",
+   "B": "adds the two differences",
+   "C": "uses only the first legs",
+   "D": "adds all the distances"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "middle direction at the end of a path",
+  "fmt": "directions",
+  "stem": "A courier leaves a library and walks 9 m towards the South, and then turns right and walks 14 m. He turns right and walks 21 m. In which direction from the library is the courier now?",
+  "correct": "North-West",
+  "wrong": [
+   [
+    "South-East",
+    "gives the direction of the start from the end"
+   ],
+   [
+    "North-East",
+    "takes one shift the wrong way"
+   ],
+   [
+    "South-West",
+    "takes the other shift the wrong way"
+   ],
+   [
+    "North",
+    "gives the direction of the last walk"
+   ]
+  ],
+  "method": "Net shift: 14 West and 12 North: North-West.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "North",
+   "B": "South-West",
+   "C": "North-West",
+   "D": "North-East",
+   "E": "South-East"
+  },
+  "why": {
+   "A": "gives the direction of the last walk",
+   "B": "takes the other shift the wrong way",
+   "D": "takes one shift the wrong way",
+   "E": "gives the direction of the start from the end"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "shadow: two persons face to face",
+  "fmt": "directions",
+  "stem": "One evening Meena and Nalini stand face to face and talk. Nalini's shadow falls exactly to Nalini's left. Which direction is Meena facing?",
+  "correct": "North",
+  "wrong": [
+   [
+    "South",
+    "gives the direction of Nalini"
+   ],
+   [
+    "East",
+    "gives the direction of the shadow"
+   ],
+   [
+    "West",
+    "gives the direction of the sun"
+   ],
+   [
+    "North-East",
+    "only main directions are possible here"
+   ]
+  ],
+  "method": "The shadow points East, on Nalini's left: Nalini faces South. Meena stands opposite and faces North.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "South",
+   "B": "North",
+   "C": "East",
+   "D": "West",
+   "E": "North-East"
+  },
+  "why": {
+   "A": "gives the direction of Nalini",
+   "C": "gives the direction of the shadow",
+   "D": "gives the direction of the sun",
+   "E": "only main directions are possible here"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "triangle after four legs",
+  "fmt": "distances",
+  "stem": "A surveyor leaves the camp and walks 30 m towards the East, and then turns right and walks 17 m. He turns right and walks 6 m, and then turns right and walks 10 m. How far is he from the camp at the end?",
+  "correct": "25 m",
+  "wrong": [
+   [
+    "31 m",
+    "adds the two net shifts"
+   ],
+   [
+    "63 m",
+    "gives the whole way walked"
+   ],
+   [
+    "17 m",
+    "subtracts the two net shifts"
+   ],
+   [
+    "35 m",
+    "adds the last leg once more"
+   ]
+  ],
+  "method": "Net shift: 24 East and 7 South. √(24² + 7²) = 25 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "25 m",
+   "B": "31 m",
+   "C": "35 m",
+   "D": "17 m",
+   "E": "63 m"
+  },
+  "why": {
+   "B": "adds the two net shifts",
+   "C": "adds the last leg once more",
+   "D": "subtracts the two net shifts",
+   "E": "gives the whole way walked"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "angle, walk, angle",
+  "fmt": "directions",
+  "stem": "Pooja faces South, makes a turn of 45° to the right and walks 60 m. Then Pooja makes a turn of 180° to the left. Which direction is Pooja facing now?",
+  "correct": "North-East",
+  "wrong": [
+   [
+    "South-West",
+    "forgets the second turn"
+   ],
+   [
+    "North-West",
+    "makes both turns to the left"
+   ],
+   [
+    "East",
+    "45° off"
+   ],
+   [
+    "North",
+    "45° off"
+   ]
+  ],
+  "method": "South + 45° = South-West. Then 180° to the left: North-East. The 60 m do not matter.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "East",
+   "B": "North-West",
+   "C": "North-East",
+   "D": "South-West",
+   "E": "North"
+  },
+  "why": {
+   "A": "45° off",
+   "B": "makes both turns to the left",
+   "D": "forgets the second turn",
+   "E": "45° off"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "turns through angles",
+  "fmt": "directions",
+  "stem": "A radar dish points to the North. It turns 45° anticlockwise, then 225° clockwise and then 90° anticlockwise. Which direction does it point to now?",
+  "correct": "East",
+  "wrong": [
+   [
+    "West",
+    "takes clockwise for anticlockwise"
+   ],
+   [
+    "North",
+    "adds all the angles"
+   ],
+   [
+    "South",
+    "stops before the last turn"
+   ],
+   [
+    "South-East",
+    "turns 45° too far"
+   ]
+  ],
+  "method": "Net turn: 90° clockwise. North → East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "South",
+   "B": "South-East",
+   "C": "East",
+   "D": "West",
+   "E": "North"
+  },
+  "why": {
+   "A": "stops before the last turn",
+   "B": "turns 45° too far",
+   "D": "takes clockwise for anticlockwise",
+   "E": "adds all the angles"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "cars coming towards each other",
+  "fmt": "distances",
+  "stem": "Two trucks are 150 km apart on a straight main road and drive towards each other. The first drives 35 km, then turns right, drives 12 km, turns left and drives another 25 km; then it turns left again and comes back to the main road. Meanwhile the second one, after a breakdown, has driven only 18 km along the main road. How far apart are the trucks now?",
+  "correct": "72 km",
+  "wrong": [
+   [
+    "97 km",
+    "forgets the 25 km driven along the main road's direction"
+   ],
+   [
+    "90 km",
+    "forgets the second truck"
+   ],
+   [
+    "60 km",
+    "subtracts the 12 km across the road as well"
+   ],
+   [
+    "108 km",
+    "adds the way of the second truck"
+   ]
+  ],
+  "method": "Along the road the first truck has come 35 + 25 = 60 km, the second 18 km. 150 − 60 − 18 = 72 km.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "90 km",
+   "B": "108 km",
+   "C": "97 km",
+   "D": "72 km",
+   "E": "60 km"
+  },
+  "why": {
+   "A": "forgets the second truck",
+   "B": "adds the way of the second truck",
+   "C": "forgets the 25 km driven along the main road's direction",
+   "E": "subtracts the 12 km across the road as well"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "way saved by the straight line",
+  "fmt": "numbers",
+  "stem": "Wasim goes 16 m towards the East, then turns right and walks 12 m to reach the market. How many metres would a straight path save?",
+  "correct": "8",
+  "wrong": [
+   [
+    "20",
+    "gives the length of the straight path"
+   ],
+   [
+    "28",
+    "gives the length of the way walked"
+   ],
+   [
+    "4",
+    "subtracts the two legs"
+   ],
+   [
+    "10",
+    "root slip"
+   ]
+  ],
+  "method": "Straight: √(16² + 12²) = 20. Saved: 28 − 20 = 8 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "10",
+   "B": "28",
+   "C": "4",
+   "D": "20",
+   "E": "8"
+  },
+  "why": {
+   "A": "root slip",
+   "B": "gives the length of the way walked",
+   "C": "subtracts the two legs",
+   "D": "gives the length of the straight path"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "triangle after three legs",
+  "fmt": "distances",
+  "stem": "Rekha starts from a shop and walks 20 m towards the West, and then turns right and walks 15 m. She turns right and walks 12 m. What is her distance from the shop now?",
+  "correct": "17 m",
+  "wrong": [
+   [
+    "23 m",
+    "adds the two net shifts"
+   ],
+   [
+    "47 m",
+    "gives the whole way walked"
+   ],
+   [
+    "7 m",
+    "subtracts the two net shifts"
+   ],
+   [
+    "29 m",
+    "adds the last leg once more"
+   ]
+  ],
+  "method": "Net shift: 8 West and 15 North. √(8² + 15²) = 17 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "47 m",
+   "B": "7 m",
+   "C": "17 m",
+   "D": "29 m",
+   "E": "23 m"
+  },
+  "why": {
+   "A": "gives the whole way walked",
+   "B": "subtracts the two net shifts",
+   "D": "adds the last leg once more",
+   "E": "adds the two net shifts"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "clock lying on a table",
+  "fmt": "directions",
+  "stem": "A clock is put on the floor so that at 9 o'clock the hour hand points to the South. To which direction does the minute hand point?",
+  "correct": "West",
+  "wrong": [
+   [
+    "East",
+    "turns the wrong way round"
+   ],
+   [
+    "South",
+    "gives the direction of the other hand"
+   ],
+   [
+    "North",
+    "takes the two hands as opposite"
+   ],
+   [
+    "North-West",
+    "45° off"
+   ]
+  ],
+  "method": "At 9 o'clock the hour hand is 270° clockwise from the minute hand: −270° from South gives West.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "North",
+   "B": "North-West",
+   "C": "South",
+   "D": "East",
+   "E": "West"
+  },
+  "why": {
+   "A": "takes the two hands as opposite",
+   "B": "45° off",
+   "C": "gives the direction of the other hand",
+   "D": "turns the wrong way round"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "middle direction at the end of a path",
+  "fmt": "directions",
+  "stem": "A courier leaves a clinic and walks 26 m towards the East, and then turns left and walks 13 m. He turns left and walks 8 m, and then turns left and walks 30 m. In which direction from the clinic is the courier now?",
+  "correct": "South-East",
+  "wrong": [
+   [
+    "North-West",
+    "gives the direction of the start from the end"
+   ],
+   [
+    "South-West",
+    "takes one shift the wrong way"
+   ],
+   [
+    "North-East",
+    "takes the other shift the wrong way"
+   ],
+   [
+    "South",
+    "gives the direction of the last walk"
+   ]
+  ],
+  "method": "Net shift: 18 East and 17 South: South-East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "South-East",
+   "B": "South",
+   "C": "South-West",
+   "D": "North-West",
+   "E": "North-East"
+  },
+  "why": {
+   "B": "gives the direction of the last walk",
+   "C": "takes one shift the wrong way",
+   "D": "gives the direction of the start from the end",
+   "E": "takes the other shift the wrong way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "coded places: direction",
+  "fmt": "directions",
+  "stem": "'A # B' means A is 4 m North of B, 'A @ B' means A is 4 m South of B, 'A $ B' means A is 3 m East of B and 'A % B' means A is 3 m West of B. If P # Q $ R # S is true, in which direction is P from S?",
+  "correct": "North-East",
+  "wrong": [
+   [
+    "South-West",
+    "gives the direction of S from P"
+   ],
+   [
+    "South-East",
+    "takes one sign the wrong way round"
+   ],
+   [
+    "North-West",
+    "takes the other sign the wrong way round"
+   ],
+   [
+    "North",
+    "leaves one sign out"
+   ]
+  ],
+  "method": "Net shift: 3 East and 8 North of S: North-East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "North-West",
+   "B": "North",
+   "C": "North-East",
+   "D": "South-East",
+   "E": "South-West"
+  },
+  "why": {
+   "A": "takes the other sign the wrong way round",
+   "B": "leaves one sign out",
+   "D": "takes one sign the wrong way round",
+   "E": "gives the direction of S from P"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "direction at the start",
+  "fmt": "directions",
+  "stem": "A drone turned right, then right, then left (90° each time) and now points North-East. Which direction did it point to at the start?",
+  "correct": "North-West",
+  "wrong": [
+   [
+    "South-East",
+    "turns forward instead of back"
+   ],
+   [
+    "North-East",
+    "repeats the last direction"
+   ],
+   [
+    "South-West",
+    "half a turn off"
+   ],
+   [
+    "North",
+    "45° off"
+   ]
+  ],
+  "method": "Net turn: 1 × 90° to the right. Go back 90° from North-East: North-West.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "North-West",
+   "B": "South-East",
+   "C": "South-West",
+   "D": "North-East",
+   "E": "North"
+  },
+  "why": {
+   "B": "turns forward instead of back",
+   "C": "half a turn off",
+   "D": "repeats the last direction",
+   "E": "45° off"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "clock lying on a table",
+  "fmt": "directions",
+  "stem": "A clock lies on a table. At 3 o'clock its minute hand points to the North-East. To which direction does the hour hand point?",
+  "correct": "South-East",
+  "wrong": [
+   [
+    "North-West",
+    "turns the wrong way round"
+   ],
+   [
+    "North-East",
+    "gives the direction of the other hand"
+   ],
+   [
+    "South-West",
+    "takes the two hands as opposite"
+   ],
+   [
+    "South",
+    "45° off"
+   ]
+  ],
+  "method": "At 3 o'clock the hour hand is 90° clockwise from the minute hand: +90° from North-East gives South-East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "South-West",
+   "B": "North-East",
+   "C": "North-West",
+   "D": "South",
+   "E": "South-East"
+  },
+  "why": {
+   "A": "takes the two hands as opposite",
+   "B": "gives the direction of the other hand",
+   "C": "turns the wrong way round",
+   "D": "45° off"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "direction at the start",
+  "fmt": "directions",
+  "stem": "After turning left, then right, then right, Nitin is facing South. Which direction did he face at the beginning?",
+  "correct": "East",
+  "wrong": [
+   [
+    "West",
+    "turns forward instead of back"
+   ],
+   [
+    "South",
+    "repeats the last direction"
+   ],
+   [
+    "North",
+    "half a turn off"
+   ],
+   [
+    "South-East",
+    "45° off"
+   ]
+  ],
+  "method": "Net turn: 1 × 90° to the right. Go back 90° from South: East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "North",
+   "B": "West",
+   "C": "East",
+   "D": "South-East",
+   "E": "South"
+  },
+  "why": {
+   "A": "half a turn off",
+   "B": "turns forward instead of back",
+   "D": "45° off",
+   "E": "repeats the last direction"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "shadow: two persons face to face",
+  "fmt": "directions",
+  "stem": "One morning Anil and Balu stand face to face and talk. Balu's shadow falls exactly to Balu's right. Which direction is Anil facing?",
+  "correct": "North",
+  "wrong": [
+   [
+    "South",
+    "gives the direction of Balu"
+   ],
+   [
+    "West",
+    "gives the direction of the shadow"
+   ],
+   [
+    "East",
+    "gives the direction of the sun"
+   ],
+   [
+    "North-East",
+    "only main directions are possible here"
+   ]
+  ],
+  "method": "The shadow points West, on Balu's right: Balu faces South. Anil stands opposite and faces North.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "North",
+   "B": "East",
+   "C": "West",
+   "D": "South",
+   "E": "North-East"
+  },
+  "why": {
+   "B": "gives the direction of the sun",
+   "C": "gives the direction of the shadow",
+   "D": "gives the direction of Balu",
+   "E": "only main directions are possible here"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "cars coming towards each other",
+  "fmt": "distances",
+  "stem": "Two trucks are 210 km apart on a straight main road and drive towards each other. The first drives 48 km, then turns right, drives 20 km, turns left and drives another 37 km; then it turns left again and comes back to the main road. Meanwhile the second one, after a breakdown, has driven only 26 km along the main road. How far apart are the trucks now?",
+  "correct": "99 km",
+  "wrong": [
+   [
+    "136 km",
+    "forgets the 37 km driven along the main road's direction"
+   ],
+   [
+    "125 km",
+    "forgets the second truck"
+   ],
+   [
+    "79 km",
+    "subtracts the 20 km across the road as well"
+   ],
+   [
+    "151 km",
+    "adds the way of the second truck"
+   ]
+  ],
+  "method": "Along the road the first truck has come 48 + 37 = 85 km, the second 26 km. 210 − 85 − 26 = 99 km.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "79 km",
+   "B": "136 km",
+   "C": "151 km",
+   "D": "99 km",
+   "E": "125 km"
+  },
+  "why": {
+   "A": "subtracts the 20 km across the road as well",
+   "B": "forgets the 37 km driven along the main road's direction",
+   "C": "adds the way of the second truck",
+   "E": "forgets the second truck"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "direction to go straight back",
+  "fmt": "directions",
+  "stem": "Trupti leaves home and walks 25 m towards the West, and then turns left and walks 14 m. She turns right and walks 5 m. In which direction must she now go to reach home by a straight way?",
+  "correct": "North-East",
+  "wrong": [
+   [
+    "South-West",
+    "gives the direction of the last place from home"
+   ],
+   [
+    "South-East",
+    "mixes up one of the two shifts"
+   ],
+   [
+    "North-West",
+    "mixes up the other shift"
+   ],
+   [
+    "East",
+    "only turns back on the last road"
+   ]
+  ],
+  "method": "Net shift: 30 West and 14 South. Home is on the other side: North-East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "South-East",
+   "B": "North-West",
+   "C": "East",
+   "D": "North-East",
+   "E": "South-West"
+  },
+  "why": {
+   "A": "mixes up one of the two shifts",
+   "B": "mixes up the other shift",
+   "C": "only turns back on the last road",
+   "E": "gives the direction of the last place from home"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "map with changed directions",
+  "fmt": "directions",
+  "stem": "A map is printed in a wrong way: South-East is marked as North, and all the other directions are turned in the same way. How is West marked on this map?",
+  "correct": "South-East",
+  "wrong": [
+   [
+    "North-East",
+    "turns the wrong way round"
+   ],
+   [
+    "North-West",
+    "half a turn off"
+   ],
+   [
+    "South",
+    "counts 45° too much"
+   ],
+   [
+    "East",
+    "counts 45° too little"
+   ]
+  ],
+  "method": "South-East → North is a turn of 225° clockwise. West turned by 225° is South-East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "East",
+   "B": "South-East",
+   "C": "North-West",
+   "D": "North-East",
+   "E": "South"
+  },
+  "why": {
+   "A": "counts 45° too little",
+   "C": "half a turn off",
+   "D": "turns the wrong way round",
+   "E": "counts 45° too much"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "distance and direction: back on the line",
+  "fmt": "distance with direction",
+  "stem": "A robot cleaner leaves its charging point. Its record shows 28 m towards the East, and then turns left and walks 16 m. It turns left and walks 28 m, and then turns left and walks 45 m. Where is it now, seen from the charging point?",
+  "correct": "29 m South",
+  "wrong": [
+   [
+    "29 m North",
+    "gives the direction of the start from the end"
+   ],
+   [
+    "29 m West",
+    "right distance, wrong direction"
+   ],
+   [
+    "74 m South",
+    "adds the last leg wrongly"
+   ],
+   [
+    "117 m South",
+    "gives the whole way walked"
+   ]
+  ],
+  "method": "Net shift: 29 South. Distance 29 m, direction South.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "29 m South",
+   "B": "117 m South",
+   "C": "29 m North",
+   "D": "29 m West",
+   "E": "74 m South"
+  },
+  "why": {
+   "B": "gives the whole way walked",
+   "C": "gives the direction of the start from the end",
+   "D": "right distance, wrong direction",
+   "E": "adds the last leg wrongly"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "five places on one line",
+  "fmt": "places",
+  "stem": "Five places lie on one straight road. The mill is 7 km North of the farm. The dam is 12 km South of the mill. The fort is 9 km North of the dam. The lake is 2 km South of the fort. Which place lies in the middle of the five on the North–South road?",
+  "correct": "Lake",
+  "wrong": [
+   [
+    "Farm",
+    "is number 2 from South to North"
+   ],
+   [
+    "Mill",
+    "is number 5 from South to North"
+   ],
+   [
+    "Dam",
+    "is number 1 from South to North"
+   ],
+   [
+    "Fort",
+    "is number 4 from South to North"
+   ]
+  ],
+  "method": "From South to North: dam (-5), farm (+0), lake (+2), fort (+4), mill (+7).",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Mill",
+   "B": "Dam",
+   "C": "Farm",
+   "D": "Fort",
+   "E": "Lake"
+  },
+  "why": {
+   "A": "is number 5 from South to North",
+   "B": "is number 1 from South to North",
+   "C": "is number 2 from South to North",
+   "D": "is number 4 from South to North"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "triangle after three legs",
+  "fmt": "distances",
+  "stem": "A postman leaves the post office and walks 22 m towards the South, and then turns left and walks 24 m. He turns left and walks 4 m. What is his distance from the post office now?",
+  "correct": "30 m",
+  "wrong": [
+   [
+    "42 m",
+    "adds the two net shifts"
+   ],
+   [
+    "50 m",
+    "gives the whole way walked"
+   ],
+   [
+    "6 m",
+    "subtracts the two net shifts"
+   ],
+   [
+    "34 m",
+    "adds the last leg once more"
+   ]
+  ],
+  "method": "Net shift: 24 East and 18 South. √(24² + 18²) = 30 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "30 m",
+   "B": "6 m",
+   "C": "34 m",
+   "D": "42 m",
+   "E": "50 m"
+  },
+  "why": {
+   "B": "subtracts the two net shifts",
+   "C": "adds the last leg once more",
+   "D": "adds the two net shifts",
+   "E": "gives the whole way walked"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "five places on one line",
+  "fmt": "places",
+  "stem": "Five places lie on one straight road. The bank is 6 km East of the hotel. The park is 10 km West of the bank. The stadium is 3 km West of the park. The zoo is 5 km East of the stadium. Which place lies farthest to the West?",
+  "correct": "Stadium",
+  "wrong": [
+   [
+    "Hotel",
+    "is number 4 from West to East"
+   ],
+   [
+    "Bank",
+    "is number 5 from West to East"
+   ],
+   [
+    "Park",
+    "is number 2 from West to East"
+   ],
+   [
+    "Zoo",
+    "is number 3 from West to East"
+   ]
+  ],
+  "method": "From West to East: stadium (-7), park (-4), zoo (-2), hotel (+0), bank (+6).",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Park",
+   "B": "Zoo",
+   "C": "Bank",
+   "D": "Stadium",
+   "E": "Hotel"
+  },
+  "why": {
+   "A": "is number 2 from West to East",
+   "B": "is number 3 from West to East",
+   "C": "is number 5 from West to East",
+   "E": "is number 4 from West to East"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "direction of one place from another",
+  "fmt": "directions",
+  "stem": "B is 12 km North of A. C is 9 km East of B. D is 20 km South of C. In which direction is D from A?",
+  "correct": "South-East",
+  "wrong": [
+   [
+    "North-West",
+    "gives the direction of A from D"
+   ],
+   [
+    "South-West",
+    "mixes up one of the two net shifts"
+   ],
+   [
+    "North-East",
+    "mixes up the other net shift"
+   ],
+   [
+    "East",
+    "uses only the East–West shift"
+   ]
+  ],
+  "method": "Net shift: 9 East and 8 South: South-East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "North-West",
+   "B": "East",
+   "C": "South-East",
+   "D": "South-West",
+   "E": "North-East"
+  },
+  "why": {
+   "A": "gives the direction of A from D",
+   "B": "uses only the East–West shift",
+   "D": "mixes up one of the two net shifts",
+   "E": "mixes up the other net shift"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "direction to go straight back",
+  "fmt": "directions",
+  "stem": "Sagar leaves home and walks 12 m towards the North, and then turns right and walks 20 m. He turns left and walks 8 m. In which direction must he now go to reach home by a straight way?",
+  "correct": "South-West",
+  "wrong": [
+   [
+    "North-East",
+    "gives the direction of the last place from home"
+   ],
+   [
+    "North-West",
+    "mixes up one of the two shifts"
+   ],
+   [
+    "South-East",
+    "mixes up the other shift"
+   ],
+   [
+    "South",
+    "only turns back on the last road"
+   ]
+  ],
+  "method": "Net shift: 20 East and 20 North. Home is on the other side: South-West.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "South",
+   "B": "South-West",
+   "C": "North-West",
+   "D": "North-East",
+   "E": "South-East"
+  },
+  "why": {
+   "A": "only turns back on the last road",
+   "C": "mixes up one of the two shifts",
+   "D": "gives the direction of the last place from home",
+   "E": "mixes up the other shift"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "places given one after the other",
+  "fmt": "distances",
+  "stem": "B is 9 km South of A. C is 7 km East of B. D is 14 km North of C. E is 5 km East of D. What is the straight distance between A and E?",
+  "correct": "13 km",
+  "wrong": [
+   [
+    "17 km",
+    "adds the two net shifts"
+   ],
+   [
+    "35 km",
+    "adds all the distances"
+   ],
+   [
+    "7 km",
+    "subtracts the two net shifts"
+   ],
+   [
+    "16 km",
+    "leaves one leg out"
+   ]
+  ],
+  "method": "Net shift: 12 East and 5 North. √(144 + 25) = 13 km.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "16 km",
+   "B": "35 km",
+   "C": "17 km",
+   "D": "7 km",
+   "E": "13 km"
+  },
+  "why": {
+   "A": "leaves one leg out",
+   "B": "adds all the distances",
+   "C": "adds the two net shifts",
+   "D": "subtracts the two net shifts"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "angle, walk, angle",
+  "fmt": "directions",
+  "stem": "Harish faces North-West, makes a turn of 135° to the right and walks 40 m. Then Harish makes a turn of 90° to the left. Which direction is Harish facing now?",
+  "correct": "North",
+  "wrong": [
+   [
+    "South",
+    "makes the second turn to the right"
+   ],
+   [
+    "East",
+    "gives the direction of the walk"
+   ],
+   [
+    "North-East",
+    "45° off"
+   ],
+   [
+    "North-West",
+    "45° off"
+   ]
+  ],
+  "method": "North-West + 135° = East. Then 90° to the left: North. The 40 m do not matter.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "North-West",
+   "B": "North-East",
+   "C": "South",
+   "D": "North",
+   "E": "East"
+  },
+  "why": {
+   "A": "45° off",
+   "B": "45° off",
+   "C": "makes the second turn to the right",
+   "E": "gives the direction of the walk"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "coded places: choose the expression",
+  "fmt": "expressions",
+  "stem": "'A # B' means A is 4 m North of B, 'A @ B' means A is 4 m South of B, 'A $ B' means A is 3 m East of B and 'A % B' means A is 3 m West of B. Which of the following means that P is 10 m North-East of T?",
+  "correct": "P $ Q # R $ S # T",
+  "wrong": [
+   [
+    "P $ Q # R % S # T",
+    "here P is 8 m North of T"
+   ],
+   [
+    "P % Q @ R % S @ T",
+    "here P is 6 m West and 8 m South of T"
+   ],
+   [
+    "P $ Q @ R $ S # T",
+    "here P is 6 m East of T"
+   ],
+   [
+    "P # Q # R $ S # T",
+    "here P is 3 m East and 12 m North of T"
+   ]
+  ],
+  "method": "P $ Q # R $ S # T: Net shift: 6 East and 8 North of T. √(6² + 8²) = 10 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "P $ Q @ R $ S # T",
+   "B": "P % Q @ R % S @ T",
+   "C": "P # Q # R $ S # T",
+   "D": "P $ Q # R $ S # T",
+   "E": "P $ Q # R % S # T"
+  },
+  "why": {
+   "A": "here P is 6 m East of T",
+   "B": "here P is 6 m West and 8 m South of T",
+   "C": "here P is 3 m East and 12 m North of T",
+   "E": "here P is 8 m North of T"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "spiral path",
+  "fmt": "directions",
+  "stem": "An ant crawls 2 cm towards the North, turns right, crawls 4 cm, turns right again, crawls 6 cm, and goes on in this way: before each new stretch it turns right, and each stretch is 2 cm longer. In which direction from its start is the ant after 7 stretches?",
+  "correct": "South-East",
+  "wrong": [
+   [
+    "North-West",
+    "gives the direction of the start from the ant"
+   ],
+   [
+    "South",
+    "gives the direction of the last stretch"
+   ],
+   [
+    "South-West",
+    "takes one sum with the wrong sign"
+   ],
+   [
+    "North-East",
+    "takes the other sum with the wrong sign"
+   ]
+  ],
+  "method": "Stretches: 2, 4, 6, 8, 10, 12, 14. Net shift: 8 East and 8 South: South-East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 52,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "South-West",
+   "B": "South-East",
+   "C": "North-East",
+   "D": "North-West",
+   "E": "South"
+  },
+  "why": {
+   "A": "takes one sum with the wrong sign",
+   "C": "takes the other sum with the wrong sign",
+   "D": "gives the direction of the start from the ant",
+   "E": "gives the direction of the last stretch"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "shadow, then a turn",
+  "fmt": "directions",
+  "stem": "One evening Zarina finds the shadow of a pole exactly to the left while walking. Zarina then turns 135° to the right. In which direction is Zarina walking now?",
+  "correct": "North-West",
+  "wrong": [
+   [
+    "South",
+    "forgets the turn"
+   ],
+   [
+    "South-East",
+    "takes the side of the sun for the side of the shadow"
+   ],
+   [
+    "North-East",
+    "turns the other way"
+   ],
+   [
+    "East",
+    "gives the direction of the shadow"
+   ]
+  ],
+  "method": "The shadow points East. On the left: Zarina faces South. 135° to the right: North-West.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 53,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "North-East",
+   "B": "East",
+   "C": "South-East",
+   "D": "South",
+   "E": "North-West"
+  },
+  "why": {
+   "A": "turns the other way",
+   "B": "gives the direction of the shadow",
+   "C": "takes the side of the sun for the side of the shadow",
+   "D": "forgets the turn"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "coded places: choose the expression",
+  "fmt": "expressions",
+  "stem": "'A # B' means A is 4 m North of B, 'A @ B' means A is 4 m South of B, 'A $ B' means A is 3 m East of B and 'A % B' means A is 3 m West of B. Which of the following means that G is 5 m South-West of I?",
+  "correct": "G @ H % I",
+  "wrong": [
+   [
+    "G # H % I",
+    "here G is 3 m West and 4 m North of I"
+   ],
+   [
+    "G @ H $ I",
+    "here G is 3 m East and 4 m South of I"
+   ],
+   [
+    "G # H $ I",
+    "here G is 3 m East and 4 m North of I"
+   ],
+   [
+    "G % H % I",
+    "here G is 6 m West of I"
+   ]
+  ],
+  "method": "G @ H % I: Net shift: 3 West and 4 South of I. √(3² + 4²) = 5 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 54,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "G @ H % I",
+   "B": "G # H $ I",
+   "C": "G # H % I",
+   "D": "G @ H $ I",
+   "E": "G % H % I"
+  },
+  "why": {
+   "B": "here G is 3 m East and 4 m North of I",
+   "C": "here G is 3 m West and 4 m North of I",
+   "D": "here G is 3 m East and 4 m South of I",
+   "E": "here G is 6 m West of I"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "walk in a middle direction",
+  "fmt": "distances",
+  "stem": "Raghu walks 10√2 m towards the North-East and then 34 m towards the South. How far is Raghu from the starting point?",
+  "correct": "26 m",
+  "wrong": [
+   [
+    "34 m",
+    "adds the two net shifts"
+   ],
+   [
+    "24 m",
+    "ignores the sideways shift"
+   ],
+   [
+    "44 m",
+    "adds the two walks"
+   ],
+   [
+    "28 m",
+    "root slip"
+   ]
+  ],
+  "method": "10√2 m North-East is 10 m North and 10 m East. Net shift: 10 East and 24 South. Distance 26 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 55,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "44 m",
+   "B": "28 m",
+   "C": "34 m",
+   "D": "24 m",
+   "E": "26 m"
+  },
+  "why": {
+   "A": "adds the two walks",
+   "B": "root slip",
+   "C": "adds the two net shifts",
+   "D": "ignores the sideways shift"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two starting points",
+  "fmt": "distances",
+  "stem": "House B is 40 m East of house A. Deepa leaves house A and walks 24 m towards the North, then turns right and walks 10 m. At the same time Firoz leaves house B and walks 8 m towards the North, then turns left and walks 18 m. How far apart are they now?",
+  "correct": "20 m",
+  "wrong": [
+   [
+    "28 m",
+    "adds the two differences"
+   ],
+   [
+    "12 m",
+    "uses only the East–West gap"
+   ],
+   [
+    "40 m",
+    "gives the gap of the houses"
+   ],
+   [
+    "22 m",
+    "root slip"
+   ]
+  ],
+  "method": "East–West gap: 12 m. North–South gap: 16 m. Distance √(12² + 16²) = 20 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 56,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "22 m",
+   "B": "20 m",
+   "C": "40 m",
+   "D": "12 m",
+   "E": "28 m"
+  },
+  "why": {
+   "A": "root slip",
+   "C": "gives the gap of the houses",
+   "D": "uses only the East–West gap",
+   "E": "adds the two differences"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "walk in a middle direction",
+  "fmt": "distances",
+  "stem": "Sonia walks 12√2 m towards the South-West and then 47 m towards the North. How far is Sonia from the starting point?",
+  "correct": "37 m",
+  "wrong": [
+   [
+    "47 m",
+    "adds the two net shifts"
+   ],
+   [
+    "35 m",
+    "ignores the sideways shift"
+   ],
+   [
+    "59 m",
+    "adds the two walks"
+   ],
+   [
+    "39 m",
+    "root slip"
+   ]
+  ],
+  "method": "12√2 m South-West is 12 m South and 12 m West. Net shift: 12 West and 35 North. Distance 37 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 57,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "47 m",
+   "B": "39 m",
+   "C": "59 m",
+   "D": "35 m",
+   "E": "37 m"
+  },
+  "why": {
+   "A": "adds the two net shifts",
+   "B": "root slip",
+   "C": "adds the two walks",
+   "D": "ignores the sideways shift"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "shadow, then a turn",
+  "fmt": "directions",
+  "stem": "One morning Vikas finds the shadow of a pole exactly to the right while walking. Vikas then turns 90° to the left. In which direction is Vikas walking now?",
+  "correct": "East",
+  "wrong": [
+   [
+    "South",
+    "forgets the turn"
+   ],
+   [
+    "West",
+    "takes the side of the sun for the side of the shadow"
+   ],
+   [
+    "South-East",
+    "45° off"
+   ],
+   [
+    "North-East",
+    "45° off"
+   ]
+  ],
+  "method": "The shadow points West. On the right: Vikas faces South. 90° to the left: East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 58,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "West",
+   "B": "South",
+   "C": "East",
+   "D": "South-East",
+   "E": "North-East"
+  },
+  "why": {
+   "A": "takes the side of the sun for the side of the shadow",
+   "B": "forgets the turn",
+   "D": "45° off",
+   "E": "45° off"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two starting points",
+  "fmt": "distances",
+  "stem": "House B is 25 m East of house A. Deepa leaves house A and walks 30 m towards the South, then turns left and walks 6 m. At the same time Firoz leaves house B and walks 15 m towards the South, then turns right and walks 11 m. How far apart are they now?",
+  "correct": "17 m",
+  "wrong": [
+   [
+    "23 m",
+    "adds the two differences"
+   ],
+   [
+    "8 m",
+    "uses only the East–West gap"
+   ],
+   [
+    "25 m",
+    "gives the gap of the houses"
+   ],
+   [
+    "19 m",
+    "root slip"
+   ]
+  ],
+  "method": "East–West gap: 8 m. North–South gap: 15 m. Distance √(8² + 15²) = 17 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 59,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "25 m",
+   "B": "17 m",
+   "C": "23 m",
+   "D": "8 m",
+   "E": "19 m"
+  },
+  "why": {
+   "A": "gives the gap of the houses",
+   "C": "adds the two differences",
+   "D": "uses only the East–West gap",
+   "E": "root slip"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "spiral path",
+  "fmt": "directions",
+  "stem": "An ant crawls 5 cm towards the East, turns left, crawls 10 cm, turns left again, crawls 15 cm, and goes on in this way: before each new stretch it turns left, and each stretch is 5 cm longer. In which direction from its start is the ant after 6 stretches?",
+  "correct": "North-East",
+  "wrong": [
+   [
+    "South-West",
+    "gives the direction of the start from the ant"
+   ],
+   [
+    "North",
+    "gives the direction of the last stretch"
+   ],
+   [
+    "South-East",
+    "takes one sum with the wrong sign"
+   ],
+   [
+    "North-West",
+    "takes the other sum with the wrong sign"
+   ]
+  ],
+  "method": "Stretches: 5, 10, 15, 20, 25, 30. Net shift: 15 East and 20 North: North-East.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 60,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "North-East",
+   "B": "North",
+   "C": "South-East",
+   "D": "South-West",
+   "E": "North-West"
+  },
+  "why": {
+   "B": "gives the direction of the last stretch",
+   "C": "takes one sum with the wrong sign",
+   "D": "gives the direction of the start from the ant",
+   "E": "takes the other sum with the wrong sign"
+  }
+ }
+]
