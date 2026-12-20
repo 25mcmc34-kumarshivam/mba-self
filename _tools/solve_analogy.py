@@ -15,12 +15,12 @@ def comp(g, o):   # orientation o followed by g; each is (flip left-right, then 
 
 def syms(d):      # turns and flips that leave the shape unchanged
     k, n = d["k"], d["n"]
-    if k in ("cir", "ring", "dots"): return set(D)
+    if k in ("cir", "ring", "dots", "bars", "petals"): return set(D)
     if k in ("sq", "plus", "cross"): return {(f, r) for f in (0, 1) for r in (0, 2, 4, 6)}
     if k == "wheel": return set(D)
     if k == "sector": return {(0, 0), (1, 1)}
     if k == "poly": return {(f, r) for f in (0, 1) for r in range(8) if r*n % 8 == 0}
-    if k in ("star", "semi", "pin", "hand", "handc") or k == "arrow" and not n: return {(0, 0), (1, 0)}
+    if k in ("cup", "rungs", "star", "semi", "pin", "hand", "handc") or k == "arrow" and not n: return {(0, 0), (1, 0)}
     assert k in NONE or k == "letter" and d["ch"] in "FGJR" or k == "arrow", k
     return {(0, 0)}
 

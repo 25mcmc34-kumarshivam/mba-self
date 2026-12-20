@@ -58,3 +58,21 @@ Problems found and fixed during QA:
 - In 13 questions a second reasonable rule also led to a wrong option (for example 'the shape always becomes a pentagon', or a diagonal mirror instead of a turn). The figures were changed until only the keyed option fits.
 - The answer letters ran in the same order as in Topic 01; every topic now has its own shuffle.
 - Shapes that touched or crossed were made smaller; the innermost of three nested shapes was made larger.
+
+## Topic03_Odd_One_Out
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key read from the PDF. A separate property search measures counts, shapes, colours, directions, places, order and turned copies in all five figures and lists every property that four share and one lacks (175 found, up to 7 in one question). All of them point to the keyed figure. The 6 rotation questions (Q17, Q24, Q25, Q40, Q58, Q60) were also solved from the printed pixels alone |
+| 2. Template check (by rule, because the wording is the same in every question) | max 2 questions per rule |
+| 3. Similarity to the PYQ questions of this type (by parts and changes) | max 0.29 (Q44 vs PYQ Q16); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 18 pages viewed as images; smallest difference between two options 3.19 (Q41) |
+
+Limit of gate 1: except for the rotation questions, the search reads the stored data of the figures, not the printed picture. The same search was used while building, to reject figures with a second possible answer, so it cannot show a property that is not on its list.
+
+Problems found and fixed during QA:
+
+- Only one figure had its circle on the left side (Q54), which gave a second possible answer. The search now also tests left, right, upper and lower half and shapes shared by four figures; the questions concerned were redrawn.
+- The inner pentagon could hardly be read inside its triangle (Q19, Q49); sizes changed.
+- Arrows, flags and stacked shapes that touched each other (Q33, Q36, Q45, Q50) were made smaller.

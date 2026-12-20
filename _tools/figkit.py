@@ -66,6 +66,10 @@ def draw(c, e):
     elif k == "key":
         c.setLineWidth(3.4); c.line(0, -s, 0, .3*s); c.line(0, -.9*s, .5*s, -.9*s); c.line(0, -.5*s, .5*s, -.5*s)
         p = c.beginPath(); p.circle(0, .64*s, .36*s); _fill(c, p, f, s)
+    elif k == "cup": c.setLineWidth(3.4); c.lines([(-.8*s, .8*s, -.8*s, -.8*s), (-.8*s, -.8*s, .8*s, -.8*s), (.8*s, -.8*s, .8*s, .8*s)])
+    elif k == "rungs":   # rod with a black dot at the top and cross-bars of length 1-3 read from the dot
+        c.setLineWidth(3.4); c.line(0, -s, 0, .85*s); c.circle(0, .85*s, .15*s, stroke=0, fill=1); m = len(e["ch"])
+        for i, q in enumerate(e["ch"]): yy = .45*s-i*1.25*s/(m-1); w = (.16, .36, .6)[int(q)-1]*s; c.line(-w, yy, w, yy)
     elif k == "dumb":
         c.setLineWidth(3.4); c.line(0, -s, 0, s)
         for sg, kk in ((1, e["e1"]), (-1, e["e2"])): draw(c, dict(k=kk, x=0, y=sg*s, s=.36*s, f=1 if kk == "cir" else 0, r=0 if sg > 0 else 4))
@@ -127,8 +131,8 @@ class Strip(Flowable):
 
 class Cells(Flowable):
     """General row: stem cells, then options of one or more cells. stem = [(label, figure or None for '?')], opts = [[figures]]. Positions are logged for QA."""
-    def __init__(self, stem, opts, size, gap=6*mm, log=None, qno=None, sub=("I", "II"), ogap=0):
-        super().__init__(); self.stem, self.opts, self.z, self.gap, self.log, self.qno, self.sub, self.ogap = stem, opts, size, gap, log, qno, sub, ogap
+    def __init__(self, stem, opts, size, gap=6*mm, log=None, qno=None, sub=("I", "II"), ogap=0, optlab=None):
+        super().__init__(); self.optlab = optlab or [str(i) for i in range(1, 6)]; self.stem, self.opts, self.z, self.gap, self.log, self.qno, self.sub, self.ogap = stem, opts, size, gap, log, qno, sub, ogap
         self.two = any(len(o) > 1 for o in opts); self.low = 18 if self.two else 10
         self.width = size*(len(stem)+sum(len(o) for o in opts))+gap+ogap*(len(opts)-1); self.height = size+self.low
 
@@ -147,9 +151,9 @@ class Cells(Flowable):
     def draw(self):
         x = 0; z = self.z; yl = self.low-8.5
         for j, (lab, fig) in enumerate(self.stem): self._cell(fig, x, "P", str(j)); self._lab(x+z/2, yl, lab); x += z
-        x += self.gap
+        x += self.gap if self.stem else 0
         for k, o in enumerate(self.opts, 1):
             for j, fig in enumerate(o):
                 self._cell(fig, x+j*z, "O", f"{k}.{j}")
                 if self.two: self._lab(x+(j+.5)*z, yl, self.sub[j])
-            self._lab(x+len(o)*z/2, 1, str(k), self.two); x += len(o)*z+self.ogap
+            self._lab(x+len(o)*z/2, 1, self.optlab[k-1], self.two); x += len(o)*z+self.ogap

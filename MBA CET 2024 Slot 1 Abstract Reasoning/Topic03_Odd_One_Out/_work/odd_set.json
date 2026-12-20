@@ -1,0 +1,11518 @@
+[
+ {
+  "tid": "E2",
+  "fmt": "O",
+  "diff": "easy",
+  "concept": "straight and curved outlines",
+  "stem": [],
+  "method": "Four figures are made of straight lines only. The semicircle has a curved outline.",
+  "no": 1,
+  "key": "E",
+  "time": 25,
+  "why": {
+   "1": "triangle: straight sides only",
+   "2": "square: straight sides only",
+   "3": "star: straight sides only",
+   "4": "pentagon: straight sides only"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 36,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "sq",
+      "s": 36,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "star",
+      "s": 36,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 36,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "semi",
+      "s": 36,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "E5",
+  "fmt": "O",
+  "diff": "easy",
+  "concept": "number of shaded parts",
+  "stem": [],
+  "method": "Four wheels have 3 grey parts. The odd one has 4.",
+  "no": 2,
+  "key": "A",
+  "time": 25,
+  "why": {
+   "1": "3 grey parts",
+   "3": "3 grey parts",
+   "4": "3 grey parts",
+   "5": "3 grey parts"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "p",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "p",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "s",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "p",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "p",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "p",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "E3",
+  "fmt": "O",
+  "diff": "easy",
+  "concept": "marker in front of one end",
+  "stem": [],
+  "method": "In four figures the marker lies in front of the ring end of the key. In the odd figure it lies at the toothed end.",
+  "no": 3,
+  "key": "D",
+  "time": 25,
+  "why": {
+   "1": "marker in front of the ring end",
+   "2": "marker in front of the ring end",
+   "3": "marker in front of the ring end",
+   "5": "marker in front of the ring end"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "key",
+      "s": 20,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "key",
+      "s": 20,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 9,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "key",
+      "s": 20,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "key",
+      "s": 20,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 9,
+      "f": 1,
+      "x": 50,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "key",
+      "s": 20,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 9,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "E4",
+  "fmt": "O",
+  "diff": "easy",
+  "concept": "two equal shapes",
+  "stem": [],
+  "method": "In four figures the white and the black shape are the same. In the odd figure they are a pentagon and a circle.",
+  "no": 4,
+  "key": "E",
+  "time": 25,
+  "why": {
+   "1": "triangle and triangle",
+   "2": "star and star",
+   "3": "square and square",
+   "4": "pentagon and pentagon"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 19,
+      "f": 1,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "star",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "i",
+      "k": "star",
+      "s": 19,
+      "f": 1,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "sq",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "i",
+      "k": "sq",
+      "s": 19,
+      "f": 1,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 19,
+      "f": 1,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "cir",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 19,
+      "f": 1,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "E1",
+  "fmt": "O",
+  "diff": "easy",
+  "concept": "even and odd counts",
+  "stem": [],
+  "method": "Four figures have an odd number of lines. The odd figure has 4.",
+  "no": 5,
+  "key": "C",
+  "time": 25,
+  "why": {
+   "2": "1 line: odd",
+   "3": "7 lines: odd",
+   "4": "5 lines: odd",
+   "5": "3 lines: odd"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "d",
+      "k": "bars",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 8,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "bars",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 1,
+      "w2": 8,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "bars",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7,
+      "w2": 8,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "bars",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5,
+      "w2": 8,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "bars",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 8,
+      "g": 10
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "E3",
+  "fmt": "O",
+  "diff": "easy",
+  "concept": "marker in front of one end",
+  "stem": [],
+  "method": "In four figures the marker lies in front of the head of the arrow. In the odd figure it lies at the tail.",
+  "no": 6,
+  "key": "E",
+  "time": 25,
+  "why": {
+   "1": "marker in front of the head",
+   "2": "marker in front of the head",
+   "3": "marker in front of the head",
+   "4": "marker in front of the head"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 20,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 20,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 15,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 20,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 20,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 50,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 20,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "E5",
+  "fmt": "O",
+  "diff": "easy",
+  "concept": "number of shaded parts",
+  "stem": [],
+  "method": "Four wheels have 2 black parts. The odd one has 3.",
+  "no": 7,
+  "key": "D",
+  "time": 25,
+  "why": {
+   "1": "2 black parts",
+   "2": "2 black parts",
+   "3": "2 black parts",
+   "5": "2 black parts"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "p",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "p",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "p",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "p",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "p",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "E1",
+  "fmt": "O",
+  "diff": "easy",
+  "concept": "even and odd counts",
+  "stem": [],
+  "method": "Four figures have an even number of dots. The odd figure has 5.",
+  "no": 8,
+  "key": "E",
+  "time": 25,
+  "why": {
+   "1": "6 dots: even",
+   "2": "4 dots: even",
+   "3": "2 dots: even",
+   "4": "8 dots: even"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6,
+      "w2": 3,
+      "rows": 3,
+      "g": 22,
+      "d": 7
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 3,
+      "rows": 3,
+      "g": 22,
+      "d": 7
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 3,
+      "rows": 3,
+      "g": 22,
+      "d": 7
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 8,
+      "w2": 3,
+      "rows": 3,
+      "g": 22,
+      "d": 7
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5,
+      "w2": 3,
+      "rows": 3,
+      "g": 22,
+      "d": 7
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "E4",
+  "fmt": "O",
+  "diff": "easy",
+  "concept": "two equal shapes",
+  "stem": [],
+  "method": "In four figures the inner and the outer shape are the same. In the odd figure they are a pentagon and a hexagon.",
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "why": {
+   "1": "pentagon and pentagon",
+   "3": "square and square",
+   "4": "triangle and triangle",
+   "5": "diamond and diamond"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 14,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 14,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "sq",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "i",
+      "k": "sq",
+      "s": 14,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 14,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 14,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "E2",
+  "fmt": "O",
+  "diff": "easy",
+  "concept": "straight and curved outlines",
+  "stem": [],
+  "method": "Four figures are made of straight lines only. The circle has a curved outline.",
+  "no": 10,
+  "key": "D",
+  "time": 25,
+  "why": {
+   "1": "pentagon: straight sides only",
+   "2": "hexagon: straight sides only",
+   "3": "diamond: straight sides only",
+   "5": "triangle: straight sides only"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 36,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 36,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 36,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "cir",
+      "s": 36,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 36,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M6",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "marker on the clockwise side of a pointer",
+  "stem": [],
+  "method": "Go round the border from the head of the pin. In four figures the marker is one and a half sides ahead clockwise; in the odd figure it is one and a half sides ahead anticlockwise.",
+  "no": 11,
+  "key": "A",
+  "time": 45,
+  "why": {
+   "1": "marker on the clockwise side",
+   "3": "marker on the clockwise side",
+   "4": "marker on the clockwise side",
+   "5": "marker on the clockwise side"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "pin",
+      "s": 19,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "pin",
+      "s": 19,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "pin",
+      "s": 19,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "pin",
+      "s": 19,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 50,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "pin",
+      "s": 19,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M4",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "fixed difference between two numbers of sides",
+  "stem": [],
+  "method": "In four figures the black shape has two sides more than the white one. In the odd figure the white shape has 4 sides and the black one 5.",
+  "no": 12,
+  "key": "B",
+  "time": 45,
+  "why": {
+   "1": "white 5, black 7 sides",
+   "2": "white 6, black 8 sides",
+   "4": "white 4, black 6 sides",
+   "5": "white 3, black 5 sides"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 21,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 21,
+      "f": 1,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 21,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 21,
+      "f": 1,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 8
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 21,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 21,
+      "f": 1,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 21,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 21,
+      "f": 1,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 21,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 21,
+      "f": 1,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M13",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "two counts with a fixed total",
+  "stem": [],
+  "method": "In four figures dots and lines together make 7. The odd figure has 4 dots and 2 lines, together 6.",
+  "no": 13,
+  "key": "A",
+  "time": 45,
+  "why": {
+   "1": "2 + 5 = 7",
+   "3": "5 + 2 = 7",
+   "4": "4 + 3 = 7",
+   "5": "3 + 4 = 7"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5,
+      "w2": 5,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 2,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 2,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 3,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 4,
+      "g": 10
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M12",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "which side of a shape faces the dot",
+  "stem": [],
+  "method": "In four figures the dot lies on the open side of the open box. In the odd figure it lies on the closed side.",
+  "no": 14,
+  "key": "B",
+  "time": 45,
+  "why": {
+   "1": "dot on the open side",
+   "2": "dot on the open side",
+   "4": "dot on the open side",
+   "5": "dot on the open side"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "cup",
+      "s": 21,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "cup",
+      "s": 21,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "cup",
+      "s": 21,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "cup",
+      "s": 21,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 15,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "cup",
+      "s": 21,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 50,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M11",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "clockwise order of four corner symbols",
+  "stem": [],
+  "method": "Read the corners clockwise. In four figures the order is square, star, hexagon, diamond. In the odd figure two neighbours have changed places.",
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "why": {
+   "2": "same order, starting at the top left with the square",
+   "3": "same order, starting at the top left with the star",
+   "4": "same order, starting at the top left with the diamond",
+   "5": "same order, starting at the top left with the hexagon"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 11,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "q",
+      "k": "star",
+      "s": 11,
+      "f": 0,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "sq",
+      "s": 11,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "s",
+      "k": "poly",
+      "s": 11,
+      "f": 0,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "sq",
+      "s": 11,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "star",
+      "s": 11,
+      "f": 0,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 11,
+      "f": 0,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "s",
+      "k": "poly",
+      "s": 11,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "star",
+      "s": 11,
+      "f": 0,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 11,
+      "f": 0,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 11,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "s",
+      "k": "sq",
+      "s": 11,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 11,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "q",
+      "k": "sq",
+      "s": 11,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "star",
+      "s": 11,
+      "f": 0,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "s",
+      "k": "poly",
+      "s": 11,
+      "f": 0,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 11,
+      "f": 0,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 11,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "r",
+      "k": "sq",
+      "s": 11,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "s",
+      "k": "star",
+      "s": 11,
+      "f": 0,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M19",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "directions of two arrows",
+  "stem": [],
+  "method": "In four figures the two arrows are at right angles; the right one is 90° further clockwise. In the odd figure they differ by only 45°.",
+  "no": 16,
+  "key": "E",
+  "time": 45,
+  "why": {
+   "1": "right angle",
+   "2": "right angle",
+   "3": "right angle",
+   "4": "right angle"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M1",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "turned figures and one mirror image",
+  "stem": [],
+  "method": "Four figures are turned positions of one flag. The odd figure is its mirror image: no turn can bring it to the others.",
+  "no": 17,
+  "key": "D",
+  "time": 45,
+  "why": {
+   "1": "flag turned 135°",
+   "2": "flag turned 90°",
+   "3": "flag turned 315°",
+   "5": "flag turned 270°"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 36,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 36,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 36,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 36,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       1,
+       7
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 36,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M5",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "angle between two hands",
+  "stem": [],
+  "method": "In four figures the two hands make an angle of 135°. In the odd figure the angle is 90°.",
+  "no": 18,
+  "key": "E",
+  "time": 45,
+  "why": {
+   "1": "angle 135°",
+   "2": "angle 135°",
+   "3": "angle 135°",
+   "4": "angle 135°"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "o",
+      "k": "ring",
+      "s": 43,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 39,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 27,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "ring",
+      "s": 43,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 39,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 27,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "ring",
+      "s": 43,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 39,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 27,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "ring",
+      "s": 43,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 39,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 27,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "ring",
+      "s": 43,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 39,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 27,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M17",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "two of three nested shapes are the same",
+  "stem": [],
+  "method": "In four figures the innermost shape is the same as the outermost one. In the odd figure they are a diamond and a square.",
+  "no": 19,
+  "key": "D",
+  "time": 45,
+  "why": {
+   "1": "both are a pentagon",
+   "2": "both are a square",
+   "3": "both are a triangle",
+   "5": "both are a hexagon"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 8,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "sq",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 19,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "c",
+      "k": "sq",
+      "s": 8,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "b",
+      "k": "cir",
+      "s": 19,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 8,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "sq",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "cir",
+      "s": 19,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 8,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "b",
+      "k": "sq",
+      "s": 19,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 8,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M8",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "number of strokes on turned arrows",
+  "stem": [],
+  "method": "Four arrows have 4 tail strokes. The odd one has 3. The direction does not matter.",
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "why": {
+   "1": "4 strokes",
+   "3": "4 strokes",
+   "4": "4 strokes",
+   "5": "4 strokes"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 38,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 38,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 38,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 38,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 38,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 4
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M15",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "black petals and sides of the centre",
+  "stem": [],
+  "method": "In four figures black petals and sides of the centre shape together make 9. The odd figure has 4 black petals and 4 sides.",
+  "no": 21,
+  "key": "C",
+  "time": 45,
+  "why": {
+   "2": "4 petals, 5 sides",
+   "3": "6 petals, 3 sides",
+   "4": "3 petals, 6 sides",
+   "5": "5 petals, 4 sides"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "p",
+      "k": "petals",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 15,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "petals",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 15,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "petals",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 15,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "petals",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 15,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "petals",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 15,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M14",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "one count is double the other",
+  "stem": [],
+  "method": "In four figures there are twice as many lines as dots. The odd figure has 2 dots and 3 lines.",
+  "no": 22,
+  "key": "A",
+  "time": 45,
+  "why": {
+   "1": "2 dots, 4 lines",
+   "3": "4 dots, 8 lines",
+   "4": "3 dots, 6 lines",
+   "5": "1 dot, 2 lines"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 4,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 3,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 8,
+      "w2": 8,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6,
+      "w2": 6,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 1,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 2,
+      "g": 10
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M20",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "two parts are mirror images",
+  "stem": [],
+  "method": "In four figures the upper and lower parts are mirror images of each other. In the odd figure both parts are the same; nothing is reflected.",
+  "no": 23,
+  "key": "D",
+  "time": 45,
+  "why": {
+   "1": "the parts are mirror images",
+   "2": "the parts are mirror images",
+   "3": "the parts are mirror images",
+   "5": "the parts are mirror images"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "rtri",
+      "s": 18,
+      "f": 0,
+      "x": 50,
+      "y": 74,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "rtri",
+      "s": 18,
+      "f": 0,
+      "x": 50,
+      "y": 26,
+      "o": [
+       1,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "rtri",
+      "s": 18,
+      "f": 0,
+      "x": 50,
+      "y": 74,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "rtri",
+      "s": 18,
+      "f": 0,
+      "x": 50,
+      "y": 26,
+      "o": [
+       1,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "rtri",
+      "s": 18,
+      "f": 0,
+      "x": 50,
+      "y": 74,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "rtri",
+      "s": 18,
+      "f": 0,
+      "x": 50,
+      "y": 26,
+      "o": [
+       1,
+       6
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "rtri",
+      "s": 18,
+      "f": 0,
+      "x": 50,
+      "y": 74,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "rtri",
+      "s": 18,
+      "f": 0,
+      "x": 50,
+      "y": 26,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "rtri",
+      "s": 18,
+      "f": 0,
+      "x": 50,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "rtri",
+      "s": 18,
+      "f": 0,
+      "x": 50,
+      "y": 26,
+      "o": [
+       1,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M2",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "turned figures with a marker and one mirror image",
+  "stem": [],
+  "method": "Four figures are turned positions of the same figure, marker included. The odd figure is a mirror image: the key is reversed.",
+  "no": 24,
+  "key": "C",
+  "time": 45,
+  "why": {
+   "2": "turned 270°",
+   "3": "the starting position",
+   "4": "turned 180°",
+   "5": "turned 90°"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "key",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       1,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       1,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "key",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "key",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "key",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "key",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M1",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "turned figures and one mirror image",
+  "stem": [],
+  "method": "Four figures are turned positions of one L-shape. The odd figure is its mirror image: no turn can bring it to the others.",
+  "no": 25,
+  "key": "B",
+  "time": 45,
+  "why": {
+   "1": "L-shape turned 90°",
+   "2": "L-shape turned 315°",
+   "4": "L-shape turned 225°",
+   "5": "L-shape turned 180°"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "ell",
+      "s": 34,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "ell",
+      "s": 34,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "ell",
+      "s": 34,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       1,
+       5
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "ell",
+      "s": 34,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "ell",
+      "s": 34,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M16",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "exactly two shapes are the same",
+  "stem": [],
+  "method": "In four figures exactly two of the three shapes are the same (colour does not matter). In the odd figure all shapes are different.",
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "why": {
+   "1": "two shapes are the same: square",
+   "2": "two shapes are the same: square",
+   "4": "two shapes are the same: pentagon",
+   "5": "two shapes are the same: pentagon"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "p",
+      "k": "star",
+      "s": 16,
+      "f": 0,
+      "x": 50,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "sq",
+      "s": 16,
+      "f": 1,
+      "x": 26,
+      "y": 28,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "sq",
+      "s": 16,
+      "f": 0,
+      "x": 74,
+      "y": 28,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 16,
+      "f": 1,
+      "x": 50,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "q",
+      "k": "sq",
+      "s": 16,
+      "f": 0,
+      "x": 26,
+      "y": 28,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "sq",
+      "s": 16,
+      "f": 0,
+      "x": 74,
+      "y": 28,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "cir",
+      "s": 16,
+      "f": 0,
+      "x": 50,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 16,
+      "f": 1,
+      "x": 26,
+      "y": 28,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "r",
+      "k": "star",
+      "s": 16,
+      "f": 0,
+      "x": 74,
+      "y": 28,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "cir",
+      "s": 16,
+      "f": 1,
+      "x": 50,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 16,
+      "f": 0,
+      "x": 26,
+      "y": 28,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 16,
+      "f": 0,
+      "x": 74,
+      "y": 28,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 16,
+      "f": 0,
+      "x": 50,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 16,
+      "f": 1,
+      "x": 26,
+      "y": 28,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 16,
+      "f": 0,
+      "x": 74,
+      "y": 28,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M10",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "distance of two equal border symbols",
+  "stem": [],
+  "method": "In four figures the two dots are exactly opposite each other. In the odd figure they are not opposite. The centre shape is only a distraction.",
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "why": {
+   "1": "dots opposite",
+   "3": "dots opposite",
+   "4": "dots opposite",
+   "5": "dots opposite"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "c",
+      "k": "sq",
+      "s": 17,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "p",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 17,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "p",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 17,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "p",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 17,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "p",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 50,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 50,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 17,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "p",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 50,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 50,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M11",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "clockwise order of four corner symbols",
+  "stem": [],
+  "method": "Read the corners clockwise. In four figures the order is circle, square, star, semicircle. In the odd figure two neighbours have changed places.",
+  "no": 28,
+  "key": "E",
+  "time": 45,
+  "why": {
+   "1": "same order, starting at the top left with the square",
+   "2": "same order, starting at the top left with the star",
+   "3": "same order, starting at the top left with the circle",
+   "4": "same order, starting at the top left with the semicircle"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "p",
+      "k": "sq",
+      "s": 11,
+      "f": 0,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "star",
+      "s": 11,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "semi",
+      "s": 11,
+      "f": 0,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "s",
+      "k": "cir",
+      "s": 11,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "star",
+      "s": 11,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "semi",
+      "s": 11,
+      "f": 0,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "cir",
+      "s": 11,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "s",
+      "k": "sq",
+      "s": 11,
+      "f": 0,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "cir",
+      "s": 11,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "sq",
+      "s": 11,
+      "f": 0,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "star",
+      "s": 11,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "s",
+      "k": "semi",
+      "s": 11,
+      "f": 0,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "semi",
+      "s": 11,
+      "f": 0,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "cir",
+      "s": 11,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "sq",
+      "s": 11,
+      "f": 0,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "s",
+      "k": "star",
+      "s": 11,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "sq",
+      "s": 11,
+      "f": 0,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "cir",
+      "s": 11,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "star",
+      "s": 11,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "s",
+      "k": "semi",
+      "s": 11,
+      "f": 0,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M3",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "sides and count inside are equal",
+  "stem": [],
+  "method": "In four figures the number of lines equals the number of sides. The odd figure has 4 sides and 3 lines.",
+  "no": 29,
+  "key": "D",
+  "time": 45,
+  "why": {
+   "1": "7 sides, 7 lines",
+   "2": "6 sides, 6 lines",
+   "3": "4 sides, 4 lines",
+   "5": "3 sides, 3 lines"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     },
+     {
+      "id": "d",
+      "k": "bars",
+      "s": 9,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7,
+      "w2": 7,
+      "g": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "d",
+      "k": "bars",
+      "s": 9,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6,
+      "w2": 6,
+      "g": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "d",
+      "k": "bars",
+      "s": 9,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 4,
+      "g": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "d",
+      "k": "bars",
+      "s": 9,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 3,
+      "g": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "d",
+      "k": "bars",
+      "s": 9,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 3,
+      "g": 6
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M7",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "order of two shaded parts in a wheel",
+  "stem": [],
+  "method": "In four wheels you reach the grey part by going 2 parts clockwise from the black part. In the odd one you must go 2 parts anticlockwise.",
+  "no": 30,
+  "key": "E",
+  "time": 45,
+  "why": {
+   "1": "black to grey: 2 parts clockwise",
+   "2": "black to grey: 2 parts clockwise",
+   "3": "black to grey: 2 parts clockwise",
+   "4": "black to grey: 2 parts clockwise"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "g",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "g",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "g",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "g",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "g",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M10",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "distance of two equal border symbols",
+  "stem": [],
+  "method": "In four figures the two stars are one full side apart along the border. In the odd figure they are one and a half sides apart. The centre shape is only a distraction.",
+  "no": 31,
+  "key": "B",
+  "time": 45,
+  "why": {
+   "1": "one side apart",
+   "2": "one side apart",
+   "4": "one side apart",
+   "5": "one side apart"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 17,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "p",
+      "k": "star",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "star",
+      "s": 10,
+      "f": 1,
+      "x": 50,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 17,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "p",
+      "k": "star",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "star",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 17,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "p",
+      "k": "star",
+      "s": 10,
+      "f": 1,
+      "x": 50,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "star",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 17,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "p",
+      "k": "star",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "star",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "c",
+      "k": "sq",
+      "s": 17,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "p",
+      "k": "star",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "q",
+      "k": "star",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M7",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "order of two shaded parts in a wheel",
+  "stem": [],
+  "method": "In four wheels you reach the grey part by going 3 parts clockwise from the black part. In the odd one you must go 3 parts anticlockwise.",
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "why": {
+   "2": "black to grey: 3 parts clockwise",
+   "3": "black to grey: 3 parts clockwise",
+   "4": "black to grey: 3 parts clockwise",
+   "5": "black to grey: 3 parts clockwise"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "g",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "g",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     },
+     {
+      "id": "g",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "g",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "w",
+      "k": "wheel",
+      "s": 42,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "sector",
+      "s": 42,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "g",
+      "k": "sector",
+      "s": 42,
+      "f": 3,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M19",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "directions of two arrows",
+  "stem": [],
+  "method": "In four figures the two arrows point in opposite directions. In the odd figure they point in the same direction.",
+  "no": 33,
+  "key": "D",
+  "time": 45,
+  "why": {
+   "1": "opposite directions",
+   "2": "opposite directions",
+   "3": "opposite directions",
+   "5": "opposite directions"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 27,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "arrow",
+      "s": 19,
+      "f": 0,
+      "x": 73,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M14",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "one count is double the other",
+  "stem": [],
+  "method": "In four figures there are twice as many dots as lines. The odd figure has 5 dots and 3 lines.",
+  "no": 34,
+  "key": "B",
+  "time": 45,
+  "why": {
+   "1": "8 dots, 4 lines",
+   "2": "6 dots, 3 lines",
+   "4": "2 dots, 1 line",
+   "5": "4 dots, 2 lines"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 8,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 4,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 3,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 3,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 1,
+      "w2": 1,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 2,
+      "g": 10
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M16",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "exactly two shapes are the same",
+  "stem": [],
+  "method": "In four figures exactly two of the four shapes are the same (colour does not matter). In the odd figure all shapes are different.",
+  "no": 35,
+  "key": "A",
+  "time": 45,
+  "why": {
+   "1": "two shapes are the same: star",
+   "3": "two shapes are the same: triangle",
+   "4": "two shapes are the same: square",
+   "5": "two shapes are the same: pentagon"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 16,
+      "f": 0,
+      "x": 26,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "q",
+      "k": "star",
+      "s": 16,
+      "f": 1,
+      "x": 74,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "star",
+      "s": 16,
+      "f": 0,
+      "x": 74,
+      "y": 26,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "s",
+      "k": "sq",
+      "s": 16,
+      "f": 0,
+      "x": 26,
+      "y": 26,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 16,
+      "f": 0,
+      "x": 26,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 16,
+      "f": 1,
+      "x": 74,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "r",
+      "k": "cir",
+      "s": 16,
+      "f": 0,
+      "x": 74,
+      "y": 26,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "s",
+      "k": "poly",
+      "s": 16,
+      "f": 0,
+      "x": 26,
+      "y": 26,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 16,
+      "f": 1,
+      "x": 26,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "q",
+      "k": "sq",
+      "s": 16,
+      "f": 0,
+      "x": 74,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 16,
+      "f": 0,
+      "x": 74,
+      "y": 26,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "s",
+      "k": "cir",
+      "s": 16,
+      "f": 0,
+      "x": 26,
+      "y": 26,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 16,
+      "f": 1,
+      "x": 26,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "q",
+      "k": "sq",
+      "s": 16,
+      "f": 0,
+      "x": 74,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "sq",
+      "s": 16,
+      "f": 0,
+      "x": 74,
+      "y": 26,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "s",
+      "k": "cir",
+      "s": 16,
+      "f": 0,
+      "x": 26,
+      "y": 26,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 16,
+      "f": 0,
+      "x": 26,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "q",
+      "k": "star",
+      "s": 16,
+      "f": 1,
+      "x": 74,
+      "y": 74,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 16,
+      "f": 0,
+      "x": 74,
+      "y": 26,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "s",
+      "k": "sq",
+      "s": 16,
+      "f": 0,
+      "x": 26,
+      "y": 26,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M18",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "black shape has the most or the fewest sides",
+  "stem": [],
+  "method": "In four figures the black shape is the one with the most sides. In the odd figure the black shape has 5 sides, but another one has 7.",
+  "no": 36,
+  "key": "B",
+  "time": 45,
+  "why": {
+   "1": "black: 6 sides; the others have 3 and 5",
+   "2": "black: 7 sides; the others have 6 and 3",
+   "4": "black: 7 sides; the others have 6 and 3",
+   "5": "black: 6 sides; the others have 3 and 5"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 20,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 12,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 80,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 20,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 12,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 80,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 12,
+      "f": 1,
+      "x": 20,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 80,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 12,
+      "f": 1,
+      "x": 20,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 80,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 12,
+      "f": 1,
+      "x": 20,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 80,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M12",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "which side of a shape faces the dot",
+  "stem": [],
+  "method": "In four figures the dot lies on the flat side of the semicircle. In the odd figure it lies on the curved side.",
+  "no": 37,
+  "key": "D",
+  "time": 45,
+  "why": {
+   "1": "dot on the flat side",
+   "2": "dot on the flat side",
+   "3": "dot on the flat side",
+   "5": "dot on the flat side"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "semi",
+      "s": 21,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "semi",
+      "s": 21,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 15,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "semi",
+      "s": 21,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "semi",
+      "s": 21,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 50,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "semi",
+      "s": 21,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M9",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "cyclic order of three shapes",
+  "stem": [],
+  "method": "Read from left to right and start again from the first: four figures have the order diamond, star, hexagon. In the odd figure the order is reversed. The black shape is only a distraction.",
+  "no": 38,
+  "key": "D",
+  "time": 45,
+  "why": {
+   "1": "star, hexagon, diamond",
+   "2": "star, hexagon, diamond",
+   "3": "diamond, star, hexagon",
+   "5": "hexagon, diamond, star"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "star",
+      "s": 13,
+      "f": 0,
+      "x": 20,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 13,
+      "f": 1,
+      "x": 80,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "star",
+      "s": 13,
+      "f": 1,
+      "x": 20,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 13,
+      "f": 0,
+      "x": 80,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 13,
+      "f": 1,
+      "x": 20,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "b",
+      "k": "star",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 13,
+      "f": 0,
+      "x": 80,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 13,
+      "f": 0,
+      "x": 20,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "b",
+      "k": "star",
+      "s": 13,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 13,
+      "f": 0,
+      "x": 80,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 13,
+      "f": 0,
+      "x": 20,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "c",
+      "k": "star",
+      "s": 13,
+      "f": 1,
+      "x": 80,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M4",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "fixed difference between two numbers of sides",
+  "stem": [],
+  "method": "In four figures the inner shape has one side less than the outer one. In the odd figure the outer shape has 5 sides and the inner one 6.",
+  "no": 39,
+  "key": "B",
+  "time": 45,
+  "why": {
+   "1": "outer 7, inner 6 sides",
+   "2": "outer 6, inner 5 sides",
+   "4": "outer 5, inner 4 sides",
+   "5": "outer 4, inner 3 sides"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 18,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 18,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 18,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 18,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "i",
+      "k": "poly",
+      "s": 18,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M2",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "turned figures with a marker and one mirror image",
+  "stem": [],
+  "method": "Four figures are turned positions of the same figure, marker included. The odd figure is a mirror image: the letter F is reversed.",
+  "no": 40,
+  "key": "C",
+  "time": 45,
+  "why": {
+   "2": "turned 180°",
+   "3": "the starting position",
+   "4": "turned 90°",
+   "5": "turned 270°"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "letter",
+      "s": 24,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       1,
+       6
+      ],
+      "n": 0,
+      "ch": "F"
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       1,
+       6
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "letter",
+      "s": 24,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0,
+      "ch": "F"
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "letter",
+      "s": 24,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0,
+      "ch": "F"
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "letter",
+      "s": 24,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0,
+      "ch": "F"
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "letter",
+      "s": 24,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0,
+      "ch": "F"
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M13",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "two counts with a fixed total",
+  "stem": [],
+  "method": "In four figures dots and lines together make 8. The odd figure has 4 dots and 3 lines, together 7.",
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "why": {
+   "1": "6 + 2 = 8",
+   "2": "3 + 5 = 8",
+   "3": "2 + 6 = 8",
+   "5": "5 + 3 = 8"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 2,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5,
+      "w2": 5,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6,
+      "w2": 6,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 3,
+      "g": 10
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 72,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5,
+      "w2": 4,
+      "rows": 2,
+      "g": 19,
+      "d": 6
+     },
+     {
+      "id": "l",
+      "k": "bars",
+      "s": 15,
+      "f": 0,
+      "x": 50,
+      "y": 24,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 3,
+      "g": 10
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M5",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "angle between two hands",
+  "stem": [],
+  "method": "In four figures the two hands make an angle of 90°. In the odd figure the angle is 135°.",
+  "no": 42,
+  "key": "C",
+  "time": 45,
+  "why": {
+   "2": "angle 90°",
+   "3": "angle 90°",
+   "4": "angle 90°",
+   "5": "angle 90°"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "o",
+      "k": "ring",
+      "s": 43,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 39,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 27,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "ring",
+      "s": 43,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 39,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 27,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "ring",
+      "s": 43,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 39,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 27,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "ring",
+      "s": 43,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 39,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 27,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "ring",
+      "s": 43,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 39,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 27,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M9",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "cyclic order of three shapes",
+  "stem": [],
+  "method": "Read from top to bottom and start again from the first: four figures have the order square, hexagon, star. In the odd figure the order is reversed. The black shape is only a distraction.",
+  "no": 43,
+  "key": "C",
+  "time": 45,
+  "why": {
+   "2": "star, square, hexagon",
+   "3": "hexagon, star, square",
+   "4": "square, hexagon, star",
+   "5": "hexagon, star, square"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "sq",
+      "s": 13,
+      "f": 1,
+      "x": 50,
+      "y": 80,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "star",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "star",
+      "s": 13,
+      "f": 1,
+      "x": 50,
+      "y": 80,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "sq",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 80,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "b",
+      "k": "star",
+      "s": 13,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "sq",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "sq",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 80,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 13,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "c",
+      "k": "star",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 13,
+      "f": 1,
+      "x": 50,
+      "y": 80,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "b",
+      "k": "star",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "sq",
+      "s": 13,
+      "f": 0,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M8",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "number of strokes on turned arrows",
+  "stem": [],
+  "method": "Four arrows have 3 tail strokes. The odd one has 4. The direction does not matter.",
+  "no": 44,
+  "key": "A",
+  "time": 45,
+  "why": {
+   "1": "3 strokes",
+   "3": "3 strokes",
+   "4": "3 strokes",
+   "5": "3 strokes"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 38,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 38,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 38,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 38,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 38,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 3
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M20",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "two parts are mirror images",
+  "stem": [],
+  "method": "In four figures the left and right parts are mirror images of each other. In the odd figure both parts are the same; nothing is reflected.",
+  "no": 45,
+  "key": "E",
+  "time": 45,
+  "why": {
+   "1": "the parts are mirror images",
+   "2": "the parts are mirror images",
+   "3": "the parts are mirror images",
+   "4": "the parts are mirror images"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 18,
+      "f": 1,
+      "x": 26,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "flag",
+      "s": 18,
+      "f": 1,
+      "x": 74,
+      "y": 50,
+      "o": [
+       1,
+       7
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 18,
+      "f": 1,
+      "x": 26,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "flag",
+      "s": 18,
+      "f": 1,
+      "x": 74,
+      "y": 50,
+      "o": [
+       1,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 18,
+      "f": 1,
+      "x": 26,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "flag",
+      "s": 18,
+      "f": 1,
+      "x": 74,
+      "y": 50,
+      "o": [
+       1,
+       5
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 18,
+      "f": 1,
+      "x": 26,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "flag",
+      "s": 18,
+      "f": 1,
+      "x": 74,
+      "y": 50,
+      "o": [
+       1,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 18,
+      "f": 1,
+      "x": 26,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "b",
+      "k": "flag",
+      "s": 18,
+      "f": 1,
+      "x": 74,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M3",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "sides and count inside are equal",
+  "stem": [],
+  "method": "In four figures the number of dots equals the number of sides. The odd figure has 4 sides and 3 dots.",
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "why": {
+   "1": "6 sides, 6 dots",
+   "2": "3 sides, 3 dots",
+   "3": "5 sides, 5 dots",
+   "5": "4 sides, 4 dots"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6,
+      "w2": 3,
+      "rows": 2,
+      "g": 12,
+      "d": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 3,
+      "rows": 1,
+      "g": 12,
+      "d": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5,
+      "w2": 3,
+      "rows": 2,
+      "g": 12,
+      "d": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 3,
+      "rows": 1,
+      "g": 12,
+      "d": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 3,
+      "rows": 2,
+      "g": 12,
+      "d": 4
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M15",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "black petals and sides of the centre",
+  "stem": [],
+  "method": "In four figures the number of black petals equals the number of sides of the centre shape. The odd figure has 4 black petals and 3 sides.",
+  "no": 47,
+  "key": "E",
+  "time": 45,
+  "why": {
+   "1": "6 petals, 6 sides",
+   "2": "4 petals, 4 sides",
+   "3": "5 petals, 5 sides",
+   "4": "3 petals, 3 sides"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "p",
+      "k": "petals",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 15,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "petals",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 15,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "petals",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 15,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "petals",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 15,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "petals",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 15,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M6",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "marker on the clockwise side of a pointer",
+  "stem": [],
+  "method": "Go round the border from the arrow head. In four figures the marker is half a side ahead clockwise; in the odd figure it is half a side ahead anticlockwise.",
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "why": {
+   "1": "marker on the clockwise side",
+   "2": "marker on the clockwise side",
+   "4": "marker on the clockwise side",
+   "5": "marker on the clockwise side"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 9,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 9,
+      "f": 1,
+      "x": 15,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 19,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "sq",
+      "s": 9,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M17",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "two of three nested shapes are the same",
+  "stem": [],
+  "method": "In four figures the two inner shapes are the same. In the odd figure they are a pentagon and a triangle.",
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "why": {
+   "1": "both are a circle",
+   "2": "both are a circle",
+   "3": "both are a triangle",
+   "4": "both are a pentagon"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "b",
+      "k": "cir",
+      "s": 19,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "cir",
+      "s": 8,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "b",
+      "k": "cir",
+      "s": 19,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "cir",
+      "s": 8,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 8,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 19,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 8,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 45,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "c",
+      "k": "poly",
+      "s": 8,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "M18",
+  "fmt": "O",
+  "diff": "medium",
+  "concept": "black shape has the most or the fewest sides",
+  "stem": [],
+  "method": "In four figures the black shape is the one with the fewest sides. In the odd figure the black shape has 5 sides, but another one has 3.",
+  "no": 50,
+  "key": "C",
+  "time": 45,
+  "why": {
+   "2": "black: 4 sides; the others have 7 and 5",
+   "3": "black: 3 sides; the others have 5 and 4",
+   "4": "black: 3 sides; the others have 6 and 5",
+   "5": "black: 5 sides; the others have 6 and 7"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 80,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 12,
+      "f": 1,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 12,
+      "f": 1,
+      "x": 50,
+      "y": 80,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 80,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 12,
+      "f": 1,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 80,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 12,
+      "f": 1,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "p",
+      "k": "poly",
+      "s": 12,
+      "f": 1,
+      "x": 50,
+      "y": 80,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "q",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "r",
+      "k": "poly",
+      "s": 12,
+      "f": 0,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "D4",
+  "fmt": "O",
+  "diff": "difficult",
+  "concept": "order of cross-bars on a turned rod",
+  "stem": [],
+  "method": "Read the cross-bars from the black dot. In four figures the order is middle, short, long, short. In the odd figure it is middle, long, short, short. The direction of the rod does not matter.",
+  "no": 51,
+  "key": "C",
+  "time": 70,
+  "why": {
+   "2": "middle, short, long, short; rod turned 225°",
+   "3": "middle, short, long, short; rod turned 180°",
+   "4": "middle, short, long, short; rod turned 270°",
+   "5": "middle, short, long, short; rod turned 90°"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "rungs",
+      "s": 40,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0,
+      "ch": "2311"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "rungs",
+      "s": 40,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0,
+      "ch": "2131"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "rungs",
+      "s": 40,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0,
+      "ch": "2131"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "rungs",
+      "s": 40,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0,
+      "ch": "2131"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "rungs",
+      "s": 40,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0,
+      "ch": "2131"
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "D2",
+  "fmt": "O",
+  "diff": "difficult",
+  "concept": "same angle, opposite sense, changing frame",
+  "stem": [],
+  "method": "In four figures the ring-ended hand is 135° clockwise from the arrow hand. In the odd figure it is 135° anticlockwise. The angle is the same, and the frame is only a distraction.",
+  "no": 52,
+  "key": "A",
+  "time": 70,
+  "why": {
+   "1": "135° clockwise",
+   "3": "135° clockwise",
+   "4": "135° clockwise",
+   "5": "135° clockwise"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 46,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "cir",
+      "s": 46,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 46,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "sq",
+      "s": 46,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 46,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "D3",
+  "fmt": "O",
+  "diff": "difficult",
+  "concept": "three linked counts",
+  "stem": [],
+  "method": "In four figures: sides of the white shape minus sides of the black shape = number of dots. In the odd figure 5 − 4 = 1, but there are 2 dots.",
+  "no": 53,
+  "key": "C",
+  "time": 70,
+  "why": {
+   "2": "6 − 4 = 2",
+   "3": "7 − 6 = 1",
+   "4": "7 − 3 = 4",
+   "5": "4 − 3 = 1"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 20,
+      "f": 0,
+      "x": 27,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 20,
+      "f": 1,
+      "x": 73,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 2,
+      "rows": 1,
+      "g": 16,
+      "d": 5.5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 20,
+      "f": 0,
+      "x": 27,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 20,
+      "f": 1,
+      "x": 73,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 2,
+      "rows": 1,
+      "g": 16,
+      "d": 5.5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 20,
+      "f": 0,
+      "x": 27,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 20,
+      "f": 1,
+      "x": 73,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 1,
+      "w2": 1,
+      "rows": 1,
+      "g": 16,
+      "d": 5.5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 20,
+      "f": 0,
+      "x": 27,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 20,
+      "f": 1,
+      "x": 73,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 4,
+      "rows": 1,
+      "g": 16,
+      "d": 5.5
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 20,
+      "f": 0,
+      "x": 27,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "b",
+      "k": "poly",
+      "s": 20,
+      "f": 1,
+      "x": 73,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "d",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 50,
+      "y": 20,
+      "o": [
+       0,
+       0
+      ],
+      "n": 1,
+      "w2": 1,
+      "rows": 1,
+      "g": 16,
+      "d": 5.5
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "D5",
+  "fmt": "O",
+  "diff": "difficult",
+  "concept": "shading depends on direction",
+  "stem": [],
+  "method": "When the arrow is vertical, the circle is black; when the arrow is level, the circle is white. In the odd figure the arrow is vertical but the circle is white.",
+  "no": 54,
+  "key": "E",
+  "time": 70,
+  "why": {
+   "1": "arrow level, circle white",
+   "2": "arrow vertical, circle black",
+   "3": "arrow vertical, circle black",
+   "4": "arrow level, circle white"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 20,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 0,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 20,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 20,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 20,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 0,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "arrow",
+      "s": 20,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 0,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "D3",
+  "fmt": "O",
+  "diff": "difficult",
+  "concept": "three linked counts",
+  "stem": [],
+  "method": "In four figures dots plus lines = number of sides of the shape above. In the odd figure 2 + 2 = 4, but the shape has 5 sides.",
+  "no": 55,
+  "key": "B",
+  "time": 70,
+  "why": {
+   "1": "2 + 2 = 4 sides",
+   "2": "1 + 2 = 3 sides",
+   "4": "1 + 3 = 4 sides",
+   "5": "4 + 3 = 7 sides"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 23,
+      "f": 0,
+      "x": 50,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "b",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 25,
+      "y": 22,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 2,
+      "rows": 2,
+      "g": 15,
+      "d": 5.5
+     },
+     {
+      "id": "c",
+      "k": "bars",
+      "s": 12,
+      "f": 0,
+      "x": 72,
+      "y": 22,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 2,
+      "g": 9
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 23,
+      "f": 0,
+      "x": 50,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3
+     },
+     {
+      "id": "b",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 25,
+      "y": 22,
+      "o": [
+       0,
+       0
+      ],
+      "n": 1,
+      "w2": 2,
+      "rows": 2,
+      "g": 15,
+      "d": 5.5
+     },
+     {
+      "id": "c",
+      "k": "bars",
+      "s": 12,
+      "f": 0,
+      "x": 72,
+      "y": 22,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 2,
+      "g": 9
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 23,
+      "f": 0,
+      "x": 50,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "b",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 25,
+      "y": 22,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 2,
+      "rows": 2,
+      "g": 15,
+      "d": 5.5
+     },
+     {
+      "id": "c",
+      "k": "bars",
+      "s": 12,
+      "f": 0,
+      "x": 72,
+      "y": 22,
+      "o": [
+       0,
+       0
+      ],
+      "n": 2,
+      "w2": 2,
+      "g": 9
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 23,
+      "f": 0,
+      "x": 50,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4
+     },
+     {
+      "id": "b",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 25,
+      "y": 22,
+      "o": [
+       0,
+       0
+      ],
+      "n": 1,
+      "w2": 2,
+      "rows": 2,
+      "g": 15,
+      "d": 5.5
+     },
+     {
+      "id": "c",
+      "k": "bars",
+      "s": 12,
+      "f": 0,
+      "x": 72,
+      "y": 22,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 3,
+      "g": 9
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "poly",
+      "s": 23,
+      "f": 0,
+      "x": 50,
+      "y": 70,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     },
+     {
+      "id": "b",
+      "k": "dots",
+      "s": 0,
+      "f": 0,
+      "x": 25,
+      "y": 22,
+      "o": [
+       0,
+       0
+      ],
+      "n": 4,
+      "w2": 2,
+      "rows": 2,
+      "g": 15,
+      "d": 5.5
+     },
+     {
+      "id": "c",
+      "k": "bars",
+      "s": 12,
+      "f": 0,
+      "x": 72,
+      "y": 22,
+      "o": [
+       0,
+       0
+      ],
+      "n": 3,
+      "w2": 3,
+      "g": 9
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "D5",
+  "fmt": "O",
+  "diff": "difficult",
+  "concept": "shading depends on direction",
+  "stem": [],
+  "method": "Flags with an upright or level pole are black; flags with a slanting pole are white. The odd figure is slanting but black.",
+  "no": 56,
+  "key": "A",
+  "time": 70,
+  "why": {
+   "1": "pole slanting, flag white",
+   "3": "pole slanting, flag white",
+   "4": "pole upright or level, flag black",
+   "5": "pole upright or level, flag black"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 36,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 36,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 36,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 36,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 36,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "D2",
+  "fmt": "O",
+  "diff": "difficult",
+  "concept": "same angle, opposite sense, changing frame",
+  "stem": [],
+  "method": "In four figures the ring-ended hand is 45° clockwise from the arrow hand. In the odd figure it is 45° anticlockwise. The angle is the same, and the frame is only a distraction.",
+  "no": 57,
+  "key": "B",
+  "time": 70,
+  "why": {
+   "1": "45° clockwise",
+   "2": "45° clockwise",
+   "4": "45° clockwise",
+   "5": "45° clockwise"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 46,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 6
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 46,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 5
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "cir",
+      "s": 46,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "poly",
+      "s": 46,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 7
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       3
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "o",
+      "k": "sq",
+      "s": 46,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "h",
+      "k": "hand",
+      "s": 30,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0
+     },
+     {
+      "id": "c",
+      "k": "handc",
+      "s": 24,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "D1",
+  "fmt": "O",
+  "diff": "difficult",
+  "concept": "turned figure of three parts with one part wrong",
+  "stem": [],
+  "method": "Four figures are turned positions of the same figure with all three parts. In the odd figure the dot and the square have changed places.",
+  "no": 58,
+  "key": "C",
+  "time": 70,
+  "why": {
+   "2": "the starting position",
+   "3": "turned 270°",
+   "4": "turned 90°",
+   "5": "turned 180°"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 22,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "n",
+      "k": "sq",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 22,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "n",
+      "k": "sq",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 22,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "n",
+      "k": "sq",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 22,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "n",
+      "k": "sq",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "flag",
+      "s": 22,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "n",
+      "k": "sq",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "D4",
+  "fmt": "O",
+  "diff": "difficult",
+  "concept": "order of cross-bars on a turned rod",
+  "stem": [],
+  "method": "Read the cross-bars from the black dot. In four figures the order is short, long, middle. In the odd figure it is long, short, middle. The direction of the rod does not matter.",
+  "no": 59,
+  "key": "B",
+  "time": 70,
+  "why": {
+   "1": "short, long, middle; rod turned 270°",
+   "2": "short, long, middle; rod turned 315°",
+   "4": "short, long, middle; rod turned 45°",
+   "5": "short, long, middle; rod turned 225°"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "rungs",
+      "s": 40,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0,
+      "ch": "132"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "rungs",
+      "s": 40,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       7
+      ],
+      "n": 0,
+      "ch": "132"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "rungs",
+      "s": 40,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0,
+      "ch": "312"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "rungs",
+      "s": 40,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       1
+      ],
+      "n": 0,
+      "ch": "132"
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "rungs",
+      "s": 40,
+      "f": 0,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       5
+      ],
+      "n": 0,
+      "ch": "132"
+     }
+    ]
+   ]
+  ]
+ },
+ {
+  "tid": "D1",
+  "fmt": "O",
+  "diff": "difficult",
+  "concept": "turned figure of three parts with one part wrong",
+  "stem": [],
+  "method": "Four figures are turned positions of the same figure with all three parts. In the odd figure the border symbols are right, but the L-shape in the centre is turned by 180°.",
+  "no": 60,
+  "key": "A",
+  "time": 70,
+  "why": {
+   "1": "turned 90°",
+   "3": "turned 270°",
+   "4": "the starting position",
+   "5": "turned 180°"
+  },
+  "opts": [
+   [
+    [
+     {
+      "id": "a",
+      "k": "ell",
+      "s": 22,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "n",
+      "k": "sq",
+      "s": 10,
+      "f": 0,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "ell",
+      "s": 22,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     },
+     {
+      "id": "n",
+      "k": "sq",
+      "s": 10,
+      "f": 0,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       2
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "ell",
+      "s": 22,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     },
+     {
+      "id": "n",
+      "k": "sq",
+      "s": 10,
+      "f": 0,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       6
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "ell",
+      "s": 22,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 85,
+      "y": 85,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     },
+     {
+      "id": "n",
+      "k": "sq",
+      "s": 10,
+      "f": 0,
+      "x": 85,
+      "y": 15,
+      "o": [
+       0,
+       0
+      ],
+      "n": 0
+     }
+    ]
+   ],
+   [
+    [
+     {
+      "id": "a",
+      "k": "ell",
+      "s": 22,
+      "f": 1,
+      "x": 50,
+      "y": 50,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "m",
+      "k": "cir",
+      "s": 10,
+      "f": 1,
+      "x": 15,
+      "y": 15,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     },
+     {
+      "id": "n",
+      "k": "sq",
+      "s": 10,
+      "f": 0,
+      "x": 15,
+      "y": 85,
+      "o": [
+       0,
+       4
+      ],
+      "n": 0
+     }
+    ]
+   ]
+  ]
+ }
+]
