@@ -1,0 +1,2766 @@
+[
+ {
+  "diff": "easy",
+  "concept": "number pair: square or cube",
+  "fmt": "numbers",
+  "stem": "7 : 49 :: 12 : ?",
+  "correct": "144",
+  "wrong": [
+   [
+    "54",
+    "uses the difference +42 of the first pair"
+   ],
+   [
+    "169",
+    "applies the rule to 13"
+   ],
+   [
+    "121",
+    "applies the rule to 11"
+   ],
+   [
+    "145",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: n². 7 → 49, 12 → 144.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "144",
+   "B": "54",
+   "C": "145",
+   "D": "169",
+   "E": "121"
+  },
+  "why": {
+   "B": "uses the difference +42 of the first pair",
+   "C": "calculation slip of 1",
+   "D": "applies the rule to 13",
+   "E": "applies the rule to 11"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "common quality of three words (easy)",
+  "fmt": "words",
+  "stem": "Copper : Zinc : Nickel",
+  "correct": "Metals",
+  "wrong": [
+   [
+    "Alloys",
+    "are mixtures of metals such as brass"
+   ],
+   [
+    "Coins",
+    "are made of them"
+   ],
+   [
+    "Minerals",
+    "are the ores in which they are found"
+   ],
+   [
+    "Gases",
+    "are not solid metals"
+   ]
+  ],
+  "method": "All three are metals.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "Coins",
+   "B": "Gases",
+   "C": "Minerals",
+   "D": "Alloys",
+   "E": "Metals"
+  },
+  "why": {
+   "A": "are made of them",
+   "B": "are not solid metals",
+   "C": "are the ores in which they are found",
+   "D": "are mixtures of metals such as brass"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "word pair: part and whole",
+  "fmt": "words",
+  "stem": "Petal : Flower :: Key : ?",
+  "correct": "Piano",
+  "wrong": [
+   [
+    "Lock",
+    "a key opens a lock; it is not a part of it"
+   ],
+   [
+    "Music",
+    "is made with the piano; a key is not a part of music"
+   ],
+   [
+    "Door",
+    "a key opens a door; it is not a part of it"
+   ],
+   [
+    "Keyhole",
+    "takes the key; a key is not a part of it"
+   ]
+  ],
+  "method": "Relation: part and whole. Petal – Flower, Key – Piano.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "Keyhole",
+   "B": "Music",
+   "C": "Piano",
+   "D": "Lock",
+   "E": "Door"
+  },
+  "why": {
+   "A": "takes the key; a key is not a part of it",
+   "B": "is made with the piano; a key is not a part of music",
+   "D": "a key opens a lock; it is not a part of it",
+   "E": "a key opens a door; it is not a part of it"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "number pair: times or divided",
+  "fmt": "numbers",
+  "stem": "96 : 16 :: 54 : ?",
+  "correct": "9",
+  "wrong": [
+   [
+    "10",
+    "calculation slip of 1"
+   ],
+   [
+    "8",
+    "calculation slip of 1"
+   ],
+   [
+    "19",
+    "carrying slip of 10"
+   ],
+   [
+    "11",
+    "calculation slip of 2"
+   ]
+  ],
+  "method": "Rule: ÷ 6. 96 → 16, 54 → 9.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "10",
+   "B": "8",
+   "C": "19",
+   "D": "9",
+   "E": "11"
+  },
+  "why": {
+   "A": "calculation slip of 1",
+   "B": "calculation slip of 1",
+   "C": "carrying slip of 10",
+   "E": "calculation slip of 2"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "number pair: square or cube",
+  "fmt": "numbers",
+  "stem": "4 : 64 :: 6 : ?",
+  "correct": "216",
+  "wrong": [
+   [
+    "66",
+    "uses the difference +60 of the first pair"
+   ],
+   [
+    "343",
+    "applies the rule to 7"
+   ],
+   [
+    "125",
+    "applies the rule to 5"
+   ],
+   [
+    "217",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: n³. 4 → 64, 6 → 216.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "216",
+   "B": "66",
+   "C": "217",
+   "D": "343",
+   "E": "125"
+  },
+  "why": {
+   "B": "uses the difference +60 of the first pair",
+   "C": "calculation slip of 1",
+   "D": "applies the rule to 7",
+   "E": "applies the rule to 5"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "word pair: worker and place of work",
+  "fmt": "words",
+  "stem": "Teacher : School :: Judge : ?",
+  "correct": "Court",
+  "wrong": [
+   [
+    "Lawyer",
+    "works before the judge; not the place"
+   ],
+   [
+    "Stage",
+    "goes with Actor (worker and place of work), not with Judge"
+   ],
+   [
+    "Hospital",
+    "goes with Doctor (worker and place of work), not with Judge"
+   ],
+   [
+    "Law",
+    "is what the judge uses; not the place"
+   ]
+  ],
+  "method": "Relation: worker and place of work. Teacher – School, Judge – Court.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "Law",
+   "B": "Lawyer",
+   "C": "Stage",
+   "D": "Court",
+   "E": "Hospital"
+  },
+  "why": {
+   "A": "is what the judge uses; not the place",
+   "B": "works before the judge; not the place",
+   "C": "goes with Actor (worker and place of work), not with Judge",
+   "E": "goes with Doctor (worker and place of work), not with Judge"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "number pair: times or divided",
+  "fmt": "numbers",
+  "stem": "13 : 52 :: 17 : ?",
+  "correct": "68",
+  "wrong": [
+   [
+    "56",
+    "uses the difference +39 of the first pair"
+   ],
+   [
+    "72",
+    "applies the rule to 18"
+   ],
+   [
+    "64",
+    "applies the rule to 16"
+   ],
+   [
+    "69",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: × 4. 13 → 52, 17 → 68.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "56",
+   "B": "72",
+   "C": "69",
+   "D": "64",
+   "E": "68"
+  },
+  "why": {
+   "A": "uses the difference +39 of the first pair",
+   "B": "applies the rule to 18",
+   "C": "calculation slip of 1",
+   "D": "applies the rule to 16"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "word pair: opposite words",
+  "fmt": "words",
+  "stem": "Arrive : Depart :: Expand : ?",
+  "correct": "Contract",
+  "wrong": [
+   [
+    "Enlarge",
+    "means the same as Expand"
+   ],
+   [
+    "Extend",
+    "means nearly the same as Expand"
+   ],
+   [
+    "Depart",
+    "goes with Arrive (opposite words), not with Expand"
+   ],
+   [
+    "Stretch",
+    "means nearly the same as Expand"
+   ]
+  ],
+  "method": "Relation: opposite words. Arrive – Depart, Expand – Contract.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "Enlarge",
+   "B": "Extend",
+   "C": "Depart",
+   "D": "Contract",
+   "E": "Stretch"
+  },
+  "why": {
+   "A": "means the same as Expand",
+   "B": "means nearly the same as Expand",
+   "C": "goes with Arrive (opposite words), not with Expand",
+   "E": "means nearly the same as Expand"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "word pair: animal and its young one",
+  "fmt": "words",
+  "stem": "Cow : Calf :: Horse : ?",
+  "correct": "Foal",
+  "wrong": [
+   [
+    "Fawn",
+    "goes with Deer (animal and its young one), not with Horse"
+   ],
+   [
+    "Lamb",
+    "goes with Sheep (animal and its young one), not with Horse"
+   ],
+   [
+    "Stable",
+    "has another relation to Horse (animal and its home)"
+   ],
+   [
+    "Kid",
+    "goes with Goat (animal and its young one), not with Horse"
+   ]
+  ],
+  "method": "Relation: animal and its young one. Cow – Calf, Horse – Foal.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "Foal",
+   "B": "Stable",
+   "C": "Kid",
+   "D": "Fawn",
+   "E": "Lamb"
+  },
+  "why": {
+   "B": "has another relation to Horse (animal and its home)",
+   "C": "goes with Goat (animal and its young one), not with Horse",
+   "D": "goes with Deer (animal and its young one), not with Horse",
+   "E": "goes with Sheep (animal and its young one), not with Horse"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "common quality of three words (easy)",
+  "fmt": "words",
+  "stem": "Clove : Cardamom : Turmeric",
+  "correct": "Spices",
+  "wrong": [
+   [
+    "Vegetables",
+    "are cooked as a dish, not used in small amounts for taste"
+   ],
+   [
+    "Fruits",
+    "are eaten fresh; these are dried"
+   ],
+   [
+    "Medicines",
+    "is a use of some of them, not the common class"
+   ],
+   [
+    "Colours",
+    "fits turmeric only"
+   ]
+  ],
+  "method": "All three are spices.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "Fruits",
+   "B": "Colours",
+   "C": "Spices",
+   "D": "Vegetables",
+   "E": "Medicines"
+  },
+  "why": {
+   "A": "are eaten fresh; these are dried",
+   "B": "fits turmeric only",
+   "D": "are cooked as a dish, not used in small amounts for taste",
+   "E": "is a use of some of them, not the common class"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters: growing steps",
+  "fmt": "letter groups",
+  "stem": "FAR : GCU :: GUM : ?",
+  "correct": "HWP",
+  "wrong": [
+   [
+    "MUG",
+    "uses 'letters reversed'"
+   ],
+   [
+    "PWH",
+    "right letters in the reverse order"
+   ],
+   [
+    "HWQ",
+    "last letter one step too far"
+   ],
+   [
+    "GWP",
+    "first letter one step too low"
+   ]
+  ],
+  "method": "Rule: letters +1, +2, +3 …. FAR → GCU, GUM → HWP.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "MUG",
+   "B": "HWP",
+   "C": "PWH",
+   "D": "HWQ",
+   "E": "GWP"
+  },
+  "why": {
+   "A": "uses 'letters reversed'",
+   "C": "right letters in the reverse order",
+   "D": "last letter one step too far",
+   "E": "first letter one step too low"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: square ± a number",
+  "fmt": "numbers",
+  "stem": "11 : 120 :: 15 : ?",
+  "correct": "224",
+  "wrong": [
+   [
+    "124",
+    "uses the difference +109 of the first pair"
+   ],
+   [
+    "255",
+    "applies the rule to 16"
+   ],
+   [
+    "195",
+    "applies the rule to 14"
+   ],
+   [
+    "225",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: n² − 1. 11 → 120, 15 → 224.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "255",
+   "B": "195",
+   "C": "225",
+   "D": "124",
+   "E": "224"
+  },
+  "why": {
+   "A": "applies the rule to 16",
+   "B": "applies the rule to 14",
+   "C": "calculation slip of 1",
+   "D": "uses the difference +109 of the first pair"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word pair: animal and its cry",
+  "fmt": "words",
+  "stem": "Donkey : Bray :: Pigeon : ?",
+  "correct": "Coo",
+  "wrong": [
+   [
+    "Hoot",
+    "goes with Owl (animal and its cry), not with Pigeon"
+   ],
+   [
+    "Caw",
+    "goes with Crow (animal and its cry), not with Pigeon"
+   ],
+   [
+    "Nest",
+    "is the home of the pigeon, not its cry"
+   ],
+   [
+    "Quack",
+    "goes with Duck (animal and its cry), not with Pigeon"
+   ]
+  ],
+  "method": "Relation: animal and its cry. Donkey – Bray, Pigeon – Coo.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Nest",
+   "B": "Coo",
+   "C": "Hoot",
+   "D": "Caw",
+   "E": "Quack"
+  },
+  "why": {
+   "A": "is the home of the pigeon, not its cry",
+   "C": "goes with Owl (animal and its cry), not with Pigeon",
+   "D": "goes with Crow (animal and its cry), not with Pigeon",
+   "E": "goes with Duck (animal and its cry), not with Pigeon"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: square and cube of one number",
+  "fmt": "numbers",
+  "stem": "216 : 36 :: 1000 : ?",
+  "correct": "100",
+  "wrong": [
+   [
+    "820",
+    "uses the difference −180 of the first pair"
+   ],
+   [
+    "101",
+    "calculation slip of 1"
+   ],
+   [
+    "99",
+    "calculation slip of 1"
+   ],
+   [
+    "110",
+    "carrying slip of 10"
+   ]
+  ],
+  "method": "Rule: a³ → a². 216 → 36, 1000 → 100.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "99",
+   "B": "820",
+   "C": "110",
+   "D": "100",
+   "E": "101"
+  },
+  "why": {
+   "A": "calculation slip of 1",
+   "B": "uses the difference −180 of the first pair",
+   "C": "carrying slip of 10",
+   "E": "calculation slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "common quality of three words",
+  "fmt": "words",
+  "stem": "Kathak : Odissi : Kuchipudi",
+  "correct": "Dances",
+  "wrong": [
+   [
+    "States",
+    "Kuchipudi and Kathak are not states"
+   ],
+   [
+    "Languages",
+    "Odia, not Odissi, is a language"
+   ],
+   [
+    "Festivals",
+    "are occasions, not these arts"
+   ],
+   [
+    "Paintings",
+    "Madhubani is one; these are not"
+   ]
+  ],
+  "method": "All three are dances.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Paintings",
+   "B": "Festivals",
+   "C": "Dances",
+   "D": "Languages",
+   "E": "States"
+  },
+  "why": {
+   "A": "Madhubani is one; these are not",
+   "B": "are occasions, not these arts",
+   "D": "Odia, not Odissi, is a language",
+   "E": "Kuchipudi and Kathak are not states"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: times, then plus or minus",
+  "fmt": "numbers",
+  "stem": "14 : 37 :: 23 : ?",
+  "correct": "64",
+  "wrong": [
+   [
+    "46",
+    "uses the difference +23 of the first pair"
+   ],
+   [
+    "67",
+    "applies the rule to 24"
+   ],
+   [
+    "61",
+    "applies the rule to 22"
+   ],
+   [
+    "65",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: × 3 − 5. 14 → 37, 23 → 64.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "65",
+   "B": "64",
+   "C": "67",
+   "D": "46",
+   "E": "61"
+  },
+  "why": {
+   "A": "calculation slip of 1",
+   "C": "applies the rule to 24",
+   "D": "uses the difference +23 of the first pair",
+   "E": "applies the rule to 22"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word pair: strong form of the first word",
+  "fmt": "words",
+  "stem": "Dislike : Hate :: Drizzle : ?",
+  "correct": "Downpour",
+  "wrong": [
+   [
+    "Rain",
+    "is the general word, not the strong form"
+   ],
+   [
+    "Cloud",
+    "brings the drizzle; it is not a stronger form"
+   ],
+   [
+    "Hot",
+    "goes with Warm (strong form of the first word), not with Drizzle"
+   ],
+   [
+    "Wet",
+    "is the effect of the drizzle"
+   ]
+  ],
+  "method": "Relation: strong form of the first word. Dislike – Hate, Drizzle – Downpour.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Hot",
+   "B": "Downpour",
+   "C": "Cloud",
+   "D": "Wet",
+   "E": "Rain"
+  },
+  "why": {
+   "A": "goes with Warm (strong form of the first word), not with Drizzle",
+   "C": "brings the drizzle; it is not a stronger form",
+   "D": "is the effect of the drizzle",
+   "E": "is the general word, not the strong form"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word pair: group and its member",
+  "fmt": "words",
+  "stem": "Constellation : Star :: Archipelago : ?",
+  "correct": "Island",
+  "wrong": [
+   [
+    "Sea",
+    "lies round the islands; it is not a member of the group"
+   ],
+   [
+    "Ship",
+    "goes with Sailor (worker and place of work), not with Archipelago"
+   ],
+   [
+    "Water",
+    "lies round the islands; it is not a member of the group"
+   ],
+   [
+    "Star",
+    "goes with Constellation (group and its member), not with Archipelago"
+   ]
+  ],
+  "method": "Relation: group and its member. Constellation – Star, Archipelago – Island.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Star",
+   "B": "Sea",
+   "C": "Water",
+   "D": "Island",
+   "E": "Ship"
+  },
+  "why": {
+   "A": "goes with Constellation (group and its member), not with Archipelago",
+   "B": "lies round the islands; it is not a member of the group",
+   "C": "lies round the islands; it is not a member of the group",
+   "E": "goes with Sailor (worker and place of work), not with Archipelago"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word pair: instrument and what it measures",
+  "fmt": "words",
+  "stem": "Barometer : Pressure :: Hygrometer : ?",
+  "correct": "Humidity",
+  "wrong": [
+   [
+    "Temperature",
+    "goes with Thermometer (instrument and what it measures), not with Hygrometer"
+   ],
+   [
+    "Height",
+    "goes with Altimeter (instrument and what it measures), not with Hygrometer"
+   ],
+   [
+    "Water",
+    "a hygrometer measures water vapour in the air, not water"
+   ],
+   [
+    "Wind",
+    "goes with Anemometer (instrument and what it measures), not with Hygrometer"
+   ]
+  ],
+  "method": "Relation: instrument and what it measures. Barometer – Pressure, Hygrometer – Humidity.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Wind",
+   "B": "Height",
+   "C": "Humidity",
+   "D": "Water",
+   "E": "Temperature"
+  },
+  "why": {
+   "A": "goes with Anemometer (instrument and what it measures), not with Hygrometer",
+   "B": "goes with Altimeter (instrument and what it measures), not with Hygrometer",
+   "D": "a hygrometer measures water vapour in the air, not water",
+   "E": "goes with Thermometer (instrument and what it measures), not with Hygrometer"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters: equal step",
+  "fmt": "letter groups",
+  "stem": "RUN is related to ORK in the same way as SKY is related to which group?",
+  "correct": "PHV",
+  "wrong": [
+   [
+    "TMB",
+    "uses 'letters +1, +2, +3 …'"
+   ],
+   [
+    "VHP",
+    "right letters in the reverse order"
+   ],
+   [
+    "PHW",
+    "last letter one step too far"
+   ],
+   [
+    "OHV",
+    "first letter one step too low"
+   ]
+  ],
+  "method": "Rule: each letter −3. RUN → ORK, SKY → PHV.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "PHV",
+   "B": "VHP",
+   "C": "PHW",
+   "D": "TMB",
+   "E": "OHV"
+  },
+  "why": {
+   "B": "right letters in the reverse order",
+   "C": "last letter one step too far",
+   "D": "uses 'letters +1, +2, +3 …'",
+   "E": "first letter one step too low"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word pair: disease and the part it attacks",
+  "fmt": "words",
+  "stem": "Jaundice : Liver :: Rickets : ?",
+  "correct": "Bones",
+  "wrong": [
+   [
+    "Joints",
+    "goes with Arthritis (disease and the part it attacks), not with Rickets"
+   ],
+   [
+    "Children",
+    "are the patients, not the part of the body"
+   ],
+   [
+    "Skin",
+    "goes with Dermatology (study and its subject), not with Rickets"
+   ],
+   [
+    "Vitamin",
+    "is what is missing in rickets, not the part of the body"
+   ]
+  ],
+  "method": "Relation: disease and the part it attacks. Jaundice – Liver, Rickets – Bones.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Children",
+   "B": "Bones",
+   "C": "Vitamin",
+   "D": "Joints",
+   "E": "Skin"
+  },
+  "why": {
+   "A": "are the patients, not the part of the body",
+   "C": "is what is missing in rickets, not the part of the body",
+   "D": "goes with Arthritis (disease and the part it attacks), not with Rickets",
+   "E": "goes with Dermatology (study and its subject), not with Rickets"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: cube ± a number",
+  "fmt": "numbers",
+  "stem": "6 : 217 :: 9 : ?",
+  "correct": "730",
+  "wrong": [
+   [
+    "220",
+    "uses the difference +211 of the first pair"
+   ],
+   [
+    "1001",
+    "applies the rule to 10"
+   ],
+   [
+    "513",
+    "applies the rule to 8"
+   ],
+   [
+    "731",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: n³ + 1. 6 → 217, 9 → 730.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "1001",
+   "B": "220",
+   "C": "731",
+   "D": "730",
+   "E": "513"
+  },
+  "why": {
+   "A": "applies the rule to 10",
+   "B": "uses the difference +211 of the first pair",
+   "C": "calculation slip of 1",
+   "E": "applies the rule to 8"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word pair: study and its subject",
+  "fmt": "words",
+  "stem": "Botany : Plants :: Entomology : ?",
+  "correct": "Insects",
+  "wrong": [
+   [
+    "Birds",
+    "goes with Ornithology (study and its subject), not with Entomology"
+   ],
+   [
+    "Words",
+    "belongs to etymology, a word that looks similar"
+   ],
+   [
+    "Skin",
+    "goes with Dermatology (study and its subject), not with Entomology"
+   ],
+   [
+    "Animals",
+    "goes with Zoology (study and its subject), not with Entomology"
+   ]
+  ],
+  "method": "Relation: study and its subject. Botany – Plants, Entomology – Insects.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Birds",
+   "B": "Insects",
+   "C": "Animals",
+   "D": "Words",
+   "E": "Skin"
+  },
+  "why": {
+   "A": "goes with Ornithology (study and its subject), not with Entomology",
+   "C": "goes with Zoology (study and its subject), not with Entomology",
+   "D": "belongs to etymology, a word that looks similar",
+   "E": "goes with Dermatology (study and its subject), not with Entomology"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: times, then plus or minus",
+  "fmt": "numbers",
+  "stem": "17 : 71 :: 26 : ?",
+  "correct": "107",
+  "wrong": [
+   [
+    "80",
+    "uses the difference +54 of the first pair"
+   ],
+   [
+    "111",
+    "applies the rule to 27"
+   ],
+   [
+    "103",
+    "applies the rule to 25"
+   ],
+   [
+    "108",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: × 4 + 3. 17 → 71, 26 → 107.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "103",
+   "B": "80",
+   "C": "111",
+   "D": "108",
+   "E": "107"
+  },
+  "why": {
+   "A": "applies the rule to 25",
+   "B": "uses the difference +54 of the first pair",
+   "C": "applies the rule to 27",
+   "D": "calculation slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters: plus and minus by turns",
+  "fmt": "letter groups",
+  "stem": "As PLAN goes with RJCL, so CORD goes with …",
+  "correct": "EMTB",
+  "wrong": [
+   [
+    "AKLV",
+    "uses 'letters −2, −4, −6 …'"
+   ],
+   [
+    "BTME",
+    "right letters in the reverse order"
+   ],
+   [
+    "EMTC",
+    "last letter one step too far"
+   ],
+   [
+    "DMTB",
+    "first letter one step too low"
+   ]
+  ],
+  "method": "Rule: letters +2, −2, +2 …. PLAN → RJCL, CORD → EMTB.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "DMTB",
+   "B": "EMTC",
+   "C": "EMTB",
+   "D": "BTME",
+   "E": "AKLV"
+  },
+  "why": {
+   "A": "first letter one step too low",
+   "B": "last letter one step too far",
+   "D": "right letters in the reverse order",
+   "E": "uses 'letters −2, −4, −6 …'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "choose the pair",
+  "fmt": "pairs",
+  "stem": "Which pair has the same relation as <b>Cotton : Cloth</b>?",
+  "correct": "Clay : Pottery",
+  "wrong": [
+   [
+    "Curd : Milk",
+    "has the relation the wrong way round"
+   ],
+   [
+    "Baker : Bread",
+    "is a worker and the product"
+   ],
+   [
+    "Petal : Flower",
+    "is a part and the whole"
+   ],
+   [
+    "Wood : Forest",
+    "is a thing and the place where it is found"
+   ]
+  ],
+  "method": "Relation: raw material and product. Only Clay : Pottery has it in the same order.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Curd : Milk",
+   "B": "Clay : Pottery",
+   "C": "Baker : Bread",
+   "D": "Petal : Flower",
+   "E": "Wood : Forest"
+  },
+  "why": {
+   "A": "has the relation the wrong way round",
+   "C": "is a worker and the product",
+   "D": "is a part and the whole",
+   "E": "is a thing and the place where it is found"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters: growing steps",
+  "fmt": "letter groups",
+  "stem": "WIND is related to VGKZ in the same way as MOTH is related to which group?",
+  "correct": "LMQD",
+  "wrong": [
+   [
+    "LPSI",
+    "uses 'letters −1, +1, −1 …'"
+   ],
+   [
+    "DQML",
+    "right letters in the reverse order"
+   ],
+   [
+    "LMQE",
+    "last letter one step too far"
+   ],
+   [
+    "KMQD",
+    "first letter one step too low"
+   ]
+  ],
+  "method": "Rule: letters −1, −2, −3 …. WIND → VGKZ, MOTH → LMQD.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "LMQD",
+   "B": "LPSI",
+   "C": "KMQD",
+   "D": "LMQE",
+   "E": "DQML"
+  },
+  "why": {
+   "B": "uses 'letters −1, +1, −1 …'",
+   "C": "first letter one step too low",
+   "D": "last letter one step too far",
+   "E": "right letters in the reverse order"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "the pair with another relation",
+  "fmt": "pairs",
+  "stem": "Four of the pairs have the same relation. Which pair is different?",
+  "correct": "MP : NL",
+  "wrong": [
+   [
+    "BD : YW",
+    "follows the rule opposite letters"
+   ],
+   [
+    "FH : US",
+    "follows the rule opposite letters"
+   ],
+   [
+    "JL : QO",
+    "follows the rule opposite letters"
+   ],
+   [
+    "CE : XV",
+    "follows the rule opposite letters"
+   ]
+  ],
+  "method": "Opposite letters: B–Y, D–W … For MP the pair must be NK, not NL.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "JL : QO",
+   "B": "FH : US",
+   "C": "MP : NL",
+   "D": "BD : YW",
+   "E": "CE : XV"
+  },
+  "why": {
+   "A": "follows the rule opposite letters",
+   "B": "follows the rule opposite letters",
+   "D": "follows the rule opposite letters",
+   "E": "follows the rule opposite letters"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word pair: raw material and product",
+  "fmt": "words",
+  "stem": "Grapes : Wine :: Latex : ?",
+  "correct": "Rubber",
+  "wrong": [
+   [
+    "Tree",
+    "gives the latex; it is not made from it"
+   ],
+   [
+    "Paper",
+    "goes with Pulp (raw material and product), not with Latex"
+   ],
+   [
+    "Steel",
+    "goes with Iron (raw material and product), not with Latex"
+   ],
+   [
+    "Milk",
+    "only looks like latex"
+   ]
+  ],
+  "method": "Relation: raw material and product. Grapes – Wine, Latex – Rubber.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Steel",
+   "B": "Milk",
+   "C": "Rubber",
+   "D": "Tree",
+   "E": "Paper"
+  },
+  "why": {
+   "A": "goes with Iron (raw material and product), not with Latex",
+   "B": "only looks like latex",
+   "D": "gives the latex; it is not made from it",
+   "E": "goes with Pulp (raw material and product), not with Latex"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters: opposite letters",
+  "fmt": "letter groups",
+  "stem": "BEG goes with YVT. What goes with KIT by the same rule?",
+  "correct": "PRG",
+  "wrong": [
+   [
+    "IKT",
+    "uses 'neighbours exchanged'"
+   ],
+   [
+    "GRP",
+    "right letters in the reverse order"
+   ],
+   [
+    "PRH",
+    "last letter one step too far"
+   ],
+   [
+    "ORG",
+    "first letter one step too low"
+   ]
+  ],
+  "method": "Rule: opposite letters. BEG → YVT, KIT → PRG.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "GRP",
+   "B": "ORG",
+   "C": "IKT",
+   "D": "PRG",
+   "E": "PRH"
+  },
+  "why": {
+   "A": "right letters in the reverse order",
+   "B": "first letter one step too low",
+   "C": "uses 'neighbours exchanged'",
+   "E": "last letter one step too far"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters: equal step",
+  "fmt": "letter groups",
+  "stem": "HKQ : LOU :: DMT : ?",
+  "correct": "HQX",
+  "wrong": [
+   [
+    "AGK",
+    "uses 'letters −3, −6, −9 …'"
+   ],
+   [
+    "XQH",
+    "right letters in the reverse order"
+   ],
+   [
+    "HQY",
+    "last letter one step too far"
+   ],
+   [
+    "GQX",
+    "first letter one step too low"
+   ]
+  ],
+  "method": "Rule: each letter +4. HKQ → LOU, DMT → HQX.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "GQX",
+   "B": "XQH",
+   "C": "HQY",
+   "D": "AGK",
+   "E": "HQX"
+  },
+  "why": {
+   "A": "first letter one step too low",
+   "B": "right letters in the reverse order",
+   "C": "last letter one step too far",
+   "D": "uses 'letters −3, −6, −9 …'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word pair: worker and product",
+  "fmt": "words",
+  "stem": "Potter : Pots :: Cobbler : ?",
+  "correct": "Shoes",
+  "wrong": [
+   [
+    "Leather",
+    "is the material of the cobbler, not the product"
+   ],
+   [
+    "Anvil",
+    "goes with Blacksmith (worker and tool), not with Cobbler"
+   ],
+   [
+    "Cloth",
+    "goes with Weaver (worker and product), not with Cobbler"
+   ],
+   [
+    "Needle",
+    "goes with Tailor (worker and tool), not with Cobbler"
+   ]
+  ],
+  "method": "Relation: worker and product. Potter – Pots, Cobbler – Shoes.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Anvil",
+   "B": "Cloth",
+   "C": "Shoes",
+   "D": "Needle",
+   "E": "Leather"
+  },
+  "why": {
+   "A": "goes with Blacksmith (worker and tool), not with Cobbler",
+   "B": "goes with Weaver (worker and product), not with Cobbler",
+   "D": "goes with Tailor (worker and tool), not with Cobbler",
+   "E": "is the material of the cobbler, not the product"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: n² ± n",
+  "fmt": "numbers",
+  "stem": "7 : 42 :: 19 : ?",
+  "correct": "342",
+  "wrong": [
+   [
+    "54",
+    "uses the difference +35 of the first pair"
+   ],
+   [
+    "380",
+    "applies the rule to 20"
+   ],
+   [
+    "306",
+    "applies the rule to 18"
+   ],
+   [
+    "343",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: n² − n. 7 → 42, 19 → 342.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "306",
+   "B": "343",
+   "C": "380",
+   "D": "54",
+   "E": "342"
+  },
+  "why": {
+   "A": "applies the rule to 18",
+   "B": "calculation slip of 1",
+   "C": "applies the rule to 20",
+   "D": "uses the difference +35 of the first pair"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters: plus and minus by turns",
+  "fmt": "letter groups",
+  "stem": "JUMP : IVLQ :: BACK : ?",
+  "correct": "ABBL",
+  "wrong": [
+   [
+    "ZYAI",
+    "uses 'each letter −2'"
+   ],
+   [
+    "LBBA",
+    "right letters in the reverse order"
+   ],
+   [
+    "ABBM",
+    "last letter one step too far"
+   ],
+   [
+    "ZBBL",
+    "first letter one step too low"
+   ]
+  ],
+  "method": "Rule: letters −1, +1, −1 …. JUMP → IVLQ, BACK → ABBL.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "ABBL",
+   "B": "ZBBL",
+   "C": "LBBA",
+   "D": "ZYAI",
+   "E": "ABBM"
+  },
+  "why": {
+   "B": "first letter one step too low",
+   "C": "right letters in the reverse order",
+   "D": "uses 'each letter −2'",
+   "E": "last letter one step too far"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: square and cube of one number",
+  "fmt": "numbers",
+  "stem": "49 : 343 :: 81 : ?",
+  "correct": "729",
+  "wrong": [
+   [
+    "375",
+    "uses the difference +294 of the first pair"
+   ],
+   [
+    "730",
+    "calculation slip of 1"
+   ],
+   [
+    "728",
+    "calculation slip of 1"
+   ],
+   [
+    "739",
+    "carrying slip of 10"
+   ]
+  ],
+  "method": "Rule: a² → a³. 49 → 343, 81 → 729.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "728",
+   "B": "739",
+   "C": "729",
+   "D": "730",
+   "E": "375"
+  },
+  "why": {
+   "A": "calculation slip of 1",
+   "B": "carrying slip of 10",
+   "D": "calculation slip of 1",
+   "E": "uses the difference +294 of the first pair"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: work with the digits",
+  "fmt": "numbers",
+  "stem": "36 : 45 :: 72 : ?",
+  "correct": "53",
+  "wrong": [
+   [
+    "58",
+    "applies the rule to 73"
+   ],
+   [
+    "50",
+    "applies the rule to 71"
+   ],
+   [
+    "54",
+    "calculation slip of 1"
+   ],
+   [
+    "52",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: sum of the squares of the digits. 36 → 45, 72 → 53.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "53",
+   "B": "58",
+   "C": "54",
+   "D": "50",
+   "E": "52"
+  },
+  "why": {
+   "B": "applies the rule to 73",
+   "C": "calculation slip of 1",
+   "D": "applies the rule to 71",
+   "E": "calculation slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: n² ± n",
+  "fmt": "numbers",
+  "stem": "8 : 72 :: 13 : ?",
+  "correct": "182",
+  "wrong": [
+   [
+    "77",
+    "uses the difference +64 of the first pair"
+   ],
+   [
+    "210",
+    "applies the rule to 14"
+   ],
+   [
+    "156",
+    "applies the rule to 12"
+   ],
+   [
+    "183",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: n² + n. 8 → 72, 13 → 182.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "156",
+   "B": "210",
+   "C": "77",
+   "D": "183",
+   "E": "182"
+  },
+  "why": {
+   "A": "applies the rule to 12",
+   "B": "applies the rule to 14",
+   "C": "uses the difference +64 of the first pair",
+   "D": "calculation slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: work with the digits",
+  "fmt": "numbers",
+  "stem": "47 : 58 :: 83 : ?",
+  "correct": "94",
+  "wrong": [
+   [
+    "96",
+    "applies the rule to 84"
+   ],
+   [
+    "92",
+    "applies the rule to 82"
+   ],
+   [
+    "95",
+    "calculation slip of 1"
+   ],
+   [
+    "93",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: n + digit sum. 47 → 58, 83 → 94.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "95",
+   "B": "96",
+   "C": "94",
+   "D": "93",
+   "E": "92"
+  },
+  "why": {
+   "A": "calculation slip of 1",
+   "B": "applies the rule to 84",
+   "D": "calculation slip of 1",
+   "E": "applies the rule to 82"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "choose the pair",
+  "fmt": "pairs",
+  "stem": "Which pair has the same relation as <b>Ornithology : Birds</b>?",
+  "correct": "Numismatics : Coins",
+  "wrong": [
+   [
+    "Skin : Dermatology",
+    "has the relation the wrong way round"
+   ],
+   [
+    "Doctor : Medicine",
+    "is a person and the subject"
+   ],
+   [
+    "Geology : Geologist",
+    "is a study and the person who studies"
+   ],
+   [
+    "Telescope : Stars",
+    "is an instrument and what is seen with it"
+   ]
+  ],
+  "method": "Relation: study and its subject. Only Numismatics : Coins has it in the same order.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Numismatics : Coins",
+   "B": "Geology : Geologist",
+   "C": "Doctor : Medicine",
+   "D": "Skin : Dermatology",
+   "E": "Telescope : Stars"
+  },
+  "why": {
+   "B": "is a study and the person who studies",
+   "C": "is a person and the subject",
+   "D": "has the relation the wrong way round",
+   "E": "is an instrument and what is seen with it"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters: opposite letters",
+  "fmt": "letter groups",
+  "stem": "CAMP : KNZX :: FROG : ?",
+  "correct": "TLIU",
+  "wrong": [
+   [
+    "HVUO",
+    "uses 'letters +2, +4, +6 …'"
+   ],
+   [
+    "UILT",
+    "right letters in the reverse order"
+   ],
+   [
+    "TLIV",
+    "last letter one step too far"
+   ],
+   [
+    "SLIU",
+    "first letter one step too low"
+   ]
+  ],
+  "method": "Rule: opposite letters, reversed. CAMP → KNZX, FROG → TLIU.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "TLIV",
+   "B": "HVUO",
+   "C": "SLIU",
+   "D": "TLIU",
+   "E": "UILT"
+  },
+  "why": {
+   "A": "last letter one step too far",
+   "B": "uses 'letters +2, +4, +6 …'",
+   "C": "first letter one step too low",
+   "E": "right letters in the reverse order"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: near squares",
+  "fmt": "numbers",
+  "stem": "65 : 82 :: 145 : ?",
+  "correct": "170",
+  "wrong": [
+   [
+    "162",
+    "uses the difference +17 of the first pair"
+   ],
+   [
+    "171",
+    "calculation slip of 1"
+   ],
+   [
+    "169",
+    "calculation slip of 1"
+   ],
+   [
+    "180",
+    "carrying slip of 10"
+   ]
+  ],
+  "method": "Rule: a² + 1 → (a + 1)² + 1. 65 → 82, 145 → 170.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "171",
+   "B": "169",
+   "C": "180",
+   "D": "170",
+   "E": "162"
+  },
+  "why": {
+   "A": "calculation slip of 1",
+   "B": "calculation slip of 1",
+   "C": "carrying slip of 10",
+   "E": "uses the difference +17 of the first pair"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: cube ± a number",
+  "fmt": "numbers",
+  "stem": "5 : 124 :: 8 : ?",
+  "correct": "511",
+  "wrong": [
+   [
+    "127",
+    "uses the difference +119 of the first pair"
+   ],
+   [
+    "728",
+    "applies the rule to 9"
+   ],
+   [
+    "342",
+    "applies the rule to 7"
+   ],
+   [
+    "512",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: n³ − 1. 5 → 124, 8 → 511.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "512",
+   "B": "511",
+   "C": "728",
+   "D": "127",
+   "E": "342"
+  },
+  "why": {
+   "A": "calculation slip of 1",
+   "C": "applies the rule to 9",
+   "D": "uses the difference +119 of the first pair",
+   "E": "applies the rule to 7"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word pair: animal and its home",
+  "fmt": "words",
+  "stem": "Lion : Den :: Rabbit : ?",
+  "correct": "Burrow",
+  "wrong": [
+   [
+    "Stable",
+    "goes with Horse (animal and its home), not with Rabbit"
+   ],
+   [
+    "Kennel",
+    "goes with Dog (animal and its home), not with Rabbit"
+   ],
+   [
+    "Sty",
+    "goes with Pig (animal and its home), not with Rabbit"
+   ],
+   [
+    "Hare",
+    "is a similar animal, not a home"
+   ]
+  ],
+  "method": "Relation: animal and its home. Lion – Den, Rabbit – Burrow.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Burrow",
+   "B": "Hare",
+   "C": "Stable",
+   "D": "Kennel",
+   "E": "Sty"
+  },
+  "why": {
+   "B": "is a similar animal, not a home",
+   "C": "goes with Horse (animal and its home), not with Rabbit",
+   "D": "goes with Dog (animal and its home), not with Rabbit",
+   "E": "goes with Pig (animal and its home), not with Rabbit"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters and numbers",
+  "fmt": "numbers",
+  "stem": "DOG : 78 :: HEN : ?",
+  "correct": "81",
+  "wrong": [
+   [
+    "27",
+    "gives only the sum of the places"
+   ],
+   [
+    "30",
+    "adds the number of letters"
+   ],
+   [
+    "78",
+    "takes 26 as the sum"
+   ],
+   [
+    "84",
+    "takes 28 as the sum"
+   ]
+  ],
+  "method": "Rule: sum of the places × number of letters. DOG → 78, HEN → 81.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "30",
+   "B": "78",
+   "C": "27",
+   "D": "84",
+   "E": "81"
+  },
+  "why": {
+   "A": "adds the number of letters",
+   "B": "takes 26 as the sum",
+   "C": "gives only the sum of the places",
+   "D": "takes 28 as the sum"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word pair: worker and tool",
+  "fmt": "words",
+  "stem": "Carpenter : Saw :: Surgeon : ?",
+  "correct": "Scalpel",
+  "wrong": [
+   [
+    "Hospital",
+    "goes with Doctor (worker and place of work), not with Surgeon"
+   ],
+   [
+    "Needle",
+    "goes with Tailor (worker and tool), not with Surgeon"
+   ],
+   [
+    "Operation",
+    "is the work of a surgeon, not the tool"
+   ],
+   [
+    "Chisel",
+    "goes with Sculptor (worker and tool), not with Surgeon"
+   ]
+  ],
+  "method": "Relation: worker and tool. Carpenter – Saw, Surgeon – Scalpel.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Scalpel",
+   "B": "Operation",
+   "C": "Chisel",
+   "D": "Hospital",
+   "E": "Needle"
+  },
+  "why": {
+   "B": "is the work of a surgeon, not the tool",
+   "C": "goes with Sculptor (worker and tool), not with Surgeon",
+   "D": "goes with Doctor (worker and place of work), not with Surgeon",
+   "E": "goes with Tailor (worker and tool), not with Surgeon"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters and numbers",
+  "fmt": "numbers",
+  "stem": "CAB : 6 :: FED : ?",
+  "correct": "15",
+  "wrong": [
+   [
+    "16",
+    "adds 1 too much"
+   ],
+   [
+    "14",
+    "adds 1 too little"
+   ],
+   [
+    "120",
+    "multiplies the places"
+   ],
+   [
+    "654",
+    "writes the places side by side"
+   ]
+  ],
+  "method": "Rule: sum of the places in the alphabet. CAB → 6, FED → 15.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "120",
+   "B": "654",
+   "C": "14",
+   "D": "15",
+   "E": "16"
+  },
+  "why": {
+   "A": "multiplies the places",
+   "B": "writes the places side by side",
+   "C": "adds 1 too little",
+   "E": "adds 1 too much"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: square ± a number",
+  "fmt": "numbers",
+  "stem": "9 : 83 :: 14 : ?",
+  "correct": "198",
+  "wrong": [
+   [
+    "88",
+    "uses the difference +74 of the first pair"
+   ],
+   [
+    "227",
+    "applies the rule to 15"
+   ],
+   [
+    "171",
+    "applies the rule to 13"
+   ],
+   [
+    "199",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: n² + 2. 9 → 83, 14 → 198.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "88",
+   "B": "199",
+   "C": "198",
+   "D": "227",
+   "E": "171"
+  },
+  "why": {
+   "A": "uses the difference +74 of the first pair",
+   "B": "calculation slip of 1",
+   "D": "applies the rule to 15",
+   "E": "applies the rule to 13"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number pair: near squares",
+  "fmt": "numbers",
+  "stem": "48 : 63 :: 99 : ?",
+  "correct": "120",
+  "wrong": [
+   [
+    "114",
+    "uses the difference +15 of the first pair"
+   ],
+   [
+    "121",
+    "calculation slip of 1"
+   ],
+   [
+    "119",
+    "calculation slip of 1"
+   ],
+   [
+    "130",
+    "carrying slip of 10"
+   ]
+  ],
+  "method": "Rule: a² − 1 → (a + 1)² − 1. 48 → 63, 99 → 120.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "130",
+   "B": "120",
+   "C": "121",
+   "D": "114",
+   "E": "119"
+  },
+  "why": {
+   "A": "carrying slip of 10",
+   "C": "calculation slip of 1",
+   "D": "uses the difference +15 of the first pair",
+   "E": "calculation slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "common quality of three words",
+  "fmt": "words",
+  "stem": "Crocodile : Tortoise : Lizard",
+  "correct": "Reptiles",
+  "wrong": [
+   [
+    "Amphibians",
+    "are frogs and toads"
+   ],
+   [
+    "Mammals",
+    "feed their young with milk; these do not"
+   ],
+   [
+    "Insects",
+    "have six legs"
+   ],
+   [
+    "Aquatic animals",
+    "does not fit the lizard"
+   ]
+  ],
+  "method": "All three are reptiles.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Aquatic animals",
+   "B": "Mammals",
+   "C": "Amphibians",
+   "D": "Insects",
+   "E": "Reptiles"
+  },
+  "why": {
+   "A": "does not fit the lizard",
+   "B": "feed their young with milk; these do not",
+   "C": "are frogs and toads",
+   "D": "have six legs"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "the pair with another relation",
+  "fmt": "pairs",
+  "stem": "Four of the pairs have the same relation. Which pair is different?",
+  "correct": "8 : 70",
+  "wrong": [
+   [
+    "6 : 42",
+    "follows the rule n : n² + n"
+   ],
+   [
+    "9 : 90",
+    "follows the rule n : n² + n"
+   ],
+   [
+    "11 : 132",
+    "follows the rule n : n² + n"
+   ],
+   [
+    "12 : 156",
+    "follows the rule n : n² + n"
+   ]
+  ],
+  "method": "n² + n: 42, 90, 132, 156. For 8 it must be 72, not 70.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "12 : 156",
+   "B": "11 : 132",
+   "C": "6 : 42",
+   "D": "8 : 70",
+   "E": "9 : 90"
+  },
+  "why": {
+   "A": "follows the rule n : n² + n",
+   "B": "follows the rule n : n² + n",
+   "C": "follows the rule n : n² + n",
+   "E": "follows the rule n : n² + n"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "number pair: digits squared or turned",
+  "fmt": "numbers",
+  "stem": "253 : 4259 :: 416 : ?",
+  "correct": "16136",
+  "wrong": [
+   [
+    "4422",
+    "uses the difference +4006 of the first pair"
+   ],
+   [
+    "16149",
+    "applies the rule to 417"
+   ],
+   [
+    "16125",
+    "applies the rule to 415"
+   ],
+   [
+    "16137",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: squares of the digits side by side. 253 → 4259, 416 → 16136.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "16125",
+   "B": "16149",
+   "C": "16137",
+   "D": "16136",
+   "E": "4422"
+  },
+  "why": {
+   "A": "applies the rule to 415",
+   "B": "applies the rule to 417",
+   "C": "calculation slip of 1",
+   "E": "uses the difference +4006 of the first pair"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "set of three numbers with the same rule",
+  "fmt": "number sets",
+  "stem": "Choose the set that is made in the same way as <b>(4, 10, 25)</b>.",
+  "correct": "(9, 12, 16)",
+  "wrong": [
+   [
+    "(8, 12, 16)",
+    "the middle is the average, 12² is not 8 × 16"
+   ],
+   [
+    "(5, 10, 25)",
+    "10² is not 5 × 25"
+   ],
+   [
+    "(6, 18, 36)",
+    "18² is not 6 × 36"
+   ],
+   [
+    "(9, 15, 24)",
+    "15² is not 9 × 24"
+   ]
+  ],
+  "method": "Rule: second² = first × third.",
+  "set": null,
+  "data": {
+   "rule": "second² = first × third"
+  },
+  "img": null,
+  "width": 60,
+  "no": 52,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "(6, 18, 36)",
+   "B": "(9, 12, 16)",
+   "C": "(9, 15, 24)",
+   "D": "(8, 12, 16)",
+   "E": "(5, 10, 25)"
+  },
+  "why": {
+   "A": "18² is not 6 × 36",
+   "C": "15² is not 9 × 24",
+   "D": "the middle is the average, 12² is not 8 × 16",
+   "E": "10² is not 5 × 25"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "number pair: primes",
+  "fmt": "numbers",
+  "stem": "13 : 41 :: 21 : ?",
+  "correct": "73",
+  "wrong": [
+   [
+    "49",
+    "uses the difference +28 of the first pair"
+   ],
+   [
+    "79",
+    "applies the rule to 22"
+   ],
+   [
+    "71",
+    "applies the rule to 20"
+   ],
+   [
+    "74",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: nth prime. 13 → 41, 21 → 73.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 53,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "71",
+   "B": "74",
+   "C": "79",
+   "D": "49",
+   "E": "73"
+  },
+  "why": {
+   "A": "applies the rule to 20",
+   "B": "calculation slip of 1",
+   "C": "applies the rule to 22",
+   "D": "uses the difference +28 of the first pair"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "number pair: digits squared or turned",
+  "fmt": "numbers",
+  "stem": "37 : 110 :: 58 : ?",
+  "correct": "143",
+  "wrong": [
+   [
+    "131",
+    "uses the difference +73 of the first pair"
+   ],
+   [
+    "154",
+    "applies the rule to 59"
+   ],
+   [
+    "132",
+    "applies the rule to 57"
+   ],
+   [
+    "144",
+    "calculation slip of 1"
+   ]
+  ],
+  "method": "Rule: n + reversed n. 37 → 110, 58 → 143.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 54,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "143",
+   "B": "132",
+   "C": "131",
+   "D": "154",
+   "E": "144"
+  },
+  "why": {
+   "B": "applies the rule to 57",
+   "C": "uses the difference +73 of the first pair",
+   "D": "applies the rule to 59",
+   "E": "calculation slip of 1"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "choose the pair: degree and order",
+  "fmt": "pairs",
+  "stem": "Which pair has the same relation as <b>Breeze : Gale</b>?",
+  "correct": "Tired : Exhausted",
+  "wrong": [
+   [
+    "Huge : Big",
+    "has the stronger word first"
+   ],
+   [
+    "Quick : Fast",
+    "has two words of the same strength"
+   ],
+   [
+    "Hot : Cold",
+    "is a pair of opposites"
+   ],
+   [
+    "Cloud : Rain",
+    "is a cause and its effect"
+   ]
+  ],
+  "method": "Relation: strong form of the first word. Only Tired : Exhausted has it in the same order.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 55,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "Hot : Cold",
+   "B": "Cloud : Rain",
+   "C": "Huge : Big",
+   "D": "Quick : Fast",
+   "E": "Tired : Exhausted"
+  },
+  "why": {
+   "A": "is a pair of opposites",
+   "B": "is a cause and its effect",
+   "C": "has the stronger word first",
+   "D": "has two words of the same strength"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "letters: turned round and moved",
+  "fmt": "letter groups",
+  "stem": "TIME : GOKV :: GOLD : ?",
+  "correct": "FNQI",
+  "wrong": [
+   [
+    "FNKC",
+    "uses 'each letter −1'"
+   ],
+   [
+    "IQNF",
+    "right letters in the reverse order"
+   ],
+   [
+    "FNQJ",
+    "last letter one step too far"
+   ],
+   [
+    "ENQI",
+    "first letter one step too low"
+   ]
+  ],
+  "method": "Rule: reversed, then each letter +2. TIME → GOKV, GOLD → FNQI.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 56,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "ENQI",
+   "B": "FNQI",
+   "C": "FNQJ",
+   "D": "IQNF",
+   "E": "FNKC"
+  },
+  "why": {
+   "A": "first letter one step too low",
+   "C": "last letter one step too far",
+   "D": "right letters in the reverse order",
+   "E": "uses 'each letter −1'"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "choose the pair: degree and order",
+  "fmt": "pairs",
+  "stem": "Which pair has the same relation as <b>Choir : Singer</b>?",
+  "correct": "Fleet : Ship",
+  "wrong": [
+   [
+    "Wolf : Pack",
+    "has the member first"
+   ],
+   [
+    "Captain : Team",
+    "is a leader and the group"
+   ],
+   [
+    "Library : Reader",
+    "is a place and its visitor"
+   ],
+   [
+    "Book : Page",
+    "is a whole and its part; a page is not a member of a group"
+   ]
+  ],
+  "method": "Relation: group and its member. Only Fleet : Ship has it in the same order.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 57,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "Wolf : Pack",
+   "B": "Book : Page",
+   "C": "Library : Reader",
+   "D": "Captain : Team",
+   "E": "Fleet : Ship"
+  },
+  "why": {
+   "A": "has the member first",
+   "B": "is a whole and its part; a page is not a member of a group",
+   "C": "is a place and its visitor",
+   "D": "is a leader and the group"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "number pair: primes",
+  "fmt": "numbers",
+  "stem": "23 : 31 :: 43 : ?",
+  "correct": "53",
+  "wrong": [
+   [
+    "51",
+    "uses the difference +8 of the first pair"
+   ],
+   [
+    "54",
+    "calculation slip of 1"
+   ],
+   [
+    "52",
+    "calculation slip of 1"
+   ],
+   [
+    "63",
+    "carrying slip of 10"
+   ]
+  ],
+  "method": "Rule: next prime but one. 23 → 31, 43 → 53.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 58,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "54",
+   "B": "51",
+   "C": "53",
+   "D": "52",
+   "E": "63"
+  },
+  "why": {
+   "A": "calculation slip of 1",
+   "B": "uses the difference +8 of the first pair",
+   "D": "calculation slip of 1",
+   "E": "carrying slip of 10"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "letters: turned round and moved",
+  "fmt": "letter groups",
+  "stem": "MARKET : SDJQZL :: SILVER : ?",
+  "correct": "QDUKHR",
+  "wrong": [
+   [
+    "YORBKX",
+    "uses 'each letter +6'"
+   ],
+   [
+    "RHKUDQ",
+    "right letters in the reverse order"
+   ],
+   [
+    "QDUKHS",
+    "last letter one step too far"
+   ],
+   [
+    "PDUKHR",
+    "first letter one step too low"
+   ]
+  ],
+  "method": "Rule: reversed, then each letter −1. MARKET → SDJQZL, SILVER → QDUKHR.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 59,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "QDUKHS",
+   "B": "QDUKHR",
+   "C": "YORBKX",
+   "D": "RHKUDQ",
+   "E": "PDUKHR"
+  },
+  "why": {
+   "A": "last letter one step too far",
+   "C": "uses 'each letter +6'",
+   "D": "right letters in the reverse order",
+   "E": "first letter one step too low"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "set of three numbers with the same rule",
+  "fmt": "number sets",
+  "stem": "Choose the set that is made in the same way as <b>(5, 8, 33)</b>.",
+  "correct": "(7, 6, 55)",
+  "wrong": [
+   [
+    "(6, 9, 54)",
+    "third is the product of the two"
+   ],
+   [
+    "(8, 3, 61)",
+    "here the second number is subtracted"
+   ],
+   [
+    "(4, 7, 53)",
+    "second² + first is used"
+   ],
+   [
+    "(9, 4, 84)",
+    "the sum is 1 too small"
+   ]
+  ],
+  "method": "Rule: third = first² + second.",
+  "set": null,
+  "data": {
+   "rule": "third = first² + second"
+  },
+  "img": null,
+  "width": 60,
+  "no": 60,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "(7, 6, 55)",
+   "B": "(8, 3, 61)",
+   "C": "(4, 7, 53)",
+   "D": "(6, 9, 54)",
+   "E": "(9, 4, 84)"
+  },
+  "why": {
+   "B": "here the second number is subtracted",
+   "C": "second² + first is used",
+   "D": "third is the product of the two",
+   "E": "the sum is 1 too small"
+  }
+ }
+]

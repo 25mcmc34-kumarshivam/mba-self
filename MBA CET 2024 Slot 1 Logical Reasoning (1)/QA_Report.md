@@ -88,3 +88,17 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 
 - 30 question types, two of each. The solver reads the directions and lengths from the printed text and adds them up as complex numbers; the generator uses a table of turns.
 - Fixed while checking: three stems were too close to PYQ Q4 and Q57 (up to 0.68) and were reworded.
+
+## Topic17_Analogy
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. Word questions: the solver looks the printed words up in a hand-made relation table, so facts of language are checked by hand only. Number and letter questions: it tries a family of rules on the printed pair and needs exactly one option reached by any rule that fits |
+| 2. Template check (by rule, because the wording is fixed) | max 2 questions per rule |
+| 3. Similarity to all 75 PYQs | max 0.333 (Q4 vs PYQ Q9); none over 0.60. With the frame included: max 0.903 (Q47 vs PYQ Q9), 26 questions over 0.60 because the frame itself is the same. Frame: the stems are short rows of symbols, so the items (numbers, words, letter groups) are compared one by one; 'with the frame' means the plain comparison of characters, where colons, spaces and the fixed format count too |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 15 pages viewed as images |
+
+- 18 word questions, 24 number questions, 10 letter groups, 8 pairs and sets. Because the stems are only symbols, gate 2 counts the rule and not the wording, and gate 3 compares the items.
+- Where a second simple rule also fits a number pair, its answer is never among the options.
+- Limit of gate 1: meanings of words come from a hand-made relation table.

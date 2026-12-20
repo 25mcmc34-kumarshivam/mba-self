@@ -1,0 +1,10 @@
+{
+ "pattern": "2024 Slot 1 LR: five numbered items with the options in another order: words (2 of 5), letter groups (2 of 5, one with capitals inside), numbers near squares (1 of 5). Number pairs, word pairs and letter-number groups follow the syllabus.",
+ "times": {
+  "easy": 25,
+  "medium": 45,
+  "difficult": 75
+ },
+ "sets": {},
+ "easy_text": "Find what four of them share."
+}

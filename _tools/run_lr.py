@@ -76,7 +76,9 @@ for q in order:                                      # set questions are compare
         A = (M.SETS[q["set"]]["directions"] if q["set"] else "")+" "+q["stem"]; B = (intro if q["set"] else "")+" "+p["stem"]; f = lambda x, y: round(difflib.SequenceMatcher(None, cl(x), cl(y), autojunk=False).ratio(), 3)
         raw.append((q["no"], f(A, B), p["n"]))
         if not q["set"] and hasattr(M, "core"): A, B = M.core(plain(q["stem"])), M.core(plain(p["stem"]))
-        sims.append((q["no"], f(A, B), p["n"]))
+        if getattr(M, "SIM", "") == "tokens":                  # short stems made of symbols: compare the items, not the characters
+            tk = lambda s: re.findall(r"[a-z]+|\d+", re.sub(r"(?<![\w])\d\) ", " ", cl(s))); g = lambda a, b, *_: round(difflib.SequenceMatcher(None, tk(a), tk(b), autojunk=False).ratio(), 3); sims.append((q["no"], g(A, B), p["n"]))
+        else: sims.append((q["no"], f(A, B), p["n"]))
 kc = Counter(KEY.values()); seq = "".join(KEY[n] for n in sorted(KEY)); run = max(len(m.group(0)) for m in re.finditer(r"(.)\1*", seq))
 over = sorted({s[0] for s in sims if s[1] > .6}); top = max(sims, key=lambda s: s[1])
 res = dict(topic=M.NAME, slug=T["slug"], pdf=pdfname, pages=doc.page_count, n_keys=len(KEY), fails=fails, skeleton_max=max(skel.values()), skeleton_over=[k for k, v in skel.items() if v > 2], sim_max=top, sim_over=over, sim_raw=max(raw, key=lambda s: s[1]), sim_raw_over=len({s[0] for s in raw if s[1] > .6}), frame=getattr(M, 'FRAME', ''), rulewise=rulewise, solver=getattr(M, 'SOLVER', ''),

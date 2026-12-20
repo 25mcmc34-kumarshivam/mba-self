@@ -36,7 +36,9 @@ SEC = {}
 for k, v in REL.items():
     for a, b in v: SEC.setdefault(b, []).append((k, a))
 def why(x, r, c):
-    s = SEC.get(x); return f"goes with {s[0][1]} ({s[0][0]}), not with {c}" if s else None
+    s = sorted(SEC.get(x, []), key=lambda t: t[1] != c)
+    if s and s[0][1] == c: return f"has another relation to {c} ({s[0][0]})"
+    return f"goes with {s[0][1]} ({s[0][0]}), not with {c}" if s else None
 def word(d, rel, a, c, wrong, notes=None):
     D = dict(REL[rel]); notes = notes or {}; o = []
     for x in wrong.split(): o.append((x, notes.get(x) or why(x, rel, c))); assert o[-1][1], (c, x); assert (c, x) not in REL[rel]
@@ -44,7 +46,7 @@ def word(d, rel, a, c, wrong, notes=None):
 word("E", "animal and its young one", "Cow", "Horse", "Fawn Lamb Stable Kid"); word("E", "worker and place of work", "Teacher", "Judge", "Lawyer Stage Hospital Law", {"Lawyer": "works before the judge; not the place", "Law": "is what the judge uses; not the place"})
 word("E", "opposite words", "Arrive", "Expand", "Enlarge Extend Depart Stretch", {"Enlarge": "means the same as Expand", "Extend": "means nearly the same as Expand", "Stretch": "means nearly the same as Expand"})
 word("E", "part and whole", "Petal", "Key", "Lock Music Door Keyhole", {"Lock": "a key opens a lock; it is not a part of it", "Music": "is made with the piano; a key is not a part of music", "Door": "a key opens a door; it is not a part of it", "Keyhole": "takes the key; a key is not a part of it"})
-word("M", "animal and its cry", "Donkey", "Pigeon", "Hoot Caw Nest Quack"); word("M", "animal and its home", "Lion", "Rabbit", "Stable Kennel Sty Hare", {"Hare": "is a similar animal, not a home"})
+word("M", "animal and its cry", "Donkey", "Pigeon", "Hoot Caw Nest Quack", {"Nest": "is the home of the pigeon, not its cry"}); word("M", "animal and its home", "Lion", "Rabbit", "Stable Kennel Sty Hare", {"Hare": "is a similar animal, not a home"})
 word("M", "worker and tool", "Carpenter", "Surgeon", "Hospital Needle Operation Chisel", {"Operation": "is the work of a surgeon, not the tool"}); word("M", "worker and product", "Potter", "Cobbler", "Leather Anvil Cloth Needle", {"Leather": "is the material of the cobbler, not the product"})
 word("M", "instrument and what it measures", "Barometer", "Hygrometer", "Temperature Height Water Wind", {"Water": "a hygrometer measures water vapour in the air, not water"}); word("M", "study and its subject", "Botany", "Entomology", "Birds Words Skin Animals", {"Words": "belongs to etymology, a word that looks similar"})
 word("M", "group and its member", "Constellation", "Archipelago", "Sea Ship Water Star", {"Sea": "lies round the islands; it is not a member of the group", "Water": "lies round the islands; it is not a member of the group"}); word("M", "raw material and product", "Grapes", "Latex", "Tree Paper Steel Milk", {"Tree": "gives the latex; it is not made from it", "Milk": "only looks like latex"})
@@ -100,7 +102,7 @@ num("E", "number pair: square or cube", 7, 12, "n²"); num("E", "number pair: sq
 num("E", "number pair: times or divided", 13, 17, "× 4"); num("E", "number pair: times or divided", 96, 54, "÷ 6")
 num("M", "number pair: square ± a number", 9, 14, "n² + 2"); num("M", "number pair: square ± a number", 11, 15, "n² − 1")
 num("M", "number pair: cube ± a number", 5, 8, "n³ − 1"); num("M", "number pair: cube ± a number", 6, 9, "n³ + 1")
-num("M", "number pair: n² ± n", 8, 13, "n² + n"); num("M", "number pair: n² ± n", 9, 16, "n² − n")
+num("M", "number pair: n² ± n", 8, 13, "n² + n"); num("M", "number pair: n² ± n", 7, 19, "n² − n")
 num("M", "number pair: times, then plus or minus", 14, 23, "× 3 − 5"); num("M", "number pair: times, then plus or minus", 17, 26, "× 4 + 3")
 num("M", "number pair: square and cube of one number", 49, 81, "a² → a³") ; num("M", "number pair: square and cube of one number", 216, 1000, "a³ → a²")
 num("M", "number pair: work with the digits", 47, 83, "n + digit sum"); num("M", "number pair: work with the digits", 36, 72, "sum of the squares of the digits")
@@ -169,4 +171,5 @@ lnum("M", "DOG", "HEN", lambda w: pv(w)*len(w), "sum of the places × number of 
 NR = [pv, ov, lambda w: pv(w)*len(w), lambda w: pv(w)+len(w), lambda w: pv(w)-len(w), lambda w: ov(w)*len(w), lambda w: pv(w)*2, lambda w: ov(w)*2]
 @R(r"^([A-Z]{3}) : (\d+) :: ([A-Z]{3}) : \?")
 def _(m, o, d, data): return list({f(m[3]) for f in NR if f(m[1]) == int(m[2])})
-def core(s): return s
+FRAME = "the stems are short rows of symbols, so the items (numbers, words, letter groups) are compared one by one; 'with the frame' means the plain comparison of characters, where colons, spaces and the fixed format count too"; SIM = "tokens"; SKEL_BY_RULE = True
+def core(s): return re.sub(r"is related to|in the same way as|which group|Which pair has the same relation as|Four of the pairs have the same relation\. Which pair is different\?|Choose the set that is made in the same way as|goes with|What goes with|by the same rule|^As|so", " ", s)
