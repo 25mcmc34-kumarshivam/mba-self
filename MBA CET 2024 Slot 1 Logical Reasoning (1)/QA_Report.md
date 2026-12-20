@@ -129,3 +129,17 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 
 - 60 different stems; in gate 1 the solver learns the rule from the printed example and finds exactly one option for every rule that explains the example.
 - In the 'changed names' questions the real answer (milk is white, fish live in water …) comes from a small fact table.
+
+## Topic07_Syllogism
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF and tests the printed statements on all worlds built from up to 15 kinds of things; a conclusion follows only if it is true in every world |
+| 2. Template check (by rule, because the wording is fixed) | max 2 questions per rule |
+| 3. Similarity to all 75 PYQs | max 0.536 (Q1 vs PYQ Q39); none over 0.60. With the frame included: max 0.658 (Q26 vs PYQ Q25), 28 questions over 0.60 because the frame itself is the same. Frame: the fixed words (Statements, Conclusions, All, No, Some, are, not) are left out, the terms are compared |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 18 pages viewed as images |
+
+- 48 questions use the form of the paper (answer code 1–5 in mixed order); the other 12 ask for a conclusion, a missing statement or a count.
+- Validity is proved by testing every possible diagram (generator) and, on the printed text, every world of things (solver). Every group named in a statement is taken to have at least one member, the usual rule in this exam.
+- Gate 2 counts the form (rule), because the wording of syllogisms is fixed; gate 3 compares the terms without the fixed words.

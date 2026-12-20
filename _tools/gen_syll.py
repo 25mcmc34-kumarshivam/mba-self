@@ -39,6 +39,19 @@ def POS(c, w, M={}):
     return M[k]
 def code(st, cs, n):
     t = follows(st, cs, n); a, b = all(r[0] for r in t), all(r[1] for r in t); return 5 if a and b else 1 if a else 2 if b else 3 if all(r[0] or r[1] for r in t) else 4
+LINK = {"A": "All {} are {}", "E": "No {} are {}", "I": "Some {} are {}", "O": "Some {} are not {}"}
+def derive(st, n, N_):
+    """what the statements give for the pairs of words that do not stand together in a statement; strongest form only"""
+    S = [s for s in st]; have = {frozenset(s[1:]) for s in S}; out = []
+    for x, y in combinations(range(n), 2):
+        if frozenset((x, y)) in have: continue
+        c = [("A", x, y), ("A", y, x), ("E", x, y), ("I", x, y), ("O", x, y), ("O", y, x)]; t = follows(S, c, n); ok = {k: all(r[i] for r in t) for i, k in enumerate(c)}; g = []
+        if ok[c[0]]: g.append(c[0])
+        if ok[c[1]]: g.append(c[1])
+        if not g and ok[c[2]]: g.append(c[2])
+        if not g: g = [k for k in c[3:] if ok[k]]
+        out.append(" and ".join(f"'{LINK[k[0]].format(N_[k[1]], N_[k[2]])}'" for k in g) if g else f"nothing certain about {N_[x]} and {N_[y]}")
+    return "The statements together give "+"; ".join(out)+". " if out else "'No' can be turned round and 'All' becomes 'Some' when it is turned round. "
 p_ = lambda s: (s[0], "abcd".index(s[1]), "abcd".index(s[2]))
 def parse(t): return [p_(x) for x in t.split()]
 NEG = {"A": "some {} are not {}", "E": "some {} are {}", "I": "no {} are {}", "O": "all {} are {}"}
@@ -56,7 +69,7 @@ def two(d, concept, st, cs, n=3, want=None):
         if k == 3: return "either-or needs two conclusions that cannot both fail" + ("; here both follow anyway" if a == 5 else "; here one follows alone" if a in (1, 2) else "; here both can fail together")
         if k == 4: return "overlooks the either-or pair" if a == 3 else "overlooks conclusion "+("I and II" if a == 5 else ("I", "II")[a-1])
         z = [f"{'I' if i == 0 else 'II'} does not follow" for i in (0, 1) if b[i] and not ok[i]]+[f"{'I' if i == 0 else 'II'} also follows" for i in (0, 1) if not b[i] and ok[i]]; return " and ".join(z)+(" alone; the pair is either-or" if a == 3 else "")
-    add(d, concept, f"Statements: {'. '.join(txt(s, N_) for s in S)}.<br/>Conclusions: I. {txt(C[0], N_)}. II. {txt(C[1], N_)}.", a, [(k, f"'{say[k]}': "+w(k)) for k in range(1, 6) if k != a], " ".join(r), "answer code")
+    add(d, concept, f"Statements: {'. '.join(txt(s, N_) for s in S)}.<br/>Conclusions: I. {txt(C[0], N_)}. II. {txt(C[1], N_)}.", a, [(k, f"'{say[k]}': "+w(k)) for k in range(1, 6) if k != a], derive(S, n, N_)+" ".join(r), "answer code")
 # easy
 two("E", "all + all", "Aab Abc", "Aac Aca", want=1); two("E", "all + all", "Aab Abc", "Ica Aac", want=5); two("E", "all + no", "Aab Ebc", "Eac Iac", want=1); two("E", "all + no", "Aab Ebc", "Aca Eca", want=2)
 two("E", "some + all", "Iab Abc", "Iac Aac", want=1); two("E", "some + all", "Iab Abc", "Aca Ica", want=2); two("E", "one statement turned round", "Aab", "Iba Aba", 2, 1); two("E", "one statement turned round", "Eab", "Eba Oab", 2, 5)
@@ -70,14 +83,15 @@ two("M", "all + all, last word shared", "Aab Acb", "Iac Aca", want=4); two("M", 
 two("M", "all + no with one statement turned round", "Aab Ebc", "Iba Eac", want=5); two("M", "all + no with one statement turned round", "Aab Ebc", "Oba Eca", want=2); two("M", "some + all from the same first word", "Iab Aac", "Ibc Icb", want=5); two("M", "some + all from the same first word", "Iab Aac", "Abc Icb", want=2)
 two("M", "no + all, first word shared", "Eab Abc", "Oca Eac", want=1); two("M", "no + all, first word shared", "Eab Abc", "Oac Oca", want=2); two("M", "three statements in a chain", "Aab Abc Ecd", "Ead Ica", 4, 5); two("M", "three statements in a chain", "Iab Abc Ecd", "Ead Oad", 4, 2)
 two("M", "three statements, broken chain", "Aab Ibc Ecd", "Obd Iac", 4, 1); two("M", "three statements, broken chain", "Iab Ibc Icd", "Iad Icb", 4, 2); two("M", "possibility", "Iab Ibc", "Pac Iac", want=1); two("M", "possibility", "Aab Ebc", "Pca Pba", want=2)
+two("M", "possibility that is blocked", "Eab Acb", "Pac Pbc", want=2); two("M", "possibility that is blocked", "Iab Ebc", "Pab Pac", want=1)
 # which conclusion follows / does not follow
 def pick(d, concept, st, opts, n, neg=False):
     """first option is the key"""
     S, C = parse(st), parse(opts); N_ = noun(n); t = follows(S, C, n); ok = [all(r[i] for r in t) for i in range(5)]; assert ok == ([not neg]+[neg]*4), (concept, ok)
     q = ("Four of the conclusions follow from the statements. Which one does <b>not</b> follow?" if neg else "Which of the conclusions follows from the statements?")
-    add(d, concept, f"Statements: {'. '.join(txt(s, N_) for s in S)}.<br/>{q}", txt(C[0], N_), [(txt(c, N_), "is true in every diagram" if neg else f"fails in a diagram where {NEG[c[0]].format(N_[c[1]], N_[c[2]])}" if c[0] != "P" else "is made impossible by the statements") for c in C[1:]], reason(C[0], not neg, N_, "The key")+(" The other four are true in every diagram." if neg else ""), "conclusions")
+    add(d, concept, f"Statements: {'. '.join(txt(s, N_) for s in S)}.<br/>{q}", txt(C[0], N_), [(txt(c, N_), "is true in every diagram" if neg else f"fails in a diagram where {NEG[c[0]].format(N_[c[1]], N_[c[2]])}" if c[0] != "P" else "is made impossible by the statements") for c in C[1:]], derive(S, n, N_)+reason(C[0], not neg, N_, f"'{txt(C[0], N_)}'")+(" The other four are true in every diagram." if neg else ""), "conclusions")
 pick("M", "which conclusion follows", "Aab Ibc", "Icb Iac Aac Eac Oac", 3) ; pick("M", "which conclusion follows", "Iab Ebc", "Oac Iac Oca Eac Aab", 3)
-pick("M", "which conclusion does not follow", "Aab Abc", "Aca Aac Iac Ica Icb", 3, True); pick("M", "which conclusion does not follow", "Eab Acb", "Oba Eac Eca Oac Ibc", 3, True)
+pick("M", "which conclusion does not follow", "Aab Abc", "Aca Aac Iac Ica Icb", 3, True); pick("M", "which conclusion does not follow", "Eab Acb", "Abc Eac Eca Oac Ibc", 3, True)
 # missing statement
 def miss(d, concept, given, concl, opts, n):
     """the first option makes the conclusion valid"""
@@ -87,7 +101,7 @@ def miss(d, concept, given, concl, opts, n):
         except AssertionError: ok.append("clash")
     assert ok[0] is True and not any(x is True for x in ok[1:]), (concept, ok)
     why = lambda o, k: "cannot be true together with the given statement" if k == "clash" else f"with it, {NEG[c[0]].format(N_[c[1]], N_[c[2]])} is still possible"
-    add(d, concept, f"Given: {'. '.join(txt(s, N_) for s in G)}.<br/>Which further statement makes the conclusion '{txt(c, N_)}' certain?", txt(O[0], N_), [(txt(o, N_), why(o, k)) for o, k in zip(O[1:], ok[1:])], f"With '{txt(O[0], N_)}' the conclusion is true in every diagram.", "statements")
+    add(d, concept, f"Given: {'. '.join(txt(s, N_) for s in G)}.<br/>Which further statement makes the conclusion '{txt(c, N_)}' certain?", txt(O[0], N_), [(txt(o, N_), why(o, k)) for o, k in zip(O[1:], ok[1:])], f"Join '{txt(O[0], N_)}' to the given statement{'s' if len(G) > 1 else ''}: "+(lambda z: z[0].lower()+z[1:])(derive(G+[O[0]], n, N_))+"The conclusion is then true in every diagram.", "statements")
 miss("M", "missing statement", "Aab", "Eac", "Ebc Ibc Obc Acb Icb", 3); miss("M", "missing statement", "Iab", "Iac", "Abc Acb Ibc Obc Icb", 3)
 # difficult
 two("D", "three statements with either-or", "Aab Ibc Ecd", "Ead Iad", 4, 3); two("D", "three statements with either-or", "Iab Abc Icd", "Ibd Edb", 4, 3)
@@ -96,7 +110,7 @@ pick("D", "three statements: which conclusion follows", "Aab Abc Ecd", "Oba Odb"
 miss("D", "missing statement with two given", "Aab Icd", "Oda"[:0]+"Oda", "Ecb Ebd Ebd"[:0]+"Ecb Abc Ibc Eac Adb"[:0]+"Ecb Abc Ibc Ocb Adc", 4); miss("D", "missing statement with two given", "Iab Edc", "Oad", "Abc Acb Ibc Obd Adb", 4)
 def count(d, concept, st, cs, n):
     S, C = parse(st), parse(cs); N_ = noun(n); t = follows(S, C, n); ok = [all(r[i] for r in t) for i in range(4)]; k = sum(ok); NW = ["None", "Only one", "Only two", "Only three", "All four"]; R_ = ("I", "II", "III", "IV")
-    add(d, concept, f"Statements: {'. '.join(txt(s, N_) for s in S)}.<br/>How many of these conclusions follow? "+" ".join(f"{a}. {txt(c, N_)}." for a, c in zip(R_, C)), NW[k], [(NW[j], f"counts {abs(j-k)} conclusion{'s' if abs(j-k) > 1 else ''} too {'many' if j > k else 'few'}") for j in range(5) if j != k], " ".join(reason(c, o, N_, a) for a, c, o in zip(R_, C, ok)), "how many")
+    add(d, concept, f"Statements: {'. '.join(txt(s, N_) for s in S)}.<br/>How many of these conclusions follow? "+" ".join(f"{a}. {txt(c, N_)}." for a, c in zip(R_, C)), NW[k], [(NW[j], f"counts {abs(j-k)} conclusion{'s' if abs(j-k) > 1 else ''} too {'many' if j > k else 'few'}") for j in range(5) if j != k], derive(S, n, N_)+" ".join(reason(c, o, N_, a) for a, c, o in zip(R_, C, ok)), "how many")
 count("D", "how many conclusions follow", "Aab Ibc Acd", "Ibd Iad Idb Abd", 4); count("D", "how many conclusions follow", "Eab Abc Acd", "Ibd Oda Ead Acb", 4)
 # ---------- solver side: worlds of things with properties, from the printed words
 def rd(s):

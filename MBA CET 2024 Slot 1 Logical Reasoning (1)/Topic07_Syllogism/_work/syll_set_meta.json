@@ -1,0 +1,11 @@
+{
+ "pattern": "2024 Slot 1 LR: two statements, two conclusions and an answer code 1–5 that is not in the order of the options (all 5 PYQs), with one either-or case. Three statements, possibility, missing statement and 'which follows' come from the syllabus.",
+ "times": {
+  "easy": 25,
+  "medium": 45,
+  "difficult": 75
+ },
+ "sets": {},
+ "easy_text": "One diagram decides.",
+ "note": "<b>For questions with Conclusions I and II:</b> take the statements to be true even if they do not agree with known facts. Give answer 1 if only I follows; 2 if only II follows; 3 if either I or II follows; 4 if neither follows; 5 if both follow. (The options are these answer numbers, in mixed order, as in the paper.)"
+}
