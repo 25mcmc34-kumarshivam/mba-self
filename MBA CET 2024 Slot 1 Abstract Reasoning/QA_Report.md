@@ -136,3 +136,23 @@ Problems found and fixed during QA:
 - Some wrong figures had lost their main lines and were nearly blank, so they could be rejected at a glance; replaced by closer mistakes.
 - Parts called 'lower' or 'upper' were no longer lower or upper after a turn; they are now named by what they stand next to.
 - A quarter-turn pattern can also be read as 'right square = left square turned', which gives another figure. That figure is never printed as an option.
+
+## Topic07_Embedded_Figure
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key read from the PDF. The lines of the outline and of the large figures were read from the printed page; the outline was moved over each figure in half steps and in all four turns, and a place counts only if every side is covered by printed lines. Exactly one figure passes, or none where 'None of these' is the key |
+| 2. Template check (by rule, because the wording is the same in every question) | max 2 questions per rule |
+| 3. Similarity to the PYQ questions of this type (by parts and changes) | max 0.5 (Q32 vs PYQ Q20); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 26 pages viewed as images; smallest difference between two options 4.25 (Q9) |
+
+Limit of gate 1: none for the figures; all lines were read from the final page. Outlines turned over are not accepted, as the directions say.
+
+Two formats, as in the paper: find the figure that contains the outline (45 questions, as Q20) and find the outline that is contained in the figure (15 questions, as Q11). 'None of these' is right in 12 of 60. The directions say that the outline may be turned but is not turned over.
+
+Problems found and fixed during QA:
+
+- Only wrong figures had loose line ends, which gave them away; some correct figures now have one too.
+- The same outline was shown twice in the same position in a few pairs; the second one is now turned or mirrored.
+- Two outlines had too few close look-alikes for the second format and were used in the first format only.

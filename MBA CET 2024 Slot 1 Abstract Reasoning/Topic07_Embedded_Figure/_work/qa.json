@@ -1,0 +1,42 @@
+{
+ "topic": "Embedded Figure",
+ "slug": "Topic07_Embedded_Figure",
+ "pdf": "Embedded_Figure_60_Practice.pdf",
+ "pages": 26,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  0.5,
+  32,
+  20
+ ],
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "min_option_difference": [
+  4.25,
+  9,
+  "E4"
+ ],
+ "margins": [],
+ "g1": "60/60 match the key read from the PDF. The lines of the outline and of the large figures were read from the printed page; the outline was moved over each figure in half steps and in all four turns, and a place counts only if every side is covered by printed lines. Exactly one figure passes, or none where 'None of these' is the key",
+ "lim": "none for the figures; all lines were read from the final page. Outlines turned over are not accepted, as the directions say.",
+ "formats": {
+  "F": 45,
+  "R": 15
+ }
+}
