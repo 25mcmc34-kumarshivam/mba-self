@@ -1,0 +1,60 @@
+{
+ "pattern": "2024 Slot 1 LR: one order set of five questions (except, must be true, extra condition, possible order) and two small number puzzles (legs on the ground, a number added to itself). Floors, days, months, stacks and puzzles with two or three features follow the syllabus.",
+ "times": {
+  "easy": 25,
+  "medium": 45,
+  "difficult": 75
+ },
+ "sets": {
+  "P1": {
+   "directions": "A guide shows six halls of a museum (Armour, Bronze, Coins, Dolls, Enamel and Fossils), one after the other, from first to sixth. <b>Clues:</b> Exactly three halls come between Enamel and Armour. Coins comes somewhere before Armour. Fossils comes somewhere before Armour. At least one hall comes between Fossils and Dolls.",
+   "diff": "medium",
+   "first": 21,
+   "last": 25
+  },
+  "P2": {
+   "directions": "Six students (Asha, Bimal, Chitra, Dinesh, Elina and Farid) give a talk in one week, one talk a day, from Monday to Saturday. <b>Clues:</b> Elina speaks on Thursday or on Saturday. Elina speaks immediately before Asha. Exactly two persons speak between Elina and Bimal. Exactly two persons speak between Farid and Asha. Dinesh speaks somewhere before Chitra.",
+   "diff": "medium",
+   "first": 26,
+   "last": 30
+  },
+  "P3": {
+   "directions": "Five families (Gokhale, Hegde, Iyer, Joshi and Kulkarni) live in a house with floors from 1 to 5, one family on each floor; floor 1 is the lowest. Each family owns one pet (cat, dog, parrot, rabbit and turtle). <b>Clues:</b> The family with the cat lives on floor 5. Exactly one family lives between the family with the dog and the family with the parrot. Joshi owns the cat. Gokhale lives immediately below the family with the parrot. Iyer does not own the parrot. Kulkarni lives immediately below Hegde. Exactly three families live between the family with the turtle and the family with the cat.",
+   "diff": "medium",
+   "first": 31,
+   "last": 35
+  },
+  "P4": {
+   "directions": "A club holds six events (Music, Nature, Opera, Poetry, Quiz and Rally), one in each month from January to June. <b>Clues:</b> Nature takes place somewhere before Quiz. Opera takes place immediately before Music. Exactly one event takes place between Nature and Opera. Nature takes place somewhere before Rally. Nature does not take place in March.",
+   "diff": "medium",
+   "first": 36,
+   "last": 40
+  },
+  "P5": {
+   "directions": "Five friends (Lata, Manoj, Naina, Omkar and Priya) are each one of a kind: they come from five different towns (Agra, Bhopal, Cuttack, Delhi and Erode) and have five different jobs (baker, clerk, dentist, engineer and florist). <b>Clues:</b> Naina is not the clerk. Omkar is the dentist. The friend from Bhopal is not the florist. Priya comes from Delhi. The friend from Bhopal is not the baker. Naina is not the baker. Omkar comes from Cuttack. The friend from Agra is not the florist. The friend from Erode is the engineer. Lata is not the baker.",
+   "diff": "medium",
+   "first": 41,
+   "last": 45
+  },
+  "P6": {
+   "directions": "Seven boxes (Red, Blue, Green, White, Black, Pink and Grey) stand one on top of the other, from first to seventh; the first box is at the bottom. <b>Clues:</b> Exactly one box stands between Black and Green. Exactly three boxes stand between White and Blue. White does not stand third. Exactly two boxes stand between Blue and Green. No box stands between Red and Green. Pink stands immediately below Blue. Blue stands third or seventh.",
+   "diff": "medium",
+   "first": 46,
+   "last": 50
+  },
+  "P7": {
+   "directions": "Five players (Rohan, Sonal, Tarun, Usha and Vikas) have their match on five days, one player a day, from Monday to Friday. Each plays another game (chess, carrom, tennis, hockey and squash) and wears another colour (red, blue, green, white and yellow). <b>Clues:</b> Tarun has chosen chess. Exactly two players play between the squash player and the player in white. Exactly one player plays between Usha and the tennis player. The hockey player plays immediately before the player in white. Sonal wears blue. The player in blue plays immediately before Rohan. The carrom player plays on Friday. No player plays between the player in yellow and Vikas. The chess player plays immediately before the player in red.",
+   "diff": "difficult",
+   "first": 51,
+   "last": 55
+  },
+  "P8": {
+   "directions": "Seven speakers (Anil, Bela, Charu, Deven, Esha, Firoz and Geeta) speak one after the other, from first to seventh. <b>Clues:</b> Deven speaks second or third. Exactly two persons speak between Deven and Esha. Firoz speaks somewhere before Geeta. Anil speaks somewhere before Deven.",
+   "diff": "difficult",
+   "first": 56,
+   "last": 60
+  }
+ },
+ "easy_text": "One letter, one equation.",
+ "note": ""
+}

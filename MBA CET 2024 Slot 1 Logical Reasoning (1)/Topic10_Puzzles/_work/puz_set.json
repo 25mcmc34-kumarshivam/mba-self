@@ -1,0 +1,2762 @@
+[
+ {
+  "diff": "easy",
+  "concept": "number puzzle: pages and gaps",
+  "fmt": "numbers",
+  "stem": "Lamp posts stand 5 m apart along a straight path of 60 m, with one at each end. How many lamp posts are there?",
+  "correct": "13",
+  "wrong": [
+   [
+    "12",
+    "counts the gaps"
+   ],
+   [
+    "11",
+    "leaves out both ends"
+   ],
+   [
+    "14",
+    "adds 2"
+   ],
+   [
+    "24",
+    "counts both sides of the path"
+   ]
+  ],
+  "method": "60 ÷ 5 = 12 gaps, so 13 posts.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "13",
+   "B": "12",
+   "C": "24",
+   "D": "11",
+   "E": "14"
+  },
+  "why": {
+   "B": "counts the gaps",
+   "C": "counts both sides of the path",
+   "D": "leaves out both ends",
+   "E": "adds 2"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "number puzzle: sum and difference",
+  "fmt": "numbers",
+  "stem": "A pen and a notebook cost ₹65. The notebook costs ₹35 more than the pen. What is the price of the pen in rupees?",
+  "correct": "15",
+  "wrong": [
+   [
+    "30",
+    "takes 65 − 35 and does not halve"
+   ],
+   [
+    "50",
+    "is the price of the notebook"
+   ],
+   [
+    "35",
+    "is only the difference"
+   ],
+   [
+    "20",
+    "wrong halving"
+   ]
+  ],
+  "method": "65 − 35 = 30, 30 ÷ 2 = 15.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "50",
+   "B": "20",
+   "C": "35",
+   "D": "30",
+   "E": "15"
+  },
+  "why": {
+   "A": "is the price of the notebook",
+   "B": "wrong halving",
+   "C": "is only the difference",
+   "D": "takes 65 − 35 and does not halve"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "number puzzle: cuts and pieces",
+  "fmt": "numbers",
+  "stem": "A carpenter needs 4 minutes to saw through a log once. How many minutes does it take to saw the log into 6 parts?",
+  "correct": "20",
+  "wrong": [
+   [
+    "24",
+    "counts 6 cuts"
+   ],
+   [
+    "28",
+    "counts 7 cuts"
+   ],
+   [
+    "16",
+    "counts 4 cuts"
+   ],
+   [
+    "10",
+    "adds 4 and 6"
+   ]
+  ],
+  "method": "6 parts need 5 cuts, 5 × 4 = 20 minutes.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "10",
+   "B": "28",
+   "C": "20",
+   "D": "24",
+   "E": "16"
+  },
+  "why": {
+   "A": "adds 4 and 6",
+   "B": "counts 7 cuts",
+   "D": "counts 6 cuts",
+   "E": "counts 4 cuts"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "number puzzle: ages in steps",
+  "fmt": "numbers",
+  "stem": "Three cousins are 2 years apart in age and their ages add up to 36. How old is the eldest?",
+  "correct": "14",
+  "wrong": [
+   [
+    "12",
+    "is the middle one"
+   ],
+   [
+    "10",
+    "is the youngest"
+   ],
+   [
+    "16",
+    "adds 4 to the middle age"
+   ],
+   [
+    "18",
+    "halves the sum"
+   ]
+  ],
+  "method": "The middle one is 36 ÷ 3 = 12, the eldest 12 + 2 = 14.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "12",
+   "B": "10",
+   "C": "16",
+   "D": "14",
+   "E": "18"
+  },
+  "why": {
+   "A": "is the middle one",
+   "B": "is the youngest",
+   "C": "adds 4 to the middle age",
+   "E": "halves the sum"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "number puzzle: pages and gaps",
+  "fmt": "numbers",
+  "stem": "A book is open and the two page numbers in sight add up to 137. What is the larger page number?",
+  "correct": "69",
+  "wrong": [
+   [
+    "68",
+    "is the smaller page number"
+   ],
+   [
+    "70",
+    "adds 1 once more"
+   ],
+   [
+    "67",
+    "takes 1 away too often"
+   ],
+   [
+    "138",
+    "adds 1 to the sum"
+   ]
+  ],
+  "method": "The pages are 68 and 69: (137 + 1) ÷ 2 = 69.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "69",
+   "B": "68",
+   "C": "138",
+   "D": "70",
+   "E": "67"
+  },
+  "why": {
+   "B": "is the smaller page number",
+   "C": "adds 1 to the sum",
+   "D": "adds 1 once more",
+   "E": "takes 1 away too often"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "number puzzle: steps backwards",
+  "fmt": "numbers",
+  "stem": "Three times a number, less 8, is 52. Find the number.",
+  "correct": "20",
+  "wrong": [
+   [
+    "60",
+    "does not divide by 3"
+   ],
+   [
+    "44",
+    "takes 8 away once more"
+   ],
+   [
+    "17",
+    "divides 52 by 3 and ignores the 8"
+   ],
+   [
+    "15",
+    "takes 8 away and divides by 3"
+   ]
+  ],
+  "method": "52 + 8 = 60, 60 ÷ 3 = 20.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "15",
+   "B": "60",
+   "C": "44",
+   "D": "20",
+   "E": "17"
+  },
+  "why": {
+   "A": "takes 8 away and divides by 3",
+   "B": "does not divide by 3",
+   "C": "takes 8 away once more",
+   "E": "divides 52 by 3 and ignores the 8"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "number puzzle: ages in steps",
+  "fmt": "numbers",
+  "stem": "Four brothers were born 3 years apart. Their ages add up to 50. How old is the youngest?",
+  "correct": "8",
+  "wrong": [
+   [
+    "11",
+    "is the second"
+   ],
+   [
+    "17",
+    "is the eldest"
+   ],
+   [
+    "12",
+    "shares the sum equally"
+   ],
+   [
+    "14",
+    "is the third"
+   ]
+  ],
+  "method": "y + (y + 3) + (y + 6) + (y + 9) = 50, so 4y = 32 and y = 8.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "11",
+   "B": "17",
+   "C": "14",
+   "D": "12",
+   "E": "8"
+  },
+  "why": {
+   "A": "is the second",
+   "B": "is the eldest",
+   "C": "is the third",
+   "D": "shares the sum equally"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "number puzzle: cuts and pieces",
+  "fmt": "numbers",
+  "stem": "A ribbon is cut into 12 pieces. How many cuts are made?",
+  "correct": "11",
+  "wrong": [
+   [
+    "12",
+    "takes one cut for every piece"
+   ],
+   [
+    "13",
+    "adds 1 instead of taking 1 away"
+   ],
+   [
+    "10",
+    "takes 2 away"
+   ],
+   [
+    "24",
+    "two cuts for every piece"
+   ]
+  ],
+  "method": "One cut gives two pieces, so cuts = pieces − 1 = 11.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "12",
+   "B": "13",
+   "C": "10",
+   "D": "11",
+   "E": "24"
+  },
+  "why": {
+   "A": "takes one cut for every piece",
+   "B": "adds 1 instead of taking 1 away",
+   "C": "takes 2 away",
+   "E": "two cuts for every piece"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "number puzzle: steps backwards",
+  "fmt": "numbers",
+  "stem": "Meena thinks of a number, doubles it, adds 9 and gets 47. What is her number?",
+  "correct": "19",
+  "wrong": [
+   [
+    "28",
+    "adds 9 before halving"
+   ],
+   [
+    "38",
+    "does not halve"
+   ],
+   [
+    "23",
+    "halves 47 and ignores the 9"
+   ],
+   [
+    "56",
+    "adds 9 instead of taking it away"
+   ]
+  ],
+  "method": "47 − 9 = 38, 38 ÷ 2 = 19.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "19",
+   "B": "23",
+   "C": "56",
+   "D": "28",
+   "E": "38"
+  },
+  "why": {
+   "B": "halves 47 and ignores the 9",
+   "C": "adds 9 instead of taking it away",
+   "D": "adds 9 before halving",
+   "E": "does not halve"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "number puzzle: sum and difference",
+  "fmt": "numbers",
+  "stem": "Two sisters have 46 beads together. Rani has 8 more than Tina. How many beads has Tina?",
+  "correct": "19",
+  "wrong": [
+   [
+    "27",
+    "is the number of Rani"
+   ],
+   [
+    "23",
+    "shares equally and ignores the 8"
+   ],
+   [
+    "15",
+    "takes 8 away from the half"
+   ],
+   [
+    "38",
+    "takes 8 away and does not halve"
+   ]
+  ],
+  "method": "46 − 8 = 38, 38 ÷ 2 = 19.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "23",
+   "B": "38",
+   "C": "19",
+   "D": "27",
+   "E": "15"
+  },
+  "why": {
+   "A": "shares equally and ignores the 8",
+   "B": "takes 8 away and does not halve",
+   "D": "is the number of Rani",
+   "E": "takes 8 away from the half"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number puzzle: legs on the ground",
+  "fmt": "numbers",
+  "stem": "A shepherd boy, his sheep and his 2 dogs stand in a field; the boy sits on a rock with his feet in the air. There are 96 feet on the ground. How many sheep are there?",
+  "correct": "22",
+  "wrong": [
+   [
+    "24",
+    "forgets the dogs"
+   ],
+   [
+    "23",
+    "takes only one dog away"
+   ],
+   [
+    "21",
+    "takes the boy away as well"
+   ],
+   [
+    "20",
+    "takes the dogs away twice"
+   ]
+  ],
+  "method": "96 ÷ 4 = 24 animals, 24 − 2 dogs = 22 sheep.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "24",
+   "B": "22",
+   "C": "23",
+   "D": "21",
+   "E": "20"
+  },
+  "why": {
+   "A": "forgets the dogs",
+   "C": "takes only one dog away",
+   "D": "takes the boy away as well",
+   "E": "takes the dogs away twice"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number puzzle: up and down",
+  "fmt": "numbers",
+  "stem": "A snail climbs 5 m up a wall of 23 m every day and slides 2 m down every night. On which day does it reach the top?",
+  "correct": "7",
+  "wrong": [
+   [
+    "8",
+    "divides 23 by 3 and forgets that there is no slide after the top"
+   ],
+   [
+    "6",
+    "reaches 18 m only and stops there"
+   ],
+   [
+    "5",
+    "divides 23 by 5 only"
+   ],
+   [
+    "12",
+    "wrong gain per day"
+   ]
+  ],
+  "method": "After 6 days and nights it is at 18 m. On day 7 it climbs 5 m and is at 23 m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "6",
+   "B": "5",
+   "C": "12",
+   "D": "8",
+   "E": "7"
+  },
+  "why": {
+   "A": "reaches 18 m only and stops there",
+   "B": "divides 23 by 5 only",
+   "C": "wrong gain per day",
+   "D": "divides 23 by 3 and forgets that there is no slide after the top"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number puzzle: give and take",
+  "fmt": "numbers",
+  "stem": "Farah has 3 times as many stamps as Gauri. If Farah gives 20 stamps to Gauri, both have the same number. How many stamps has Farah?",
+  "correct": "60",
+  "wrong": [
+   [
+    "20",
+    "is the number of Gauri"
+   ],
+   [
+    "40",
+    "is the number of each after the gift"
+   ],
+   [
+    "30",
+    "takes the difference as 20"
+   ],
+   [
+    "80",
+    "is the total"
+   ]
+  ],
+  "method": "The difference is 2 × 20 = 40 = 2 × Gauri's number, so Gauri has 20 and Farah 60.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "30",
+   "B": "60",
+   "C": "20",
+   "D": "40",
+   "E": "80"
+  },
+  "why": {
+   "A": "takes the difference as 20",
+   "C": "is the number of Gauri",
+   "D": "is the number of each after the gift",
+   "E": "is the total"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number puzzle: heads and legs",
+  "fmt": "numbers",
+  "stem": "A farmer counts 30 heads and 84 legs among his hens and goats. How many goats has he?",
+  "correct": "12",
+  "wrong": [
+   [
+    "18",
+    "is the number of hens"
+   ],
+   [
+    "24",
+    "takes 84 − 60 and does not halve"
+   ],
+   [
+    "21",
+    "divides 84 by 4"
+   ],
+   [
+    "14",
+    "wrong division"
+   ]
+  ],
+  "method": "If all were hens: 60 legs. 24 legs more, 2 per goat: 12 goats.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "21",
+   "B": "18",
+   "C": "14",
+   "D": "12",
+   "E": "24"
+  },
+  "why": {
+   "A": "divides 84 by 4",
+   "B": "is the number of hens",
+   "C": "wrong division",
+   "E": "takes 84 − 60 and does not halve"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number puzzle: handshakes and matches",
+  "fmt": "numbers",
+  "stem": "At a meeting every person shakes hands once with every other person. There are 66 handshakes. How many persons are there?",
+  "correct": "12",
+  "wrong": [
+   [
+    "11",
+    "is the number of hands shaken by one person"
+   ],
+   [
+    "13",
+    "adds 1"
+   ],
+   [
+    "33",
+    "halves 66"
+   ],
+   [
+    "22",
+    "divides 66 by 3"
+   ]
+  ],
+  "method": "n(n − 1) ÷ 2 = 66, so n(n − 1) = 132 = 12 × 11.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "22",
+   "B": "33",
+   "C": "12",
+   "D": "13",
+   "E": "11"
+  },
+  "why": {
+   "A": "divides 66 by 3",
+   "B": "halves 66",
+   "D": "adds 1",
+   "E": "is the number of hands shaken by one person"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number puzzle: heads and legs",
+  "fmt": "numbers",
+  "stem": "In a parking place there are only cars and motorbikes: 26 vehicles with 76 wheels, spare wheels not counted. How many motorbikes are there?",
+  "correct": "14",
+  "wrong": [
+   [
+    "12",
+    "is the number of cars"
+   ],
+   [
+    "24",
+    "is the number of wheels above 52"
+   ],
+   [
+    "19",
+    "divides 76 by 4"
+   ],
+   [
+    "13",
+    "takes half of the vehicles"
+   ]
+  ],
+  "method": "If all were motorbikes: 52 wheels. 24 more, 2 per car: 12 cars, so 14 motorbikes.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "13",
+   "B": "14",
+   "C": "24",
+   "D": "12",
+   "E": "19"
+  },
+  "why": {
+   "A": "takes half of the vehicles",
+   "C": "is the number of wheels above 52",
+   "D": "is the number of cars",
+   "E": "divides 76 by 4"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number puzzle: give and take",
+  "fmt": "numbers",
+  "stem": "Amar says to Bimal: 'Give me 5 marbles and we have the same number.' Bimal answers: 'Give me 5 and I have twice as many as you.' How many marbles has Amar?",
+  "correct": "25",
+  "wrong": [
+   [
+    "35",
+    "is the number of Bimal"
+   ],
+   [
+    "20",
+    "is the number of Amar after giving 5"
+   ],
+   [
+    "30",
+    "is the equal number after the first exchange"
+   ],
+   [
+    "40",
+    "is the number of Bimal after getting 5"
+   ]
+  ],
+  "method": "Bimal = Amar + 10. Amar + 10 + 5 = 2(Amar − 5), so Amar = 25.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "30",
+   "B": "25",
+   "C": "20",
+   "D": "40",
+   "E": "35"
+  },
+  "why": {
+   "A": "is the equal number after the first exchange",
+   "C": "is the number of Amar after giving 5",
+   "D": "is the number of Bimal after getting 5",
+   "E": "is the number of Bimal"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number puzzle: handshakes and matches",
+  "fmt": "numbers",
+  "stem": "In a knock-out tournament one lost match puts a player out. 45 players take part. How many matches are needed to find the winner?",
+  "correct": "44",
+  "wrong": [
+   [
+    "45",
+    "takes one match for every player"
+   ],
+   [
+    "22",
+    "counts the first round only"
+   ],
+   [
+    "43",
+    "takes 2 away"
+   ],
+   [
+    "990",
+    "lets every player meet every other player"
+   ]
+  ],
+  "method": "Every match puts out one player; 44 players must go out.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "990",
+   "B": "45",
+   "C": "43",
+   "D": "44",
+   "E": "22"
+  },
+  "why": {
+   "A": "lets every player meet every other player",
+   "B": "takes one match for every player",
+   "C": "takes 2 away",
+   "E": "counts the first round only"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number puzzle: legs on the ground",
+  "fmt": "numbers",
+  "stem": "Some riders, each with one camel, cross a plain. A third of the riders sit on their camels and the others walk beside them. There are 80 legs on the ground. How many camels are there?",
+  "correct": "15",
+  "wrong": [
+   [
+    "20",
+    "counts the legs of the camels only"
+   ],
+   [
+    "13",
+    "lets all riders walk: 80 ÷ 6 is about 13"
+   ],
+   [
+    "10",
+    "is the number of riders who walk"
+   ],
+   [
+    "30",
+    "counts camels and riders"
+   ]
+  ],
+  "method": "For 3 camels: 12 legs and 2 walking riders with 4 legs = 16 legs. 80 ÷ 16 = 5 groups of 3 = 15 camels.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "30",
+   "B": "13",
+   "C": "15",
+   "D": "10",
+   "E": "20"
+  },
+  "why": {
+   "A": "counts camels and riders",
+   "B": "lets all riders walk: 80 ÷ 6 is about 13",
+   "D": "is the number of riders who walk",
+   "E": "counts the legs of the camels only"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number puzzle: up and down",
+  "fmt": "numbers",
+  "stem": "A tank holds 40 litres and is empty. Every hour 9 litres are poured in at once and then 4 litres leak out. In which hour is the tank full for the first time?",
+  "correct": "8",
+  "wrong": [
+   [
+    "5",
+    "divides 40 by 9 only"
+   ],
+   [
+    "7",
+    "stops at 35 litres before pouring"
+   ],
+   [
+    "9",
+    "adds an hour"
+   ],
+   [
+    "10",
+    "adds two hours"
+   ]
+  ],
+  "method": "After 7 hours there are 35 litres. In hour 8 9 litres come in: 35 + 9 is more than 40.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "8",
+   "B": "7",
+   "C": "9",
+   "D": "5",
+   "E": "10"
+  },
+  "why": {
+   "B": "stops at 35 litres before pouring",
+   "C": "adds an hour",
+   "D": "divides 40 by 9 only",
+   "E": "adds two hours"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "order of six halls: possible order",
+  "fmt": "names",
+  "stem": "Which of the following could be the order, from the first to the last?",
+  "correct": "Dolls, Enamel, Bronze, Coins, Fossils, Armour",
+  "wrong": [
+   [
+    "Fossils, Coins, Enamel, Armour, Bronze, Dolls",
+    "breaks the clue 'Exactly three halls come between Enamel and Armour'"
+   ],
+   [
+    "Coins, Armour, Dolls, Bronze, Fossils, Enamel",
+    "breaks the clue 'Fossils comes somewhere before Armour'"
+   ],
+   [
+    "Fossils, Armour, Coins, Bronze, Dolls, Enamel",
+    "breaks the clue 'Coins comes somewhere before Armour'"
+   ],
+   [
+    "Bronze, Enamel, Fossils, Dolls, Coins, Armour",
+    "breaks the clue 'At least one hall comes between Fossils and Dolls'"
+   ]
+  ],
+  "method": "Test every clue on each option; only this order breaks none.",
+  "set": "P1",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Coins, Armour, Dolls, Bronze, Fossils, Enamel",
+   "B": "Dolls, Enamel, Bronze, Coins, Fossils, Armour",
+   "C": "Bronze, Enamel, Fossils, Dolls, Coins, Armour",
+   "D": "Fossils, Coins, Enamel, Armour, Bronze, Dolls",
+   "E": "Fossils, Armour, Coins, Bronze, Dolls, Enamel"
+  },
+  "why": {
+   "A": "breaks the clue 'Fossils comes somewhere before Armour'",
+   "C": "breaks the clue 'At least one hall comes between Fossils and Dolls'",
+   "D": "breaks the clue 'Exactly three halls come between Enamel and Armour'",
+   "E": "breaks the clue 'Coins comes somewhere before Armour'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "order of six halls: except after",
+  "fmt": "names",
+  "stem": "Any of these could come immediately after Fossils except:",
+  "correct": "Dolls",
+  "wrong": [
+   [
+    "Armour",
+    "possible: Enamel, Bronze, Coins, Fossils, Armour, Dolls"
+   ],
+   [
+    "Bronze",
+    "possible: Enamel, Fossils, Bronze, Coins, Armour, Dolls"
+   ],
+   [
+    "Coins",
+    "possible: Enamel, Bronze, Fossils, Coins, Armour, Dolls"
+   ],
+   [
+    "Enamel",
+    "possible: Fossils, Enamel, Bronze, Coins, Dolls, Armour"
+   ]
+  ],
+  "method": "24 orders fit the clues. In none of them Dolls comes immediately after Fossils.",
+  "set": "P1",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Bronze",
+   "B": "Armour",
+   "C": "Enamel",
+   "D": "Dolls",
+   "E": "Coins"
+  },
+  "why": {
+   "A": "possible: Enamel, Fossils, Bronze, Coins, Armour, Dolls",
+   "B": "possible: Enamel, Bronze, Coins, Fossils, Armour, Dolls",
+   "C": "possible: Fossils, Enamel, Bronze, Coins, Dolls, Armour",
+   "E": "possible: Enamel, Bronze, Fossils, Coins, Armour, Dolls"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "order of six halls: statement that must be true",
+  "fmt": "statements",
+  "stem": "Which of the following must be true?",
+  "correct": "Enamel does not come fifth",
+  "wrong": [
+   [
+    "Enamel comes fourth",
+    "fails in the order Enamel, Bronze, Coins, Fossils, Armour, Dolls"
+   ],
+   [
+    "Enamel comes immediately before Bronze",
+    "fails in the order Enamel, Coins, Bronze, Fossils, Armour, Dolls, which fits all clues"
+   ],
+   [
+    "Armour comes fourth",
+    "fails in the order Enamel, Bronze, Coins, Fossils, Armour, Dolls"
+   ],
+   [
+    "Fossils comes immediately before Bronze",
+    "fails in the order Enamel, Bronze, Coins, Fossils, Armour, Dolls, which fits all clues"
+   ]
+  ],
+  "method": "24 orders fit the clues. In all of them this statement holds.",
+  "set": "P1",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Enamel comes fourth",
+   "B": "Enamel does not come fifth",
+   "C": "Fossils comes immediately before Bronze",
+   "D": "Enamel comes immediately before Bronze",
+   "E": "Armour comes fourth"
+  },
+  "why": {
+   "A": "fails in the order Enamel, Bronze, Coins, Fossils, Armour, Dolls",
+   "C": "fails in the order Enamel, Bronze, Coins, Fossils, Armour, Dolls, which fits all clues",
+   "D": "fails in the order Enamel, Coins, Bronze, Fossils, Armour, Dolls, which fits all clues",
+   "E": "fails in the order Enamel, Bronze, Coins, Fossils, Armour, Dolls"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "order of six halls: extra condition: place (at)",
+  "fmt": "names",
+  "stem": "If Fossils comes first, in which place must Armour come?",
+  "correct": "Sixth",
+  "wrong": [
+   [
+    "First",
+    "breaks the clues"
+   ],
+   [
+    "Second",
+    "breaks the clues"
+   ],
+   [
+    "Third",
+    "breaks the clues"
+   ],
+   [
+    "Fifth",
+    "possible only without the extra condition"
+   ]
+  ],
+  "method": "With this condition 6 orders remain, for example Fossils, Enamel, Bronze, Coins, Dolls, Armour. Armour comes sixth in all of them.",
+  "set": "P1",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Third",
+   "B": "First",
+   "C": "Second",
+   "D": "Fifth",
+   "E": "Sixth"
+  },
+  "why": {
+   "A": "breaks the clues",
+   "B": "breaks the clues",
+   "C": "breaks the clues",
+   "D": "possible only without the extra condition"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "order of six halls: extra condition: person (gap)",
+  "fmt": "names",
+  "stem": "If exactly three halls come between Coins and Fossils, which hall must come second?",
+  "correct": "Enamel",
+  "wrong": [
+   [
+    "Armour",
+    "comes sixth in this case"
+   ],
+   [
+    "Bronze",
+    "never comes second with this condition"
+   ],
+   [
+    "Coins",
+    "never comes second with this condition"
+   ],
+   [
+    "Dolls",
+    "never comes second with this condition"
+   ]
+  ],
+  "method": "With this condition 3 orders remain, for example Fossils, Enamel, Bronze, Dolls, Coins, Armour. Enamel comes second in all of them.",
+  "set": "P1",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Dolls",
+   "B": "Coins",
+   "C": "Enamel",
+   "D": "Bronze",
+   "E": "Armour"
+  },
+  "why": {
+   "A": "never comes second with this condition",
+   "B": "never comes second with this condition",
+   "D": "never comes second with this condition",
+   "E": "comes sixth in this case"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "talks in a week: who at",
+  "fmt": "names",
+  "stem": "Who speaks on Thursday?",
+  "correct": "Elina",
+  "wrong": [
+   [
+    "Asha",
+    "Asha speaks on Friday"
+   ],
+   [
+    "Bimal",
+    "Bimal speaks on Monday"
+   ],
+   [
+    "Chitra",
+    "Chitra speaks on Saturday"
+   ],
+   [
+    "Dinesh",
+    "Dinesh speaks on Wednesday"
+   ]
+  ],
+  "method": "Arrangement: Monday: Bimal; Tuesday: Farid; Wednesday: Dinesh; Thursday: Elina; Friday: Asha; Saturday: Chitra.",
+  "set": "P2",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Asha",
+   "B": "Elina",
+   "C": "Bimal",
+   "D": "Chitra",
+   "E": "Dinesh"
+  },
+  "why": {
+   "A": "Asha speaks on Friday",
+   "C": "Bimal speaks on Monday",
+   "D": "Chitra speaks on Saturday",
+   "E": "Dinesh speaks on Wednesday"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "talks in a week: when",
+  "fmt": "names",
+  "stem": "On which day does Asha speak?",
+  "correct": "Friday",
+  "wrong": [
+   [
+    "Wednesday",
+    "Dinesh speaks on Wednesday"
+   ],
+   [
+    "Tuesday",
+    "Farid speaks on Tuesday"
+   ],
+   [
+    "Thursday",
+    "Elina speaks on Thursday"
+   ],
+   [
+    "Monday",
+    "Bimal speaks on Monday"
+   ]
+  ],
+  "method": "Arrangement: Monday: Bimal; Tuesday: Farid; Wednesday: Dinesh; Thursday: Elina; Friday: Asha; Saturday: Chitra.",
+  "set": "P2",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Friday",
+   "B": "Wednesday",
+   "C": "Monday",
+   "D": "Thursday",
+   "E": "Tuesday"
+  },
+  "why": {
+   "B": "Dinesh speaks on Wednesday",
+   "C": "Bimal speaks on Monday",
+   "D": "Elina speaks on Thursday",
+   "E": "Farid speaks on Tuesday"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "talks in a week: between",
+  "fmt": "names",
+  "stem": "How many persons speak between Asha and Dinesh?",
+  "correct": "1",
+  "wrong": [
+   [
+    "2",
+    "subtracts the two places and forgets to take 1 away"
+   ],
+   [
+    "0",
+    "leaves out one more"
+   ],
+   [
+    "3",
+    "counts both ends"
+   ],
+   [
+    "4",
+    "adds where it must subtract"
+   ]
+  ],
+  "method": "Arrangement: Monday: Bimal; Tuesday: Farid; Wednesday: Dinesh; Thursday: Elina; Friday: Asha; Saturday: Chitra.",
+  "set": "P2",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "3",
+   "B": "0",
+   "C": "1",
+   "D": "2",
+   "E": "4"
+  },
+  "why": {
+   "A": "counts both ends",
+   "B": "leaves out one more",
+   "D": "subtracts the two places and forgets to take 1 away",
+   "E": "adds where it must subtract"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "talks in a week: statement false",
+  "fmt": "statements",
+  "stem": "Which statement is false?",
+  "correct": "No person speaks between Chitra and Farid",
+  "wrong": [
+   [
+    "Bimal speaks on Monday or on Tuesday",
+    "true in this arrangement"
+   ],
+   [
+    "Chitra speaks on Saturday",
+    "true in this arrangement"
+   ],
+   [
+    "Farid does not speak on Wednesday",
+    "true in this arrangement"
+   ],
+   [
+    "Asha speaks on Friday or on Saturday",
+    "true in this arrangement"
+   ]
+  ],
+  "method": "Arrangement: Monday: Bimal; Tuesday: Farid; Wednesday: Dinesh; Thursday: Elina; Friday: Asha; Saturday: Chitra. Not true: Chitra speaks on Saturday and Farid speaks on Tuesday.",
+  "set": "P2",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Farid does not speak on Wednesday",
+   "B": "Asha speaks on Friday or on Saturday",
+   "C": "No person speaks between Chitra and Farid",
+   "D": "Bimal speaks on Monday or on Tuesday",
+   "E": "Chitra speaks on Saturday"
+  },
+  "why": {
+   "A": "true in this arrangement",
+   "B": "true in this arrangement",
+   "D": "true in this arrangement",
+   "E": "true in this arrangement"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "talks in a week: exchange",
+  "fmt": "names",
+  "stem": "If Elina and Farid change places, who speaks immediately after Farid?",
+  "correct": "Asha",
+  "wrong": [
+   [
+    "Dinesh",
+    "is next on the other side"
+   ],
+   [
+    "Bimal",
+    "speaks on Monday after the change"
+   ],
+   [
+    "Chitra",
+    "speaks on Saturday after the change"
+   ],
+   [
+    "Elina",
+    "speaks on Tuesday after the change"
+   ]
+  ],
+  "method": "Arrangement: Monday: Bimal; Tuesday: Farid; Wednesday: Dinesh; Thursday: Elina; Friday: Asha; Saturday: Chitra. After the change: Bimal, Elina, Dinesh, Farid, Asha, Chitra.",
+  "set": "P2",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Bimal",
+   "B": "Elina",
+   "C": "Dinesh",
+   "D": "Asha",
+   "E": "Chitra"
+  },
+  "why": {
+   "A": "speaks on Monday after the change",
+   "B": "speaks on Tuesday after the change",
+   "C": "is next on the other side",
+   "E": "speaks on Saturday after the change"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "five floors with pets: feature: pet",
+  "fmt": "names",
+  "stem": "Which pet does the family who lives on floor 4 own?",
+  "correct": "dog",
+  "wrong": [
+   [
+    "cat",
+    "goes with Joshi"
+   ],
+   [
+    "parrot",
+    "goes with Kulkarni"
+   ],
+   [
+    "rabbit",
+    "goes with Hegde"
+   ],
+   [
+    "turtle",
+    "goes with Gokhale"
+   ]
+  ],
+  "method": "Arrangement: Floor 1: Gokhale (turtle); Floor 2: Kulkarni (parrot); Floor 3: Hegde (rabbit); Floor 4: Iyer (dog); Floor 5: Joshi (cat).",
+  "set": "P3",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "turtle",
+   "B": "parrot",
+   "C": "rabbit",
+   "D": "cat",
+   "E": "dog"
+  },
+  "why": {
+   "A": "goes with Gokhale",
+   "B": "goes with Kulkarni",
+   "C": "goes with Hegde",
+   "D": "goes with Joshi"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "five floors with pets: person of a feature: pet",
+  "fmt": "names",
+  "stem": "Which family owns the turtle?",
+  "correct": "Gokhale",
+  "wrong": [
+   [
+    "Hegde",
+    "Hegde owns the rabbit"
+   ],
+   [
+    "Iyer",
+    "Iyer owns the dog"
+   ],
+   [
+    "Joshi",
+    "Joshi owns the cat"
+   ],
+   [
+    "Kulkarni",
+    "Kulkarni owns the parrot"
+   ]
+  ],
+  "method": "Arrangement: Floor 1: Gokhale (turtle); Floor 2: Kulkarni (parrot); Floor 3: Hegde (rabbit); Floor 4: Iyer (dog); Floor 5: Joshi (cat).",
+  "set": "P3",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Iyer",
+   "B": "Joshi",
+   "C": "Gokhale",
+   "D": "Kulkarni",
+   "E": "Hegde"
+  },
+  "why": {
+   "A": "Iyer owns the dog",
+   "B": "Joshi owns the cat",
+   "D": "Kulkarni owns the parrot",
+   "E": "Hegde owns the rabbit"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "five floors with pets: next after",
+  "fmt": "names",
+  "stem": "Which family lives immediately above Gokhale?",
+  "correct": "Kulkarni",
+  "wrong": [
+   [
+    "Hegde",
+    "Hegde lives on floor 3"
+   ],
+   [
+    "Iyer",
+    "Iyer lives on floor 4"
+   ],
+   [
+    "Joshi",
+    "Joshi lives on floor 5"
+   ],
+   [
+    "Gokhale",
+    "is the one named in the question"
+   ]
+  ],
+  "method": "Arrangement: Floor 1: Gokhale (turtle); Floor 2: Kulkarni (parrot); Floor 3: Hegde (rabbit); Floor 4: Iyer (dog); Floor 5: Joshi (cat).",
+  "set": "P3",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Joshi",
+   "B": "Gokhale",
+   "C": "Iyer",
+   "D": "Hegde",
+   "E": "Kulkarni"
+  },
+  "why": {
+   "A": "Joshi lives on floor 5",
+   "B": "is the one named in the question",
+   "C": "Iyer lives on floor 4",
+   "D": "Hegde lives on floor 3"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "five floors with pets: statement true",
+  "fmt": "statements",
+  "stem": "Which statement is true?",
+  "correct": "Exactly one family lives between Hegde and the family with the turtle",
+  "wrong": [
+   [
+    "Joshi lives on floor 4",
+    "not true: Joshi lives on floor 5"
+   ],
+   [
+    "Kulkarni owns the cat",
+    "not true: Kulkarni lives on floor 2 and the family with the cat is Joshi, who lives on floor 5"
+   ],
+   [
+    "The family with the parrot lives somewhere below the family with the turtle",
+    "not true: the family with the parrot is Kulkarni, who lives on floor 2 and the family with the turtle is Gokhale, who lives on floor 1"
+   ],
+   [
+    "Exactly one family lives between Gokhale and the family with the turtle",
+    "not true: Gokhale lives on floor 1 and the family with the turtle is Gokhale, who lives on floor 1"
+   ]
+  ],
+  "method": "Arrangement: Floor 1: Gokhale (turtle); Floor 2: Kulkarni (parrot); Floor 3: Hegde (rabbit); Floor 4: Iyer (dog); Floor 5: Joshi (cat).",
+  "set": "P3",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Exactly one family lives between Hegde and the family with the turtle",
+   "B": "Exactly one family lives between Gokhale and the family with the turtle",
+   "C": "Kulkarni owns the cat",
+   "D": "Joshi lives on floor 4",
+   "E": "The family with the parrot lives somewhere below the family with the turtle"
+  },
+  "why": {
+   "B": "not true: Gokhale lives on floor 1 and the family with the turtle is Gokhale, who lives on floor 1",
+   "C": "not true: Kulkarni lives on floor 2 and the family with the cat is Joshi, who lives on floor 5",
+   "D": "not true: Joshi lives on floor 5",
+   "E": "not true: the family with the parrot is Kulkarni, who lives on floor 2 and the family with the turtle is Gokhale, who lives on floor 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "five floors with pets: pair next to each other",
+  "fmt": "names",
+  "stem": "Which two families are directly next to each other?",
+  "correct": "Iyer and Joshi",
+  "wrong": [
+   [
+    "Gokhale and Hegde",
+    "1 between them"
+   ],
+   [
+    "Gokhale and Joshi",
+    "3 between them"
+   ],
+   [
+    "Iyer and Kulkarni",
+    "1 between them"
+   ],
+   [
+    "Joshi and Kulkarni",
+    "2 between them"
+   ]
+  ],
+  "method": "Arrangement: Floor 1: Gokhale (turtle); Floor 2: Kulkarni (parrot); Floor 3: Hegde (rabbit); Floor 4: Iyer (dog); Floor 5: Joshi (cat).",
+  "set": "P3",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Iyer and Kulkarni",
+   "B": "Joshi and Kulkarni",
+   "C": "Iyer and Joshi",
+   "D": "Gokhale and Joshi",
+   "E": "Gokhale and Hegde"
+  },
+  "why": {
+   "A": "1 between them",
+   "B": "2 between them",
+   "D": "3 between them",
+   "E": "1 between them"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "events in six months: number of orders",
+  "fmt": "names",
+  "stem": "How many different orders are possible?",
+  "correct": "10",
+  "wrong": [
+   [
+    "11",
+    "counts one order that breaks a clue"
+   ],
+   [
+    "9",
+    "misses one order"
+   ],
+   [
+    "20",
+    "counts every order twice"
+   ],
+   [
+    "12",
+    "counts two orders that break a clue"
+   ]
+  ],
+  "method": "The orders: Poetry, Opera, Music, Nature, Quiz, Rally; Poetry, Opera, Music, Nature, Rally, Quiz; Nature, Poetry, Opera, Music, Quiz, Rally; Nature, Poetry, Opera, Music, Rally, Quiz; Nature, Quiz, Opera, Music, Poetry, Rally; Nature, Rally, Opera, Music, Poetry, Quiz; Nature, Quiz, Opera, Music, Rally, Poetry; Nature, Rally, Opera, Music, Quiz, Poetry; Poetry, Nature, Quiz, Opera, Music, Rally; Poetry, Nature, Rally, Opera, Music, Quiz.",
+  "set": "P4",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "10",
+   "B": "11",
+   "C": "20",
+   "D": "9",
+   "E": "12"
+  },
+  "why": {
+   "B": "counts one order that breaks a clue",
+   "C": "counts every order twice",
+   "D": "misses one order",
+   "E": "counts two orders that break a clue"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "events in six months: statement that cannot be true",
+  "fmt": "statements",
+  "stem": "Which of the following cannot be true?",
+  "correct": "Rally takes place in January",
+  "wrong": [
+   [
+    "Exactly one event takes place between Nature and Rally",
+    "possible: Poetry, Opera, Music, Nature, Quiz, Rally"
+   ],
+   [
+    "Exactly one event takes place between Music and Rally",
+    "possible: Poetry, Opera, Music, Nature, Rally, Quiz"
+   ],
+   [
+    "No event takes place between Poetry and Nature",
+    "possible: Nature, Poetry, Opera, Music, Quiz, Rally"
+   ],
+   [
+    "Quiz takes place immediately before Rally",
+    "possible: Poetry, Opera, Music, Nature, Quiz, Rally"
+   ]
+  ],
+  "method": "10 orders fit the clues. In none of them this statement holds.",
+  "set": "P4",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "No event takes place between Poetry and Nature",
+   "B": "Exactly one event takes place between Music and Rally",
+   "C": "Exactly one event takes place between Nature and Rally",
+   "D": "Quiz takes place immediately before Rally",
+   "E": "Rally takes place in January"
+  },
+  "why": {
+   "A": "possible: Nature, Poetry, Opera, Music, Quiz, Rally",
+   "B": "possible: Poetry, Opera, Music, Nature, Rally, Quiz",
+   "C": "possible: Poetry, Opera, Music, Nature, Quiz, Rally",
+   "D": "possible: Poetry, Opera, Music, Nature, Quiz, Rally"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "events in six months: extra condition: person (gap)",
+  "fmt": "names",
+  "stem": "If exactly one event takes place between Nature and Quiz, which event must take place in May?",
+  "correct": "Rally",
+  "wrong": [
+   [
+    "Music",
+    "takes place in March in this case"
+   ],
+   [
+    "Nature",
+    "takes place in April in this case"
+   ],
+   [
+    "Opera",
+    "takes place in February in this case"
+   ],
+   [
+    "Poetry",
+    "takes place in January in this case"
+   ]
+  ],
+  "method": "With this condition 1 order remains, for example Poetry, Opera, Music, Nature, Rally, Quiz. Rally takes place in May in it.",
+  "set": "P4",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Opera",
+   "B": "Music",
+   "C": "Rally",
+   "D": "Poetry",
+   "E": "Nature"
+  },
+  "why": {
+   "A": "takes place in February in this case",
+   "B": "takes place in March in this case",
+   "D": "takes place in January in this case",
+   "E": "takes place in April in this case"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "events in six months: possible order",
+  "fmt": "names",
+  "stem": "Which of the following could be the order, from the first to the last?",
+  "correct": "Poetry, Opera, Music, Nature, Quiz, Rally",
+  "wrong": [
+   [
+    "Nature, Quiz, Opera, Poetry, Music, Rally",
+    "breaks the clue 'Opera takes place immediately before Music'"
+   ],
+   [
+    "Nature, Quiz, Rally, Opera, Music, Poetry",
+    "breaks the clue 'Exactly one event takes place between Nature and Opera'"
+   ],
+   [
+    "Quiz, Opera, Music, Nature, Poetry, Rally",
+    "breaks the clue 'Nature takes place somewhere before Quiz'"
+   ],
+   [
+    "Poetry, Rally, Opera, Music, Nature, Quiz",
+    "breaks the clue 'Nature takes place somewhere before Rally'"
+   ]
+  ],
+  "method": "Test every clue on each option; only this order breaks none.",
+  "set": "P4",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Poetry, Opera, Music, Nature, Quiz, Rally",
+   "B": "Quiz, Opera, Music, Nature, Poetry, Rally",
+   "C": "Nature, Quiz, Rally, Opera, Music, Poetry",
+   "D": "Nature, Quiz, Opera, Poetry, Music, Rally",
+   "E": "Poetry, Rally, Opera, Music, Nature, Quiz"
+  },
+  "why": {
+   "B": "breaks the clue 'Nature takes place somewhere before Quiz'",
+   "C": "breaks the clue 'Exactly one event takes place between Nature and Opera'",
+   "D": "breaks the clue 'Opera takes place immediately before Music'",
+   "E": "breaks the clue 'Nature takes place somewhere before Rally'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "events in six months: statement that must be true",
+  "fmt": "statements",
+  "stem": "Which of the following must be true?",
+  "correct": "Opera does not take place in January",
+  "wrong": [
+   [
+    "Exactly one event takes place between Music and Rally",
+    "fails in the order Poetry, Opera, Music, Nature, Quiz, Rally, which fits all clues"
+   ],
+   [
+    "Music takes place in February",
+    "fails in the order Poetry, Opera, Music, Nature, Quiz, Rally"
+   ],
+   [
+    "Exactly one event takes place between Quiz and Poetry",
+    "fails in the order Poetry, Opera, Music, Nature, Quiz, Rally, which fits all clues"
+   ],
+   [
+    "Music takes place somewhere before Quiz",
+    "fails in the order Nature, Quiz, Opera, Music, Poetry, Rally, which fits all clues"
+   ]
+  ],
+  "method": "10 orders fit the clues. In all of them this statement holds.",
+  "set": "P4",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Exactly one event takes place between Quiz and Poetry",
+   "B": "Exactly one event takes place between Music and Rally",
+   "C": "Music takes place somewhere before Quiz",
+   "D": "Opera does not take place in January",
+   "E": "Music takes place in February"
+  },
+  "why": {
+   "A": "fails in the order Poetry, Opera, Music, Nature, Quiz, Rally, which fits all clues",
+   "B": "fails in the order Poetry, Opera, Music, Nature, Quiz, Rally, which fits all clues",
+   "C": "fails in the order Nature, Quiz, Opera, Music, Poetry, Rally, which fits all clues",
+   "E": "fails in the order Poetry, Opera, Music, Nature, Quiz, Rally"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "friends, towns and jobs: feature: town",
+  "fmt": "names",
+  "stem": "From which town does the clerk come?",
+  "correct": "Bhopal",
+  "wrong": [
+   [
+    "Agra",
+    "goes with Manoj"
+   ],
+   [
+    "Cuttack",
+    "goes with Omkar"
+   ],
+   [
+    "Delhi",
+    "goes with Priya"
+   ],
+   [
+    "Erode",
+    "goes with Naina"
+   ]
+  ],
+  "method": "Arrangement: Lata: Bhopal, clerk; Manoj: Agra, baker; Naina: Erode, engineer; Omkar: Cuttack, dentist; Priya: Delhi, florist.",
+  "set": "P5",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Cuttack",
+   "B": "Delhi",
+   "C": "Erode",
+   "D": "Bhopal",
+   "E": "Agra"
+  },
+  "why": {
+   "A": "goes with Omkar",
+   "B": "goes with Priya",
+   "C": "goes with Naina",
+   "E": "goes with Manoj"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "friends, towns and jobs: feature: job",
+  "fmt": "names",
+  "stem": "What is the job of Naina?",
+  "correct": "engineer",
+  "wrong": [
+   [
+    "baker",
+    "goes with Manoj"
+   ],
+   [
+    "clerk",
+    "goes with Lata"
+   ],
+   [
+    "dentist",
+    "goes with Omkar"
+   ],
+   [
+    "florist",
+    "goes with Priya"
+   ]
+  ],
+  "method": "Arrangement: Lata: Bhopal, clerk; Manoj: Agra, baker; Naina: Erode, engineer; Omkar: Cuttack, dentist; Priya: Delhi, florist.",
+  "set": "P5",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "florist",
+   "B": "engineer",
+   "C": "clerk",
+   "D": "baker",
+   "E": "dentist"
+  },
+  "why": {
+   "A": "goes with Priya",
+   "C": "goes with Lata",
+   "D": "goes with Manoj",
+   "E": "goes with Omkar"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "friends, towns and jobs: person of a feature: town",
+  "fmt": "names",
+  "stem": "Who comes from Agra?",
+  "correct": "Manoj",
+  "wrong": [
+   [
+    "Lata",
+    "Lata comes from Bhopal"
+   ],
+   [
+    "Naina",
+    "Naina comes from Erode"
+   ],
+   [
+    "Omkar",
+    "Omkar comes from Cuttack"
+   ],
+   [
+    "Priya",
+    "Priya comes from Delhi"
+   ]
+  ],
+  "method": "Arrangement: Lata: Bhopal, clerk; Manoj: Agra, baker; Naina: Erode, engineer; Omkar: Cuttack, dentist; Priya: Delhi, florist.",
+  "set": "P5",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Manoj",
+   "B": "Priya",
+   "C": "Lata",
+   "D": "Naina",
+   "E": "Omkar"
+  },
+  "why": {
+   "B": "Priya comes from Delhi",
+   "C": "Lata comes from Bhopal",
+   "D": "Naina comes from Erode",
+   "E": "Omkar comes from Cuttack"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "friends, towns and jobs: person of a feature: job",
+  "fmt": "names",
+  "stem": "Who is the clerk?",
+  "correct": "Lata",
+  "wrong": [
+   [
+    "Manoj",
+    "Manoj is the baker"
+   ],
+   [
+    "Naina",
+    "Naina is the engineer"
+   ],
+   [
+    "Omkar",
+    "Omkar is the dentist"
+   ],
+   [
+    "Priya",
+    "Priya is the florist"
+   ]
+  ],
+  "method": "Arrangement: Lata: Bhopal, clerk; Manoj: Agra, baker; Naina: Erode, engineer; Omkar: Cuttack, dentist; Priya: Delhi, florist.",
+  "set": "P5",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Naina",
+   "B": "Omkar",
+   "C": "Manoj",
+   "D": "Priya",
+   "E": "Lata"
+  },
+  "why": {
+   "A": "Naina is the engineer",
+   "B": "Omkar is the dentist",
+   "C": "Manoj is the baker",
+   "D": "Priya is the florist"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "friends, towns and jobs: statement true",
+  "fmt": "statements",
+  "stem": "Which statement is true?",
+  "correct": "Naina comes from Erode",
+  "wrong": [
+   [
+    "Lata comes from Cuttack",
+    "not true: Lata comes from Bhopal and the friend from Cuttack is Omkar"
+   ],
+   [
+    "Manoj comes from Bhopal",
+    "not true: Manoj comes from Agra and the friend from Bhopal is Lata"
+   ],
+   [
+    "Lata comes from Delhi",
+    "not true: Lata comes from Bhopal and the friend from Delhi is Priya"
+   ],
+   [
+    "The friend from Cuttack is the clerk",
+    "not true: the friend from Cuttack is Omkar and the clerk is Lata"
+   ]
+  ],
+  "method": "Arrangement: Lata: Bhopal, clerk; Manoj: Agra, baker; Naina: Erode, engineer; Omkar: Cuttack, dentist; Priya: Delhi, florist.",
+  "set": "P5",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Naina comes from Erode",
+   "B": "Lata comes from Delhi",
+   "C": "The friend from Cuttack is the clerk",
+   "D": "Lata comes from Cuttack",
+   "E": "Manoj comes from Bhopal"
+  },
+  "why": {
+   "B": "not true: Lata comes from Bhopal and the friend from Delhi is Priya",
+   "C": "not true: the friend from Cuttack is Omkar and the clerk is Lata",
+   "D": "not true: Lata comes from Bhopal and the friend from Cuttack is Omkar",
+   "E": "not true: Manoj comes from Agra and the friend from Bhopal is Lata"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "stack of seven boxes: who at",
+  "fmt": "names",
+  "stem": "Which box stands first?",
+  "correct": "Grey",
+  "wrong": [
+   [
+    "Red",
+    "Red stands fifth"
+   ],
+   [
+    "Blue",
+    "Blue stands third"
+   ],
+   [
+    "Green",
+    "Green stands sixth"
+   ],
+   [
+    "White",
+    "White stands seventh"
+   ]
+  ],
+  "method": "Arrangement: First: Grey; Second: Pink; Third: Blue; Fourth: Black; Fifth: Red; Sixth: Green; Seventh: White.",
+  "set": "P6",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Green",
+   "B": "White",
+   "C": "Blue",
+   "D": "Grey",
+   "E": "Red"
+  },
+  "why": {
+   "A": "Green stands sixth",
+   "B": "White stands seventh",
+   "C": "Blue stands third",
+   "E": "Red stands fifth"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "stack of seven boxes: next before",
+  "fmt": "names",
+  "stem": "Which box stands immediately below Red?",
+  "correct": "Black",
+  "wrong": [
+   [
+    "Green",
+    "Green stands sixth (reads the direction the wrong way)"
+   ],
+   [
+    "Blue",
+    "Blue stands third"
+   ],
+   [
+    "White",
+    "White stands seventh"
+   ],
+   [
+    "Pink",
+    "Pink stands second"
+   ]
+  ],
+  "method": "Arrangement: First: Grey; Second: Pink; Third: Blue; Fourth: Black; Fifth: Red; Sixth: Green; Seventh: White.",
+  "set": "P6",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Green",
+   "B": "Pink",
+   "C": "Black",
+   "D": "Blue",
+   "E": "White"
+  },
+  "why": {
+   "A": "Green stands sixth (reads the direction the wrong way)",
+   "B": "Pink stands second",
+   "D": "Blue stands third",
+   "E": "White stands seventh"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "stack of seven boxes: between",
+  "fmt": "names",
+  "stem": "How many boxes stand between Blue and Grey?",
+  "correct": "1",
+  "wrong": [
+   [
+    "2",
+    "subtracts the two places and forgets to take 1 away"
+   ],
+   [
+    "0",
+    "leaves out one more"
+   ],
+   [
+    "3",
+    "counts both ends"
+   ],
+   [
+    "4",
+    "adds where it must subtract"
+   ]
+  ],
+  "method": "Arrangement: First: Grey; Second: Pink; Third: Blue; Fourth: Black; Fifth: Red; Sixth: Green; Seventh: White.",
+  "set": "P6",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "4",
+   "B": "1",
+   "C": "0",
+   "D": "2",
+   "E": "3"
+  },
+  "why": {
+   "A": "adds where it must subtract",
+   "C": "leaves out one more",
+   "D": "subtracts the two places and forgets to take 1 away",
+   "E": "counts both ends"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "stack of seven boxes: exchange",
+  "fmt": "names",
+  "stem": "If Green and Grey change places, which box stands immediately above Grey?",
+  "correct": "White",
+  "wrong": [
+   [
+    "Red",
+    "is next on the other side"
+   ],
+   [
+    "Pink",
+    "was there before the change"
+   ],
+   [
+    "Blue",
+    "stands third after the change"
+   ],
+   [
+    "Green",
+    "stands first after the change"
+   ]
+  ],
+  "method": "Arrangement: First: Grey; Second: Pink; Third: Blue; Fourth: Black; Fifth: Red; Sixth: Green; Seventh: White. After the change: Green, Pink, Blue, Black, Red, Grey, White.",
+  "set": "P6",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Green",
+   "B": "Pink",
+   "C": "Red",
+   "D": "Blue",
+   "E": "White"
+  },
+  "why": {
+   "A": "stands first after the change",
+   "B": "was there before the change",
+   "C": "is next on the other side",
+   "D": "stands third after the change"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "stack of seven boxes: pair next to each other",
+  "fmt": "names",
+  "stem": "Which two boxes are directly next to each other?",
+  "correct": "Blue and Black",
+  "wrong": [
+   [
+    "Green and Black",
+    "1 between them"
+   ],
+   [
+    "Blue and White",
+    "3 between them"
+   ],
+   [
+    "Red and White",
+    "1 between them"
+   ],
+   [
+    "Blue and Green",
+    "2 between them"
+   ]
+  ],
+  "method": "Arrangement: First: Grey; Second: Pink; Third: Blue; Fourth: Black; Fifth: Red; Sixth: Green; Seventh: White.",
+  "set": "P6",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Blue and Green",
+   "B": "Red and White",
+   "C": "Green and Black",
+   "D": "Blue and Black",
+   "E": "Blue and White"
+  },
+  "why": {
+   "A": "2 between them",
+   "B": "1 between them",
+   "C": "1 between them",
+   "E": "3 between them"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "day, game and colour: feature: game",
+  "fmt": "names",
+  "stem": "Which game has the player who plays on Thursday chosen?",
+  "correct": "hockey",
+  "wrong": [
+   [
+    "chess",
+    "goes with Tarun"
+   ],
+   [
+    "carrom",
+    "goes with Usha"
+   ],
+   [
+    "tennis",
+    "goes with Sonal"
+   ],
+   [
+    "squash",
+    "goes with Vikas"
+   ]
+  ],
+  "method": "Arrangement: Monday: Tarun (chess, yellow); Tuesday: Vikas (squash, red); Wednesday: Sonal (tennis, blue); Thursday: Rohan (hockey, green); Friday: Usha (carrom, white).",
+  "set": "P7",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "tennis",
+   "B": "carrom",
+   "C": "squash",
+   "D": "hockey",
+   "E": "chess"
+  },
+  "why": {
+   "A": "goes with Sonal",
+   "B": "goes with Usha",
+   "C": "goes with Vikas",
+   "E": "goes with Tarun"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "day, game and colour: feature: colour",
+  "fmt": "names",
+  "stem": "Which colour does Rohan wear?",
+  "correct": "green",
+  "wrong": [
+   [
+    "red",
+    "goes with Vikas"
+   ],
+   [
+    "blue",
+    "goes with Sonal"
+   ],
+   [
+    "white",
+    "goes with Usha"
+   ],
+   [
+    "yellow",
+    "goes with Tarun"
+   ]
+  ],
+  "method": "Arrangement: Monday: Tarun (chess, yellow); Tuesday: Vikas (squash, red); Wednesday: Sonal (tennis, blue); Thursday: Rohan (hockey, green); Friday: Usha (carrom, white).",
+  "set": "P7",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 52,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "white",
+   "B": "green",
+   "C": "yellow",
+   "D": "red",
+   "E": "blue"
+  },
+  "why": {
+   "A": "goes with Usha",
+   "C": "goes with Tarun",
+   "D": "goes with Vikas",
+   "E": "goes with Sonal"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "day, game and colour: when",
+  "fmt": "names",
+  "stem": "On which day does Rohan play?",
+  "correct": "Thursday",
+  "wrong": [
+   [
+    "Wednesday",
+    "Sonal plays on Wednesday"
+   ],
+   [
+    "Tuesday",
+    "Vikas plays on Tuesday"
+   ],
+   [
+    "Friday",
+    "Usha plays on Friday"
+   ],
+   [
+    "Monday",
+    "Tarun plays on Monday"
+   ]
+  ],
+  "method": "Arrangement: Monday: Tarun (chess, yellow); Tuesday: Vikas (squash, red); Wednesday: Sonal (tennis, blue); Thursday: Rohan (hockey, green); Friday: Usha (carrom, white).",
+  "set": "P7",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 53,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "Friday",
+   "B": "Monday",
+   "C": "Tuesday",
+   "D": "Wednesday",
+   "E": "Thursday"
+  },
+  "why": {
+   "A": "Usha plays on Friday",
+   "B": "Tarun plays on Monday",
+   "C": "Vikas plays on Tuesday",
+   "D": "Sonal plays on Wednesday"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "day, game and colour: statement false",
+  "fmt": "statements",
+  "stem": "Which statement is false?",
+  "correct": "No player plays between the player in white and Sonal",
+  "wrong": [
+   [
+    "The player in blue plays somewhere before Usha",
+    "true in this arrangement"
+   ],
+   [
+    "Tarun does not play on Thursday",
+    "true in this arrangement"
+   ],
+   [
+    "The tennis player plays somewhere before the carrom player",
+    "true in this arrangement"
+   ],
+   [
+    "The player in yellow plays on Monday or on Friday",
+    "true in this arrangement"
+   ]
+  ],
+  "method": "Arrangement: Monday: Tarun (chess, yellow); Tuesday: Vikas (squash, red); Wednesday: Sonal (tennis, blue); Thursday: Rohan (hockey, green); Friday: Usha (carrom, white). Not true: the player in white is Usha, who plays on Friday and Sonal plays on Wednesday.",
+  "set": "P7",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 54,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "No player plays between the player in white and Sonal",
+   "B": "The tennis player plays somewhere before the carrom player",
+   "C": "The player in blue plays somewhere before Usha",
+   "D": "Tarun does not play on Thursday",
+   "E": "The player in yellow plays on Monday or on Friday"
+  },
+  "why": {
+   "B": "true in this arrangement",
+   "C": "true in this arrangement",
+   "D": "true in this arrangement",
+   "E": "true in this arrangement"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "day, game and colour: next after",
+  "fmt": "names",
+  "stem": "Who plays immediately after Vikas?",
+  "correct": "Sonal",
+  "wrong": [
+   [
+    "Tarun",
+    "Tarun plays on Monday (reads the direction the wrong way)"
+   ],
+   [
+    "Rohan",
+    "Rohan plays on Thursday"
+   ],
+   [
+    "Usha",
+    "Usha plays on Friday"
+   ],
+   [
+    "Vikas",
+    "is the one named in the question"
+   ]
+  ],
+  "method": "Arrangement: Monday: Tarun (chess, yellow); Tuesday: Vikas (squash, red); Wednesday: Sonal (tennis, blue); Thursday: Rohan (hockey, green); Friday: Usha (carrom, white).",
+  "set": "P7",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 55,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "Usha",
+   "B": "Vikas",
+   "C": "Tarun",
+   "D": "Rohan",
+   "E": "Sonal"
+  },
+  "why": {
+   "A": "Usha plays on Friday",
+   "B": "is the one named in the question",
+   "C": "Tarun plays on Monday (reads the direction the wrong way)",
+   "D": "Rohan plays on Thursday"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "seven speakers: except before",
+  "fmt": "names",
+  "stem": "Any of these could speak immediately before Firoz except:",
+  "correct": "Geeta",
+  "wrong": [
+   [
+    "Anil",
+    "possible: Anil, Firoz, Deven, Bela, Charu, Esha, Geeta"
+   ],
+   [
+    "Bela",
+    "possible: Anil, Deven, Bela, Firoz, Esha, Charu, Geeta"
+   ],
+   [
+    "Charu",
+    "possible: Anil, Bela, Deven, Charu, Firoz, Esha, Geeta"
+   ],
+   [
+    "Deven",
+    "possible: Anil, Bela, Deven, Firoz, Charu, Esha, Geeta"
+   ]
+  ],
+  "method": "36 orders fit the clues. In none of them Geeta speaks immediately before Firoz.",
+  "set": "P8",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 56,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "Deven",
+   "B": "Geeta",
+   "C": "Charu",
+   "D": "Bela",
+   "E": "Anil"
+  },
+  "why": {
+   "A": "possible: Anil, Bela, Deven, Firoz, Charu, Esha, Geeta",
+   "C": "possible: Anil, Bela, Deven, Charu, Firoz, Esha, Geeta",
+   "D": "possible: Anil, Deven, Bela, Firoz, Esha, Charu, Geeta",
+   "E": "possible: Anil, Firoz, Deven, Bela, Charu, Esha, Geeta"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "seven speakers: statement that cannot be true",
+  "fmt": "statements",
+  "stem": "Which of the following cannot be true?",
+  "correct": "Exactly two persons speak between Bela and Deven",
+  "wrong": [
+   [
+    "No person speaks between Charu and Geeta",
+    "possible: Anil, Deven, Bela, Firoz, Esha, Charu, Geeta"
+   ],
+   [
+    "Anil speaks somewhere before Bela",
+    "possible: Anil, Bela, Deven, Charu, Firoz, Esha, Geeta"
+   ],
+   [
+    "No person speaks between Geeta and Firoz",
+    "possible: Anil, Bela, Deven, Firoz, Geeta, Esha, Charu"
+   ],
+   [
+    "Deven speaks second",
+    "possible: Anil, Deven, Bela, Charu, Esha, Firoz, Geeta"
+   ]
+  ],
+  "method": "36 orders fit the clues. In none of them this statement holds.",
+  "set": "P8",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 57,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "No person speaks between Charu and Geeta",
+   "B": "Deven speaks second",
+   "C": "No person speaks between Geeta and Firoz",
+   "D": "Anil speaks somewhere before Bela",
+   "E": "Exactly two persons speak between Bela and Deven"
+  },
+  "why": {
+   "A": "possible: Anil, Deven, Bela, Firoz, Esha, Charu, Geeta",
+   "B": "possible: Anil, Deven, Bela, Charu, Esha, Firoz, Geeta",
+   "C": "possible: Anil, Bela, Deven, Firoz, Geeta, Esha, Charu",
+   "D": "possible: Anil, Bela, Deven, Charu, Firoz, Esha, Geeta"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "seven speakers: extra condition: place (at)",
+  "fmt": "names",
+  "stem": "If Esha speaks fifth, in which place must Anil speak?",
+  "correct": "First",
+  "wrong": [
+   [
+    "Second",
+    "possible only without the extra condition"
+   ],
+   [
+    "Fourth",
+    "breaks the clues"
+   ],
+   [
+    "Fifth",
+    "breaks the clues"
+   ],
+   [
+    "Sixth",
+    "breaks the clues"
+   ]
+  ],
+  "method": "With this condition 12 orders remain, for example Anil, Deven, Bela, Charu, Esha, Firoz, Geeta. Anil speaks first in all of them.",
+  "set": "P8",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 58,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "Fourth",
+   "B": "Second",
+   "C": "First",
+   "D": "Fifth",
+   "E": "Sixth"
+  },
+  "why": {
+   "A": "breaks the clues",
+   "B": "possible only without the extra condition",
+   "D": "breaks the clues",
+   "E": "breaks the clues"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "seven speakers: extra condition: person (at)",
+  "fmt": "names",
+  "stem": "If Geeta speaks fifth, who must speak third?",
+  "correct": "Deven",
+  "wrong": [
+   [
+    "Anil",
+    "never speaks third with this condition"
+   ],
+   [
+    "Bela",
+    "never speaks third with this condition"
+   ],
+   [
+    "Charu",
+    "never speaks third with this condition"
+   ],
+   [
+    "Esha",
+    "speaks sixth in this case"
+   ]
+  ],
+  "method": "With this condition 8 orders remain, for example Anil, Bela, Deven, Firoz, Geeta, Esha, Charu. Deven speaks third in all of them.",
+  "set": "P8",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 59,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "Charu",
+   "B": "Deven",
+   "C": "Anil",
+   "D": "Bela",
+   "E": "Esha"
+  },
+  "why": {
+   "A": "never speaks third with this condition",
+   "C": "never speaks third with this condition",
+   "D": "never speaks third with this condition",
+   "E": "speaks sixth in this case"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "seven speakers: statement that must be true",
+  "fmt": "statements",
+  "stem": "Which statement holds in every possible arrangement?",
+  "correct": "Anil does not speak sixth",
+  "wrong": [
+   [
+    "No person speaks between Bela and Esha",
+    "fails in the order Anil, Bela, Deven, Charu, Firoz, Esha, Geeta, which fits all clues"
+   ],
+   [
+    "Charu speaks immediately before Esha",
+    "fails in the order Anil, Bela, Deven, Charu, Firoz, Esha, Geeta, which fits all clues"
+   ],
+   [
+    "Anil speaks first",
+    "fails in the order Bela, Anil, Deven, Charu, Firoz, Esha, Geeta, which fits all clues"
+   ],
+   [
+    "Exactly one person speaks between Firoz and Charu",
+    "fails in the order Anil, Bela, Deven, Charu, Firoz, Esha, Geeta, which fits all clues"
+   ]
+  ],
+  "method": "36 orders fit the clues. In all of them this statement holds.",
+  "set": "P8",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 60,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "Anil does not speak sixth",
+   "B": "Charu speaks immediately before Esha",
+   "C": "Anil speaks first",
+   "D": "No person speaks between Bela and Esha",
+   "E": "Exactly one person speaks between Firoz and Charu"
+  },
+  "why": {
+   "B": "fails in the order Anil, Bela, Deven, Charu, Firoz, Esha, Geeta, which fits all clues",
+   "C": "fails in the order Bela, Anil, Deven, Charu, Firoz, Esha, Geeta, which fits all clues",
+   "D": "fails in the order Anil, Bela, Deven, Charu, Firoz, Esha, Geeta, which fits all clues",
+   "E": "fails in the order Anil, Bela, Deven, Charu, Firoz, Esha, Geeta, which fits all clues"
+  }
+ }
+]

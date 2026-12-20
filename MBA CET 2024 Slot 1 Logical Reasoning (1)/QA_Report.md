@@ -143,3 +143,17 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 - 48 questions use the form of the paper (answer code 1–5 in mixed order); the other 12 ask for a conclusion, a missing statement or a count.
 - Validity is proved by testing every possible diagram (generator) and, on the printed text, every world of things (solver). Every group named in a statement is taken to have at least one member, the usual rule in this exam.
 - Gate 2 counts the form (rule), because the wording of syllogisms is fixed; gate 3 compares the terms without the fixed words.
+
+## Topic10_Puzzles
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF: it reads the clues, finds all arrangements by its own search and tests every option; number puzzles are solved by trying all numbers |
+| 2. Template check (digits → #) | max 2 questions with the same wording |
+| 3. Similarity to all 75 PYQs | max 0.46 (Q11 vs PYQ Q11); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 20 pages viewed as images |
+
+- 20 small number puzzles and 8 sets of five: halls in order, week days, floors with pets, months, town and job, stack of boxes, day + game + colour, seven speakers.
+- For every set the number of arrangements is proved: 5 sets have exactly one, 3 sets have several (for 'must be', 'except' and 'if … then' questions, as in the paper).
+- Questions that only repeat a clue are excluded by code.
