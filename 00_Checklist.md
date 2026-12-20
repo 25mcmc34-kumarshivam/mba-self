@@ -9,7 +9,7 @@ Syllabus used: `MAH_MBA_CET_Syllabus.pdf` (this folder). Maths has 24 topics; 'M
 | # | PDF | Status | Output folder |
 |---|---|---|---|
 | 1 | MBA CET 2024 Slot 1 Quantitative Aptitude (1).pdf | done (28 of 28 topic sets, QA passed; see QA_Report.md) | MBA CET 2024 Slot 1 Quantitative Aptitude (1)/ |
-| 2 | MBA CET 2024 Slot 1 Logical Reasoning (1).pdf | in progress (Steps 1-3 done, 7 of 22 topic sets) | MBA CET 2024 Slot 1 Logical Reasoning (1)/ |
+| 2 | MBA CET 2024 Slot 1 Logical Reasoning (1).pdf | in progress (Steps 1-3 done, 8 of 22 topic sets) | MBA CET 2024 Slot 1 Logical Reasoning (1)/ |
 | 3 | MBA CET 2024 Slot 1 Abstract Reasoning.pdf | done | MBA CET 2024 Slot 1 Abstract Reasoning/ |
 | 4 | MBA CET 2024 Slot 1 Verbal Ability.pdf | todo |  |
 | 5 | MBA CET 2024 Slot 2 Quantitative Aptitude (1).pdf | todo |  |
@@ -145,7 +145,7 @@ Topics = the syllabus Reasoning list without the four figure topics, which were 
 | Topic02_Direction_and_Distance | 5 | done, QA passed | 60 (10/40/10) | Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf |
 | Topic03_Inequality | 0 | todo |  |  |
 | Topic04_Alpha_Series | 1 | todo |  |  |
-| Topic05_Coding_Decoding | 5 | todo |  |  |
+| Topic05_Coding_Decoding | 5 | done, QA passed | 60 (10/40/10) | Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf |
 | Topic06_Pair_Formation | 0 | todo |  |  |
 | Topic07_Syllogism | 5 | todo |  |  |
 | Topic08_Blood_Relation | 10 | done, QA passed | 60 (10/40/10) | Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf |
@@ -166,4 +166,4 @@ Topics = the syllabus Reasoning list without the four figure topics, which were 
 
 ## Resume point
 
-PDF #1 and PDF #3 done. PDF #2 (Logical Reasoning): Steps 1-3 done, 7 of 22 topic sets done (Order & Ranking, Direction & Distance, Blood Relation, Dictionary & Word Formation, Analogy, Odd One Out, Logical Venn-Diagram). Next: one topic at a time, the rows marked todo in the table above. LR set tools: gen_<topic>.py (questions + solve()), run_lr.py <gen> (build and QA), mark_lr.py <no> <notes> (report and checklist), kin.py (kinship solver).
+PDF #1 and PDF #3 done. PDF #2 (Logical Reasoning): Steps 1-3 done, 8 of 22 topic sets done (Order & Ranking, Direction & Distance, Coding-Decoding, Blood Relation, Dictionary & Word Formation, Analogy, Odd One Out, Logical Venn-Diagram). Next: one topic at a time, the rows marked todo in the table above. LR set tools: gen_<topic>.py (questions + solve()), run_lr.py <gen> (build and QA), mark_lr.py <no> <notes> (report and checklist), kin.py (kinship solver).

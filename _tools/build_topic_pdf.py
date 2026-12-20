@@ -74,6 +74,7 @@ for q in Q:
         if cur != "easy": st.append(CondPageBreak(90*mm) if not SETS else PageBreak())
         st += [band(name, DIFF_COL[cur]), Spacer(1, 1.5*mm),
                P(f"<b>Directions:</b> Solve the following questions and mark the best possible option. {desc} Time guide: {sec} s per question.", "dir"),
+               *([P(META["note"], "dir")] if META.get("note") else []),
                Spacer(1, 3*mm)]
     head = []
     if q.get("set") and q["set"] != cur_set:

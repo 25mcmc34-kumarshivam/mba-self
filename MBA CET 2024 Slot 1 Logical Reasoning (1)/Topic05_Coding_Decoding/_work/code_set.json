@@ -1,0 +1,2762 @@
+[
+ {
+  "diff": "easy",
+  "concept": "letters to digits, one word",
+  "fmt": "digit codes",
+  "stem": "If TRADE is coded as 63914, what is the code of RATED?",
+  "correct": "39641",
+  "wrong": [
+   [
+    "93641",
+    "first two digits exchanged"
+   ],
+   [
+    "39614",
+    "last two digits exchanged"
+   ],
+   [
+    "14693",
+    "written backwards"
+   ],
+   [
+    "39642",
+    "last digit read wrongly"
+   ]
+  ],
+  "method": "A = 9, D = 1, E = 4, R = 3, T = 6. RATED = 39641.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "39641",
+   "B": "93641",
+   "C": "39642",
+   "D": "39614",
+   "E": "14693"
+  },
+  "why": {
+   "B": "first two digits exchanged",
+   "C": "last digit read wrongly",
+   "D": "last two digits exchanged",
+   "E": "written backwards"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "opposite letters",
+  "fmt": "letter groups",
+  "stem": "COLD is sent as XLOW in a secret message. How will WARM be sent?",
+  "correct": "DZIN",
+  "wrong": [
+   [
+    "EAJO",
+    "uses the rule 'opposite letters, then each letter +1'"
+   ],
+   [
+    "DZIO",
+    "last letter one step off"
+   ],
+   [
+    "NIZD",
+    "right letters, written backwards"
+   ],
+   [
+    "DYIN",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: opposite letters. COLD → XLOW. WARM → DZIN.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "DZIO",
+   "B": "DYIN",
+   "C": "NIZD",
+   "D": "EAJO",
+   "E": "DZIN"
+  },
+  "why": {
+   "A": "last letter one step off",
+   "B": "second letter one step off",
+   "C": "right letters, written backwards",
+   "D": "uses the rule 'opposite letters, then each letter +1'"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "word written backwards",
+  "fmt": "letter groups",
+  "stem": "Reena changes MOTHER into REHTOM in her diary. Into what does she change SISTER?",
+  "correct": "RETSIS",
+  "wrong": [
+   [
+    "RETSIT",
+    "last letter one step off"
+   ],
+   [
+    "SISTER",
+    "right letters, written backwards"
+   ],
+   [
+    "RDTSIS",
+    "second letter one step off"
+   ],
+   [
+    "SETSIS",
+    "first letter one step off"
+   ]
+  ],
+  "method": "Rule: word written backwards. MOTHER → REHTOM. SISTER → RETSIS.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "SETSIS",
+   "B": "SISTER",
+   "C": "RETSIS",
+   "D": "RETSIT",
+   "E": "RDTSIS"
+  },
+  "why": {
+   "A": "first letter one step off",
+   "B": "right letters, written backwards",
+   "D": "last letter one step off",
+   "E": "second letter one step off"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "changed names: direct",
+  "fmt": "words",
+  "stem": "In a strange house 'pen' is called 'knife', 'knife' is called 'spoon', 'spoon' is called 'cup', 'cup' is called 'plate' and 'plate' is called 'bowl'. What do we use to write on paper?",
+  "correct": "Knife",
+  "wrong": [
+   [
+    "Pen",
+    "is the real answer before the names are changed"
+   ],
+   [
+    "Spoon",
+    "goes one step too far"
+   ],
+   [
+    "Cup",
+    "is not the new name of pen"
+   ],
+   [
+    "Plate",
+    "is not the new name of pen"
+   ]
+  ],
+  "method": "Real answer: pen. 'pen' is called 'knife'.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "Pen",
+   "B": "Spoon",
+   "C": "Cup",
+   "D": "Knife",
+   "E": "Plate"
+  },
+  "why": {
+   "A": "is the real answer before the names are changed",
+   "B": "goes one step too far",
+   "C": "is not the new name of pen",
+   "E": "is not the new name of pen"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "letters to digits, one word",
+  "fmt": "digit codes",
+  "stem": "The word STREAM has the code number 805217. Which code number has MASTER?",
+  "correct": "718025",
+  "wrong": [
+   [
+    "178025",
+    "first two digits exchanged"
+   ],
+   [
+    "718052",
+    "last two digits exchanged"
+   ],
+   [
+    "520817",
+    "written backwards"
+   ],
+   [
+    "718026",
+    "last digit read wrongly"
+   ]
+  ],
+  "method": "A = 1, E = 2, M = 7, R = 5, S = 8, T = 0. MASTER = 718025.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "718025",
+   "B": "178025",
+   "C": "718026",
+   "D": "718052",
+   "E": "520817"
+  },
+  "why": {
+   "B": "first two digits exchanged",
+   "C": "last digit read wrongly",
+   "D": "last two digits exchanged",
+   "E": "written backwards"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "shift by one step",
+  "fmt": "letter groups",
+  "stem": "A spy writes the word STONE as RSNMD. What will he write for CHAIR?",
+  "correct": "BGZHQ",
+  "wrong": [
+   [
+    "WBUCL",
+    "uses the rule 'each letter −6'"
+   ],
+   [
+    "BGZHR",
+    "last letter one step off"
+   ],
+   [
+    "QHZGB",
+    "right letters, written backwards"
+   ],
+   [
+    "BFZHQ",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: each letter −1. STONE → RSNMD. CHAIR → BGZHQ.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "BFZHQ",
+   "B": "WBUCL",
+   "C": "BGZHR",
+   "D": "BGZHQ",
+   "E": "QHZGB"
+  },
+  "why": {
+   "A": "second letter one step off",
+   "B": "uses the rule 'each letter −6'",
+   "C": "last letter one step off",
+   "E": "right letters, written backwards"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "changed names: direct",
+  "fmt": "words",
+  "stem": "On one painter's box the labels are wrong: 'red' is called 'white', 'white' is called 'blue', 'blue' is called 'black', 'black' is called 'yellow' and 'yellow' is called 'brown'. What is the colour of milk?",
+  "correct": "Blue",
+  "wrong": [
+   [
+    "White",
+    "is the real answer before the names are changed"
+   ],
+   [
+    "Black",
+    "goes one step too far"
+   ],
+   [
+    "Red",
+    "is not the new name of white"
+   ],
+   [
+    "Yellow",
+    "is not the new name of white"
+   ]
+  ],
+  "method": "Real answer: white. 'white' is called 'blue'.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "White",
+   "B": "Black",
+   "C": "Yellow",
+   "D": "Red",
+   "E": "Blue"
+  },
+  "why": {
+   "A": "is the real answer before the names are changed",
+   "B": "goes one step too far",
+   "C": "is not the new name of white",
+   "D": "is not the new name of white"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "word written backwards",
+  "fmt": "letter groups",
+  "stem": "The code for GARDEN is NEDRAG. What is the code for PLANET?",
+  "correct": "TENALP",
+  "wrong": [
+   [
+    "TENALQ",
+    "last letter one step off"
+   ],
+   [
+    "PLANET",
+    "right letters, written backwards"
+   ],
+   [
+    "TDNALP",
+    "second letter one step off"
+   ],
+   [
+    "UENALP",
+    "first letter one step off"
+   ]
+  ],
+  "method": "Rule: word written backwards. GARDEN → NEDRAG. PLANET → TENALP.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "TENALQ",
+   "B": "PLANET",
+   "C": "TDNALP",
+   "D": "TENALP",
+   "E": "UENALP"
+  },
+  "why": {
+   "A": "last letter one step off",
+   "B": "right letters, written backwards",
+   "C": "second letter one step off",
+   "E": "first letter one step off"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "shift by one step",
+  "fmt": "letter groups",
+  "stem": "In a code language LAMP is written as MBNQ. How is ROAD written in it?",
+  "correct": "SPBE",
+  "wrong": [
+   [
+    "ZWIL",
+    "uses the rule 'each letter +8'"
+   ],
+   [
+    "SPBF",
+    "last letter one step off"
+   ],
+   [
+    "EBPS",
+    "right letters, written backwards"
+   ],
+   [
+    "SOBE",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: each letter +1. LAMP → MBNQ. ROAD → SPBE.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "SPBE",
+   "B": "EBPS",
+   "C": "SOBE",
+   "D": "ZWIL",
+   "E": "SPBF"
+  },
+  "why": {
+   "B": "right letters, written backwards",
+   "C": "second letter one step off",
+   "D": "uses the rule 'each letter +8'",
+   "E": "last letter one step off"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "opposite letters",
+  "fmt": "letter groups",
+  "stem": "If BIRD becomes YRIW, what does FISH become?",
+  "correct": "URHS",
+  "wrong": [
+   [
+    "VSIT",
+    "uses the rule 'opposite letters, then each letter +1'"
+   ],
+   [
+    "URHT",
+    "last letter one step off"
+   ],
+   [
+    "SHRU",
+    "right letters, written backwards"
+   ],
+   [
+    "UQHS",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: opposite letters. BIRD → YRIW. FISH → URHS.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "URHT",
+   "B": "UQHS",
+   "C": "URHS",
+   "D": "VSIT",
+   "E": "SHRU"
+  },
+  "why": {
+   "A": "last letter one step off",
+   "B": "second letter one step off",
+   "D": "uses the rule 'opposite letters, then each letter +1'",
+   "E": "right letters, written backwards"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "opposite letters and one step",
+  "fmt": "letter groups",
+  "stem": "A gardener hides PLANT as LPANH. How does he hide FRUIT?",
+  "correct": "VJGSH",
+  "wrong": [
+   [
+    "UIFRG",
+    "uses the rule 'opposite letters'"
+   ],
+   [
+    "VJGSI",
+    "last letter one step off"
+   ],
+   [
+    "HSGJV",
+    "right letters, written backwards"
+   ],
+   [
+    "VIGSH",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: opposite letters, then each letter +1. PLANT → LPANH. FRUIT → VJGSH.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "UIFRG",
+   "B": "VJGSH",
+   "C": "VJGSI",
+   "D": "HSGJV",
+   "E": "VIGSH"
+  },
+  "why": {
+   "A": "uses the rule 'opposite letters'",
+   "C": "last letter one step off",
+   "D": "right letters, written backwards",
+   "E": "second letter one step off"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "halves of the word",
+  "fmt": "letter groups",
+  "stem": "The notice board shows TEMPLE as METELP. How does it show MOSQUE?",
+  "correct": "SOMEUQ",
+  "wrong": [
+   [
+    "UWAYCM",
+    "uses the rule 'each letter +8'"
+   ],
+   [
+    "SOMEUR",
+    "last letter one step off"
+   ],
+   [
+    "QUEMOS",
+    "right letters, written backwards"
+   ],
+   [
+    "SNMEUQ",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: each half written backwards. TEMPLE → METELP. MOSQUE → SOMEUQ.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "SOMEUR",
+   "B": "QUEMOS",
+   "C": "SNMEUQ",
+   "D": "UWAYCM",
+   "E": "SOMEUQ"
+  },
+  "why": {
+   "A": "last letter one step off",
+   "B": "right letters, written backwards",
+   "C": "second letter one step off",
+   "D": "uses the rule 'each letter +8'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "shift by several steps",
+  "fmt": "letter groups",
+  "stem": "BRIDGE is printed as EULGJH on a puzzle page. How would TUNNEL be printed there?",
+  "correct": "WXQQHO",
+  "wrong": [
+   [
+    "STMMDK",
+    "uses the rule 'each letter −1'"
+   ],
+   [
+    "WXQQHP",
+    "last letter one step off"
+   ],
+   [
+    "OHQQXW",
+    "right letters, written backwards"
+   ],
+   [
+    "WWQQHO",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: each letter +3. BRIDGE → EULGJH. TUNNEL → WXQQHO.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "OHQQXW",
+   "B": "WXQQHO",
+   "C": "STMMDK",
+   "D": "WXQQHP",
+   "E": "WWQQHO"
+  },
+  "why": {
+   "A": "right letters, written backwards",
+   "C": "uses the rule 'each letter −1'",
+   "D": "last letter one step off",
+   "E": "second letter one step off"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number code with two operations",
+  "fmt": "numbers",
+  "stem": "For a traveller SHIP means 34 and BOAT means 6. What does TRAIN mean?",
+  "correct": "42",
+  "wrong": [
+   [
+    "34",
+    "uses 'place of the first letter + place of the last letter'"
+   ],
+   [
+    "67",
+    "uses 'sum of the places + number of letters'"
+   ],
+   [
+    "43",
+    "adding slip of 1"
+   ],
+   [
+    "41",
+    "adding slip of 1"
+   ]
+  ],
+  "method": "Rule: consonants added, vowels subtracted. SHIP = 34, BOAT = 6, TRAIN = 42.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "43",
+   "B": "34",
+   "C": "41",
+   "D": "42",
+   "E": "67"
+  },
+  "why": {
+   "A": "adding slip of 1",
+   "B": "uses 'place of the first letter + place of the last letter'",
+   "C": "adding slip of 1",
+   "E": "uses 'sum of the places + number of letters'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "shift: find the word",
+  "fmt": "words",
+  "stem": "GLASS is hidden as INCUU. Which word is hidden as RNCVG?",
+  "correct": "PLATE",
+  "wrong": [
+   [
+    "PLANE",
+    "its code would be RNCPG"
+   ],
+   [
+    "SLATE",
+    "its code would be UNCVG"
+   ],
+   [
+    "PLACE",
+    "its code would be RNCEG"
+   ],
+   [
+    "PLANT",
+    "its code would be RNCPV"
+   ]
+  ],
+  "method": "Rule: each letter +2. GLASS → INCUU. PLATE → RNCVG.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "PLANT",
+   "B": "PLACE",
+   "C": "PLATE",
+   "D": "SLATE",
+   "E": "PLANE"
+  },
+  "why": {
+   "A": "its code would be RNCPV",
+   "B": "its code would be RNCEG",
+   "D": "its code would be UNCVG",
+   "E": "its code would be RNCPG"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number code: first and last letter",
+  "fmt": "numbers",
+  "stem": "Every word gets a number: DUCK gets 44 and FROG gets 42. Which number does HEN get?",
+  "correct": "112",
+  "wrong": [
+   [
+    "81",
+    "uses 'sum of the places × number of letters'"
+   ],
+   [
+    "54",
+    "uses 'sum of the places from the end (Z = 1)'"
+   ],
+   [
+    "113",
+    "adding slip of 1"
+   ],
+   [
+    "111",
+    "adding slip of 1"
+   ]
+  ],
+  "method": "Rule: place of the first letter × place of the last letter. DUCK = 44, FROG = 42, HEN = 112.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "111",
+   "B": "112",
+   "C": "54",
+   "D": "81",
+   "E": "113"
+  },
+  "why": {
+   "A": "adding slip of 1",
+   "C": "uses 'sum of the places from the end (Z = 1)'",
+   "D": "uses 'sum of the places × number of letters'",
+   "E": "adding slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exception for vowels",
+  "fmt": "letter groups",
+  "stem": "In a certain code MANGO is NAOHO and PEAR is QEAS. What is ORANGE in that code?",
+  "correct": "OSAOHE",
+  "wrong": [
+   [
+    "OYAUNE",
+    "uses the rule 'consonants +7, vowels unchanged'"
+   ],
+   [
+    "OSAOHF",
+    "last letter one step off"
+   ],
+   [
+    "EHOASO",
+    "right letters, written backwards"
+   ],
+   [
+    "ORAOHE",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: consonants +1, vowels unchanged. MANGO → NAOHO, PEAR → QEAS. ORANGE → OSAOHE.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "EHOASO",
+   "B": "OSAOHE",
+   "C": "OSAOHF",
+   "D": "ORAOHE",
+   "E": "OYAUNE"
+  },
+  "why": {
+   "A": "right letters, written backwards",
+   "C": "last letter one step off",
+   "D": "second letter one step off",
+   "E": "uses the rule 'consonants +7, vowels unchanged'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "backwards and shifted",
+  "fmt": "letter groups",
+  "stem": "On a metal box SILVER is stamped as SFWMJT. What is stamped for COPPER?",
+  "correct": "SFQQPD",
+  "wrong": [
+   [
+    "ZMXXWK",
+    "uses the rule 'reversed, then each letter +8'"
+   ],
+   [
+    "SFQQPE",
+    "last letter one step off"
+   ],
+   [
+    "DPQQFS",
+    "right letters, written backwards"
+   ],
+   [
+    "SEQQPD",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: reversed, then each letter +1. SILVER → SFWMJT. COPPER → SFQQPD.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "SEQQPD",
+   "B": "ZMXXWK",
+   "C": "DPQQFS",
+   "D": "SFQQPD",
+   "E": "SFQQPE"
+  },
+  "why": {
+   "A": "second letter one step off",
+   "B": "uses the rule 'reversed, then each letter +8'",
+   "C": "right letters, written backwards",
+   "E": "last letter one step off"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "growing steps",
+  "fmt": "letter groups",
+  "stem": "The zoo writes TIGER on its list as UKJIW. How does it write HORSE?",
+  "correct": "IQUWJ",
+  "wrong": [
+   [
+    "GMOOZ",
+    "uses the rule 'letters −1, −2, −3 and so on'"
+   ],
+   [
+    "IQUWK",
+    "last letter one step off"
+   ],
+   [
+    "JWUQI",
+    "right letters, written backwards"
+   ],
+   [
+    "IPUWJ",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: letters +1, +2, +3 and so on. TIGER → UKJIW. HORSE → IQUWJ.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "IPUWJ",
+   "B": "IQUWK",
+   "C": "IQUWJ",
+   "D": "JWUQI",
+   "E": "GMOOZ"
+  },
+  "why": {
+   "A": "second letter one step off",
+   "B": "last letter one step off",
+   "D": "right letters, written backwards",
+   "E": "uses the rule 'letters −1, −2, −3 and so on'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "sentence code: common word",
+  "fmt": "code words",
+  "stem": "In a certain code 'farmers need good rain' is written as 'zu ka pi to'; 'good friends help always' is written as 're pi lo ga'; 'rain fills the river' is written as 'mi to su ne'. What is the code for 'good'?",
+  "correct": "pi",
+  "wrong": [
+   [
+    "ne",
+    "does not stand in the same sentences"
+   ],
+   [
+    "su",
+    "does not stand in the same sentences"
+   ],
+   [
+    "to",
+    "is the code of 'rain'"
+   ],
+   [
+    "zu",
+    "does not stand in the same sentences"
+   ]
+  ],
+  "method": "Compare the sentences that share the word: 'good' stands in 1 and 2. Only 'pi' is common there or is left over when the other words are known.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "pi",
+   "B": "su",
+   "C": "to",
+   "D": "ne",
+   "E": "zu"
+  },
+  "why": {
+   "B": "does not stand in the same sentences",
+   "C": "is the code of 'rain'",
+   "D": "does not stand in the same sentences",
+   "E": "does not stand in the same sentences"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exception for vowels",
+  "fmt": "letter groups",
+  "stem": "A carpenter notes TABLE as SBAKF and DESK as CFRJ. How does he note STOOL?",
+  "correct": "RSPPK",
+  "wrong": [
+   [
+    "QRVVJ",
+    "uses the rule 'vowels +7, consonants −2'"
+   ],
+   [
+    "RSPPL",
+    "last letter one step off"
+   ],
+   [
+    "KPPSR",
+    "right letters, written backwards"
+   ],
+   [
+    "RRPPK",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: vowels +1, consonants −1. TABLE → SBAKF, DESK → CFRJ. STOOL → RSPPK.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "RSPPL",
+   "B": "RSPPK",
+   "C": "RRPPK",
+   "D": "QRVVJ",
+   "E": "KPPSR"
+  },
+  "why": {
+   "A": "last letter one step off",
+   "C": "second letter one step off",
+   "D": "uses the rule 'vowels +7, consonants −2'",
+   "E": "right letters, written backwards"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters to digits, two words",
+  "fmt": "digit codes",
+  "stem": "A clerk files MOUSE under 27415 and TRAIN under 80369. Under which number does he file STATION?",
+  "correct": "1838679",
+  "wrong": [
+   [
+    "8138679",
+    "first two digits exchanged"
+   ],
+   [
+    "1838697",
+    "last two digits exchanged"
+   ],
+   [
+    "9768381",
+    "written backwards"
+   ],
+   [
+    "1838670",
+    "last digit read wrongly"
+   ]
+  ],
+  "method": "A = 3, I = 6, N = 9, O = 7, S = 1, T = 8. STATION = 1838679.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "1838697",
+   "B": "8138679",
+   "C": "1838670",
+   "D": "1838679",
+   "E": "9768381"
+  },
+  "why": {
+   "A": "last two digits exchanged",
+   "B": "first two digits exchanged",
+   "C": "last digit read wrongly",
+   "E": "written backwards"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "growing steps",
+  "fmt": "letter groups",
+  "stem": "A shop marks PAPER with the code OYMAM. With which code does it mark CLOTH?",
+  "correct": "BJLPC",
+  "wrong": [
+   [
+    "WJIRB",
+    "uses the rule 'letters at odd places −6, at even places −2'"
+   ],
+   [
+    "BJLPD",
+    "last letter one step off"
+   ],
+   [
+    "CPLJB",
+    "right letters, written backwards"
+   ],
+   [
+    "BILPC",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: letters −1, −2, −3 and so on. PAPER → OYMAM. CLOTH → BJLPC.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "WJIRB",
+   "B": "BJLPC",
+   "C": "BILPC",
+   "D": "BJLPD",
+   "E": "CPLJB"
+  },
+  "why": {
+   "A": "uses the rule 'letters at odd places −6, at even places −2'",
+   "C": "second letter one step off",
+   "D": "last letter one step off",
+   "E": "right letters, written backwards"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number code: first and last letter",
+  "fmt": "numbers",
+  "stem": "A cook gives PEPPER the number 34 and SALT the number 39. Which number does GINGER receive?",
+  "correct": "25",
+  "wrong": [
+   [
+    "54",
+    "uses 'sum of the places − number of letters'"
+   ],
+   [
+    "60",
+    "uses 'sum of the places'"
+   ],
+   [
+    "26",
+    "adding slip of 1"
+   ],
+   [
+    "24",
+    "adding slip of 1"
+   ]
+  ],
+  "method": "Rule: place of the first letter + place of the last letter. PEPPER = 34, SALT = 39, GINGER = 25.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "26",
+   "B": "54",
+   "C": "60",
+   "D": "24",
+   "E": "25"
+  },
+  "why": {
+   "A": "adding slip of 1",
+   "B": "uses 'sum of the places − number of letters'",
+   "C": "uses 'sum of the places'",
+   "D": "adding slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two letters change places",
+  "fmt": "letter groups",
+  "stem": "A sign writer paints PLANE as ELANP. How does he paint TRAIN?",
+  "correct": "NRAIT",
+  "wrong": [
+   [
+    "NRAIU",
+    "last letter one step off"
+   ],
+   [
+    "TIARN",
+    "right letters, written backwards"
+   ],
+   [
+    "NQAIT",
+    "second letter one step off"
+   ],
+   [
+    "ORAIT",
+    "first letter one step off"
+   ]
+  ],
+  "method": "Rule: first and last letter exchanged. PLANE → ELANP. TRAIN → NRAIT.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "ORAIT",
+   "B": "NQAIT",
+   "C": "NRAIT",
+   "D": "TIARN",
+   "E": "NRAIU"
+  },
+  "why": {
+   "A": "first letter one step off",
+   "B": "second letter one step off",
+   "D": "right letters, written backwards",
+   "E": "last letter one step off"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exchanged neighbours: find the word",
+  "fmt": "words",
+  "stem": "FRIDAY appears as RFDIYA in a code book. Which word appears there as IKCTEHN?",
+  "correct": "KITCHEN",
+  "wrong": [
+   [
+    "THICKEN",
+    "its code would be HTCIEKN"
+   ],
+   [
+    "CHICKEN",
+    "its code would be HCCIEKN"
+   ],
+   [
+    "KITTENS",
+    "its code would be IKTTNES"
+   ],
+   [
+    "KNITTED",
+    "its code would be NKTIETD"
+   ]
+  ],
+  "method": "Rule: neighbours exchanged. FRIDAY → RFDIYA. KITCHEN → IKCTEHN.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "THICKEN",
+   "B": "KITCHEN",
+   "C": "CHICKEN",
+   "D": "KITTENS",
+   "E": "KNITTED"
+  },
+  "why": {
+   "A": "its code would be HTCIEKN",
+   "C": "its code would be HCCIEKN",
+   "D": "its code would be IKTTNES",
+   "E": "its code would be NKTIETD"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "opposite letters and one step",
+  "fmt": "letter groups",
+  "stem": "In a sleep diary NIGHT is noted as NSUTH. How is DREAM noted?",
+  "correct": "XJWAO",
+  "wrong": [
+   [
+    "NZVIW",
+    "uses the rule 'opposite letters, written backwards'"
+   ],
+   [
+    "XJWAP",
+    "last letter one step off"
+   ],
+   [
+    "OAWJX",
+    "right letters, written backwards"
+   ],
+   [
+    "XIWAO",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: opposite letters, then each letter +1. NIGHT → NSUTH. DREAM → XJWAO.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "XJWAO",
+   "B": "NZVIW",
+   "C": "XIWAO",
+   "D": "OAWJX",
+   "E": "XJWAP"
+  },
+  "why": {
+   "B": "uses the rule 'opposite letters, written backwards'",
+   "C": "second letter one step off",
+   "D": "right letters, written backwards",
+   "E": "last letter one step off"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number code: find the word",
+  "fmt": "words",
+  "stem": "A librarian numbers SPARE as 24079 and CLOTH as 63581. Which word gets the number 2907?",
+  "correct": "SEAR",
+  "wrong": [
+   [
+    "EARS",
+    "its code number would be 9072"
+   ],
+   [
+    "ARES",
+    "its code number would be 0792"
+   ],
+   [
+    "PEAR",
+    "its code number would be 4907"
+   ],
+   [
+    "SPAR",
+    "its code number would be 2407"
+   ]
+  ],
+  "method": "0 = A, 1 = H, 2 = S, 3 = L, 4 = P, 5 = O, 6 = C, 7 = R, 8 = T, 9 = E. So 2907 is SEAR.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "PEAR",
+   "B": "ARES",
+   "C": "SEAR",
+   "D": "EARS",
+   "E": "SPAR"
+  },
+  "why": {
+   "A": "its code number would be 4907",
+   "B": "its code number would be 0792",
+   "D": "its code number would be 9072",
+   "E": "its code number would be 2407"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "backwards and shifted",
+  "fmt": "letter groups",
+  "stem": "A machine reads DOCTOR and prints PMRAMB. What does it print after reading LAWYER?",
+  "correct": "PCWUYJ",
+  "wrong": [
+   [
+    "TGAYCN",
+    "uses the rule 'reversed, then each letter +2'"
+   ],
+   [
+    "PCWUYK",
+    "last letter one step off"
+   ],
+   [
+    "JYUWCP",
+    "right letters, written backwards"
+   ],
+   [
+    "PBWUYJ",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: reversed, then each letter −2. DOCTOR → PMRAMB. LAWYER → PCWUYJ.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "JYUWCP",
+   "B": "PBWUYJ",
+   "C": "PCWUYJ",
+   "D": "TGAYCN",
+   "E": "PCWUYK"
+  },
+  "why": {
+   "A": "right letters, written backwards",
+   "B": "second letter one step off",
+   "D": "uses the rule 'reversed, then each letter +2'",
+   "E": "last letter one step off"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "sentence code: find the word",
+  "fmt": "words",
+  "stem": "In a certain code 'birds fly very high' is written as 'da ro mi ta'; 'high hills look green' is written as 'fu ta le wi'; 'green birds sing' is written as 'wi ro pe'. Which word has the code 'ro'?",
+  "correct": "birds",
+  "wrong": [
+   [
+    "high",
+    "has the code 'ta'"
+   ],
+   [
+    "fly",
+    "does not stand in the same sentences"
+   ],
+   [
+    "look",
+    "does not stand in the same sentences"
+   ],
+   [
+    "hills",
+    "does not stand in the same sentences"
+   ]
+  ],
+  "method": "Compare the sentences that share the word: the code stands in 1 and 3. Only 'birds' is common there or is left over when the other words are known.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "fly",
+   "B": "hills",
+   "C": "high",
+   "D": "birds",
+   "E": "look"
+  },
+  "why": {
+   "A": "does not stand in the same sentences",
+   "B": "does not stand in the same sentences",
+   "C": "has the code 'ta'",
+   "E": "does not stand in the same sentences"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "sentence code: common word",
+  "fmt": "code words",
+  "stem": "In a certain code 'children like sweet mangoes' is written as 'pa ti ro ke'; 'mangoes grow in summer' is written as 'ke mu so la'; 'summer days are long' is written as 'la ve bi no'. What is the code for 'mangoes'?",
+  "correct": "ke",
+  "wrong": [
+   [
+    "bi",
+    "does not stand in the same sentences"
+   ],
+   [
+    "pa",
+    "does not stand in the same sentences"
+   ],
+   [
+    "no",
+    "does not stand in the same sentences"
+   ],
+   [
+    "ro",
+    "does not stand in the same sentences"
+   ]
+  ],
+  "method": "Compare the sentences that share the word: 'mangoes' stands in 1 and 2. Only 'ke' is common there or is left over when the other words are known.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "ro",
+   "B": "pa",
+   "C": "no",
+   "D": "bi",
+   "E": "ke"
+  },
+  "why": {
+   "A": "does not stand in the same sentences",
+   "B": "does not stand in the same sentences",
+   "C": "does not stand in the same sentences",
+   "D": "does not stand in the same sentences"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "plus and minus by turns",
+  "fmt": "letter groups",
+  "stem": "The key changes MARKET to JBOLBU. To what does it change POCKET?",
+  "correct": "MPZLBU",
+  "wrong": [
+   [
+    "TQGMIV",
+    "uses the rule 'letters at odd places +4, at even places +2'"
+   ],
+   [
+    "MPZLBV",
+    "last letter one step off"
+   ],
+   [
+    "UBLZPM",
+    "right letters, written backwards"
+   ],
+   [
+    "MOZLBU",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: letters at odd places −3, at even places +1. MARKET → JBOLBU. POCKET → MPZLBU.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "MPZLBV",
+   "B": "UBLZPM",
+   "C": "MPZLBU",
+   "D": "MOZLBU",
+   "E": "TQGMIV"
+  },
+  "why": {
+   "A": "last letter one step off",
+   "B": "right letters, written backwards",
+   "D": "second letter one step off",
+   "E": "uses the rule 'letters at odd places +4, at even places +2'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number code: sum of places",
+  "fmt": "numbers",
+  "stem": "In a list ICE has the value 64 and LAKE has the value 79. What is the value of RIVER?",
+  "correct": "63",
+  "wrong": [
+   [
+    "67",
+    "uses 'sum of the places − number of letters'"
+   ],
+   [
+    "72",
+    "uses 'sum of the places'"
+   ],
+   [
+    "64",
+    "adding slip of 1"
+   ],
+   [
+    "62",
+    "adding slip of 1"
+   ]
+  ],
+  "method": "Rule: sum of the places from the end (Z = 1). ICE = 64, LAKE = 79, RIVER = 63.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "64",
+   "B": "62",
+   "C": "72",
+   "D": "67",
+   "E": "63"
+  },
+  "why": {
+   "A": "adding slip of 1",
+   "B": "adding slip of 1",
+   "C": "uses 'sum of the places'",
+   "D": "uses 'sum of the places − number of letters'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two letters change places",
+  "fmt": "letter groups",
+  "stem": "A printing fault turns DRIVER into RRIVED. Into what does the same fault turn GUARDS?",
+  "correct": "SUARDG",
+  "wrong": [
+   [
+    "SUARDH",
+    "last letter one step off"
+   ],
+   [
+    "GDRAUS",
+    "right letters, written backwards"
+   ],
+   [
+    "STARDG",
+    "second letter one step off"
+   ],
+   [
+    "TUARDG",
+    "first letter one step off"
+   ]
+  ],
+  "method": "Rule: first and last letter exchanged. DRIVER → RRIVED. GUARDS → SUARDG.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "SUARDG",
+   "B": "TUARDG",
+   "C": "GDRAUS",
+   "D": "SUARDH",
+   "E": "STARDG"
+  },
+  "why": {
+   "B": "first letter one step off",
+   "C": "right letters, written backwards",
+   "D": "last letter one step off",
+   "E": "second letter one step off"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number code with two operations",
+  "fmt": "numbers",
+  "stem": "A teacher writes PEN as 38 and BOOK as 47. As which number does the teacher write PAPER?",
+  "correct": "61",
+  "wrong": [
+   [
+    "34",
+    "uses 'place of the first letter + place of the last letter'"
+   ],
+   [
+    "51",
+    "uses 'sum of the places − number of letters'"
+   ],
+   [
+    "62",
+    "adding slip of 1"
+   ],
+   [
+    "60",
+    "adding slip of 1"
+   ]
+  ],
+  "method": "Rule: sum of the places + number of letters. PEN = 38, BOOK = 47, PAPER = 61.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "62",
+   "B": "60",
+   "C": "61",
+   "D": "51",
+   "E": "34"
+  },
+  "why": {
+   "A": "adding slip of 1",
+   "B": "adding slip of 1",
+   "D": "uses 'sum of the places − number of letters'",
+   "E": "uses 'place of the first letter + place of the last letter'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "changed names",
+  "fmt": "words",
+  "stem": "In a new town plan 'school' is called 'hospital', 'hospital' is called 'bank', 'bank' is called 'station', 'station' is called 'market' and 'market' is called 'temple'. Where do sick people stay for treatment?",
+  "correct": "Bank",
+  "wrong": [
+   [
+    "Hospital",
+    "is the real answer before the names are changed"
+   ],
+   [
+    "Station",
+    "goes one step too far"
+   ],
+   [
+    "School",
+    "is not the new name of hospital"
+   ],
+   [
+    "Market",
+    "is not the new name of hospital"
+   ]
+  ],
+  "method": "Real answer: hospital. 'hospital' is called 'bank'.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Bank",
+   "B": "Hospital",
+   "C": "School",
+   "D": "Station",
+   "E": "Market"
+  },
+  "why": {
+   "B": "is the real answer before the names are changed",
+   "C": "is not the new name of hospital",
+   "D": "goes one step too far",
+   "E": "is not the new name of hospital"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number code: sum of places",
+  "fmt": "numbers",
+  "stem": "If BAT = 23 and GOAL = 35, then TEAM = ?",
+  "correct": "39",
+  "wrong": [
+   [
+    "16",
+    "uses 'number of letters squared'"
+   ],
+   [
+    "43",
+    "uses 'sum of the places + number of letters'"
+   ],
+   [
+    "40",
+    "adding slip of 1"
+   ],
+   [
+    "38",
+    "adding slip of 1"
+   ]
+  ],
+  "method": "Rule: sum of the places. BAT = 23, GOAL = 35, TEAM = 39.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "40",
+   "B": "43",
+   "C": "16",
+   "D": "38",
+   "E": "39"
+  },
+  "why": {
+   "A": "adding slip of 1",
+   "B": "uses 'sum of the places + number of letters'",
+   "C": "uses 'number of letters squared'",
+   "D": "adding slip of 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "changed names",
+  "fmt": "words",
+  "stem": "In a children's play 'cow' is called 'tiger', 'tiger' is called 'parrot', 'parrot' is called 'snake', 'snake' is called 'camel' and 'camel' is called 'goat'. Which animal is the mother of a calf?",
+  "correct": "Tiger",
+  "wrong": [
+   [
+    "Cow",
+    "is the real answer before the names are changed"
+   ],
+   [
+    "Parrot",
+    "goes one step too far"
+   ],
+   [
+    "Snake",
+    "is not the new name of cow"
+   ],
+   [
+    "Camel",
+    "is not the new name of cow"
+   ]
+  ],
+  "method": "Real answer: cow. 'cow' is called 'tiger'.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Snake",
+   "B": "Cow",
+   "C": "Tiger",
+   "D": "Camel",
+   "E": "Parrot"
+  },
+  "why": {
+   "A": "is not the new name of cow",
+   "B": "is the real answer before the names are changed",
+   "D": "is not the new name of cow",
+   "E": "goes one step too far"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exchanged neighbours: find the word",
+  "fmt": "words",
+  "stem": "If PENCIL is written as FQDOMJ, which word is written as PCUUFM?",
+  "correct": "BOTTLE",
+  "wrong": [
+   [
+    "BATTLE",
+    "its code would be BCUUFM"
+   ],
+   [
+    "BOTTOM",
+    "its code would be PCUUNP"
+   ],
+   [
+    "KETTLE",
+    "its code would be FLUUFM"
+   ],
+   [
+    "BUTTER",
+    "its code would be VCUUSF"
+   ]
+  ],
+  "method": "Rule: neighbours exchanged, then each letter +1. PENCIL → FQDOMJ. BOTTLE → PCUUFM.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "BOTTLE",
+   "B": "KETTLE",
+   "C": "BOTTOM",
+   "D": "BATTLE",
+   "E": "BUTTER"
+  },
+  "why": {
+   "B": "its code would be FLUUFM",
+   "C": "its code would be PCUUNP",
+   "D": "its code would be BCUUFM",
+   "E": "its code would be VCUUSF"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "sentence code: find the word",
+  "fmt": "words",
+  "stem": "In a certain code 'trains run on time' is written as 'xo be ni ga'; 'time is never lost' is written as 'ga tu ya ho'; 'run fast but never stop' is written as 'be cu so ho ri'. Which word has the code 'ho'?",
+  "correct": "never",
+  "wrong": [
+   [
+    "run",
+    "has the code 'be'"
+   ],
+   [
+    "on",
+    "does not stand in the same sentences"
+   ],
+   [
+    "stop",
+    "does not stand in the same sentences"
+   ],
+   [
+    "trains",
+    "does not stand in the same sentences"
+   ]
+  ],
+  "method": "Compare the sentences that share the word: the code stands in 2 and 3. Only 'never' is common there or is left over when the other words are known.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "stop",
+   "B": "run",
+   "C": "trains",
+   "D": "never",
+   "E": "on"
+  },
+  "why": {
+   "A": "does not stand in the same sentences",
+   "B": "has the code 'be'",
+   "C": "does not stand in the same sentences",
+   "E": "does not stand in the same sentences"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "changed names in mixed order",
+  "fmt": "words",
+  "stem": "A joker says that 'honey' is called 'salt', 'milk' is called 'honey', 'sugar' is called 'milk', 'salt' is called 'oil' and 'oil' is called 'sugar'. What do bees make?",
+  "correct": "Salt",
+  "wrong": [
+   [
+    "Honey",
+    "is the real answer, without any new name"
+   ],
+   [
+    "Oil",
+    "goes one step too far"
+   ],
+   [
+    "Milk",
+    "is the thing that is now called 'honey' (reads the code backwards)"
+   ],
+   [
+    "Sugar",
+    "does not stand in the right place of the chain"
+   ]
+  ],
+  "method": "Real answer: honey. honey → salt.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Oil",
+   "B": "Milk",
+   "C": "Sugar",
+   "D": "Salt",
+   "E": "Honey"
+  },
+  "why": {
+   "A": "goes one step too far",
+   "B": "is the thing that is now called 'honey' (reads the code backwards)",
+   "C": "does not stand in the right place of the chain",
+   "E": "is the real answer, without any new name"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters to digits, two words",
+  "fmt": "digit codes",
+  "stem": "If ROUND is 51493 and CABLE is 72608 in a number code, what is BOULDER?",
+  "correct": "6140385",
+  "wrong": [
+   [
+    "1640385",
+    "first two digits exchanged"
+   ],
+   [
+    "6140358",
+    "last two digits exchanged"
+   ],
+   [
+    "5830416",
+    "written backwards"
+   ],
+   [
+    "6140386",
+    "last digit read wrongly"
+   ]
+  ],
+  "method": "B = 6, D = 3, E = 8, L = 0, O = 1, R = 5, U = 4. BOULDER = 6140385.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "6140386",
+   "B": "6140385",
+   "C": "6140358",
+   "D": "1640385",
+   "E": "5830416"
+  },
+  "why": {
+   "A": "last digit read wrongly",
+   "C": "last two digits exchanged",
+   "D": "first two digits exchanged",
+   "E": "written backwards"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "shift by several steps",
+  "fmt": "letter groups",
+  "stem": "By a fixed rule WINTER turns into SEJPAN. What does SUMMER turn into?",
+  "correct": "OQIIAN",
+  "wrong": [
+   [
+    "NPHHZM",
+    "uses the rule 'each letter −5'"
+   ],
+   [
+    "OQIIAO",
+    "last letter one step off"
+   ],
+   [
+    "NAIIQO",
+    "right letters, written backwards"
+   ],
+   [
+    "OPIIAN",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: each letter −4. WINTER → SEJPAN. SUMMER → OQIIAN.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "OQIIAN",
+   "B": "OPIIAN",
+   "C": "NPHHZM",
+   "D": "OQIIAO",
+   "E": "NAIIQO"
+  },
+  "why": {
+   "B": "second letter one step off",
+   "C": "uses the rule 'each letter −5'",
+   "D": "last letter one step off",
+   "E": "right letters, written backwards"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "place numbers of the letters",
+  "fmt": "number rows",
+  "stem": "In a kitchen list JUG is entered as 7-21-10. How is BOWL entered?",
+  "correct": "12-23-15-2",
+  "wrong": [
+   [
+    "2-15-23-12",
+    "uses 'places of the letters'"
+   ],
+   [
+    "25-12-4-15",
+    "uses 'places counted from Z = 1'"
+   ],
+   [
+    "3-16-24-13",
+    "uses 'places of the letters, each + 1'"
+   ],
+   [
+    "1-14-22-11",
+    "uses 'places of the letters, each − 1'"
+   ]
+  ],
+  "method": "Rule: places of the letters, from the last letter to the first. JUG = 7-21-10, BOWL = 12-23-15-2.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "25-12-4-15",
+   "B": "3-16-24-13",
+   "C": "2-15-23-12",
+   "D": "1-14-22-11",
+   "E": "12-23-15-2"
+  },
+  "why": {
+   "A": "uses 'places counted from Z = 1'",
+   "B": "uses 'places of the letters, each + 1'",
+   "C": "uses 'places of the letters'",
+   "D": "uses 'places of the letters, each − 1'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "plus and minus by turns",
+  "fmt": "letter groups",
+  "stem": "In a game FLOWER must be called HKQVGQ. What must BRANCH be called?",
+  "correct": "DQCMEG",
+  "wrong": [
+   [
+    "GQFMHG",
+    "uses the rule 'letters at odd places +5, at even places −1'"
+   ],
+   [
+    "DQCMEH",
+    "last letter one step off"
+   ],
+   [
+    "GEMCQD",
+    "right letters, written backwards"
+   ],
+   [
+    "DPCMEG",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: letters at odd places +2, at even places −1. FLOWER → HKQVGQ. BRANCH → DQCMEG.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "DQCMEG",
+   "B": "GEMCQD",
+   "C": "DPCMEG",
+   "D": "GQFMHG",
+   "E": "DQCMEH"
+  },
+  "why": {
+   "B": "right letters, written backwards",
+   "C": "second letter one step off",
+   "D": "uses the rule 'letters at odd places +5, at even places −1'",
+   "E": "last letter one step off"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "place numbers of the letters",
+  "fmt": "number rows",
+  "stem": "On a treasure map CAVE is marked 24-26-5-22. How is ROCK marked?",
+  "correct": "9-12-24-16",
+  "wrong": [
+   [
+    "17-14-2-10",
+    "uses 'places of the letters, each − 1'"
+   ],
+   [
+    "11-3-15-18",
+    "uses 'places of the letters, from the last letter to the first'"
+   ],
+   [
+    "16-24-12-9",
+    "uses 'places counted from Z = 1, from the last letter to the first'"
+   ],
+   [
+    "18-15-3-11",
+    "uses 'places of the letters'"
+   ]
+  ],
+  "method": "Rule: places counted from Z = 1. CAVE = 24-26-5-22, ROCK = 9-12-24-16.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "16-24-12-9",
+   "B": "18-15-3-11",
+   "C": "11-3-15-18",
+   "D": "9-12-24-16",
+   "E": "17-14-2-10"
+  },
+  "why": {
+   "A": "uses 'places counted from Z = 1, from the last letter to the first'",
+   "B": "uses 'places of the letters'",
+   "C": "uses 'places of the letters, from the last letter to the first'",
+   "E": "uses 'places of the letters, each − 1'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "halves of the word",
+  "fmt": "letter groups",
+  "stem": "With a trick SUNDAY is changed to DAYSUN. To what will the same trick change RETURN?",
+  "correct": "URNRET",
+  "wrong": [
+   [
+    "URNREU",
+    "last letter one step off"
+   ],
+   [
+    "TERNRU",
+    "right letters, written backwards"
+   ],
+   [
+    "UQNRET",
+    "second letter one step off"
+   ],
+   [
+    "VRNRET",
+    "first letter one step off"
+   ]
+  ],
+  "method": "Rule: the two halves exchanged. SUNDAY → DAYSUN. RETURN → URNRET.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "URNREU",
+   "B": "VRNRET",
+   "C": "URNRET",
+   "D": "TERNRU",
+   "E": "UQNRET"
+  },
+  "why": {
+   "A": "last letter one step off",
+   "B": "first letter one step off",
+   "D": "right letters, written backwards",
+   "E": "second letter one step off"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "changed names in mixed order",
+  "fmt": "words",
+  "stem": "For a story 'rails' is called 'wings', 'water' is called 'rails', 'road' is called 'water', 'wings' is called 'wheels' and 'wheels' is called 'road'. On what do trains run?",
+  "correct": "Wings",
+  "wrong": [
+   [
+    "Rails",
+    "is the real answer, without any new name"
+   ],
+   [
+    "Wheels",
+    "goes one step too far"
+   ],
+   [
+    "Water",
+    "is the thing that is now called 'rails' (reads the code backwards)"
+   ],
+   [
+    "Road",
+    "does not stand in the right place of the chain"
+   ]
+  ],
+  "method": "Real answer: rails. rails → wings.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Road",
+   "B": "Wings",
+   "C": "Wheels",
+   "D": "Rails",
+   "E": "Water"
+  },
+  "why": {
+   "A": "does not stand in the right place of the chain",
+   "C": "goes one step too far",
+   "D": "is the real answer, without any new name",
+   "E": "is the thing that is now called 'rails' (reads the code backwards)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "shift: find the word",
+  "fmt": "words",
+  "stem": "The label of SUGAR shows TTHZS. The label of which word shows INODZ?",
+  "correct": "HONEY",
+  "wrong": [
+   [
+    "MONEY",
+    "its code would be NNODZ"
+   ],
+   [
+    "HOTEL",
+    "its code would be INUDM"
+   ],
+   [
+    "PHONE",
+    "its code would be QGPMF"
+   ],
+   [
+    "HONES",
+    "its code would be INODT"
+   ]
+  ],
+  "method": "Rule: letters at odd places +1, at even places −1. SUGAR → TTHZS. HONEY → INODZ.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "HONES",
+   "B": "HOTEL",
+   "C": "MONEY",
+   "D": "PHONE",
+   "E": "HONEY"
+  },
+  "why": {
+   "A": "its code would be INODT",
+   "B": "its code would be INUDM",
+   "C": "its code would be NNODZ",
+   "D": "its code would be QGPMF"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number code: find the word",
+  "fmt": "words",
+  "stem": "When STEAL is 36274 and PRICK is 18905, which of these words is numbered 4762?",
+  "correct": "LATE",
+  "wrong": [
+   [
+    "TALE",
+    "its code number would be 6742"
+   ],
+   [
+    "TEAL",
+    "its code number would be 6274"
+   ],
+   [
+    "SEAT",
+    "its code number would be 3276"
+   ],
+   [
+    "LEAP",
+    "its code number would be 4271"
+   ]
+  ],
+  "method": "0 = C, 1 = P, 2 = E, 3 = S, 4 = L, 5 = K, 6 = T, 7 = A, 8 = R, 9 = I. So 4762 is LATE.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "LEAP",
+   "B": "SEAT",
+   "C": "TALE",
+   "D": "LATE",
+   "E": "TEAL"
+  },
+  "why": {
+   "A": "its code number would be 4271",
+   "B": "its code number would be 3276",
+   "C": "its code number would be 6742",
+   "E": "its code number would be 6274"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "shift by the length of the word",
+  "fmt": "letter groups",
+  "stem": "BOY is coded as ERB and CHILD as HMNQI. How is PARENT coded by the same rule?",
+  "correct": "VGXKTZ",
+  "wrong": [
+   [
+    "UFWJSY",
+    "uses the rule 'each letter +5'"
+   ],
+   [
+    "VGXKTA",
+    "last letter one step off"
+   ],
+   [
+    "ZTKXGV",
+    "right letters, written backwards"
+   ],
+   [
+    "VFXKTZ",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: each letter moved by the number of letters of the word. BOY → ERB, CHILD → HMNQI. PARENT → VGXKTZ.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "ZTKXGV",
+   "B": "VGXKTA",
+   "C": "VFXKTZ",
+   "D": "VGXKTZ",
+   "E": "UFWJSY"
+  },
+  "why": {
+   "A": "right letters, written backwards",
+   "B": "last letter one step off",
+   "C": "second letter one step off",
+   "E": "uses the rule 'each letter +5'"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "sentence code: by elimination",
+  "fmt": "code words",
+  "stem": "In a certain code 'we play chess daily' is written as 'ne ro ta si'; 'they play cards' is written as 'ta gu mo'; 'we watch chess' is written as 'ro vi ne'; 'they watch films daily' is written as 'vi gu lu si'. What is the code for 'daily'?",
+  "correct": "si",
+  "wrong": [
+   [
+    "mo",
+    "is the code of 'cards'"
+   ],
+   [
+    "lu",
+    "is the code of 'films'"
+   ],
+   [
+    "vi",
+    "is the code of 'watch'"
+   ],
+   [
+    "gu",
+    "is the code of 'they'"
+   ]
+  ],
+  "method": "Compare the sentences that share the word: 'daily' stands in 1 and 4. Only 'si' is common there or is left over when the other words are known.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 52,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "vi",
+   "B": "si",
+   "C": "gu",
+   "D": "mo",
+   "E": "lu"
+  },
+  "why": {
+   "A": "is the code of 'watch'",
+   "C": "is the code of 'they'",
+   "D": "is the code of 'cards'",
+   "E": "is the code of 'films'"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "changed names, changed twice",
+  "fmt": "words",
+  "stem": "A tailor changes the names of his things, and the next day he changes the new names again by the same list: 'needle' is called 'pen', 'scissors' is called 'needle', 'thread' is called 'scissors', 'pen' is called 'button' and 'button' is called 'thread'. After both days, use the last name. What do we use to cut cloth?",
+  "correct": "Pen",
+  "wrong": [
+   [
+    "Scissors",
+    "is the real answer, without any new name"
+   ],
+   [
+    "Needle",
+    "stops after one change"
+   ],
+   [
+    "Thread",
+    "is the thing that is now called 'scissors' (reads the code backwards)"
+   ],
+   [
+    "Button",
+    "does not stand in the right place of the chain"
+   ]
+  ],
+  "method": "Real answer: scissors. scissors → needle → pen (the second change is also made).",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 53,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "Thread",
+   "B": "Button",
+   "C": "Needle",
+   "D": "Scissors",
+   "E": "Pen"
+  },
+  "why": {
+   "A": "is the thing that is now called 'scissors' (reads the code backwards)",
+   "B": "does not stand in the right place of the chain",
+   "C": "stops after one change",
+   "D": "is the real answer, without any new name"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "shift by the length of the word",
+  "fmt": "letter groups",
+  "stem": "A painter writes RED as UHG and GREEN as LWJJS. How does he write BLUE?",
+  "correct": "FPYI",
+  "wrong": [
+   [
+    "JTCM",
+    "uses the rule 'each letter +8'"
+   ],
+   [
+    "FPYJ",
+    "last letter one step off"
+   ],
+   [
+    "IYPF",
+    "right letters, written backwards"
+   ],
+   [
+    "FOYI",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: each letter moved by the number of letters of the word. RED → UHG, GREEN → LWJJS. BLUE → FPYI.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 54,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "FPYI",
+   "B": "IYPF",
+   "C": "JTCM",
+   "D": "FPYJ",
+   "E": "FOYI"
+  },
+  "why": {
+   "B": "right letters, written backwards",
+   "C": "uses the rule 'each letter +8'",
+   "D": "last letter one step off",
+   "E": "second letter one step off"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two operations together",
+  "fmt": "letter groups",
+  "stem": "A sailor codes RIVER as IVERI. How will he code OCEAN?",
+  "correct": "MZVXL",
+  "wrong": [
+   [
+    "LXVZM",
+    "uses the rule 'opposite letters'"
+   ],
+   [
+    "MZVXM",
+    "last letter one step off"
+   ],
+   [
+    "MYVXL",
+    "second letter one step off"
+   ],
+   [
+    "NZVXL",
+    "first letter one step off"
+   ]
+  ],
+  "method": "Rule: opposite letters, written backwards. RIVER → IVERI. OCEAN → MZVXL.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 55,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "MYVXL",
+   "B": "NZVXL",
+   "C": "LXVZM",
+   "D": "MZVXM",
+   "E": "MZVXL"
+  },
+  "why": {
+   "A": "second letter one step off",
+   "B": "first letter one step off",
+   "C": "uses the rule 'opposite letters'",
+   "D": "last letter one step off"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "letter table with conditions",
+  "fmt": "symbol codes",
+  "stem": "A letter table gives these codes: B = 3, A = #, K = 7, E = @, T = 5, R = &, O = 2, M = %, D = 4, U = 9. If the first and the last letter are vowels, both get the code *. If the first and the last letter are consonants, their two codes are exchanged. What is the code of BATKOMR?",
+  "correct": "&#572%3",
+  "wrong": [
+   [
+    "3#572%&",
+    "uses the table only and forgets the condition"
+   ],
+   [
+    "*#572%*",
+    "puts * at both ends, a condition that is not for this group"
+   ],
+   [
+    "3%275#&",
+    "written backwards"
+   ],
+   [
+    "&5#72%3",
+    "second and third code exchanged"
+   ]
+  ],
+  "method": "Table: 3#572%&. First and last letter are consonants: exchange the two codes. Code: &#572%3.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 56,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "&5#72%3",
+   "B": "&#572%3",
+   "C": "3%275#&",
+   "D": "*#572%*",
+   "E": "3#572%&"
+  },
+  "why": {
+   "A": "second and third code exchanged",
+   "C": "written backwards",
+   "D": "puts * at both ends, a condition that is not for this group",
+   "E": "uses the table only and forgets the condition"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two operations together",
+  "fmt": "letter groups",
+  "stem": "In a family code FATHER is UBGSFI. What is COUSIN in this code?",
+  "correct": "XPVHJM",
+  "wrong": [
+   [
+    "HOUXIS",
+    "uses the rule 'consonants +5, vowels unchanged'"
+   ],
+   [
+    "XPVHJN",
+    "last letter one step off"
+   ],
+   [
+    "MJHVPX",
+    "right letters, written backwards"
+   ],
+   [
+    "XOVHJM",
+    "second letter one step off"
+   ]
+  ],
+  "method": "Rule: consonants opposite, vowels +1. FATHER → UBGSFI. COUSIN → XPVHJM.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 57,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "HOUXIS",
+   "B": "XOVHJM",
+   "C": "MJHVPX",
+   "D": "XPVHJN",
+   "E": "XPVHJM"
+  },
+  "why": {
+   "A": "uses the rule 'consonants +5, vowels unchanged'",
+   "B": "second letter one step off",
+   "C": "right letters, written backwards",
+   "D": "last letter one step off"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "changed names, changed twice",
+  "fmt": "words",
+  "stem": "The names are changed, and then the new names are changed again by the same list: 'sun' is called 'moon', 'moon' is called 'star', 'star' is called 'cloud', 'cloud' is called 'rain' and 'rain' is called 'sun'. After both changes, use the last name. What shines in the sky by day?",
+  "correct": "Star",
+  "wrong": [
+   [
+    "Sun",
+    "is the real answer, without any new name"
+   ],
+   [
+    "Moon",
+    "stops after one change"
+   ],
+   [
+    "Rain",
+    "is the thing that is now called 'sun' (reads the code backwards)"
+   ],
+   [
+    "Cloud",
+    "does not stand in the right place of the chain"
+   ]
+  ],
+  "method": "Real answer: sun. sun → moon → star (the second change is also made).",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 58,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "Moon",
+   "B": "Sun",
+   "C": "Star",
+   "D": "Rain",
+   "E": "Cloud"
+  },
+  "why": {
+   "A": "stops after one change",
+   "B": "is the real answer, without any new name",
+   "D": "is the thing that is now called 'sun' (reads the code backwards)",
+   "E": "does not stand in the right place of the chain"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "letter table with conditions",
+  "fmt": "symbol codes",
+  "stem": "A letter table gives these codes: B = 3, A = #, K = 7, E = @, T = 5, R = &, O = 2, M = %, D = 4, U = 9. If the first and the last letter are vowels, both get the code *. If the first and the last letter are consonants, their two codes are exchanged. What is the code of ETMKDU?",
+  "correct": "*5%74*",
+  "wrong": [
+   [
+    "@5%749",
+    "uses the table only and forgets the condition"
+   ],
+   [
+    "95%74@",
+    "exchanges the end codes, a condition that is not for this group"
+   ],
+   [
+    "*47%5*",
+    "written backwards"
+   ],
+   [
+    "*%574*",
+    "second and third code exchanged"
+   ]
+  ],
+  "method": "Table: @5%749. First and last letter are vowels: both *. Code: *5%74*.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 59,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "*47%5*",
+   "B": "*5%74*",
+   "C": "@5%749",
+   "D": "95%74@",
+   "E": "*%574*"
+  },
+  "why": {
+   "A": "written backwards",
+   "C": "uses the table only and forgets the condition",
+   "D": "exchanges the end codes, a condition that is not for this group",
+   "E": "second and third code exchanged"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "sentence code: by elimination",
+  "fmt": "code words",
+  "stem": "In a certain code 'bread and butter' is written as 'lo si ta'; 'butter or jam' is written as 'ta ku me'; 'jam and honey or milk' is written as 'me fa si ku wo'. What is the code for 'bread'?",
+  "correct": "lo",
+  "wrong": [
+   [
+    "ku",
+    "does not stand in the same sentences"
+   ],
+   [
+    "si",
+    "is the code of 'and'"
+   ],
+   [
+    "me",
+    "does not stand in the same sentences"
+   ],
+   [
+    "ta",
+    "is the code of 'butter'"
+   ]
+  ],
+  "method": "Compare the sentences that share the word: 'bread' stands in 1. Only 'lo' is common there or is left over when the other words are known.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 60,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "lo",
+   "B": "si",
+   "C": "me",
+   "D": "ku",
+   "E": "ta"
+  },
+  "why": {
+   "B": "is the code of 'and'",
+   "C": "does not stand in the same sentences",
+   "D": "does not stand in the same sentences",
+   "E": "is the code of 'butter'"
+  }
+ }
+]

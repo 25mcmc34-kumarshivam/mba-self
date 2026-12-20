@@ -1,0 +1,48 @@
+{
+ "topic": "Coding-Decoding",
+ "slug": "Topic05_Coding_Decoding",
+ "pdf": "Coding_Decoding_60_Practice.pdf",
+ "pages": 15,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 1,
+ "skeleton_over": [],
+ "sim_max": [
+  7,
+  0.582,
+  35
+ ],
+ "sim_over": [],
+ "sim_raw": [
+  7,
+  0.582,
+  35
+ ],
+ "sim_raw_over": 0,
+ "frame": "",
+ "rulewise": false,
+ "solver": "The solver gets only the text read back from the final PDF, learns the rule from the printed examples out of a family of about 150 rules, and needs exactly one option that fits a rule which explains all examples",
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "n_sets": 0,
+ "formats": {
+  "digit codes": 4,
+  "letter groups": 26,
+  "words": 16,
+  "numbers": 6,
+  "code words": 4,
+  "number rows": 2,
+  "symbol codes": 2
+ }
+}

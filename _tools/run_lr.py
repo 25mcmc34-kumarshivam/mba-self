@@ -36,7 +36,7 @@ for i, (q, k) in enumerate(zip(order, keys), 1):
 sets = {s: dict(v, first=min(q["no"] for q in order if q["set"] == s), last=max(q["no"] for q in order if q["set"] == s)) for s, v in M.SETS.items()}
 if hasattr(M, "draw"): M.draw(W, order)
 jn = f"{M.SHORT}_set.json"; json.dump(order, open(os.path.join(W, jn), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-json.dump(dict(pattern=M.PATTERN, times=TIMES, sets=sets, easy_text=getattr(M, "EASY_TEXT", "One idea, one step.")), open(os.path.join(W, jn.replace(".json", "_meta.json")), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+json.dump(dict(pattern=M.PATTERN, times=TIMES, sets=sets, easy_text=getattr(M, "EASY_TEXT", "One idea, one step."), note=getattr(M, "NOTE", "")), open(os.path.join(W, jn.replace(".json", "_meta.json")), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 pdfname = f"{T['slug'].split('_', 1)[1]}_60_Practice.pdf"
 r = subprocess.run([sys.executable, os.path.join(HERE, "build_topic_pdf.py"), folder, jn, M.NAME, LABEL, pdfname], capture_output=True, text=True, encoding="utf-8", env=dict(os.environ, TOPICS="topics_lr", PYTHONIOENCODING="utf-8"))
 if r.returncode: print(r.stdout, r.stderr); sys.exit(1)

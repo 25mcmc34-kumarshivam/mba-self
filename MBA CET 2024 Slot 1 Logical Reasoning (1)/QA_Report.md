@@ -116,3 +116,16 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 - 20 number sets, 12 letter sets, 16 word sets, 12 pairs and mixed sets. Number and letter sets are searched: no other common property (from a list of about 60) may point to another member.
 - Found and fixed while checking: 'Kennel' among Herd, Flock, Pack, Swarm had two readings (it is also a word for a group of dogs); replaced.
 - Limit of gate 1: classes of words come from a hand-made table. Gate 2 counts the rule, gate 3 compares the items, because the wording is the same in all questions, as in the paper.
+
+## Topic05_Coding_Decoding
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF, learns the rule from the printed examples out of a family of about 150 rules, and needs exactly one option that fits a rule which explains all examples |
+| 2. Template check (digits → #) | max 1 questions with the same wording |
+| 3. Similarity to all 75 PYQs | max 0.582 (Q7 vs PYQ Q35); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 15 pages viewed as images |
+
+- 60 different stems; in gate 1 the solver learns the rule from the printed example and finds exactly one option for every rule that explains the example.
+- In the 'changed names' questions the real answer (milk is white, fish live in water …) comes from a small fact table.
