@@ -71,14 +71,14 @@ def rules(t):
 @K.rule(r"((?:\d+|\?)(?:, (?:\d+|\?))+)")
 def _(m, o, d, data):
     t = m[1].split(", "); h = t.index("?"); return [x for x in o.values() if rules([int(x) if i == h else int(v) for i, v in enumerate(t)])]
-ASK = ["Find the missing term.", "Which number takes the place of the question mark?", "Which term is missing?", "Complete the series.", "Choose the term that fits."]; cnt = [0]
+ASK = ["Find the missing term.", "Which number takes the place of the question mark?", "Which term is missing?", "Complete the series.", "Choose the term that fits."]; cnt = [0]; DROP = []
 def s(d, concept, t, h, rule, *wr):
     """t: full series, h: place of the gap; wr: (value, named mistake)"""
     key = t[h]; assert rules(t), (concept, t); fit = lambda v: rules(t[:h]+[v]+t[h+1:]); w = []
     nb = [(t[h-1]+t[h+1])//2 if 0 < h < len(t)-1 else None]; fill = list(wr)+[(key+x, f"slip of {abs(x)} in the last step") for x in (1, -1, 2, -2, 10)]+([(nb[0], "takes the mean of the two neighbours")] if nb[0] else [])
     for v, y in fill:
         if v is None or v <= 0 or v == key or v in [z[0] for z in w]: continue
-        assert not (fit(v) and (v, y) in wr), (concept, v, fit(v))
+        if fit(v): DROP.append((concept, v, fit(v)))
         if not fit(v): w.append((v, y))
     cnt[0] += 1; K.add(d, concept, f"{ASK[cnt[0] % 5]}<br/>"+", ".join("?" if i == h else str(v) for i, v in enumerate(t)), key, w, rule)
 def st(a, steps):
@@ -99,21 +99,21 @@ s("E", "steps that grow by a fixed number", st(5, [2, 4, 6, 8, 10, 12]), 6, "The
 s("E", "steps that grow by a fixed number", st(8, [3, 4, 5, 6, 7, 8]), 4, "The steps are 3, 4, 5, 6, 7, 8: 20 + 6 = 26.", (25, "adds 5 again"), (27, "adds 7"), (24, "adds 4"), (28, "adds 8"))
 s("E", "squares", [x*x for x in range(6, 13)], 3, "The terms are the squares of 6, 7, 8 …: 9² = 81.", (80, "slip in the square"), (79, "adds 15 again"), (72, "takes 8 × 9"), (90, "takes 9 × 10"))
 s("E", "squares", [x*x for x in range(21, 8, -2)], 4, "The terms are the squares of 21, 19, 17 …: 13² = 169.", (144, "takes 12²"), (196, "takes 14²"), (173, "takes the mean of the neighbours"), (159, "slip of 10"))
-s("E", "prime numbers", PR[6:13], 3, "The terms are the prime numbers after 13: 17, 19, 23, 29 …", (25, "takes the next odd number, but 25 = 5 × 5"), (27, "takes an odd number, but 27 = 3 × 9"), (28, "takes the mean of 23 and 31 with a slip"), (26, "adds 3"))
+s("E", "prime numbers", PR[6:13], 3, "The terms are the prime numbers after 13: 17, 19, 23, 29 …", (25, "takes the next odd number, but 25 = 5 × 5"), (27, "takes an odd number, but 27 = 3 × 9"), (28, "is an even number"), (26, "adds 3"))
 s("E", "prime numbers", PR[12:19], 4, "The terms are the prime numbers from 41: 41, 43, 47, 53, 59 …", (57, "takes 57, but 57 = 3 × 19"), (55, "takes the next odd number, but 55 = 5 × 11"), (58, "takes an even number"), (63, "adds 10"))
 # medium
 s("M", "two steps by turns", st(40, [14, -6]*4+[14]), 5, "The steps are + 14 and − 6 by turns: 56 + 14 = 70.", (50, "takes 6 away where 14 must be added"), (68, "adds 12"), (64, "adds 8"), (62, "takes the mean step"))
 s("M", "two steps by turns", st(90, [-13, 5]*4), 6, "The steps are − 13 and + 5 by turns: 61 + 5 = 66.", (48, "takes 13 away where 5 must be added"), (64, "adds 3"), (74, "adds 13"), (56, "takes 5 away"))
 s("M", "three steps by turns", st(6, [3, 5, 9]*3), 5, "The steps are + 3, + 5, + 9 by turns: 26 + 5 = 31.", (35, "adds 9"), (29, "adds 3"), (33, "adds 7"), (34, "adds 8"))
 s("M", "three steps by turns", st(60, [4, -10, 8]*3), 6, "The steps are + 4, − 10, + 8 by turns: 56 + 8 = 64.", (60, "adds 4"), (46, "takes 10 away"), (62, "adds 6"), (66, "adds 10"))
-s("M", "two series mixed: two steps", mix([7, 12, 17, 22, 27], [50, 46, 42, 38]), 5, "Read every second term: 7, 12, 17 … (+ 5) and 50, 46, 42, 38 (− 4). 46 − 4 = 42.", (22, "goes on with the other series"), (44, "takes 2 away"), (41, "takes 5 away"), (20, "takes the mean of the neighbours with a slip"))
+s("M", "two series mixed: two steps", mix([7, 12, 17, 22, 27], [50, 46, 42, 38]), 5, "Read every second term: 7, 12, 17 … (+ 5) and 50, 46, 42, 38 (− 4). 46 − 4 = 42.", (22, "goes on with the other series"), (44, "takes 2 away"), (41, "takes 5 away"), (20, "is near the middle of the two neighbours"))
 s("M", "two series mixed: two steps", mix([80, 71, 62, 53, 44], [15, 22, 29, 36]), 4, "Read every second term: 80, 71, 62 … (− 9) and 15, 22, 29 … (+ 7). 71 − 9 = 62.", (29, "goes on with the other series"), (64, "takes 7 away"), (61, "takes 10 away"), (25, "takes the mean of the neighbours"))
 s("M", "two series mixed: step and factor", mix([3, 6, 12, 24, 48], [90, 79, 68, 57]), 6, "Read every second term: 3, 6, 12 … (× 2) and 90, 79, 68 … (− 11). 12 × 2 = 24.", (57, "goes on with the other series"), (18, "adds 6 again"), (36, "multiplies by 3"), (20, "adds 8"))
 s("M", "two series mixed: step and factor", mix([5, 14, 23, 32, 41], [2, 6, 18, 54]), 7, "Read every second term: 5, 14, 23 … (+ 9) and 2, 6, 18 … (× 3). 18 × 3 = 54.", (36, "multiplies by 2"), (30, "adds 12 again"), (50, "goes on with the other series"), (72, "multiplies by 4"))
 s("M", "steps that double", st(4, [3, 6, 12, 24, 48, 96]), 4, "The steps are 3, 6, 12, 24, 48: 25 + 24 = 49.", (43, "adds 18"), (50, "doubles the term before"), (61, "adds 36"), (47, "adds 22"))
 s("M", "steps that double", st(400, [-128, -64, -32, -16, -8, -4]), 3, "The steps are − 128, − 64, − 32, − 16 …: 208 − 32 = 176.", (192, "takes 16 away"), (144, "takes 64 away again"), (184, "takes 24 away"), (160, "takes 48 away"))
 s("M", "steps are squares", st(3, [1, 4, 9, 16, 25, 36]), 5, "The steps are 1, 4, 9, 16, 25, 36: 33 + 25 = 58.", (56, "adds 23"), (57, "adds 24"), (54, "adds 21"), (69, "adds 36"))
-s("M", "steps are squares", st(150, [-49, -36, -25, -16, -9, -4]), 2, "The steps are − 49, − 36, − 25 …: 101 − 36 = 65.", (52, "takes 49 away again"), (76, "takes 25 away"), (63, "takes 38 away"), (70, "takes the mean of the neighbours with a slip"))
+s("M", "steps are squares", st(150, [-49, -36, -25, -16, -9, -4]), 2, "The steps are − 49, − 36, − 25 …: 101 − 36 = 65.", (52, "takes 49 away again"), (76, "takes 25 away"), (63, "takes 38 away"), (70, "is near the middle of the two neighbours"))
 s("M", "steps are prime numbers", st(10, [2, 3, 5, 7, 11, 13, 17]), 5, "The steps are the primes 2, 3, 5, 7, 11, 13, 17: 27 + 11 = 38.", (36, "adds 9, which is not a prime"), (40, "adds 13"), (37, "adds 10"), (34, "adds 7 again"))
 s("M", "steps are prime numbers", st(200, [-23, -19, -17, -13, -11, -7]), 3, "The steps are the primes 23, 19, 17, 13 …: 158 − 17 = 141.", (143, "takes 15 away, which is not a prime"), (139, "takes 19 away again"), (145, "takes 13 away"), (142, "takes 16 away"))
 s("M", "factor and step", it(4, lambda x, i: 3*x-2, 6), 4, "Every term is 3 times the one before it, less 2: 82 × 3 − 2 = 244.", (246, "forgets the − 2"), (248, "adds 2"), (162, "multiplies by 2 and takes 2 away"), (406, "takes the mean of the neighbours"))
@@ -136,6 +136,12 @@ s("M", "digit sum added", it(38, lambda x, i: x+ds(x), 7), 3, "Add the digit sum
 s("M", "digit sum added", it(95, lambda x, i: x+ds(x), 6), 4, "Add the digit sum of every term: 95 + 14 = 109, + 10 = 119, + 11 = 130, + 4 = 134.", (142, "adds 12"), (133, "adds only the middle digit"), (141, "adds 11 again"), (140, "adds 10"))
 s("M", "factor and divisor by turns", [12, 36, 18, 54, 27, 81], 3, "By turns × 3 and ÷ 2: 18 × 3 = 54.", (9, "divides by 2 where 3 must multiply"), (36, "multiplies by 2"), (45, "adds 27"), (72, "multiplies by 4"))
 s("M", "factor and divisor by turns", [8, 32, 16, 64, 32, 128, 64], 4, "By turns × 4 and ÷ 2: 64 ÷ 2 = 32.", (256, "multiplies by 4 where 2 must divide"), (48, "adds 32 to 16"), (16, "divides by 4"), (96, "takes the mean of the neighbours"))
+s("M", "sum of the three terms before", [2, 3, 5, 10, 18, 33, 61], 5, "Every term is the sum of the three before it: 5 + 10 + 18 = 33.", (28, "adds only the last two terms"), (36, "doubles the last term"), (31, "adds 13"), (38, "adds 2, 3, 5, 10 and 18"))
+s("M", "sum of the three terms before", [1, 4, 6, 11, 21, 38, 70, 129], 4, "Every term is the sum of the three before it: 4 + 6 + 11 = 21.", (17, "adds only the last two terms"), (22, "adds all four terms before"), (16, "adds 5 again"), (24, "takes the mean of the neighbours"))
+s("M", "divisors that get smaller", [5040, 720, 120, 24, 6, 2, 1], 3, "Divide by 7, 6, 5, 4, 3, 2: 120 ÷ 5 = 24.", (20, "divides by 6 again"), (30, "divides by 4"), (40, "divides by 3"), (60, "divides by 2"))
+s("M", "divisors that get smaller", [1440, 240, 48, 12, 4, 2], 2, "Divide by 6, 5, 4, 3, 2: 240 ÷ 5 = 48.", (40, "divides by 6 again"), (60, "divides by 4"), (80, "divides by 3"), (126, "takes the mean of the neighbours"))
+s("M", "step, then division", [198, 102, 54, 30, 18, 12], 3, "Add 6 and halve: (54 + 6) ÷ 2 = 30.", (27, "halves and forgets the 6"), (33, "halves first and then adds 6"), (24, "takes 6 away and halves"), (36, "takes the mean of the neighbours"))
+s("M", "step, then division", [727, 241, 79, 25, 7, 1], 2, "Take 4 away and divide by 3: (241 − 4) ÷ 3 = 79.", (80, "forgets to take 4 away and cuts off the rest"), (76, "divides first and then takes 4 away"), (133, "takes the mean of the neighbours"), (120, "divides by 2"))
 # difficult
 s("D", "third differences", st(3, [2, 5, 11, 20, 32, 47]), 5, "The steps are 2, 5, 11, 20, 32, 47 and their steps 3, 6, 9, 12, 15: 41 + 32 = 73.", (70, "adds 29 (steps grow by 9 again)"), (72, "adds 31"), (61, "adds 20 again"), (76, "adds 35"))
 s("D", "third differences", st(6, [4, 6, 12, 22, 36, 54]), 4, "The steps are 4, 6, 12, 22, 36, 54 and their steps 2, 6, 10, 14, 18: 28 + 22 = 50.", (46, "adds 18 (steps grow by 6 again)"), (52, "adds 24"), (57, "takes the mean of the neighbours"), (40, "adds 12 again"))

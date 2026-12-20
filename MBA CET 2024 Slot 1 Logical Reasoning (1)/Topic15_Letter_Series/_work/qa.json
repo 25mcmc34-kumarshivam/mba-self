@@ -1,0 +1,42 @@
+{
+ "topic": "Letter Series",
+ "slug": "Topic15_Letter_Series",
+ "pdf": "Letter_Series_60_Practice.pdf",
+ "pages": 16,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  33,
+  0.286,
+  60
+ ],
+ "sim_over": [],
+ "sim_raw": [
+  47,
+  0.429,
+  44
+ ],
+ "sim_raw_over": 0,
+ "frame": "the sentence before the series is left out, the letters of the series are compared",
+ "rulewise": true,
+ "solver": "The solver gets only the text read back from the final PDF, writes the letters of every option into the gaps and tests the whole run for a repeated block, letters that change in a circle, turned or mirrored blocks and runs that grow or shrink; exactly one option may give a regular series",
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "n_sets": 0,
+ "formats": {
+  "letter groups": 60
+ }
+}

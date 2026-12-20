@@ -184,3 +184,16 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 - All figures are drawn by code from the data of the question: crosses, L-shapes, triangles, squares, circles with four and six sectors, wheels, matrices with 3 and 4 numbers, letters in boxes.
 - The rules of the five PYQs (for example top × right + left × bottom) are not used again; the same kinds of figures carry other rules.
 - A second rule that also fits the complete figures can exist, as always in this topic; its answer is never among the options (tested against the whole rule family).
+
+## Topic15_Letter_Series
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF, writes the letters of every option into the gaps and tests the whole run for a repeated block, letters that change in a circle, turned or mirrored blocks and runs that grow or shrink; exactly one option may give a regular series |
+| 2. Template check (by rule, because the wording is fixed) | max 2 questions per rule |
+| 3. Similarity to all 75 PYQs | max 0.286 (Q33 vs PYQ Q60); none over 0.60. With the frame included: max 0.429 (Q47 vs PYQ Q44), 0 questions over 0.60 because the frame itself is the same. Frame: the sentence before the series is left out, the letters of the series are compared |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 16 pages viewed as images |
+
+- 30 patterns: repeated blocks of 2 to 7 letters, blocks that change their letters in a circle (both PYQ forms), turned and mirrored blocks, growing and shrinking runs.
+- Every option is put into the gaps; exactly one gives a regular series under all tested kinds of regularity.

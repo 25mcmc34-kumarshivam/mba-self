@@ -98,7 +98,6 @@ for a, b, c in (("a", "b", "c"), ("k", "l", "m")): q("M", "three letters, one ru
 for a, b in (("a", "b"), ("s", "t")): q("M", "one run grows, the other shrinks", [a*i+b*(5-i) for i in range(1, 5)] if a == "a" else [a*(5-i)+b*i for i in range(1, 5)], 0, "From block to block one run gets one letter longer and the other one letter shorter.", 5)
 for b in ("aabcbd", "mnmmop"): q("M", "block of six with a triple or double letter", rep(b, 3), 0, P(b), 5)
 for b in ("abbcd", "ghhgk"): q("M", "block of five, cut after the fourth block", rep(b, 4), 0, P(b), 5)
-for b in ("xyzx", "dcab"): q("M", "block of four, five times", rep(b, 5), 0, P(b), 5)
 # difficult
 for b in ("abacbca", "mnnpmpq"): q("D", "block of seven", rep(b, 3), 0, P(b), 6)
 for b, m, t in (("aabcb", C3, "a → b → c → a"), ("ppqrq", X3, "p → q → r → p")): q("D", "block of five that changes its letters", cyc(b, m, 4), 0, f"In every new block the letters change: {t}.", 6)

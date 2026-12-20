@@ -1,0 +1,2762 @@
+[
+ {
+  "diff": "easy",
+  "concept": "block of four different letters",
+  "fmt": "letter groups",
+  "stem": "Find the missing letters.<br/>a b c _ a b c _ _ b c d",
+  "correct": "dda",
+  "wrong": [
+   [
+    "add",
+    "gap 1 must be d; with a the first block would be abca and not abcd"
+   ],
+   [
+    "ddd",
+    "gap 3 must be a; with d the third block would be dbcd and not abcd"
+   ],
+   [
+    "dac",
+    "gap 2 must be d; with a the second block would be abca and not abcd"
+   ],
+   [
+    "adc",
+    "gap 1 must be d; with a the first block would be abca and not abcd"
+   ]
+  ],
+  "method": "The block abcd is repeated. The series: abcd | abcd | abcd.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "dda",
+   "B": "add",
+   "C": "adc",
+   "D": "ddd",
+   "E": "dac"
+  },
+  "why": {
+   "B": "gap 1 must be d; with a the first block would be abca and not abcd",
+   "C": "gap 1 must be d; with a the first block would be abca and not abcd",
+   "D": "gap 3 must be a; with d the third block would be dbcd and not abcd",
+   "E": "gap 2 must be d; with a the second block would be abca and not abcd"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "block of four from two letters",
+  "fmt": "letter groups",
+  "stem": "Choose the letters that complete the series.<br/>p q q p _ q q _ p q q _",
+  "correct": "ppp",
+  "wrong": [
+   [
+    "pqq",
+    "gap 2 must be p; with q the second block would be pqqq and not pqqp"
+   ],
+   [
+    "qpp",
+    "gap 1 must be p; with q the second block would be qqqp and not pqqp"
+   ],
+   [
+    "qqp",
+    "gap 1 must be p; with q the second block would be qqqq and not pqqp"
+   ],
+   [
+    "pqp",
+    "gap 2 must be p; with q the second block would be pqqq and not pqqp"
+   ]
+  ],
+  "method": "The block pqqp is repeated. The series: pqqp | pqqp | pqqp.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "qpp",
+   "B": "pqp",
+   "C": "qqp",
+   "D": "pqq",
+   "E": "ppp"
+  },
+  "why": {
+   "A": "gap 1 must be p; with q the second block would be qqqp and not pqqp",
+   "B": "gap 2 must be p; with q the second block would be pqqq and not pqqp",
+   "C": "gap 1 must be p; with q the second block would be qqqq and not pqqp",
+   "D": "gap 2 must be p; with q the second block would be pqqq and not pqqp"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "block of three with a double letter",
+  "fmt": "letter groups",
+  "stem": "Put in the letters that are missing.<br/>m n n _ n n m _ n m n _",
+  "correct": "mnn",
+  "wrong": [
+   [
+    "nnm",
+    "gap 1 must be m; with n the second block would be nnn and not mnn"
+   ],
+   [
+    "nmn",
+    "gap 1 must be m; with n the second block would be nnn and not mnn"
+   ],
+   [
+    "mmm",
+    "gap 2 must be n; with m the third block would be mmn and not mnn"
+   ],
+   [
+    "nnn",
+    "gap 1 must be m; with n the second block would be nnn and not mnn"
+   ]
+  ],
+  "method": "The block mnn is repeated. The series: mnn | mnn | mnn | mnn.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "nnn",
+   "B": "nmn",
+   "C": "mnn",
+   "D": "nnm",
+   "E": "mmm"
+  },
+  "why": {
+   "A": "gap 1 must be m; with n the second block would be nnn and not mnn",
+   "B": "gap 1 must be m; with n the second block would be nnn and not mnn",
+   "D": "gap 1 must be m; with n the second block would be nnn and not mnn",
+   "E": "gap 2 must be n; with m the third block would be mmn and not mnn"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "two letters by turns",
+  "fmt": "letter groups",
+  "stem": "Which letters fill the gaps?<br/>t _ _ s t _ _ s t s t s",
+  "correct": "stst",
+  "wrong": [
+   [
+    "sttt",
+    "gap 3 must be s; with t the third block would be tt and not ts"
+   ],
+   [
+    "stss",
+    "gap 4 must be t; with s the fourth block would be ss and not ts"
+   ],
+   [
+    "ssss",
+    "gap 2 must be t; with s the second block would be ss and not ts"
+   ],
+   [
+    "ttss",
+    "gap 1 must be s; with t the first block would be tt and not ts"
+   ]
+  ],
+  "method": "The block ts is repeated. The series: ts | ts | ts | ts | ts | ts.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "sttt",
+   "B": "stss",
+   "C": "ssss",
+   "D": "stst",
+   "E": "ttss"
+  },
+  "why": {
+   "A": "gap 3 must be s; with t the third block would be tt and not ts",
+   "B": "gap 4 must be t; with s the fourth block would be ss and not ts",
+   "C": "gap 2 must be t; with s the second block would be ss and not ts",
+   "E": "gap 1 must be s; with t the first block would be tt and not ts"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "block of four different letters",
+  "fmt": "letter groups",
+  "stem": "Which group of letters makes the series regular?<br/>k m l n k m _ _ k m l _",
+  "correct": "lnn",
+  "wrong": [
+   [
+    "nnl",
+    "gap 1 must be l; with n the second block would be kmnn and not kmln"
+   ],
+   [
+    "lll",
+    "gap 2 must be n; with l the second block would be kmll and not kmln"
+   ],
+   [
+    "lmm",
+    "gap 2 must be n; with m the second block would be kmlm and not kmln"
+   ],
+   [
+    "lkk",
+    "gap 2 must be n; with k the second block would be kmlk and not kmln"
+   ]
+  ],
+  "method": "The block kmln is repeated. The series: kmln | kmln | kmln.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "lnn",
+   "B": "nnl",
+   "C": "lkk",
+   "D": "lll",
+   "E": "lmm"
+  },
+  "why": {
+   "B": "gap 1 must be l; with n the second block would be kmnn and not kmln",
+   "C": "gap 2 must be n; with k the second block would be kmlk and not kmln",
+   "D": "gap 2 must be n; with l the second block would be kmll and not kmln",
+   "E": "gap 2 must be n; with m the second block would be kmlm and not kmln"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "block of three different letters",
+  "fmt": "letter groups",
+  "stem": "Find the missing letters.<br/>x z y x z y _ z _ x _ y",
+  "correct": "xyz",
+  "wrong": [
+   [
+    "zyx",
+    "gap 1 must be x; with z the third block would be zzy and not xzy"
+   ],
+   [
+    "xxx",
+    "gap 2 must be y; with x the third block would be xzx and not xzy"
+   ],
+   [
+    "xxy",
+    "gap 2 must be y; with x the third block would be xzx and not xzy"
+   ],
+   [
+    "yzz",
+    "gap 1 must be x; with y the third block would be yzz and not xzy"
+   ]
+  ],
+  "method": "The block xzy is repeated. The series: xzy | xzy | xzy | xzy.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "yzz",
+   "B": "zyx",
+   "C": "xxx",
+   "D": "xyz",
+   "E": "xxy"
+  },
+  "why": {
+   "A": "gap 1 must be x; with y the third block would be yzz and not xzy",
+   "B": "gap 1 must be x; with z the third block would be zzy and not xzy",
+   "C": "gap 2 must be y; with x the third block would be xzx and not xzy",
+   "E": "gap 2 must be y; with x the third block would be xzx and not xzy"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "two letters by turns",
+  "fmt": "letter groups",
+  "stem": "Put in the letters that are missing.<br/>a b _ b _ b a b a _ _ b",
+  "correct": "aaba",
+  "wrong": [
+   [
+    "abaa",
+    "gap 2 must be a; with b the third block would be bb and not ab"
+   ],
+   [
+    "aaaa",
+    "gap 3 must be b; with a the fifth block would be aa and not ab"
+   ],
+   [
+    "babb",
+    "gap 1 must be a; with b the second block would be bb and not ab"
+   ],
+   [
+    "abba",
+    "gap 2 must be a; with b the third block would be bb and not ab"
+   ]
+  ],
+  "method": "The block ab is repeated. The series: ab | ab | ab | ab | ab | ab.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "abaa",
+   "B": "aaaa",
+   "C": "abba",
+   "D": "babb",
+   "E": "aaba"
+  },
+  "why": {
+   "A": "gap 2 must be a; with b the third block would be bb and not ab",
+   "B": "gap 3 must be b; with a the fifth block would be aa and not ab",
+   "C": "gap 2 must be a; with b the third block would be bb and not ab",
+   "D": "gap 1 must be a; with b the second block would be bb and not ab"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "block of three with a double letter",
+  "fmt": "letter groups",
+  "stem": "Which group of letters makes the series regular?<br/>a a _ a a _ a a b a a _",
+  "correct": "bbb",
+  "wrong": [
+   [
+    "aab",
+    "gap 1 must be b; with a the first block would be aaa and not aab"
+   ],
+   [
+    "bab",
+    "gap 2 must be b; with a the second block would be aaa and not aab"
+   ],
+   [
+    "aba",
+    "gap 1 must be b; with a the first block would be aaa and not aab"
+   ],
+   [
+    "abb",
+    "gap 1 must be b; with a the first block would be aaa and not aab"
+   ]
+  ],
+  "method": "The block aab is repeated. The series: aab | aab | aab | aab.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "aab",
+   "B": "bab",
+   "C": "aba",
+   "D": "bbb",
+   "E": "abb"
+  },
+  "why": {
+   "A": "gap 1 must be b; with a the first block would be aaa and not aab",
+   "B": "gap 2 must be b; with a the second block would be aaa and not aab",
+   "C": "gap 1 must be b; with a the first block would be aaa and not aab",
+   "E": "gap 1 must be b; with a the first block would be aaa and not aab"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "block of three different letters",
+  "fmt": "letter groups",
+  "stem": "Choose the letters that complete the series.<br/>a _ c a _ c a b c _ b c",
+  "correct": "bba",
+  "wrong": [
+   [
+    "abb",
+    "gap 1 must be b; with a the first block would be aac and not abc"
+   ],
+   [
+    "bca",
+    "gap 2 must be b; with c the second block would be acc and not abc"
+   ],
+   [
+    "bbc",
+    "gap 3 must be a; with c the fourth block would be cbc and not abc"
+   ],
+   [
+    "aaa",
+    "gap 1 must be b; with a the first block would be aac and not abc"
+   ]
+  ],
+  "method": "The block abc is repeated. The series: abc | abc | abc | abc.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "bba",
+   "B": "bbc",
+   "C": "aaa",
+   "D": "abb",
+   "E": "bca"
+  },
+  "why": {
+   "B": "gap 3 must be a; with c the fourth block would be cbc and not abc",
+   "C": "gap 1 must be b; with a the first block would be aac and not abc",
+   "D": "gap 1 must be b; with a the first block would be aac and not abc",
+   "E": "gap 2 must be b; with c the second block would be acc and not abc"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "block of four from two letters",
+  "fmt": "letter groups",
+  "stem": "Which letters fill the gaps?<br/>a _ b b a a _ b a _ b b",
+  "correct": "aba",
+  "wrong": [
+   [
+    "baa",
+    "gap 1 must be a; with b the first block would be abbb and not aabb"
+   ],
+   [
+    "bbb",
+    "gap 1 must be a; with b the first block would be abbb and not aabb"
+   ],
+   [
+    "aab",
+    "gap 2 must be b; with a the second block would be aaab and not aabb"
+   ],
+   [
+    "aaa",
+    "gap 2 must be b; with a the second block would be aaab and not aabb"
+   ]
+  ],
+  "method": "The block aabb is repeated. The series: aabb | aabb | aabb.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "bbb",
+   "B": "aaa",
+   "C": "aba",
+   "D": "baa",
+   "E": "aab"
+  },
+  "why": {
+   "A": "gap 1 must be a; with b the first block would be abbb and not aabb",
+   "B": "gap 2 must be b; with a the second block would be aaab and not aabb",
+   "D": "gap 1 must be a; with b the first block would be abbb and not aabb",
+   "E": "gap 2 must be b; with a the second block would be aaab and not aabb"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three letters, one run grows",
+  "fmt": "letter groups",
+  "stem": "Which group of letters makes the series regular?<br/>a b c a _ b _ a b b b _ a b b _ b _",
+  "correct": "bccbc",
+  "wrong": [
+   [
+    "cbccb",
+    "gap 1 must be b; with c the second block would be acbb and not abbc"
+   ],
+   [
+    "bccba",
+    "gap 5 must be c; with a the fourth block would be abbbba and not abbbbc"
+   ],
+   [
+    "cacbc",
+    "gap 1 must be b; with c the second block would be acba and not abbc"
+   ],
+   [
+    "cccbb",
+    "gap 1 must be b; with c the second block would be acbc and not abbc"
+   ]
+  ],
+  "method": "Only the run of one letter grows from block to block. The series: abc | abbc | abbbc | abbbbc.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "cbccb",
+   "B": "bccbc",
+   "C": "bccba",
+   "D": "cacbc",
+   "E": "cccbb"
+  },
+  "why": {
+   "A": "gap 1 must be b; with c the second block would be acbb and not abbc",
+   "C": "gap 5 must be c; with a the fourth block would be abbbba and not abbbbc",
+   "D": "gap 1 must be b; with c the second block would be acba and not abbc",
+   "E": "gap 1 must be b; with c the second block would be acbc and not abbc"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of four that changes its letters",
+  "fmt": "letter groups",
+  "stem": "Choose the letters that complete the series.<br/>p _ p _ q _ q p r p _ q _ q p r",
+  "correct": "qrrrp",
+  "wrong": [
+   [
+    "prrrq",
+    "gap 1 must be q; with p the first block would be pppr and not pqpr"
+   ],
+   [
+    "qqqrp",
+    "gap 2 must be r; with q the first block would be pqpq and not pqpr"
+   ],
+   [
+    "qrrrq",
+    "gap 5 must be p; with q the fourth block would be qqpr and not pqpr"
+   ],
+   [
+    "qrrrr",
+    "gap 5 must be p; with r the fourth block would be rqpr and not pqpr"
+   ]
+  ],
+  "method": "In every new block the letters change: p → q → r → p. The series: pqpr | qrqp | rprq | pqpr.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "qqqrp",
+   "B": "qrrrq",
+   "C": "qrrrr",
+   "D": "prrrq",
+   "E": "qrrrp"
+  },
+  "why": {
+   "A": "gap 2 must be r; with q the first block would be pqpq and not pqpr",
+   "B": "gap 5 must be p; with q the fourth block would be qqpr and not pqpr",
+   "C": "gap 5 must be p; with r the fourth block would be rqpr and not pqpr",
+   "D": "gap 1 must be q; with p the first block would be pppr and not pqpr"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of four from three letters",
+  "fmt": "letter groups",
+  "stem": "Choose the letters that complete the series.<br/>a b _ _ a _ c a a b _ a a b c a",
+  "correct": "cabc",
+  "wrong": [
+   [
+    "cbac",
+    "gap 2 must be a; with b the first block would be abcb and not abca"
+   ],
+   [
+    "cbcc",
+    "gap 2 must be a; with b the first block would be abcb and not abca"
+   ],
+   [
+    "baac",
+    "gap 1 must be c; with b the first block would be abba and not abca"
+   ],
+   [
+    "aabc",
+    "gap 1 must be c; with a the first block would be abaa and not abca"
+   ]
+  ],
+  "method": "The block abca is repeated. The series: abca | abca | abca | abca.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "baac",
+   "B": "cabc",
+   "C": "cbac",
+   "D": "cbcc",
+   "E": "aabc"
+  },
+  "why": {
+   "A": "gap 1 must be c; with b the first block would be abba and not abca",
+   "C": "gap 2 must be a; with b the first block would be abcb and not abca",
+   "D": "gap 2 must be a; with b the first block would be abcb and not abca",
+   "E": "gap 1 must be c; with a the first block would be abaa and not abca"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "mirrored blocks",
+  "fmt": "letter groups",
+  "stem": "Put in the letters that are missing.<br/>p p q _ _ q p _ _ p q r _ q p p",
+  "correct": "rrppr",
+  "wrong": [
+   [
+    "rpprr",
+    "gap 2 must be r; with p the second block would be pqpp and not rqpp"
+   ],
+   [
+    "rpppq",
+    "gap 2 must be r; with p the second block would be pqpp and not rqpp"
+   ],
+   [
+    "qrppr",
+    "gap 1 must be r; with q the first block would be ppqq and not ppqr"
+   ],
+   [
+    "rrqpr",
+    "gap 3 must be p; with q the second block would be rqpq and not rqpp"
+   ]
+  ],
+  "method": "Every block is the one before it, read backwards. The series: ppqr | rqpp | ppqr | rqpp.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "qrppr",
+   "B": "rpprr",
+   "C": "rrqpr",
+   "D": "rrppr",
+   "E": "rpppq"
+  },
+  "why": {
+   "A": "gap 1 must be r; with q the first block would be ppqq and not ppqr",
+   "B": "gap 2 must be r; with p the second block would be pqpp and not rqpp",
+   "C": "gap 3 must be p; with q the second block would be rqpq and not rqpp",
+   "E": "gap 2 must be r; with p the second block would be pqpp and not rqpp"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of three that changes its letters",
+  "fmt": "letter groups",
+  "stem": "Which group of letters makes the series regular?<br/>a _ b _ b c c c _ a a _ b b c",
+  "correct": "abab",
+  "wrong": [
+   [
+    "baba",
+    "gap 1 must be a; with b the first block would be abb and not aab"
+   ],
+   [
+    "cbac",
+    "gap 1 must be a; with c the first block would be acb and not aab"
+   ],
+   [
+    "acaa",
+    "gap 2 must be b; with c the second block would be cbc and not bbc"
+   ],
+   [
+    "cbcb",
+    "gap 1 must be a; with c the first block would be acb and not aab"
+   ]
+  ],
+  "method": "In every new block the letters change: a → b → c → a. The series: aab | bbc | cca | aab | bbc.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "cbcb",
+   "B": "acaa",
+   "C": "abab",
+   "D": "cbac",
+   "E": "baba"
+  },
+  "why": {
+   "A": "gap 1 must be a; with c the first block would be acb and not aab",
+   "B": "gap 2 must be b; with c the second block would be cbc and not bbc",
+   "D": "gap 1 must be a; with c the first block would be acb and not aab",
+   "E": "gap 1 must be a; with b the first block would be abb and not aab"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block with a double letter that turns",
+  "fmt": "letter groups",
+  "stem": "Choose the letters that complete the series.<br/>a a b _ _ b c a b c a a c _ a b a _ _ c",
+  "correct": "caaab",
+  "wrong": [
+   [
+    "baaac",
+    "gap 1 must be c; with b the first block would be aabb and not aabc"
+   ],
+   [
+    "caaba",
+    "gap 4 must be a; with b the fifth block would be abac and not aabc"
+   ],
+   [
+    "cabaa",
+    "gap 3 must be a; with b the fourth block would be cbab and not caab"
+   ],
+   [
+    "cbaab",
+    "gap 2 must be a; with b the second block would be bbca and not abca"
+   ]
+  ],
+  "method": "In every new block the first letter goes to the end. The series: aabc | abca | bcaa | caab | aabc.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "cbaab",
+   "B": "caaab",
+   "C": "caaba",
+   "D": "baaac",
+   "E": "cabaa"
+  },
+  "why": {
+   "A": "gap 2 must be a; with b the second block would be bbca and not abca",
+   "C": "gap 4 must be a; with b the fifth block would be abac and not aabc",
+   "D": "gap 1 must be c; with b the first block would be aabb and not aabc",
+   "E": "gap 3 must be a; with b the fourth block would be cbab and not caab"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of five from four letters",
+  "fmt": "letter groups",
+  "stem": "Put in the letters that are missing.<br/>a b a _ _ a b _ c d a b _ c d",
+  "correct": "cdaa",
+  "wrong": [
+   [
+    "aadc",
+    "gap 1 must be c; with a the first block would be abaaa and not abacd"
+   ],
+   [
+    "ddaa",
+    "gap 1 must be c; with d the first block would be abadd and not abacd"
+   ],
+   [
+    "ccca",
+    "gap 2 must be d; with c the first block would be abacc and not abacd"
+   ],
+   [
+    "cdca",
+    "gap 3 must be a; with c the second block would be abccd and not abacd"
+   ]
+  ],
+  "method": "The block abacd is repeated. The series: abacd | abacd | abacd.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "ccca",
+   "B": "cdaa",
+   "C": "ddaa",
+   "D": "cdca",
+   "E": "aadc"
+  },
+  "why": {
+   "A": "gap 2 must be d; with c the first block would be abacc and not abacd",
+   "C": "gap 1 must be c; with d the first block would be abadd and not abacd",
+   "D": "gap 3 must be a; with c the second block would be abccd and not abacd",
+   "E": "gap 1 must be c; with a the first block would be abaaa and not abacd"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of six from three letters",
+  "fmt": "letter groups",
+  "stem": "Find the missing letters.<br/>a _ b _ c c a a _ b c c a a b _ _ c",
+  "correct": "abbbc",
+  "wrong": [
+   [
+    "cbbba",
+    "gap 1 must be a; with c the first block would be acbbcc and not aabbcc"
+   ],
+   [
+    "bbbac",
+    "gap 1 must be a; with b the first block would be abbbcc and not aabbcc"
+   ],
+   [
+    "abbcc",
+    "gap 4 must be b; with c the third block would be aabccc and not aabbcc"
+   ],
+   [
+    "cbbac",
+    "gap 1 must be a; with c the first block would be acbbcc and not aabbcc"
+   ]
+  ],
+  "method": "The block aabbcc is repeated. The series: aabbcc | aabbcc | aabbcc.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "cbbac",
+   "B": "cbbba",
+   "C": "abbcc",
+   "D": "abbbc",
+   "E": "bbbac"
+  },
+  "why": {
+   "A": "gap 1 must be a; with c the first block would be acbbcc and not aabbcc",
+   "B": "gap 1 must be a; with c the first block would be acbbcc and not aabbcc",
+   "C": "gap 4 must be b; with c the third block would be aabccc and not aabbcc",
+   "E": "gap 1 must be a; with b the first block would be abbbcc and not aabbcc"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of five from two letters",
+  "fmt": "letter groups",
+  "stem": "Which letters fill the gaps?<br/>a b b _ a a b _ a _ a b b _ a",
+  "correct": "abaa",
+  "wrong": [
+   [
+    "aaba",
+    "gap 2 must be b; with a the second block would be abaab and not abbaa"
+   ],
+   [
+    "bbaa",
+    "gap 1 must be a; with b the first block would be abbba and not abbaa"
+   ],
+   [
+    "aaaa",
+    "gap 2 must be b; with a the second block would be abaaa and not abbaa"
+   ],
+   [
+    "abab",
+    "gap 4 must be a; with b the third block would be abbba and not abbaa"
+   ]
+  ],
+  "method": "The block abbaa is repeated. The series: abbaa | abbaa | abbaa.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "abab",
+   "B": "bbaa",
+   "C": "abaa",
+   "D": "aaaa",
+   "E": "aaba"
+  },
+  "why": {
+   "A": "gap 4 must be a; with b the third block would be abbba and not abbaa",
+   "B": "gap 1 must be a; with b the first block would be abbba and not abbaa",
+   "D": "gap 2 must be b; with a the second block would be abaaa and not abbaa",
+   "E": "gap 2 must be b; with a the second block would be abaab and not abbaa"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "only one run grows",
+  "fmt": "letter groups",
+  "stem": "Which letters fill the gaps?<br/>x y y y y y x y _ y _ x y y _ x _ _ x y",
+  "correct": "yyyyy",
+  "wrong": [
+   [
+    "xyyyy",
+    "gap 1 must be y; with x the second block would be xyxyy and not xyyyy"
+   ],
+   [
+    "yyxyx",
+    "gap 3 must be y; with x the third block would be xyyx and not xyyy"
+   ],
+   [
+    "yxyxy",
+    "gap 2 must be y; with x the second block would be xyyyx and not xyyyy"
+   ],
+   [
+    "yxxyy",
+    "gap 2 must be y; with x the second block would be xyyyx and not xyyyy"
+   ]
+  ],
+  "method": "One x, then one less y in every block. The series: xyyyyy | xyyyy | xyyy | xyy | xy.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "yyyyy",
+   "B": "yyxyx",
+   "C": "yxyxy",
+   "D": "xyyyy",
+   "E": "yxxyy"
+  },
+  "why": {
+   "B": "gap 3 must be y; with x the third block would be xyyx and not xyyy",
+   "C": "gap 2 must be y; with x the second block would be xyyyx and not xyyyy",
+   "D": "gap 1 must be y; with x the second block would be xyxyy and not xyyyy",
+   "E": "gap 2 must be y; with x the second block would be xyyyx and not xyyyy"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of five from four letters",
+  "fmt": "letter groups",
+  "stem": "Which letters fill the gaps?<br/>w x y _ z w x y _ z _ x y z _",
+  "correct": "zzwz",
+  "wrong": [
+   [
+    "zwzz",
+    "gap 2 must be z; with w the second block would be wxywz and not wxyzz"
+   ],
+   [
+    "zywz",
+    "gap 2 must be z; with y the second block would be wxyyz and not wxyzz"
+   ],
+   [
+    "wzxz",
+    "gap 1 must be z; with w the first block would be wxywz and not wxyzz"
+   ],
+   [
+    "zzzy",
+    "gap 3 must be w; with z the third block would be zxyzy and not wxyzz"
+   ]
+  ],
+  "method": "The block wxyzz is repeated. The series: wxyzz | wxyzz | wxyzz.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "zywz",
+   "B": "zzwz",
+   "C": "zzzy",
+   "D": "zwzz",
+   "E": "wzxz"
+  },
+  "why": {
+   "A": "gap 2 must be z; with y the second block would be wxyyz and not wxyzz",
+   "C": "gap 3 must be w; with z the third block would be zxyzy and not wxyzz",
+   "D": "gap 2 must be z; with w the second block would be wxywz and not wxyzz",
+   "E": "gap 1 must be z; with w the first block would be wxywz and not wxyzz"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "changing block with four letters",
+  "fmt": "letter groups",
+  "stem": "Which group of letters makes the series regular?<br/>a _ a b _ _ c d c d a d a b _",
+  "correct": "bcba",
+  "wrong": [
+   [
+    "abcb",
+    "gap 1 must be b; with a the first block would be aaa and not aba"
+   ],
+   [
+    "bcbc",
+    "gap 4 must be a; with c the fifth block would be abc and not aba"
+   ],
+   [
+    "daba",
+    "gap 1 must be b; with d the first block would be ada and not aba"
+   ],
+   [
+    "acba",
+    "gap 1 must be b; with a the first block would be aaa and not aba"
+   ]
+  ],
+  "method": "In every new block the letters change: a → b → c → d → a. The series: aba | bcb | cdc | dad | aba.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "bcbc",
+   "B": "abcb",
+   "C": "acba",
+   "D": "bcba",
+   "E": "daba"
+  },
+  "why": {
+   "A": "gap 4 must be a; with c the fifth block would be abc and not aba",
+   "B": "gap 1 must be b; with a the first block would be aaa and not aba",
+   "C": "gap 1 must be b; with a the first block would be aaa and not aba",
+   "E": "gap 1 must be b; with d the first block would be ada and not aba"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of five from two letters",
+  "fmt": "letter groups",
+  "stem": "Choose the letters that complete the series.<br/>s s t _ _ s s t t t _ s t _ t",
+  "correct": "ttst",
+  "wrong": [
+   [
+    "tstt",
+    "gap 2 must be t; with s the first block would be sstts and not ssttt"
+   ],
+   [
+    "ttss",
+    "gap 4 must be t; with s the third block would be sstst and not ssttt"
+   ],
+   [
+    "stst",
+    "gap 1 must be t; with s the first block would be sstst and not ssttt"
+   ],
+   [
+    "ttts",
+    "gap 3 must be s; with t the third block would be tstst and not ssttt"
+   ]
+  ],
+  "method": "The block ssttt is repeated. The series: ssttt | ssttt | ssttt.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "tstt",
+   "B": "ttst",
+   "C": "ttts",
+   "D": "ttss",
+   "E": "stst"
+  },
+  "why": {
+   "A": "gap 2 must be t; with s the first block would be sstts and not ssttt",
+   "C": "gap 3 must be s; with t the third block would be tstst and not ssttt",
+   "D": "gap 4 must be t; with s the third block would be sstst and not ssttt",
+   "E": "gap 1 must be t; with s the first block would be sstst and not ssttt"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block with a double letter that turns",
+  "fmt": "letter groups",
+  "stem": "Find the missing letters.<br/>x y _ z y y _ x y _ x _ _ x y y x y y z",
+  "correct": "yzzyz",
+  "wrong": [
+   [
+    "zyzzy",
+    "gap 1 must be y; with z the first block would be xyzz and not xyyz"
+   ],
+   [
+    "yzzyy",
+    "gap 5 must be z; with y the fourth block would be yxyy and not zxyy"
+   ],
+   [
+    "xzzxz",
+    "gap 1 must be y; with x the first block would be xyxz and not xyyz"
+   ],
+   [
+    "xzxyz",
+    "gap 1 must be y; with x the first block would be xyxz and not xyyz"
+   ]
+  ],
+  "method": "In every new block the first letter goes to the end. The series: xyyz | yyzx | yzxy | zxyy | xyyz.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "xzzxz",
+   "B": "zyzzy",
+   "C": "yzzyy",
+   "D": "xzxyz",
+   "E": "yzzyz"
+  },
+  "why": {
+   "A": "gap 1 must be y; with x the first block would be xyxz and not xyyz",
+   "B": "gap 1 must be y; with z the first block would be xyzz and not xyyz",
+   "C": "gap 5 must be z; with y the fourth block would be yxyy and not zxyy",
+   "D": "gap 1 must be y; with x the first block would be xyxz and not xyyz"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "one run grows, the other shrinks",
+  "fmt": "letter groups",
+  "stem": "Which letters fill the gaps?<br/>a b b _ b a _ b b b _ a a b b a a _ a _",
+  "correct": "baaab",
+  "wrong": [
+   [
+    "babaa",
+    "gap 3 must be a; with b the third block would be baabb and not aaabb"
+   ],
+   [
+    "aaaab",
+    "gap 1 must be b; with a the first block would be abbab and not abbbb"
+   ],
+   [
+    "bbbab",
+    "gap 2 must be a; with b the second block would be abbbb and not aabbb"
+   ],
+   [
+    "babab",
+    "gap 3 must be a; with b the third block would be baabb and not aaabb"
+   ]
+  ],
+  "method": "From block to block one run gets one letter longer and the other one letter shorter. The series: abbbb | aabbb | aaabb | aaaab.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "babab",
+   "B": "bbbab",
+   "C": "baaab",
+   "D": "aaaab",
+   "E": "babaa"
+  },
+  "why": {
+   "A": "gap 3 must be a; with b the third block would be baabb and not aaabb",
+   "B": "gap 2 must be a; with b the second block would be abbbb and not aabbb",
+   "D": "gap 1 must be b; with a the first block would be abbab and not abbbb",
+   "E": "gap 3 must be a; with b the third block would be baabb and not aaabb"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of six from four letters",
+  "fmt": "letter groups",
+  "stem": "Find the missing letters.<br/>p q r s _ _ p q r _ r q p q r _ r _",
+  "correct": "rqssq",
+  "wrong": [
+   [
+    "qssqr",
+    "gap 1 must be r; with q the first block would be pqrsqs and not pqrsrq"
+   ],
+   [
+    "spssq",
+    "gap 1 must be r; with s the first block would be pqrssp and not pqrsrq"
+   ],
+   [
+    "psssq",
+    "gap 1 must be r; with p the first block would be pqrsps and not pqrsrq"
+   ],
+   [
+    "qsssq",
+    "gap 1 must be r; with q the first block would be pqrsqs and not pqrsrq"
+   ]
+  ],
+  "method": "The block pqrsrq is repeated. The series: pqrsrq | pqrsrq | pqrsrq.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "qssqr",
+   "B": "rqssq",
+   "C": "spssq",
+   "D": "psssq",
+   "E": "qsssq"
+  },
+  "why": {
+   "A": "gap 1 must be r; with q the first block would be pqrsqs and not pqrsrq",
+   "C": "gap 1 must be r; with s the first block would be pqrssp and not pqrsrq",
+   "D": "gap 1 must be r; with p the first block would be pqrsps and not pqrsrq",
+   "E": "gap 1 must be r; with q the first block would be pqrsqs and not pqrsrq"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three letters, one run grows",
+  "fmt": "letter groups",
+  "stem": "Put in the letters that are missing.<br/>k _ m _ k l m k k k l _ k k _ k l _",
+  "correct": "lkmkm",
+  "wrong": [
+   [
+    "mkmkl",
+    "gap 1 must be l; with m the first block would be kmm and not klm"
+   ],
+   [
+    "lmmmm",
+    "gap 2 must be k; with m the second block would be mklm and not kklm"
+   ],
+   [
+    "mkmkk",
+    "gap 1 must be l; with m the first block would be kmm and not klm"
+   ],
+   [
+    "lkklm",
+    "gap 3 must be m; with k the third block would be kkklk and not kkklm"
+   ]
+  ],
+  "method": "Only the run of one letter grows from block to block. The series: klm | kklm | kkklm | kkkklm.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "lkmkm",
+   "B": "mkmkl",
+   "C": "lkklm",
+   "D": "mkmkk",
+   "E": "lmmmm"
+  },
+  "why": {
+   "B": "gap 1 must be l; with m the first block would be kmm and not klm",
+   "C": "gap 3 must be m; with k the third block would be kkklk and not kkklm",
+   "D": "gap 1 must be l; with m the first block would be kmm and not klm",
+   "E": "gap 2 must be k; with m the second block would be mklm and not kklm"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of six with a triple or double letter",
+  "fmt": "letter groups",
+  "stem": "Which group of letters makes the series regular?<br/>m n m m _ _ m _ m m o p m n m _ _ p",
+  "correct": "opnmo",
+  "wrong": [
+   [
+    "omnpo",
+    "gap 2 must be p; with m the first block would be mnmmom and not mnmmop"
+   ],
+   [
+    "opmno",
+    "gap 3 must be n; with m the second block would be mmmmop and not mnmmop"
+   ],
+   [
+    "oppmo",
+    "gap 3 must be n; with p the second block would be mpmmop and not mnmmop"
+   ],
+   [
+    "ppmmo",
+    "gap 1 must be o; with p the first block would be mnmmpp and not mnmmop"
+   ]
+  ],
+  "method": "The block mnmmop is repeated. The series: mnmmop | mnmmop | mnmmop.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "oppmo",
+   "B": "opmno",
+   "C": "opnmo",
+   "D": "omnpo",
+   "E": "ppmmo"
+  },
+  "why": {
+   "A": "gap 3 must be n; with p the second block would be mpmmop and not mnmmop",
+   "B": "gap 3 must be n; with m the second block would be mmmmop and not mnmmop",
+   "D": "gap 2 must be p; with m the first block would be mnmmom and not mnmmop",
+   "E": "gap 1 must be o; with p the first block would be mnmmpp and not mnmmop"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of six from three letters",
+  "fmt": "letter groups",
+  "stem": "Which group of letters makes the series regular?<br/>a b c c _ _ a b _ _ b a a b c c _ a",
+  "correct": "baccb",
+  "wrong": [
+   [
+    "bccab",
+    "gap 2 must be a; with c the first block would be abccbc and not abccba"
+   ],
+   [
+    "bbcca",
+    "gap 2 must be a; with b the first block would be abccbb and not abccba"
+   ],
+   [
+    "bbcab",
+    "gap 2 must be a; with b the first block would be abccbb and not abccba"
+   ],
+   [
+    "aaccb",
+    "gap 1 must be b; with a the first block would be abccaa and not abccba"
+   ]
+  ],
+  "method": "The block abccba is repeated. The series: abccba | abccba | abccba.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "bbcab",
+   "B": "aaccb",
+   "C": "baccb",
+   "D": "bccab",
+   "E": "bbcca"
+  },
+  "why": {
+   "A": "gap 2 must be a; with b the first block would be abccbb and not abccba",
+   "B": "gap 1 must be b; with a the first block would be abccaa and not abccba",
+   "D": "gap 2 must be a; with c the first block would be abccbc and not abccba",
+   "E": "gap 2 must be a; with b the first block would be abccbb and not abccba"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "runs of growing length",
+  "fmt": "letter groups",
+  "stem": "Choose the letters that complete the series.<br/>a b b _ c c a _ _ a b _ _ b b",
+  "correct": "caabb",
+  "wrong": [
+   [
+    "bbaac",
+    "gap 1 must be c; with b the third block would be bcc and not ccc"
+   ],
+   [
+    "cbacb",
+    "gap 2 must be a; with b the fourth block would be abaa and not aaaa"
+   ],
+   [
+    "baabc",
+    "gap 1 must be c; with b the third block would be bcc and not ccc"
+   ],
+   [
+    "aaabb",
+    "gap 1 must be c; with a the third block would be acc and not ccc"
+   ]
+  ],
+  "method": "The letters go round in a circle and every run is one letter longer. The series: a | bb | ccc | aaaa | bbbbb.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "cbacb",
+   "B": "aaabb",
+   "C": "bbaac",
+   "D": "caabb",
+   "E": "baabc"
+  },
+  "why": {
+   "A": "gap 2 must be a; with b the fourth block would be abaa and not aaaa",
+   "B": "gap 1 must be c; with a the third block would be acc and not ccc",
+   "C": "gap 1 must be c; with b the third block would be bcc and not ccc",
+   "E": "gap 1 must be c; with b the third block would be bcc and not ccc"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "only one run grows",
+  "fmt": "letter groups",
+  "stem": "Put in the letters that are missing.<br/>a b a b _ a b b _ a _ b b _ a b _ b b b",
+  "correct": "bbbbb",
+  "wrong": [
+   [
+    "abbbb",
+    "gap 1 must be b; with a the second block would be aba and not abb"
+   ],
+   [
+    "baabb",
+    "gap 2 must be b; with a the third block would be abba and not abbb"
+   ],
+   [
+    "aabbb",
+    "gap 1 must be b; with a the second block would be aba and not abb"
+   ],
+   [
+    "abbba",
+    "gap 1 must be b; with a the second block would be aba and not abb"
+   ]
+  ],
+  "method": "One a, then one more b in every block. The series: ab | abb | abbb | abbbb | abbbbb.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "abbba",
+   "B": "baabb",
+   "C": "aabbb",
+   "D": "abbbb",
+   "E": "bbbbb"
+  },
+  "why": {
+   "A": "gap 1 must be b; with a the second block would be aba and not abb",
+   "B": "gap 2 must be b; with a the third block would be abba and not abbb",
+   "C": "gap 1 must be b; with a the second block would be aba and not abb",
+   "D": "gap 1 must be b; with a the second block would be aba and not abb"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of five from three letters",
+  "fmt": "letter groups",
+  "stem": "Put in the letters that are missing.<br/>m n n _ m m n _ p m m n n _ _",
+  "correct": "pnpm",
+  "wrong": [
+   [
+    "mpnp",
+    "gap 1 must be p; with m the first block would be mnnmm and not mnnpm"
+   ],
+   [
+    "pmmm",
+    "gap 2 must be n; with m the second block would be mnmpm and not mnnpm"
+   ],
+   [
+    "pnnn",
+    "gap 3 must be p; with n the third block would be mnnnn and not mnnpm"
+   ],
+   [
+    "pmpm",
+    "gap 2 must be n; with m the second block would be mnmpm and not mnnpm"
+   ]
+  ],
+  "method": "The block mnnpm is repeated. The series: mnnpm | mnnpm | mnnpm.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "pmmm",
+   "B": "pnnn",
+   "C": "pnpm",
+   "D": "pmpm",
+   "E": "mpnp"
+  },
+  "why": {
+   "A": "gap 2 must be n; with m the second block would be mnmpm and not mnnpm",
+   "B": "gap 3 must be p; with n the third block would be mnnnn and not mnnpm",
+   "D": "gap 2 must be n; with m the second block would be mnmpm and not mnnpm",
+   "E": "gap 1 must be p; with m the first block would be mnnmm and not mnnpm"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block that turns",
+  "fmt": "letter groups",
+  "stem": "Which letters fill the gaps?<br/>p q r s _ r _ p r s _ q _ p q _",
+  "correct": "qspsr",
+  "wrong": [
+   [
+    "rspsq",
+    "gap 1 must be q; with r the second block would be rrsp and not qrsp"
+   ],
+   [
+    "qsqsp",
+    "gap 3 must be p; with q the third block would be rsqq and not rspq"
+   ],
+   [
+    "qsrss",
+    "gap 3 must be p; with r the third block would be rsrq and not rspq"
+   ],
+   [
+    "ssrsr",
+    "gap 1 must be q; with s the second block would be srsp and not qrsp"
+   ]
+  ],
+  "method": "In every new block the first letter goes to the end. The series: pqrs | qrsp | rspq | spqr.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "qsrss",
+   "B": "ssrsr",
+   "C": "qsqsp",
+   "D": "rspsq",
+   "E": "qspsr"
+  },
+  "why": {
+   "A": "gap 3 must be p; with r the third block would be rsrq and not rspq",
+   "B": "gap 1 must be q; with s the second block would be srsp and not qrsp",
+   "C": "gap 3 must be p; with q the third block would be rsqq and not rspq",
+   "D": "gap 1 must be q; with r the second block would be rrsp and not qrsp"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "one run grows, the other shrinks",
+  "fmt": "letter groups",
+  "stem": "Choose the letters that complete the series.<br/>s s s s _ s s s _ t s s _ t t _ t _ t t",
+  "correct": "tttst",
+  "wrong": [
+   [
+    "tsttt",
+    "gap 2 must be t; with s the second block would be sssst and not ssstt"
+   ],
+   [
+    "stsst",
+    "gap 1 must be t; with s the first block would be sssss and not sssst"
+   ],
+   [
+    "tttss",
+    "gap 5 must be t; with s the fourth block would be ststt and not stttt"
+   ],
+   [
+    "sttss",
+    "gap 1 must be t; with s the first block would be sssss and not sssst"
+   ]
+  ],
+  "method": "From block to block one run gets one letter longer and the other one letter shorter. The series: sssst | ssstt | ssttt | stttt.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "tttst",
+   "B": "sttss",
+   "C": "stsst",
+   "D": "tsttt",
+   "E": "tttss"
+  },
+  "why": {
+   "B": "gap 1 must be t; with s the first block would be sssss and not sssst",
+   "C": "gap 1 must be t; with s the first block would be sssss and not sssst",
+   "D": "gap 2 must be t; with s the second block would be sssst and not ssstt",
+   "E": "gap 5 must be t; with s the fourth block would be ststt and not stttt"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "mirrored blocks",
+  "fmt": "letter groups",
+  "stem": "Which group of letters makes the series regular?<br/>a b c _ d _ _ a a b _ d d _ b a",
+  "correct": "dcbcc",
+  "wrong": [
+   [
+    "ccbcd",
+    "gap 1 must be d; with c the first block would be abcc and not abcd"
+   ],
+   [
+    "ddbcc",
+    "gap 2 must be c; with d the second block would be ddba and not dcba"
+   ],
+   [
+    "dabcc",
+    "gap 2 must be c; with a the second block would be daba and not dcba"
+   ],
+   [
+    "acbcb",
+    "gap 1 must be d; with a the first block would be abca and not abcd"
+   ]
+  ],
+  "method": "Every block is the one before it, read backwards. The series: abcd | dcba | abcd | dcba.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "dabcc",
+   "B": "acbcb",
+   "C": "dcbcc",
+   "D": "ddbcc",
+   "E": "ccbcd"
+  },
+  "why": {
+   "A": "gap 2 must be c; with a the second block would be daba and not dcba",
+   "B": "gap 1 must be d; with a the first block would be abca and not abcd",
+   "D": "gap 2 must be c; with d the second block would be ddba and not dcba",
+   "E": "gap 1 must be d; with c the first block would be abcc and not abcd"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "mirrored blocks of five",
+  "fmt": "letter groups",
+  "stem": "Choose the letters that complete the series.<br/>x y z _ w w z z y _ _ y z z w _ z z y _",
+  "correct": "zxxwx",
+  "wrong": [
+   [
+    "xwxxz",
+    "gap 1 must be z; with x the first block would be xyzxw and not xyzzw"
+   ],
+   [
+    "zwxwx",
+    "gap 2 must be x; with w the second block would be wzzyw and not wzzyx"
+   ],
+   [
+    "xzxwx",
+    "gap 1 must be z; with x the first block would be xyzxw and not xyzzw"
+   ],
+   [
+    "zxxxz",
+    "gap 4 must be w; with x the fourth block would be xzzyz and not wzzyx"
+   ]
+  ],
+  "method": "Every block is the one before it, read backwards. The series: xyzzw | wzzyx | xyzzw | wzzyx.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "zxxwx",
+   "B": "xwxxz",
+   "C": "xzxwx",
+   "D": "zwxwx",
+   "E": "zxxxz"
+  },
+  "why": {
+   "B": "gap 1 must be z; with x the first block would be xyzxw and not xyzzw",
+   "C": "gap 1 must be z; with x the first block would be xyzxw and not xyzzw",
+   "D": "gap 2 must be x; with w the second block would be wzzyw and not wzzyx",
+   "E": "gap 4 must be w; with x the fourth block would be xzzyz and not wzzyx"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block that turns",
+  "fmt": "letter groups",
+  "stem": "Put in the letters that are missing.<br/>a b c d b c _ _ c _ a _ d a _ c",
+  "correct": "dadbb",
+  "wrong": [
+   [
+    "bbdad",
+    "gap 1 must be d; with b the second block would be bcbb and not bcda"
+   ],
+   [
+    "cabbb",
+    "gap 1 must be d; with c the second block would be bcca and not bcda"
+   ],
+   [
+    "badbb",
+    "gap 1 must be d; with b the second block would be bcba and not bcda"
+   ],
+   [
+    "dadcb",
+    "gap 4 must be b; with c the third block would be cdac and not cdab"
+   ]
+  ],
+  "method": "In every new block the first letter goes to the end. The series: abcd | bcda | cdab | dabc.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "badbb",
+   "B": "cabbb",
+   "C": "bbdad",
+   "D": "dadcb",
+   "E": "dadbb"
+  },
+  "why": {
+   "A": "gap 1 must be d; with b the second block would be bcba and not bcda",
+   "B": "gap 1 must be d; with c the second block would be bcca and not bcda",
+   "C": "gap 1 must be d; with b the second block would be bcbb and not bcda",
+   "D": "gap 4 must be b; with c the third block would be cdac and not cdab"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "mirrored blocks of five",
+  "fmt": "letter groups",
+  "stem": "Which letters fill the gaps?<br/>a a _ _ b b c _ a a a _ b _ b b c b a a",
+  "correct": "bcbac",
+  "wrong": [
+   [
+    "cabcb",
+    "gap 1 must be b; with c the first block would be aacab and not aabcb"
+   ],
+   [
+    "babab",
+    "gap 2 must be c; with a the first block would be aabab and not aabcb"
+   ],
+   [
+    "ccbac",
+    "gap 1 must be b; with c the first block would be aaccb and not aabcb"
+   ],
+   [
+    "abbac",
+    "gap 1 must be b; with a the first block would be aaabb and not aabcb"
+   ]
+  ],
+  "method": "Every block is the one before it, read backwards. The series: aabcb | bcbaa | aabcb | bcbaa.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "ccbac",
+   "B": "cabcb",
+   "C": "bcbac",
+   "D": "abbac",
+   "E": "babab"
+  },
+  "why": {
+   "A": "gap 1 must be b; with c the first block would be aaccb and not aabcb",
+   "B": "gap 1 must be b; with c the first block would be aacab and not aabcb",
+   "D": "gap 1 must be b; with a the first block would be aaabb and not aabcb",
+   "E": "gap 2 must be c; with a the first block would be aabab and not aabcb"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of six from four letters",
+  "fmt": "letter groups",
+  "stem": "Choose the letters that complete the series.<br/>a b c d _ _ a b c _ d a a b c _ d _",
+  "correct": "dadda",
+  "wrong": [
+   [
+    "addad",
+    "gap 1 must be d; with a the first block would be abcdad and not abcdda"
+   ],
+   [
+    "bacda",
+    "gap 1 must be d; with b the first block would be abcdba and not abcdda"
+   ],
+   [
+    "caddb",
+    "gap 1 must be d; with c the first block would be abcdca and not abcdda"
+   ],
+   [
+    "dcada",
+    "gap 2 must be a; with c the first block would be abcddc and not abcdda"
+   ]
+  ],
+  "method": "The block abcdda is repeated. The series: abcdda | abcdda | abcdda.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "dadda",
+   "B": "caddb",
+   "C": "bacda",
+   "D": "addad",
+   "E": "dcada"
+  },
+  "why": {
+   "B": "gap 1 must be d; with c the first block would be abcdca and not abcdda",
+   "C": "gap 1 must be d; with b the first block would be abcdba and not abcdda",
+   "D": "gap 1 must be d; with a the first block would be abcdad and not abcdda",
+   "E": "gap 2 must be a; with c the first block would be abcddc and not abcdda"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "runs of growing length",
+  "fmt": "letter groups",
+  "stem": "Find the missing letters.<br/>p p p p _ _ q _ q r r r p _ _",
+  "correct": "pqqpq",
+  "wrong": [
+   [
+    "qpqqp",
+    "gap 1 must be p; with q the first block would be ppppq and not ppppp"
+   ],
+   [
+    "qqqpq",
+    "gap 1 must be p; with q the first block would be ppppq and not ppppp"
+   ],
+   [
+    "prqpq",
+    "gap 2 must be q; with r the second block would be rqqq and not qqqq"
+   ],
+   [
+    "pqrpp",
+    "gap 3 must be q; with r the second block would be qqrq and not qqqq"
+   ]
+  ],
+  "method": "The letters go round in a circle and every run is one letter shorter. The series: ppppp | qqqq | rrr | pp | q.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "prqpq",
+   "B": "qpqqp",
+   "C": "pqrpp",
+   "D": "pqqpq",
+   "E": "qqqpq"
+  },
+  "why": {
+   "A": "gap 2 must be q; with r the second block would be rqqq and not qqqq",
+   "B": "gap 1 must be p; with q the first block would be ppppq and not ppppp",
+   "C": "gap 3 must be q; with r the second block would be qqrq and not qqqq",
+   "E": "gap 1 must be p; with q the first block would be ppppq and not ppppp"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "both runs grow",
+  "fmt": "letter groups",
+  "stem": "Which group of letters makes the series regular?<br/>m m m m n n n _ m m m n n _ _ m n n _ _",
+  "correct": "nnmmn",
+  "wrong": [
+   [
+    "nmmnn",
+    "gap 2 must be n; with m the second block would be mmmnnm and not mmmnnn"
+   ],
+   [
+    "nnnnn",
+    "gap 3 must be m; with n the third block would be nmnn and not mmnn"
+   ],
+   [
+    "mmmmn",
+    "gap 1 must be n; with m the first block would be mmmmnnnm and not mmmmnnnn"
+   ],
+   [
+    "nnmnn",
+    "gap 4 must be m; with n the fourth block would be nn and not mn"
+   ]
+  ],
+  "method": "In every new block each run is one letter shorter. The series: mmmmnnnn | mmmnnn | mmnn | mn.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "nnnnn",
+   "B": "mmmmn",
+   "C": "nnmnn",
+   "D": "nnmmn",
+   "E": "nmmnn"
+  },
+  "why": {
+   "A": "gap 3 must be m; with n the third block would be nmnn and not mmnn",
+   "B": "gap 1 must be n; with m the first block would be mmmmnnnm and not mmmmnnnn",
+   "C": "gap 4 must be m; with n the fourth block would be nn and not mn",
+   "E": "gap 2 must be n; with m the second block would be mmmnnm and not mmmnnn"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "changing block with four letters",
+  "fmt": "letter groups",
+  "stem": "Find the missing letters.<br/>a b b b c _ c d _ _ a a a _ b",
+  "correct": "cddb",
+  "wrong": [
+   [
+    "bddc",
+    "gap 1 must be c; with b the second block would be bcb and not bcc"
+   ],
+   [
+    "bbdb",
+    "gap 1 must be c; with b the second block would be bcb and not bcc"
+   ],
+   [
+    "dddb",
+    "gap 1 must be c; with d the second block would be bcd and not bcc"
+   ],
+   [
+    "cdba",
+    "gap 3 must be d; with b the fourth block would be baa and not daa"
+   ]
+  ],
+  "method": "In every new block the letters change: a → b → c → d → a. The series: abb | bcc | cdd | daa | abb.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "cdba",
+   "B": "cddb",
+   "C": "bbdb",
+   "D": "bddc",
+   "E": "dddb"
+  },
+  "why": {
+   "A": "gap 3 must be d; with b the fourth block would be baa and not daa",
+   "C": "gap 1 must be c; with b the second block would be bcb and not bcc",
+   "D": "gap 1 must be c; with b the second block would be bcb and not bcc",
+   "E": "gap 1 must be c; with d the second block would be bcd and not bcc"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of four from three letters",
+  "fmt": "letter groups",
+  "stem": "Find the missing letters.<br/>x y _ _ x y y _ x y y z x _ y z",
+  "correct": "yzzy",
+  "wrong": [
+   [
+    "yzyz",
+    "gap 3 must be z; with y the second block would be xyyy and not xyyz"
+   ],
+   [
+    "zzzy",
+    "gap 1 must be y; with z the first block would be xyzz and not xyyz"
+   ],
+   [
+    "xzzy",
+    "gap 1 must be y; with x the first block would be xyxz and not xyyz"
+   ],
+   [
+    "yxzy",
+    "gap 2 must be z; with x the first block would be xyyx and not xyyz"
+   ]
+  ],
+  "method": "The block xyyz is repeated. The series: xyyz | xyyz | xyyz | xyyz.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "yzzy",
+   "B": "yxzy",
+   "C": "yzyz",
+   "D": "zzzy",
+   "E": "xzzy"
+  },
+  "why": {
+   "B": "gap 2 must be z; with x the first block would be xyyx and not xyyz",
+   "C": "gap 3 must be z; with y the second block would be xyyy and not xyyz",
+   "D": "gap 1 must be y; with z the first block would be xyzz and not xyyz",
+   "E": "gap 1 must be y; with x the first block would be xyxz and not xyyz"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of five, cut after the fourth block",
+  "fmt": "letter groups",
+  "stem": "Which letters fill the gaps?<br/>g h h g _ g h h _ k g h _ _ k g h h _ k",
+  "correct": "kghgg",
+  "wrong": [
+   [
+    "gghgk",
+    "gap 1 must be k; with g the first block would be ghhgg and not ghhgk"
+   ],
+   [
+    "khkgg",
+    "gap 2 must be g; with h the second block would be ghhhk and not ghhgk"
+   ],
+   [
+    "kghgh",
+    "gap 5 must be g; with h the fourth block would be ghhhk and not ghhgk"
+   ],
+   [
+    "kkhgg",
+    "gap 2 must be g; with k the second block would be ghhkk and not ghhgk"
+   ]
+  ],
+  "method": "The block ghhgk is repeated. The series: ghhgk | ghhgk | ghhgk | ghhgk.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "khkgg",
+   "B": "kghgh",
+   "C": "gghgk",
+   "D": "kkhgg",
+   "E": "kghgg"
+  },
+  "why": {
+   "A": "gap 2 must be g; with h the second block would be ghhhk and not ghhgk",
+   "B": "gap 5 must be g; with h the fourth block would be ghhhk and not ghhgk",
+   "C": "gap 1 must be k; with g the first block would be ghhgg and not ghhgk",
+   "D": "gap 2 must be g; with k the second block would be ghhkk and not ghhgk"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of five from three letters",
+  "fmt": "letter groups",
+  "stem": "Which group of letters makes the series regular?<br/>a _ b _ b a _ _ c b a a b c b",
+  "correct": "acab",
+  "wrong": [
+   [
+    "baca",
+    "gap 1 must be a; with b the first block would be abbab and not aabcb"
+   ],
+   [
+    "caab",
+    "gap 1 must be a; with c the first block would be acbab and not aabcb"
+   ],
+   [
+    "accc",
+    "gap 3 must be a; with c the second block would be acccb and not aabcb"
+   ],
+   [
+    "ccaa",
+    "gap 1 must be a; with c the first block would be acbcb and not aabcb"
+   ]
+  ],
+  "method": "The block aabcb is repeated. The series: aabcb | aabcb | aabcb.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "acab",
+   "B": "accc",
+   "C": "ccaa",
+   "D": "baca",
+   "E": "caab"
+  },
+  "why": {
+   "B": "gap 3 must be a; with c the second block would be acccb and not aabcb",
+   "C": "gap 1 must be a; with c the first block would be acbcb and not aabcb",
+   "D": "gap 1 must be a; with b the first block would be abbab and not aabcb",
+   "E": "gap 1 must be a; with c the first block would be acbab and not aabcb"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of five, cut after the fourth block",
+  "fmt": "letter groups",
+  "stem": "Put in the letters that are missing.<br/>a b _ c d a b b c d _ _ b c d a b _ _ d",
+  "correct": "babbc",
+  "wrong": [
+   [
+    "cbbab",
+    "gap 1 must be b; with c the first block would be abccd and not abbcd"
+   ],
+   [
+    "cadbc",
+    "gap 1 must be b; with c the first block would be abccd and not abbcd"
+   ],
+   [
+    "bacbb",
+    "gap 3 must be b; with c the third block would be acbcd and not abbcd"
+   ],
+   [
+    "babdc",
+    "gap 4 must be b; with d the fourth block would be abdcd and not abbcd"
+   ]
+  ],
+  "method": "The block abbcd is repeated. The series: abbcd | abbcd | abbcd | abbcd.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "bacbb",
+   "B": "babdc",
+   "C": "cadbc",
+   "D": "babbc",
+   "E": "cbbab"
+  },
+  "why": {
+   "A": "gap 3 must be b; with c the third block would be acbcd and not abbcd",
+   "B": "gap 4 must be b; with d the fourth block would be abdcd and not abbcd",
+   "C": "gap 1 must be b; with c the first block would be abccd and not abbcd",
+   "E": "gap 1 must be b; with c the first block would be abccd and not abbcd"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of four that changes its letters",
+  "fmt": "letter groups",
+  "stem": "Which letters fill the gaps?<br/>a a _ _ b b c _ c c a a _ a _ b",
+  "correct": "bbcab",
+  "wrong": [
+   [
+    "bacbb",
+    "gap 2 must be b; with a the first block would be aaba and not aabb"
+   ],
+   [
+    "bbccb",
+    "gap 4 must be a; with c the fourth block would be cabb and not aabb"
+   ],
+   [
+    "cbcac",
+    "gap 1 must be b; with c the first block would be aacb and not aabb"
+   ],
+   [
+    "cbbab",
+    "gap 1 must be b; with c the first block would be aacb and not aabb"
+   ]
+  ],
+  "method": "In every new block the letters change: a → b → c → a. The series: aabb | bbcc | ccaa | aabb.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "bacbb",
+   "B": "cbbab",
+   "C": "bbcab",
+   "D": "bbccb",
+   "E": "cbcac"
+  },
+  "why": {
+   "A": "gap 2 must be b; with a the first block would be aaba and not aabb",
+   "B": "gap 1 must be b; with c the first block would be aacb and not aabb",
+   "D": "gap 4 must be a; with c the fourth block would be cabb and not aabb",
+   "E": "gap 1 must be b; with c the first block would be aacb and not aabb"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "both runs grow",
+  "fmt": "letter groups",
+  "stem": "Find the missing letters.<br/>a _ a a b _ a a a _ b b a _ _ a b b b b",
+  "correct": "bbbaa",
+  "wrong": [
+   [
+    "aabbb",
+    "gap 1 must be b; with a the first block would be aa and not ab"
+   ],
+   [
+    "bbbbb",
+    "gap 4 must be a; with b the fourth block would be abbabbbb and not aaaabbbb"
+   ],
+   [
+    "bbaab",
+    "gap 3 must be b; with a the third block would be aaaabb and not aaabbb"
+   ],
+   [
+    "bbbab",
+    "gap 5 must be a; with b the fourth block would be aababbbb and not aaaabbbb"
+   ]
+  ],
+  "method": "In every new block each run is one letter longer. The series: ab | aabb | aaabbb | aaaabbbb.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "bbbab",
+   "B": "bbbaa",
+   "C": "bbbbb",
+   "D": "aabbb",
+   "E": "bbaab"
+  },
+  "why": {
+   "A": "gap 5 must be a; with b the fourth block would be aababbbb and not aaaabbbb",
+   "C": "gap 4 must be a; with b the fourth block would be abbabbbb and not aaaabbbb",
+   "D": "gap 1 must be b; with a the first block would be aa and not ab",
+   "E": "gap 3 must be b; with a the third block would be aaaabb and not aaabbb"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of three that changes its letters",
+  "fmt": "letter groups",
+  "stem": "Put in the letters that are missing.<br/>p q _ _ r r r _ p p q q q _ r",
+  "correct": "qqpr",
+  "wrong": [
+   [
+    "rpqq",
+    "gap 1 must be q; with r the first block would be pqr and not pqq"
+   ],
+   [
+    "rrpr",
+    "gap 1 must be q; with r the first block would be pqr and not pqq"
+   ],
+   [
+    "pppr",
+    "gap 1 must be q; with p the first block would be pqp and not pqq"
+   ],
+   [
+    "qrpr",
+    "gap 2 must be q; with r the second block would be rrr and not qrr"
+   ]
+  ],
+  "method": "In every new block the letters change: p → q → r → p. The series: pqq | qrr | rpp | pqq | qrr.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "qrpr",
+   "B": "rrpr",
+   "C": "rpqq",
+   "D": "pppr",
+   "E": "qqpr"
+  },
+  "why": {
+   "A": "gap 2 must be q; with r the second block would be rrr and not qrr",
+   "B": "gap 1 must be q; with r the first block would be pqr and not pqq",
+   "C": "gap 1 must be q; with r the first block would be pqr and not pqq",
+   "D": "gap 1 must be q; with p the first block would be pqp and not pqq"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "block of six with a triple or double letter",
+  "fmt": "letter groups",
+  "stem": "Find the missing letters.<br/>a a _ c b d a _ _ c b d a a _ c _ d",
+  "correct": "babbb",
+  "wrong": [
+   [
+    "bbbab",
+    "gap 2 must be a; with b the second block would be abbcbd and not aabcbd"
+   ],
+   [
+    "bacbb",
+    "gap 3 must be b; with c the second block would be aaccbd and not aabcbd"
+   ],
+   [
+    "aabbb",
+    "gap 1 must be b; with a the first block would be aaacbd and not aabcbd"
+   ],
+   [
+    "badbc",
+    "gap 3 must be b; with d the second block would be aadcbd and not aabcbd"
+   ]
+  ],
+  "method": "The block aabcbd is repeated. The series: aabcbd | aabcbd | aabcbd.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "badbc",
+   "B": "aabbb",
+   "C": "bbbab",
+   "D": "babbb",
+   "E": "bacbb"
+  },
+  "why": {
+   "A": "gap 3 must be b; with d the second block would be aadcbd and not aabcbd",
+   "B": "gap 1 must be b; with a the first block would be aaacbd and not aabcbd",
+   "C": "gap 2 must be a; with b the second block would be abbcbd and not aabcbd",
+   "E": "gap 3 must be b; with c the second block would be aaccbd and not aabcbd"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "block of five that changes its letters",
+  "fmt": "letter groups",
+  "stem": "Which group of letters makes the series regular?<br/>a a b _ _ b _ c _ c c _ a b a a a _ c b",
+  "correct": "cbbacb",
+  "wrong": [
+   [
+    "bcabbc",
+    "gap 1 must be c; with b the first block would be aabbc and not aabcb"
+   ],
+   [
+    "aabacb",
+    "gap 1 must be c; with a the first block would be aabaa and not aabcb"
+   ],
+   [
+    "cbaacc",
+    "gap 3 must be b; with a the second block would be bacac and not bbcac"
+   ],
+   [
+    "cbcacb",
+    "gap 3 must be b; with c the second block would be bccac and not bbcac"
+   ]
+  ],
+  "method": "In every new block the letters change: a → b → c → a. The series: aabcb | bbcac | ccaba | aabcb.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "cbaacc",
+   "B": "aabacb",
+   "C": "cbcacb",
+   "D": "cbbacb",
+   "E": "bcabbc"
+  },
+  "why": {
+   "A": "gap 3 must be b; with a the second block would be bacac and not bbcac",
+   "B": "gap 1 must be c; with a the first block would be aabaa and not aabcb",
+   "C": "gap 3 must be b; with c the second block would be bccac and not bbcac",
+   "E": "gap 1 must be c; with b the first block would be aabbc and not aabcb"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three runs grow together",
+  "fmt": "letter groups",
+  "stem": "Find the missing letters.<br/>a _ _ a _ b b _ c a a a b b _ c c _",
+  "correct": "bcacbc",
+  "wrong": [
+   [
+    "cbcacb",
+    "gap 1 must be b; with c the first block would be acb and not abc"
+   ],
+   [
+    "bcccbc",
+    "gap 3 must be a; with c the second block would be acbbcc and not aabbcc"
+   ],
+   [
+    "bcacbb",
+    "gap 6 must be c; with b the third block would be aaabbbccb and not aaabbbccc"
+   ],
+   [
+    "ccacbc",
+    "gap 1 must be b; with c the first block would be acc and not abc"
+   ]
+  ],
+  "method": "In every new block all three runs are one letter longer. The series: abc | aabbcc | aaabbbccc.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 52,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "bcacbb",
+   "B": "bcacbc",
+   "C": "ccacbc",
+   "D": "cbcacb",
+   "E": "bcccbc"
+  },
+  "why": {
+   "A": "gap 6 must be c; with b the third block would be aaabbbccb and not aaabbbccc",
+   "C": "gap 1 must be b; with c the first block would be acc and not abc",
+   "D": "gap 1 must be b; with c the first block would be acb and not abc",
+   "E": "gap 3 must be a; with c the second block would be acbbcc and not aabbcc"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "block of six that turns by two",
+  "fmt": "letter groups",
+  "stem": "Choose the letters that complete the series.<br/>x _ _ z z w x z z w x y z w x _ x _ _ y x z z _",
+  "correct": "yxyzxw",
+  "wrong": [
+   [
+    "wxzyxy",
+    "gap 1 must be y; with w the first block would be xwxzzw and not xyxzzw"
+   ],
+   [
+    "yzyzxz",
+    "gap 2 must be x; with z the first block would be xyzzzw and not xyxzzw"
+   ],
+   [
+    "yxyzzw",
+    "gap 5 must be x; with z the fourth block would be zyxzzw and not xyxzzw"
+   ],
+   [
+    "yxzzzw",
+    "gap 3 must be y; with z the third block would be zwxzxz and not zwxyxz"
+   ]
+  ],
+  "method": "In every new block the first two letters go to the end. The series: xyxzzw | xzzwxy | zwxyxz | xyxzzw.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 53,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "yxyzzw",
+   "B": "yxzzzw",
+   "C": "yzyzxz",
+   "D": "wxzyxy",
+   "E": "yxyzxw"
+  },
+  "why": {
+   "A": "gap 5 must be x; with z the fourth block would be zyxzzw and not xyxzzw",
+   "B": "gap 3 must be y; with z the third block would be zwxzxz and not zwxyxz",
+   "C": "gap 2 must be x; with z the first block would be xyzzzw and not xyxzzw",
+   "D": "gap 1 must be y; with w the first block would be xwxzzw and not xyxzzw"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "block of five that changes its letters",
+  "fmt": "letter groups",
+  "stem": "Put in the letters that are missing.<br/>p _ q _ q _ _ r p r r r _ q p _ p q r q",
+  "correct": "prqqpp",
+  "wrong": [
+   [
+    "ppqqrp",
+    "gap 2 must be r; with p the first block would be ppqpq and not ppqrq"
+   ],
+   [
+    "ppqqpp",
+    "gap 2 must be r; with p the first block would be ppqpq and not ppqrq"
+   ],
+   [
+    "prqppp",
+    "gap 4 must be q; with p the second block would be qprpr and not qqrpr"
+   ],
+   [
+    "prqqrp",
+    "gap 5 must be p; with r the third block would be rrrqp and not rrpqp"
+   ]
+  ],
+  "method": "In every new block the letters change: p → q → r → p. The series: ppqrq | qqrpr | rrpqp | ppqrq.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 54,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "prqqpp",
+   "B": "prqppp",
+   "C": "ppqqrp",
+   "D": "ppqqpp",
+   "E": "prqqrp"
+  },
+  "why": {
+   "B": "gap 4 must be q; with p the second block would be qprpr and not qqrpr",
+   "C": "gap 2 must be r; with p the first block would be ppqpq and not ppqrq",
+   "D": "gap 2 must be r; with p the first block would be ppqpq and not ppqrq",
+   "E": "gap 5 must be p; with r the third block would be rrrqp and not rrpqp"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "block of seven",
+  "fmt": "letter groups",
+  "stem": "Choose the letters that complete the series.<br/>a b _ c b _ a _ b _ c b c a _ b _ c b c a",
+  "correct": "acaaaa",
+  "wrong": [
+   [
+    "aaaaca",
+    "gap 2 must be c; with a the first block would be abacbaa and not abacbca"
+   ],
+   [
+    "bcaaac",
+    "gap 1 must be a; with b the first block would be abbcbca and not abacbca"
+   ],
+   [
+    "caaaaa",
+    "gap 1 must be a; with c the first block would be abccbaa and not abacbca"
+   ],
+   [
+    "aaaaab",
+    "gap 2 must be c; with a the first block would be abacbaa and not abacbca"
+   ]
+  ],
+  "method": "The block abacbca is repeated. The series: abacbca | abacbca | abacbca.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 55,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "caaaaa",
+   "B": "aaaaab",
+   "C": "aaaaca",
+   "D": "bcaaac",
+   "E": "acaaaa"
+  },
+  "why": {
+   "A": "gap 1 must be a; with c the first block would be abccbaa and not abacbca",
+   "B": "gap 2 must be c; with a the first block would be abacbaa and not abacbca",
+   "C": "gap 2 must be c; with a the first block would be abacbaa and not abacbca",
+   "D": "gap 1 must be a; with b the first block would be abbcbca and not abacbca"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "mirrored blocks of six",
+  "fmt": "letter groups",
+  "stem": "Put in the letters that are missing.<br/>a _ _ a b d d b a _ b a a _ c a b _ d b a c b _",
+  "correct": "bccbda",
+  "wrong": [
+   [
+    "adbccb",
+    "gap 1 must be b; with a the first block would be aadabd and not abcabd"
+   ],
+   [
+    "bcbbdb",
+    "gap 3 must be c; with b the second block would be dbabba and not dbacba"
+   ],
+   [
+    "dccbdb",
+    "gap 1 must be b; with d the first block would be adcabd and not abcabd"
+   ],
+   [
+    "bbcada",
+    "gap 2 must be c; with b the first block would be abbabd and not abcabd"
+   ]
+  ],
+  "method": "Every block is the one before it, read backwards. The series: abcabd | dbacba | abcabd | dbacba.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 56,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "bbcada",
+   "B": "bccbda",
+   "C": "dccbdb",
+   "D": "bcbbdb",
+   "E": "adbccb"
+  },
+  "why": {
+   "A": "gap 2 must be c; with b the first block would be abbabd and not abcabd",
+   "C": "gap 1 must be b; with d the first block would be adcabd and not abcabd",
+   "D": "gap 3 must be c; with b the second block would be dbabba and not dbacba",
+   "E": "gap 1 must be b; with a the first block would be aadabd and not abcabd"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "block of seven",
+  "fmt": "letter groups",
+  "stem": "Find the missing letters.<br/>m n n _ m p _ m n n p _ p _ _ n n _ m p q",
+  "correct": "pqmqmp",
+  "wrong": [
+   [
+    "pmqmqp",
+    "gap 2 must be q; with m the first block would be mnnpmpm and not mnnpmpq"
+   ],
+   [
+    "nnmqmp",
+    "gap 1 must be p; with n the first block would be mnnnmpn and not mnnpmpq"
+   ],
+   [
+    "pqpqmp",
+    "gap 3 must be m; with p the second block would be mnnpppq and not mnnpmpq"
+   ],
+   [
+    "nqmmmp",
+    "gap 1 must be p; with n the first block would be mnnnmpq and not mnnpmpq"
+   ]
+  ],
+  "method": "The block mnnpmpq is repeated. The series: mnnpmpq | mnnpmpq | mnnpmpq.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 57,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "pmqmqp",
+   "B": "nqmmmp",
+   "C": "pqpqmp",
+   "D": "nnmqmp",
+   "E": "pqmqmp"
+  },
+  "why": {
+   "A": "gap 2 must be q; with m the first block would be mnnpmpm and not mnnpmpq",
+   "B": "gap 1 must be p; with n the first block would be mnnnmpq and not mnnpmpq",
+   "C": "gap 3 must be m; with p the second block would be mnnpppq and not mnnpmpq",
+   "D": "gap 1 must be p; with n the first block would be mnnnmpn and not mnnpmpq"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "block of six that turns by two",
+  "fmt": "letter groups",
+  "stem": "Which letters fill the gaps?<br/>a _ _ b c d b b c d a _ _ d a a b _ a _ b b c d",
+  "correct": "abacba",
+  "wrong": [
+   [
+    "abcaba",
+    "gap 3 must be a; with c the second block would be bbcdac and not bbcdaa"
+   ],
+   [
+    "abdbba",
+    "gap 3 must be a; with d the second block would be bbcdad and not bbcdaa"
+   ],
+   [
+    "adbcba",
+    "gap 2 must be b; with d the first block would be aadbcd and not aabbcd"
+   ],
+   [
+    "abaabc",
+    "gap 4 must be c; with a the third block would be adaabb and not cdaabb"
+   ]
+  ],
+  "method": "In every new block the first two letters go to the end. The series: aabbcd | bbcdaa | cdaabb | aabbcd.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 58,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "abdbba",
+   "B": "abcaba",
+   "C": "abacba",
+   "D": "adbcba",
+   "E": "abaabc"
+  },
+  "why": {
+   "A": "gap 3 must be a; with d the second block would be bbcdad and not bbcdaa",
+   "B": "gap 3 must be a; with c the second block would be bbcdac and not bbcdaa",
+   "D": "gap 2 must be b; with d the first block would be aadbcd and not aabbcd",
+   "E": "gap 4 must be c; with a the third block would be adaabb and not cdaabb"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "mirrored blocks of six",
+  "fmt": "letter groups",
+  "stem": "Which letters fill the gaps?<br/>s s t _ u v v _ t t s s s _ _ t u v _ u t t s _",
+  "correct": "tustvs",
+  "wrong": [
+   [
+    "svtsut",
+    "gap 1 must be t; with s the first block would be sstsuv and not ssttuv"
+   ],
+   [
+    "vustvv",
+    "gap 1 must be t; with v the first block would be sstvuv and not ssttuv"
+   ],
+   [
+    "suvtvs",
+    "gap 1 must be t; with s the first block would be sstsuv and not ssttuv"
+   ],
+   [
+    "vusuvs",
+    "gap 1 must be t; with v the first block would be sstvuv and not ssttuv"
+   ]
+  ],
+  "method": "Every block is the one before it, read backwards. The series: ssttuv | vuttss | ssttuv | vuttss.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 59,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "suvtvs",
+   "B": "tustvs",
+   "C": "svtsut",
+   "D": "vustvv",
+   "E": "vusuvs"
+  },
+  "why": {
+   "A": "gap 1 must be t; with s the first block would be sstsuv and not ssttuv",
+   "C": "gap 1 must be t; with s the first block would be sstsuv and not ssttuv",
+   "D": "gap 1 must be t; with v the first block would be sstvuv and not ssttuv",
+   "E": "gap 1 must be t; with v the first block would be sstvuv and not ssttuv"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three runs grow together",
+  "fmt": "letter groups",
+  "stem": "Which group of letters makes the series regular?<br/>r r r s _ _ t t t r _ s _ t t _ _ t",
+  "correct": "ssrsrs",
+  "wrong": [
+   [
+    "srsrss",
+    "gap 2 must be s; with r the first block would be rrrssrttt and not rrrsssttt"
+   ],
+   [
+    "ssrstt",
+    "gap 5 must be r; with t the third block would be ttt and not rst"
+   ],
+   [
+    "ssrtrs",
+    "gap 4 must be s; with t the second block would be rrsttt and not rrsstt"
+   ],
+   [
+    "ssssts",
+    "gap 3 must be r; with s the second block would be rssstt and not rrsstt"
+   ]
+  ],
+  "method": "In every new block all three runs are one letter shorter. The series: rrrsssttt | rrsstt | rst.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 60,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "ssrsrs",
+   "B": "ssrstt",
+   "C": "ssrtrs",
+   "D": "srsrss",
+   "E": "ssssts"
+  },
+  "why": {
+   "B": "gap 5 must be r; with t the third block would be ttt and not rst",
+   "C": "gap 4 must be s; with t the second block would be rrsttt and not rrsstt",
+   "D": "gap 2 must be s; with r the first block would be rrrssrttt and not rrrsssttt",
+   "E": "gap 3 must be r; with s the second block would be rssstt and not rrsstt"
+  }
+ }
+]
