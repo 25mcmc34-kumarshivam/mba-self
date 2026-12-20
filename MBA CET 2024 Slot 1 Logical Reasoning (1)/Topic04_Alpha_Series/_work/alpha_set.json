@@ -1,0 +1,2762 @@
+[
+ {
+  "diff": "easy",
+  "concept": "opposite letters",
+  "fmt": "letter groups",
+  "stem": "Which term is missing?<br/>DW, EV, FU, ?, HS, IR",
+  "correct": "GT",
+  "wrong": [
+   [
+    "GU",
+    "the second letter is not moved at all"
+   ],
+   [
+    "TG",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "HT",
+    "the first letter is 1 too far (miscount)"
+   ],
+   [
+    "GV",
+    "the second letter goes the wrong way"
+   ]
+  ],
+  "method": "The two letters are opposites: their places add up to 27. The first letter: D → E → F → G → H → I; the second letter: W → V → U → T → S → R.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "GT",
+   "B": "GU",
+   "C": "GV",
+   "D": "TG",
+   "E": "HT"
+  },
+  "why": {
+   "B": "the second letter is not moved at all",
+   "C": "the second letter goes the wrong way",
+   "D": "the right letters, but in the reverse order",
+   "E": "the first letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "two letters, one step each",
+  "fmt": "letter groups",
+  "stem": "Which term takes the place of the question mark?<br/>ta, qd, ng, kj, hm, ?",
+  "correct": "ep",
+  "wrong": [
+   [
+    "fp",
+    "the first letter is 1 too far (miscount)"
+   ],
+   [
+    "pe",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "eq",
+    "the second letter is 1 too far (miscount)"
+   ],
+   [
+    "eo",
+    "the second letter is 1 too early (miscount)"
+   ]
+  ],
+  "method": "The first letter goes 3 places back, the second 3 places forward. The first letter: t → q → n → k → h → e; the second letter: a → d → g → j → m → p.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "pe",
+   "B": "eo",
+   "C": "eq",
+   "D": "fp",
+   "E": "ep"
+  },
+  "why": {
+   "A": "the right letters, but in the reverse order",
+   "B": "the second letter is 1 too early (miscount)",
+   "C": "the second letter is 1 too far (miscount)",
+   "D": "the first letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "one letter, steps that grow",
+  "fmt": "letter groups",
+  "stem": "Choose the term that fits.<br/>z, x, u, q, ?, f",
+  "correct": "l",
+  "wrong": [
+   [
+    "k",
+    "the letter is 1 too early (miscount)"
+   ],
+   [
+    "m",
+    "the letter goes on with the step before, which is not right here"
+   ],
+   [
+    "v",
+    "the letter goes the wrong way"
+   ],
+   [
+    "n",
+    "the letter is 2 too far"
+   ]
+  ],
+  "method": "The steps are − 2, − 3, − 4, − 5, − 6. The letter: z → x → u → q → l → f.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "n",
+   "B": "m",
+   "C": "l",
+   "D": "k",
+   "E": "v"
+  },
+  "why": {
+   "A": "the letter is 2 too far",
+   "B": "the letter goes on with the step before, which is not right here",
+   "D": "the letter is 1 too early (miscount)",
+   "E": "the letter goes the wrong way"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "letter with its place",
+  "fmt": "terms of letters and numbers",
+  "stem": "Find the missing term.<br/>X24, S19, ?, I9, D4",
+  "correct": "N14",
+  "wrong": [
+   [
+    "N15",
+    "the number is 1 too far (miscount)"
+   ],
+   [
+    "S14",
+    "the letter is not moved at all"
+   ],
+   [
+    "X14",
+    "the letter goes the wrong way"
+   ],
+   [
+    "P14",
+    "the letter is 2 too far"
+   ]
+  ],
+  "method": "The number is the place of the letter; the letter moves 5 places back. The letter: X → S → N → I → D; the number: 24 → 19 → 14 → 9 → 4.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "N15",
+   "B": "S14",
+   "C": "X14",
+   "D": "N14",
+   "E": "P14"
+  },
+  "why": {
+   "A": "the number is 1 too far (miscount)",
+   "B": "the letter is not moved at all",
+   "C": "the letter goes the wrong way",
+   "E": "the letter is 2 too far"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "opposite letters",
+  "fmt": "letter groups",
+  "stem": "Complete the series.<br/>az, cx, ev, gt, ?, kp",
+  "correct": "ir",
+  "wrong": [
+   [
+    "er",
+    "the first letter goes the wrong way"
+   ],
+   [
+    "ri",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "iv",
+    "the second letter goes the wrong way"
+   ],
+   [
+    "jr",
+    "the first letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The two letters are opposites: their places add up to 27. The first letter: a → c → e → g → i → k; the second letter: z → x → v → t → r → p.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "ir",
+   "B": "er",
+   "C": "jr",
+   "D": "ri",
+   "E": "iv"
+  },
+  "why": {
+   "B": "the first letter goes the wrong way",
+   "C": "the first letter is 1 too far (miscount)",
+   "D": "the right letters, but in the reverse order",
+   "E": "the second letter goes the wrong way"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "one letter, one step",
+  "fmt": "letter groups",
+  "stem": "Which term is missing?<br/>y, u, q, ?, i, e",
+  "correct": "m",
+  "wrong": [
+   [
+    "o",
+    "the letter is 2 too far"
+   ],
+   [
+    "l",
+    "the letter is 1 too early (miscount)"
+   ],
+   [
+    "u",
+    "the letter goes the wrong way"
+   ],
+   [
+    "n",
+    "the letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "Every letter is 4 places before the one before it. The letter: y → u → q → m → i → e.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "n",
+   "B": "o",
+   "C": "l",
+   "D": "m",
+   "E": "u"
+  },
+  "why": {
+   "A": "the letter is 1 too far (miscount)",
+   "B": "the letter is 2 too far",
+   "C": "the letter is 1 too early (miscount)",
+   "E": "the letter goes the wrong way"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "letter with its place",
+  "fmt": "terms of letters and numbers",
+  "stem": "Choose the term that fits.<br/>C3, F6, I9, ?, O15, R18",
+  "correct": "L12",
+  "wrong": [
+   [
+    "L9",
+    "the number is not moved at all"
+   ],
+   [
+    "L13",
+    "the number is 1 too far (miscount)"
+   ],
+   [
+    "M12",
+    "the letter is 1 too far (miscount)"
+   ],
+   [
+    "L11",
+    "the number is 1 too early (miscount)"
+   ]
+  ],
+  "method": "The number is the place of the letter; the letter moves 3 places. The letter: C → F → I → L → O → R; the number: 3 → 6 → 9 → 12 → 15 → 18.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "L9",
+   "B": "L13",
+   "C": "L11",
+   "D": "M12",
+   "E": "L12"
+  },
+  "why": {
+   "A": "the number is not moved at all",
+   "B": "the number is 1 too far (miscount)",
+   "C": "the number is 1 too early (miscount)",
+   "D": "the letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "one letter, steps that grow",
+  "fmt": "letter groups",
+  "stem": "Complete the series.<br/>A, B, D, G, K, ?, V",
+  "correct": "P",
+  "wrong": [
+   [
+    "F",
+    "the letter goes the wrong way"
+   ],
+   [
+    "K",
+    "the letter is not moved at all"
+   ],
+   [
+    "R",
+    "the letter is 2 too far"
+   ],
+   [
+    "Q",
+    "the letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The steps are + 1, + 2, + 3, + 4, + 5, + 6. The letter: A → B → D → G → K → P → V.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "F",
+   "B": "K",
+   "C": "R",
+   "D": "P",
+   "E": "Q"
+  },
+  "why": {
+   "A": "the letter goes the wrong way",
+   "B": "the letter is not moved at all",
+   "C": "the letter is 2 too far",
+   "E": "the letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "one letter, one step",
+  "fmt": "letter groups",
+  "stem": "Which term takes the place of the question mark?<br/>B, E, H, K, ?, Q, T",
+  "correct": "N",
+  "wrong": [
+   [
+    "K",
+    "the letter is not moved at all"
+   ],
+   [
+    "P",
+    "the letter is 2 too far"
+   ],
+   [
+    "H",
+    "the letter goes the wrong way"
+   ],
+   [
+    "M",
+    "the letter is 1 too early (miscount)"
+   ]
+  ],
+  "method": "Every letter is 3 places after the one before it. The letter: B → E → H → K → N → Q → T.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "N",
+   "B": "H",
+   "C": "M",
+   "D": "K",
+   "E": "P"
+  },
+  "why": {
+   "B": "the letter goes the wrong way",
+   "C": "the letter is 1 too early (miscount)",
+   "D": "the letter is not moved at all",
+   "E": "the letter is 2 too far"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "two letters, one step each",
+  "fmt": "letter groups",
+  "stem": "Find the missing term.<br/>CH, EJ, GL, IN, ?, MR",
+  "correct": "KP",
+  "wrong": [
+   [
+    "KR",
+    "the second letter is 2 too far"
+   ],
+   [
+    "PK",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "KO",
+    "the second letter is 1 too early (miscount)"
+   ],
+   [
+    "KQ",
+    "the second letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "Both letters move 2 places forward. The first letter: C → E → G → I → K → M; the second letter: H → J → L → N → P → R.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "PK",
+   "B": "KQ",
+   "C": "KP",
+   "D": "KR",
+   "E": "KO"
+  },
+  "why": {
+   "A": "the right letters, but in the reverse order",
+   "B": "the second letter is 1 too far (miscount)",
+   "D": "the second letter is 2 too far",
+   "E": "the second letter is 1 too early (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "four letters, four steps",
+  "fmt": "letter groups",
+  "stem": "Complete the series.<br/>amzr, cpxo, esvl, ?, iyrf",
+  "correct": "gvti",
+  "wrong": [
+   [
+    "gpti",
+    "the second letter goes the wrong way"
+   ],
+   [
+    "itvg",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "ivti",
+    "the first letter is 2 too far"
+   ],
+   [
+    "gvtl",
+    "the fourth letter is not moved at all"
+   ]
+  ],
+  "method": "The steps are + 2, + 3, − 2 and − 3. The first letter: a → c → e → g → i; the second letter: m → p → s → v → y; the third letter: z → x → v → t → r; the fourth letter: r → o → l → i → f.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "gpti",
+   "B": "gvti",
+   "C": "itvg",
+   "D": "ivti",
+   "E": "gvtl"
+  },
+  "why": {
+   "A": "the second letter goes the wrong way",
+   "C": "the right letters, but in the reverse order",
+   "D": "the first letter is 2 too far",
+   "E": "the fourth letter is not moved at all"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two series mixed",
+  "fmt": "letter groups",
+  "stem": "Which term takes the place of the question mark?<br/>t, b, p, g, l, l, ?, q, d",
+  "correct": "h",
+  "wrong": [
+   [
+    "l",
+    "the letter is not moved at all"
+   ],
+   [
+    "i",
+    "the letter is 1 too far (miscount)"
+   ],
+   [
+    "j",
+    "the letter is 2 too far"
+   ],
+   [
+    "p",
+    "the letter goes the wrong way"
+   ]
+  ],
+  "method": "Read every second letter: one series goes − 4, the other + 5. The letter: t → b → p → g → l → l → h → q → d.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "i",
+   "B": "j",
+   "C": "p",
+   "D": "l",
+   "E": "h"
+  },
+  "why": {
+   "A": "the letter is 1 too far (miscount)",
+   "B": "the letter is 2 too far",
+   "C": "the letter goes the wrong way",
+   "D": "the letter is not moved at all"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three letters, three steps",
+  "fmt": "letter groups",
+  "stem": "Which term takes the place of the question mark?<br/>dlw, hnt, lpq, prn, ?",
+  "correct": "ttk",
+  "wrong": [
+   [
+    "utk",
+    "the first letter is 1 too far (miscount)"
+   ],
+   [
+    "ktt",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "ltk",
+    "the first letter goes the wrong way"
+   ],
+   [
+    "tuk",
+    "the second letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The steps are + 4, + 2 and − 3. The first letter: d → h → l → p → t; the second letter: l → n → p → r → t; the third letter: w → t → q → n → k.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "ltk",
+   "B": "ttk",
+   "C": "utk",
+   "D": "ktt",
+   "E": "tuk"
+  },
+  "why": {
+   "A": "the first letter goes the wrong way",
+   "C": "the first letter is 1 too far (miscount)",
+   "D": "the right letters, but in the reverse order",
+   "E": "the second letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letter and number with two steps",
+  "fmt": "terms of letters and numbers",
+  "stem": "Choose the term that fits.<br/>K90, Q81, W72, ?, I54, O45",
+  "correct": "C63",
+  "wrong": [
+   [
+    "C62",
+    "the number is 1 too early (miscount)"
+   ],
+   [
+    "C81",
+    "the number goes the wrong way"
+   ],
+   [
+    "B63",
+    "the letter is 1 too early (miscount)"
+   ],
+   [
+    "C64",
+    "the number is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The letter moves 6 places (after Z comes A), the number falls by 9. The letter: K → Q → W → C → I → O; the number: 90 → 81 → 72 → 63 → 54 → 45.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "B63",
+   "B": "C62",
+   "C": "C64",
+   "D": "C63",
+   "E": "C81"
+  },
+  "why": {
+   "A": "the letter is 1 too early (miscount)",
+   "B": "the number is 1 too early (miscount)",
+   "C": "the number is 1 too far (miscount)",
+   "E": "the number goes the wrong way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "one letter, two steps by turns",
+  "fmt": "letter groups",
+  "stem": "Complete the series.<br/>C, H, F, K, I, ?, L, Q, O",
+  "correct": "N",
+  "wrong": [
+   [
+    "G",
+    "the letter goes on with the step before, which is not right here"
+   ],
+   [
+    "P",
+    "the letter is 2 too far"
+   ],
+   [
+    "O",
+    "the letter is 1 too far (miscount)"
+   ],
+   [
+    "I",
+    "the letter is not moved at all"
+   ]
+  ],
+  "method": "The steps are + 5 and − 2 by turns. The letter: C → H → F → K → I → N → L → Q → O.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "I",
+   "B": "O",
+   "C": "N",
+   "D": "P",
+   "E": "G"
+  },
+  "why": {
+   "A": "the letter is not moved at all",
+   "B": "the letter is 1 too far (miscount)",
+   "D": "the letter is 2 too far",
+   "E": "the letter goes on with the step before, which is not right here"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters on square places",
+  "fmt": "letter groups",
+  "stem": "Which term takes the place of the question mark?<br/>AZ, DV, IR, ?, YJ",
+  "correct": "PN",
+  "wrong": [
+   [
+    "BN",
+    "the first letter goes the wrong way"
+   ],
+   [
+    "NP",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "IN",
+    "the first letter is not moved at all"
+   ],
+   [
+    "QN",
+    "the first letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The first letters stand on the places 1, 4, 9, 16, 25; the second letter moves 4 places back. The first letter: A → D → I → P → Y; the second letter: Z → V → R → N → J.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "QN",
+   "B": "PN",
+   "C": "NP",
+   "D": "BN",
+   "E": "IN"
+  },
+  "why": {
+   "A": "the first letter is 1 too far (miscount)",
+   "C": "the right letters, but in the reverse order",
+   "D": "the first letter goes the wrong way",
+   "E": "the first letter is not moved at all"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two letters, steps that grow",
+  "fmt": "letter groups",
+  "stem": "Choose the term that fits.<br/>BY, CX, EV, HS, ?, QJ",
+  "correct": "LO",
+  "wrong": [
+   [
+    "DO",
+    "the first letter goes the wrong way"
+   ],
+   [
+    "OL",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "LW",
+    "the second letter goes the wrong way"
+   ],
+   [
+    "LS",
+    "the second letter is not moved at all"
+   ]
+  ],
+  "method": "The first letter moves + 1, + 2, + 3 …, the second − 1, − 2, − 3 … The first letter: B → C → E → H → L → Q; the second letter: Y → X → V → S → O → J.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "LW",
+   "B": "LO",
+   "C": "OL",
+   "D": "LS",
+   "E": "DO"
+  },
+  "why": {
+   "A": "the second letter goes the wrong way",
+   "C": "the right letters, but in the reverse order",
+   "D": "the second letter is not moved at all",
+   "E": "the first letter goes the wrong way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters that stand together",
+  "fmt": "letter groups",
+  "stem": "Which term is missing?<br/>cba, fed, ihg, lkj, ?, rqp",
+  "correct": "onm",
+  "wrong": [
+   [
+    "qnm",
+    "the first letter is 2 too far"
+   ],
+   [
+    "mno",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "nnm",
+    "the first letter is 1 too early (miscount)"
+   ],
+   [
+    "ohm",
+    "the second letter goes the wrong way"
+   ]
+  ],
+  "method": "Three neighbours of the alphabet, written backwards: cba, fed, ihg … The first letter: c → f → i → l → o → r; the second letter: b → e → h → k → n → q; the third letter: a → d → g → j → m → p.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "ohm",
+   "B": "qnm",
+   "C": "nnm",
+   "D": "onm",
+   "E": "mno"
+  },
+  "why": {
+   "A": "the second letter goes the wrong way",
+   "B": "the first letter is 2 too far",
+   "C": "the first letter is 1 too early (miscount)",
+   "E": "the right letters, but in the reverse order"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three letters, gap inside",
+  "fmt": "letter groups",
+  "stem": "Find the missing term.<br/>fua, isf, ?, oop, rmu, ukz",
+  "correct": "lqk",
+  "wrong": [
+   [
+    "lqa",
+    "the third letter goes the wrong way"
+   ],
+   [
+    "kql",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "lqf",
+    "the third letter is not moved at all"
+   ],
+   [
+    "lql",
+    "the third letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The steps are + 3, − 2 and + 5. The first letter: f → i → l → o → r → u; the second letter: u → s → q → o → m → k; the third letter: a → f → k → p → u → z.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "lql",
+   "B": "kql",
+   "C": "lqk",
+   "D": "lqf",
+   "E": "lqa"
+  },
+  "why": {
+   "A": "the third letter is 1 too far (miscount)",
+   "B": "the right letters, but in the reverse order",
+   "D": "the third letter is not moved at all",
+   "E": "the third letter goes the wrong way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number is the sum of the places",
+  "fmt": "terms of letters and numbers",
+  "stem": "Find the missing term.<br/>AT21, BR20, DP20, GN21, ?, PJ26",
+  "correct": "KL23",
+  "wrong": [
+   [
+    "JL23",
+    "the first letter goes on with the step before, which is not right here"
+   ],
+   [
+    "LL23",
+    "the first letter is 1 too far (miscount)"
+   ],
+   [
+    "CL23",
+    "the first letter goes the wrong way"
+   ],
+   [
+    "KK23",
+    "the second letter is 1 too early (miscount)"
+   ]
+  ],
+  "method": "The number is the sum of the places of the two letters. The first letter: A → B → D → G → K → P; the second letter: T → R → P → N → L → J; the number: 21 → 20 → 20 → 21 → 23 → 26.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "KL23",
+   "B": "LL23",
+   "C": "CL23",
+   "D": "JL23",
+   "E": "KK23"
+  },
+  "why": {
+   "B": "the first letter is 1 too far (miscount)",
+   "C": "the first letter goes the wrong way",
+   "D": "the first letter goes on with the step before, which is not right here",
+   "E": "the second letter is 1 too early (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two letters, steps that grow",
+  "fmt": "letter groups",
+  "stem": "Find the missing term.<br/>CJ, EK, HM, ?, QT, WY",
+  "correct": "LP",
+  "wrong": [
+   [
+    "KP",
+    "the first letter goes on with the step before, which is not right here"
+   ],
+   [
+    "PL",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "LR",
+    "the second letter is 2 too far"
+   ],
+   [
+    "NP",
+    "the first letter is 2 too far"
+   ]
+  ],
+  "method": "The steps grow by one: + 2, + 3, + 4 … and + 1, + 2, + 3 … The first letter: C → E → H → L → Q → W; the second letter: J → K → M → P → T → Y.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "PL",
+   "B": "LP",
+   "C": "NP",
+   "D": "KP",
+   "E": "LR"
+  },
+  "why": {
+   "A": "the right letters, but in the reverse order",
+   "C": "the first letter is 2 too far",
+   "D": "the first letter goes on with the step before, which is not right here",
+   "E": "the second letter is 2 too far"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "vowels with a second letter",
+  "fmt": "letter groups",
+  "stem": "Complete the series.<br/>VU, RO, ?, JE, FA",
+  "correct": "NI",
+  "wrong": [
+   [
+    "NU",
+    "the second letter goes the wrong way"
+   ],
+   [
+    "IN",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "RI",
+    "the first letter is not moved at all"
+   ],
+   [
+    "NJ",
+    "the second letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The second letters are the vowels from the end; the first letter moves 4 places back. The first letter: V → R → N → J → F; the second letter: U → O → I → E → A.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "IN",
+   "B": "NU",
+   "C": "NJ",
+   "D": "NI",
+   "E": "RI"
+  },
+  "why": {
+   "A": "the right letters, but in the reverse order",
+   "B": "the second letter goes the wrong way",
+   "C": "the second letter is 1 too far (miscount)",
+   "E": "the first letter is not moved at all"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three letters, gap inside",
+  "fmt": "letter groups",
+  "stem": "Which term takes the place of the question mark?<br/>xko, snq, nqs, ?, dww, yzy",
+  "correct": "itu",
+  "wrong": [
+   [
+    "iuu",
+    "the second letter is 1 too far (miscount)"
+   ],
+   [
+    "uti",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "inu",
+    "the second letter goes the wrong way"
+   ],
+   [
+    "ntu",
+    "the first letter is not moved at all"
+   ]
+  ],
+  "method": "The steps are − 5, + 3 and + 2. The first letter: x → s → n → i → d → y; the second letter: k → n → q → t → w → z; the third letter: o → q → s → u → w → y.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "iuu",
+   "B": "itu",
+   "C": "ntu",
+   "D": "uti",
+   "E": "inu"
+  },
+  "why": {
+   "A": "the second letter is 1 too far (miscount)",
+   "C": "the first letter is not moved at all",
+   "D": "the right letters, but in the reverse order",
+   "E": "the second letter goes the wrong way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters on square places",
+  "fmt": "letter groups",
+  "stem": "Which term is missing?<br/>EY, GP, ?, KD, MA",
+  "correct": "II",
+  "wrong": [
+   [
+    "IG",
+    "the second letter goes on with the step before, which is not right here"
+   ],
+   [
+    "GI",
+    "the first letter is not moved at all"
+   ],
+   [
+    "IH",
+    "the second letter is 1 too early (miscount)"
+   ],
+   [
+    "HI",
+    "the first letter is 1 too early (miscount)"
+   ]
+  ],
+  "method": "The second letters stand on the places 25, 16, 9, 4, 1; the first letter moves 2 places. The first letter: E → G → I → K → M; the second letter: Y → P → I → D → A.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "IH",
+   "B": "IG",
+   "C": "GI",
+   "D": "HI",
+   "E": "II"
+  },
+  "why": {
+   "A": "the second letter is 1 too early (miscount)",
+   "B": "the second letter goes on with the step before, which is not right here",
+   "C": "the first letter is not moved at all",
+   "D": "the first letter is 1 too early (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three letters, one step grows",
+  "fmt": "letter groups",
+  "stem": "Find the missing term.<br/>czd, fue, ipg, lkj, ?",
+  "correct": "ofn",
+  "wrong": [
+   [
+    "ofm",
+    "the third letter is 1 too early (miscount)"
+   ],
+   [
+    "nfo",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "ofo",
+    "the third letter is 1 too far (miscount)"
+   ],
+   [
+    "oen",
+    "the second letter is 1 too early (miscount)"
+   ]
+  ],
+  "method": "The first two letters move + 3 and − 5, the last one + 1, + 2, + 3, + 4. The first letter: c → f → i → l → o; the second letter: z → u → p → k → f; the third letter: d → e → g → j → n.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "oen",
+   "B": "ofo",
+   "C": "ofn",
+   "D": "nfo",
+   "E": "ofm"
+  },
+  "why": {
+   "A": "the second letter is 1 too early (miscount)",
+   "B": "the third letter is 1 too far (miscount)",
+   "D": "the right letters, but in the reverse order",
+   "E": "the third letter is 1 too early (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two letters, one step fixed, one growing",
+  "fmt": "letter groups",
+  "stem": "Which term is missing?<br/>ZG, YK, WO, TS, ?, KA",
+  "correct": "PW",
+  "wrong": [
+   [
+    "RW",
+    "the first letter is 2 too far"
+   ],
+   [
+    "WP",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "PX",
+    "the second letter is 1 too far (miscount)"
+   ],
+   [
+    "PO",
+    "the second letter goes the wrong way"
+   ]
+  ],
+  "method": "The first letter moves − 1, − 2, − 3 …, the second + 4 each time. The first letter: Z → Y → W → T → P → K; the second letter: G → K → O → S → W → A.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "RW",
+   "B": "PW",
+   "C": "WP",
+   "D": "PX",
+   "E": "PO"
+  },
+  "why": {
+   "A": "the first letter is 2 too far",
+   "C": "the right letters, but in the reverse order",
+   "D": "the second letter is 1 too far (miscount)",
+   "E": "the second letter goes the wrong way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "four letters, four steps",
+  "fmt": "letter groups",
+  "stem": "Choose the term that fits.<br/>gesn, kfos, ogkx, shgc, ?",
+  "correct": "wich",
+  "wrong": [
+   [
+    "whch",
+    "the second letter is 1 too early (miscount)"
+   ],
+   [
+    "hciw",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "yich",
+    "the first letter is 2 too far"
+   ],
+   [
+    "wikh",
+    "the third letter goes the wrong way"
+   ]
+  ],
+  "method": "The steps are + 4, + 1, − 4 and + 5. The first letter: g → k → o → s → w; the second letter: e → f → g → h → i; the third letter: s → o → k → g → c; the fourth letter: n → s → x → c → h.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "wich",
+   "B": "whch",
+   "C": "wikh",
+   "D": "yich",
+   "E": "hciw"
+  },
+  "why": {
+   "B": "the second letter is 1 too early (miscount)",
+   "C": "the third letter goes the wrong way",
+   "D": "the first letter is 2 too far",
+   "E": "the right letters, but in the reverse order"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three opposite or fixed letters",
+  "fmt": "letter groups",
+  "stem": "Complete the series.<br/>irt, kpt, mnt, olt, ?, sht",
+  "correct": "qjt",
+  "wrong": [
+   [
+    "rjt",
+    "the first letter is 1 too far (miscount)"
+   ],
+   [
+    "tjq",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "sjt",
+    "the first letter is 2 too far"
+   ],
+   [
+    "qlt",
+    "the second letter is 2 too far"
+   ]
+  ],
+  "method": "The last letter stays; the first two are opposites and move 2 places. The first letter: i → k → m → o → q → s; the second letter: r → p → n → l → j → h; the third letter: t → t → t → t → t → t.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "sjt",
+   "B": "tjq",
+   "C": "qjt",
+   "D": "rjt",
+   "E": "qlt"
+  },
+  "why": {
+   "A": "the first letter is 2 too far",
+   "B": "the right letters, but in the reverse order",
+   "D": "the first letter is 1 too far (miscount)",
+   "E": "the second letter is 2 too far"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters that stand together",
+  "fmt": "letter groups",
+  "stem": "Complete the series.<br/>acb, egf, ikj, ?, qsr, uwv",
+  "correct": "mon",
+  "wrong": [
+   [
+    "mgn",
+    "the second letter goes the wrong way"
+   ],
+   [
+    "nom",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "mqn",
+    "the second letter is 2 too far"
+   ],
+   [
+    "moj",
+    "the third letter is not moved at all"
+   ]
+  ],
+  "method": "Three neighbours with the last two exchanged; every letter moves 4 places. The first letter: a → e → i → m → q → u; the second letter: c → g → k → o → s → w; the third letter: b → f → j → n → r → v.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "mqn",
+   "B": "moj",
+   "C": "mon",
+   "D": "mgn",
+   "E": "nom"
+  },
+  "why": {
+   "A": "the second letter is 2 too far",
+   "B": "the third letter is not moved at all",
+   "D": "the second letter goes the wrong way",
+   "E": "the right letters, but in the reverse order"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters with a number that doubles",
+  "fmt": "terms of letters and numbers",
+  "stem": "Which term takes the place of the question mark?<br/>A3, F6, K12, P24, ?, Z96",
+  "correct": "U48",
+  "wrong": [
+   [
+    "U50",
+    "the number is 2 too far"
+   ],
+   [
+    "P48",
+    "the letter is not moved at all"
+   ],
+   [
+    "U47",
+    "the number is 1 too early (miscount)"
+   ],
+   [
+    "V48",
+    "the letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The letter moves 5 places and the number doubles. The letter: A → F → K → P → U → Z; the number: 3 → 6 → 12 → 24 → 48 → 96.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "P48",
+   "B": "V48",
+   "C": "U50",
+   "D": "U48",
+   "E": "U47"
+  },
+  "why": {
+   "A": "the letter is not moved at all",
+   "B": "the letter is 1 too far (miscount)",
+   "C": "the number is 2 too far",
+   "E": "the number is 1 too early (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number is the sum of the places",
+  "fmt": "terms of letters and numbers",
+  "stem": "Choose the term that fits.<br/>BI11, EJ15, HK19, ?, NM27, QN31",
+  "correct": "KL23",
+  "wrong": [
+   [
+    "EL23",
+    "the first letter goes the wrong way"
+   ],
+   [
+    "ML23",
+    "the first letter is 2 too far"
+   ],
+   [
+    "KL19",
+    "the number is not moved at all"
+   ],
+   [
+    "KM23",
+    "the second letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The number is the sum of the places of the two letters. The first letter: B → E → H → K → N → Q; the second letter: I → J → K → L → M → N; the number: 11 → 15 → 19 → 23 → 27 → 31.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "KM23",
+   "B": "ML23",
+   "C": "KL19",
+   "D": "EL23",
+   "E": "KL23"
+  },
+  "why": {
+   "A": "the second letter is 1 too far (miscount)",
+   "B": "the first letter is 2 too far",
+   "C": "the number is not moved at all",
+   "D": "the first letter goes the wrong way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three letters, steps over z",
+  "fmt": "letter groups",
+  "stem": "Choose the term that fits.<br/>eph, bvq, ybz, vhi, snr, ?",
+  "correct": "pta",
+  "wrong": [
+   [
+    "ptb",
+    "the third letter is 1 too far (miscount)"
+   ],
+   [
+    "atp",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "ptz",
+    "the third letter is 1 too early (miscount)"
+   ],
+   [
+    "pha",
+    "the second letter goes the wrong way"
+   ]
+  ],
+  "method": "The steps are − 3, + 6 and + 9; before a comes z, after z comes a. The first letter: e → b → y → v → s → p; the second letter: p → v → b → h → n → t; the third letter: h → q → z → i → r → a.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "atp",
+   "B": "ptz",
+   "C": "pta",
+   "D": "pha",
+   "E": "ptb"
+  },
+  "why": {
+   "A": "the right letters, but in the reverse order",
+   "B": "the third letter is 1 too early (miscount)",
+   "D": "the second letter goes the wrong way",
+   "E": "the third letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters on prime places",
+  "fmt": "letter groups",
+  "stem": "Find the missing term.<br/>EI, GJ, KK, ML, QM, ?, WO",
+  "correct": "SN",
+  "wrong": [
+   [
+    "SO",
+    "the second letter is 1 too far (miscount)"
+   ],
+   [
+    "NS",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "TN",
+    "the first letter is 1 too far (miscount)"
+   ],
+   [
+    "SM",
+    "the second letter is 1 too early (miscount)"
+   ]
+  ],
+  "method": "The first letters stand on the prime places 5, 7, 11, 13, 17, 19, 23; the second letter moves 1 place. The first letter: E → G → K → M → Q → S → W; the second letter: I → J → K → L → M → N → O.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "TN",
+   "B": "SM",
+   "C": "NS",
+   "D": "SO",
+   "E": "SN"
+  },
+  "why": {
+   "A": "the first letter is 1 too far (miscount)",
+   "B": "the second letter is 1 too early (miscount)",
+   "C": "the right letters, but in the reverse order",
+   "D": "the second letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three letters, one step grows",
+  "fmt": "letter groups",
+  "stem": "Which term takes the place of the question mark?<br/>hpu, jrq, mtm, qvi, ?",
+  "correct": "vxe",
+  "wrong": [
+   [
+    "vxi",
+    "the third letter is not moved at all"
+   ],
+   [
+    "exv",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "uxe",
+    "the first letter goes on with the step before, which is not right here"
+   ],
+   [
+    "vxf",
+    "the third letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The first letter moves + 2, + 3, + 4, + 5; the others + 2 and − 4. The first letter: h → j → m → q → v; the second letter: p → r → t → v → x; the third letter: u → q → m → i → e.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "vxe",
+   "B": "vxf",
+   "C": "exv",
+   "D": "vxi",
+   "E": "uxe"
+  },
+  "why": {
+   "B": "the third letter is 1 too far (miscount)",
+   "C": "the right letters, but in the reverse order",
+   "D": "the third letter is not moved at all",
+   "E": "the first letter goes on with the step before, which is not right here"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letter and number with two steps",
+  "fmt": "terms of letters and numbers",
+  "stem": "Complete the series.<br/>B50, F43, J36, N29, ?, V15",
+  "correct": "R22",
+  "wrong": [
+   [
+    "S22",
+    "the letter is 1 too far (miscount)"
+   ],
+   [
+    "N22",
+    "the letter is not moved at all"
+   ],
+   [
+    "T22",
+    "the letter is 2 too far"
+   ],
+   [
+    "J22",
+    "the letter goes the wrong way"
+   ]
+  ],
+  "method": "The letter moves 4 places, the number falls by 7. The letter: B → F → J → N → R → V; the number: 50 → 43 → 36 → 29 → 22 → 15.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "T22",
+   "B": "J22",
+   "C": "R22",
+   "D": "N22",
+   "E": "S22"
+  },
+  "why": {
+   "A": "the letter is 2 too far",
+   "B": "the letter goes the wrong way",
+   "D": "the letter is not moved at all",
+   "E": "the letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letter, number, letter",
+  "fmt": "terms of letters and numbers",
+  "stem": "Which term takes the place of the question mark?<br/>S2F, P6J, M18N, ?, G162V, D486Z",
+  "correct": "J54R",
+  "wrong": [
+   [
+    "J54S",
+    "the second letter is 1 too far (miscount)"
+   ],
+   [
+    "J54Q",
+    "the second letter is 1 too early (miscount)"
+   ],
+   [
+    "J56R",
+    "the number is 2 too far"
+   ],
+   [
+    "J54J",
+    "the second letter goes the wrong way"
+   ]
+  ],
+  "method": "The first letter moves − 3, the last letter + 4; the number is multiplied by 3. The first letter: S → P → M → J → G → D; the number: 2 → 6 → 18 → 54 → 162 → 486; the second letter: F → J → N → R → V → Z.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "J54R",
+   "B": "J54S",
+   "C": "J56R",
+   "D": "J54Q",
+   "E": "J54J"
+  },
+  "why": {
+   "B": "the second letter is 1 too far (miscount)",
+   "C": "the number is 2 too far",
+   "D": "the second letter is 1 too early (miscount)",
+   "E": "the second letter goes the wrong way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters on prime places",
+  "fmt": "letter groups",
+  "stem": "Choose the term that fits.<br/>B, C, E, G, ?, M, Q, S",
+  "correct": "K",
+  "wrong": [
+   [
+    "G",
+    "the letter is not moved at all"
+   ],
+   [
+    "C",
+    "the letter goes the wrong way"
+   ],
+   [
+    "J",
+    "the letter is 1 too early (miscount)"
+   ],
+   [
+    "I",
+    "the letter goes on with the step before, which is not right here"
+   ]
+  ],
+  "method": "The places are the prime numbers 2, 3, 5, 7, 11, 13, 17, 19. The letter: B → C → E → G → K → M → Q → S.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "J",
+   "B": "C",
+   "C": "G",
+   "D": "I",
+   "E": "K"
+  },
+  "why": {
+   "A": "the letter is 1 too early (miscount)",
+   "B": "the letter goes the wrong way",
+   "C": "the letter is not moved at all",
+   "D": "the letter goes on with the step before, which is not right here"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letter, number, letter",
+  "fmt": "terms of letters and numbers",
+  "stem": "Find the missing term.<br/>C2X, E5U, G10R, I17O, ?, M37I",
+  "correct": "K26L",
+  "wrong": [
+   [
+    "K26N",
+    "the second letter is 2 too far"
+   ],
+   [
+    "L26L",
+    "the first letter is 1 too far (miscount)"
+   ],
+   [
+    "K26R",
+    "the second letter goes the wrong way"
+   ],
+   [
+    "K28L",
+    "the number is 2 too far"
+   ]
+  ],
+  "method": "The first letter moves + 2, the last letter − 3; the number grows by 3, 5, 7, 9, 11. The first letter: C → E → G → I → K → M; the number: 2 → 5 → 10 → 17 → 26 → 37; the second letter: X → U → R → O → L → I.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "K26R",
+   "B": "K26N",
+   "C": "K26L",
+   "D": "K28L",
+   "E": "L26L"
+  },
+  "why": {
+   "A": "the second letter goes the wrong way",
+   "B": "the second letter is 2 too far",
+   "D": "the number is 2 too far",
+   "E": "the first letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two letters, one step fixed, one growing",
+  "fmt": "letter groups",
+  "stem": "Which term takes the place of the question mark?<br/>EA, HC, KF, NJ, QO, ?",
+  "correct": "TU",
+  "wrong": [
+   [
+    "NU",
+    "the first letter goes the wrong way"
+   ],
+   [
+    "UT",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "TV",
+    "the second letter is 1 too far (miscount)"
+   ],
+   [
+    "UU",
+    "the first letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The first letter moves + 3 each time, the second + 2, + 3, + 4 … The first letter: E → H → K → N → Q → T; the second letter: A → C → F → J → O → U.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "TU",
+   "B": "TV",
+   "C": "UT",
+   "D": "NU",
+   "E": "UU"
+  },
+  "why": {
+   "B": "the second letter is 1 too far (miscount)",
+   "C": "the right letters, but in the reverse order",
+   "D": "the first letter goes the wrong way",
+   "E": "the first letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "letters with a number that doubles",
+  "fmt": "terms of letters and numbers",
+  "stem": "Which term is missing?<br/>W5, V10, T20, ?, M80, H160",
+  "correct": "Q40",
+  "wrong": [
+   [
+    "Q20",
+    "the number is not moved at all"
+   ],
+   [
+    "R40",
+    "the letter is 1 too far (miscount)"
+   ],
+   [
+    "W40",
+    "the letter goes the wrong way"
+   ],
+   [
+    "T40",
+    "the letter is not moved at all"
+   ]
+  ],
+  "method": "The letter moves − 1, − 2, − 3 … and the number doubles. The letter: W → V → T → Q → M → H; the number: 5 → 10 → 20 → 40 → 80 → 160.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "W40",
+   "B": "Q20",
+   "C": "T40",
+   "D": "Q40",
+   "E": "R40"
+  },
+  "why": {
+   "A": "the letter goes the wrong way",
+   "B": "the number is not moved at all",
+   "C": "the letter is not moved at all",
+   "E": "the letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number is the square of the place",
+  "fmt": "terms of letters and numbers",
+  "stem": "Complete the series.<br/>M169, K121, ?, G49, E25, C9",
+  "correct": "I81",
+  "wrong": [
+   [
+    "I121",
+    "the number is not moved at all"
+   ],
+   [
+    "K81",
+    "the letter is not moved at all"
+   ],
+   [
+    "J81",
+    "the letter is 1 too far (miscount)"
+   ],
+   [
+    "I83",
+    "the number is 2 too far"
+   ]
+  ],
+  "method": "The letter moves 2 places back and the number is the square of its place. The letter: M → K → I → G → E → C; the number: 169 → 121 → 81 → 49 → 25 → 9.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "K81",
+   "B": "J81",
+   "C": "I83",
+   "D": "I81",
+   "E": "I121"
+  },
+  "why": {
+   "A": "the letter is not moved at all",
+   "B": "the letter is 1 too far (miscount)",
+   "C": "the number is 2 too far",
+   "E": "the number is not moved at all"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "vowels with a second letter",
+  "fmt": "letter groups",
+  "stem": "Which term is missing?<br/>AD, EG, IJ, ?, UP",
+  "correct": "OM",
+  "wrong": [
+   [
+    "CM",
+    "the first letter goes the wrong way"
+   ],
+   [
+    "MO",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "PM",
+    "the first letter is 1 too far (miscount)"
+   ],
+   [
+    "OL",
+    "the second letter is 1 too early (miscount)"
+   ]
+  ],
+  "method": "The first letters are the vowels in order; the second letter moves 3 places. The first letter: A → E → I → O → U; the second letter: D → G → J → M → P.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "OL",
+   "B": "OM",
+   "C": "MO",
+   "D": "CM",
+   "E": "PM"
+  },
+  "why": {
+   "A": "the second letter is 1 too early (miscount)",
+   "C": "the right letters, but in the reverse order",
+   "D": "the first letter goes the wrong way",
+   "E": "the first letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three letters, three steps",
+  "fmt": "letter groups",
+  "stem": "Which term is missing?<br/>vbi, rgj, nlk, jql, ?",
+  "correct": "fvm",
+  "wrong": [
+   [
+    "fvl",
+    "the third letter is not moved at all"
+   ],
+   [
+    "mvf",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "fxm",
+    "the second letter is 2 too far"
+   ],
+   [
+    "fvn",
+    "the third letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The steps are − 4, + 5 and + 1. The first letter: v → r → n → j → f; the second letter: b → g → l → q → v; the third letter: i → j → k → l → m.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "fvm",
+   "B": "fvn",
+   "C": "fvl",
+   "D": "mvf",
+   "E": "fxm"
+  },
+  "why": {
+   "B": "the third letter is 1 too far (miscount)",
+   "C": "the third letter is not moved at all",
+   "D": "the right letters, but in the reverse order",
+   "E": "the second letter is 2 too far"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two letters, steps by turns",
+  "fmt": "letter groups",
+  "stem": "Find the missing term.<br/>JE, GG, LJ, IL, NO, ?, PT",
+  "correct": "KQ",
+  "wrong": [
+   [
+    "KR",
+    "the second letter goes on with the step before, which is not right here"
+   ],
+   [
+    "QK",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "JQ",
+    "the first letter is 1 too early (miscount)"
+   ],
+   [
+    "QQ",
+    "the first letter goes the wrong way"
+   ]
+  ],
+  "method": "The first letter moves − 3 and + 5 by turns, the second + 2 and + 3 by turns. The first letter: J → G → L → I → N → K → P; the second letter: E → G → J → L → O → Q → T.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "QK",
+   "B": "JQ",
+   "C": "KR",
+   "D": "QQ",
+   "E": "KQ"
+  },
+  "why": {
+   "A": "the right letters, but in the reverse order",
+   "B": "the first letter is 1 too early (miscount)",
+   "C": "the second letter goes on with the step before, which is not right here",
+   "D": "the first letter goes the wrong way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three letters, steps over z",
+  "fmt": "letter groups",
+  "stem": "Complete the series.<br/>jqz, quc, xyf, eci, ?",
+  "correct": "lgl",
+  "wrong": [
+   [
+    "lgi",
+    "the third letter is not moved at all"
+   ],
+   [
+    "lcl",
+    "the second letter is not moved at all"
+   ],
+   [
+    "lfl",
+    "the second letter is 1 too early (miscount)"
+   ],
+   [
+    "egl",
+    "the first letter is not moved at all"
+   ]
+  ],
+  "method": "The steps are + 7, + 4 and + 3; after z go on with a. The first letter: j → q → x → e → l; the second letter: q → u → y → c → g; the third letter: z → c → f → i → l.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "lgl",
+   "B": "lfl",
+   "C": "egl",
+   "D": "lgi",
+   "E": "lcl"
+  },
+  "why": {
+   "B": "the second letter is 1 too early (miscount)",
+   "C": "the first letter is not moved at all",
+   "D": "the third letter is not moved at all",
+   "E": "the second letter is not moved at all"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two letters, steps by turns",
+  "fmt": "letter groups",
+  "stem": "Choose the term that fits.<br/>BX, FV, GS, KQ, ?, PL, QI",
+  "correct": "LN",
+  "wrong": [
+   [
+    "LP",
+    "the second letter is 2 too far"
+   ],
+   [
+    "NL",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "LO",
+    "the second letter goes on with the step before, which is not right here"
+   ],
+   [
+    "MN",
+    "the first letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The first letter moves + 4 and + 1 by turns, the second − 2 and − 3 by turns. The first letter: B → F → G → K → L → P → Q; the second letter: X → V → S → Q → N → L → I.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "LO",
+   "B": "MN",
+   "C": "NL",
+   "D": "LN",
+   "E": "LP"
+  },
+  "why": {
+   "A": "the second letter goes on with the step before, which is not right here",
+   "B": "the first letter is 1 too far (miscount)",
+   "C": "the right letters, but in the reverse order",
+   "E": "the second letter is 2 too far"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two series mixed",
+  "fmt": "letter groups",
+  "stem": "Find the missing term.<br/>A, Z, D, X, G, ?, J, T, M",
+  "correct": "V",
+  "wrong": [
+   [
+    "U",
+    "the letter is 1 too early (miscount)"
+   ],
+   [
+    "R",
+    "the letter goes the wrong way"
+   ],
+   [
+    "X",
+    "the letter is 2 too far"
+   ],
+   [
+    "W",
+    "the letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "Read every second letter: one series goes + 3, the other − 2. The letter: A → Z → D → X → G → V → J → T → M.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "U",
+   "B": "W",
+   "C": "V",
+   "D": "R",
+   "E": "X"
+  },
+  "why": {
+   "A": "the letter is 1 too early (miscount)",
+   "B": "the letter is 1 too far (miscount)",
+   "D": "the letter goes the wrong way",
+   "E": "the letter is 2 too far"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number is the square of the place",
+  "fmt": "terms of letters and numbers",
+  "stem": "Which term is missing?<br/>B4, C9, E25, ?, L144",
+  "correct": "H64",
+  "wrong": [
+   [
+    "H41",
+    "the number goes on with the step before, which is not right here"
+   ],
+   [
+    "H66",
+    "the number is 2 too far"
+   ],
+   [
+    "H65",
+    "the number is 1 too far (miscount)"
+   ],
+   [
+    "I64",
+    "the letter is 1 too far (miscount)"
+   ]
+  ],
+  "method": "The letter moves + 1, + 2, + 3, + 4 and the number is the square of its place. The letter: B → C → E → H → L; the number: 4 → 9 → 25 → 64 → 144.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "I64",
+   "B": "H64",
+   "C": "H66",
+   "D": "H41",
+   "E": "H65"
+  },
+  "why": {
+   "A": "the letter is 1 too far (miscount)",
+   "C": "the number is 2 too far",
+   "D": "the number goes on with the step before, which is not right here",
+   "E": "the number is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "one letter, two steps by turns",
+  "fmt": "letter groups",
+  "stem": "Choose the term that fits.<br/>t, n, q, k, ?, h, k, e, h",
+  "correct": "n",
+  "wrong": [
+   [
+    "k",
+    "the letter is not moved at all"
+   ],
+   [
+    "o",
+    "the letter is 1 too far (miscount)"
+   ],
+   [
+    "p",
+    "the letter is 2 too far"
+   ],
+   [
+    "e",
+    "the letter goes on with the step before, which is not right here"
+   ]
+  ],
+  "method": "The steps are − 6 and + 3 by turns. The letter: t → n → q → k → n → h → k → e → h.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "e",
+   "B": "o",
+   "C": "k",
+   "D": "p",
+   "E": "n"
+  },
+  "why": {
+   "A": "the letter goes on with the step before, which is not right here",
+   "B": "the letter is 1 too far (miscount)",
+   "C": "the letter is not moved at all",
+   "D": "the letter is 2 too far"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three opposite or fixed letters",
+  "fmt": "letter groups",
+  "stem": "Which term is missing?<br/>bmy, emv, hms, ?, nmm, qmj",
+  "correct": "kmp",
+  "wrong": [
+   [
+    "hmp",
+    "the first letter is not moved at all"
+   ],
+   [
+    "pmk",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "kmo",
+    "the third letter is 1 too early (miscount)"
+   ],
+   [
+    "kmv",
+    "the third letter goes the wrong way"
+   ]
+  ],
+  "method": "The middle letter stays; the outer letters are opposites and move 3 places. The first letter: b → e → h → k → n → q; the second letter: m → m → m → m → m → m; the third letter: y → v → s → p → m → j.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "kmv",
+   "B": "kmo",
+   "C": "hmp",
+   "D": "kmp",
+   "E": "pmk"
+  },
+  "why": {
+   "A": "the third letter goes the wrong way",
+   "B": "the third letter is 1 too early (miscount)",
+   "C": "the first letter is not moved at all",
+   "E": "the right letters, but in the reverse order"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two series of pairs mixed",
+  "fmt": "letter groups",
+  "stem": "Complete the series.<br/>CV, ZE, ER, WI, GN, TM, ?, QQ",
+  "correct": "IJ",
+  "wrong": [
+   [
+    "JJ",
+    "the first letter is 1 too far (miscount)"
+   ],
+   [
+    "JI",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "IM",
+    "the second letter is not moved at all"
+   ],
+   [
+    "IP",
+    "the second letter goes the wrong way"
+   ]
+  ],
+  "method": "Read every second term: in one series the letters move + 2 and − 4, in the other − 3 and + 4. The first letter: C → Z → E → W → G → T → I → Q; the second letter: V → E → R → I → N → M → J → Q.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "IM",
+   "B": "JI",
+   "C": "IP",
+   "D": "IJ",
+   "E": "JJ"
+  },
+  "why": {
+   "A": "the second letter is not moved at all",
+   "B": "the right letters, but in the reverse order",
+   "C": "the second letter goes the wrong way",
+   "E": "the first letter is 1 too far (miscount)"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "number is the product of the places",
+  "fmt": "terms of letters and numbers",
+  "stem": "Which term is missing?<br/>BL24, CJ30, DH32, EF30, ?, GB14",
+  "correct": "FD24",
+  "wrong": [
+   [
+    "FD28",
+    "goes on with the last step, − 2, for the number"
+   ],
+   [
+    "FD10",
+    "adds the places instead of multiplying"
+   ],
+   [
+    "FF24",
+    "the second letter is 2 too far"
+   ],
+   [
+    "ED24",
+    "the first letter is 1 too early (miscount)"
+   ]
+  ],
+  "method": "The number is the product of the places of the two letters. The first letter: B → C → D → E → F → G; the second letter: L → J → H → F → D → B; the number: 24 → 30 → 32 → 30 → 24 → 14.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 52,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "FF24",
+   "B": "FD24",
+   "C": "ED24",
+   "D": "FD28",
+   "E": "FD10"
+  },
+  "why": {
+   "A": "the second letter is 2 too far",
+   "C": "the first letter is 1 too early (miscount)",
+   "D": "goes on with the last step, − 2, for the number",
+   "E": "adds the places instead of multiplying"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "steps are prime numbers",
+  "fmt": "letter groups",
+  "stem": "Which term takes the place of the question mark?<br/>DF, GI, JN, MU, PF, ?",
+  "correct": "SS",
+  "wrong": [
+   [
+    "PS",
+    "the first letter is not moved at all"
+   ],
+   [
+    "SQ",
+    "the second letter goes on with the step before, which is not right here"
+   ],
+   [
+    "TS",
+    "the first letter is 1 too far (miscount)"
+   ],
+   [
+    "MS",
+    "the first letter goes the wrong way"
+   ]
+  ],
+  "method": "The first letter moves + 3; the second + 3, + 5, + 7, + 11, + 13 (primes, over Z). The first letter: D → G → J → M → P → S; the second letter: F → I → N → U → F → S.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 53,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "TS",
+   "B": "MS",
+   "C": "SQ",
+   "D": "PS",
+   "E": "SS"
+  },
+  "why": {
+   "A": "the first letter is 1 too far (miscount)",
+   "B": "the first letter goes the wrong way",
+   "C": "the second letter goes on with the step before, which is not right here",
+   "D": "the first letter is not moved at all"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two series of pairs mixed",
+  "fmt": "letter groups",
+  "stem": "Choose the term that fits.<br/>KA, BY, NG, GW, QM, ?, TS, QS",
+  "correct": "LU",
+  "wrong": [
+   [
+    "LM",
+    "the second letter is not moved at all"
+   ],
+   [
+    "UL",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "MU",
+    "the first letter is 1 too far (miscount)"
+   ],
+   [
+    "LE",
+    "the second letter goes the wrong way"
+   ]
+  ],
+  "method": "Read every second term: in one series the letters move + 3 and + 6, in the other + 5 and − 2. The first letter: K → B → N → G → Q → L → T → Q; the second letter: A → Y → G → W → M → U → S → S.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 54,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "LU",
+   "B": "MU",
+   "C": "LM",
+   "D": "UL",
+   "E": "LE"
+  },
+  "why": {
+   "B": "the first letter is 1 too far (miscount)",
+   "C": "the second letter is not moved at all",
+   "D": "the right letters, but in the reverse order",
+   "E": "the second letter goes the wrong way"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three letters, all steps grow",
+  "fmt": "letter groups",
+  "stem": "Which term takes the place of the question mark?<br/>ajz, bly, dpv, gvq, ?, pna",
+  "correct": "kdj",
+  "wrong": [
+   [
+    "kdk",
+    "the third letter is 1 too far (miscount)"
+   ],
+   [
+    "jdk",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "gdj",
+    "the first letter is not moved at all"
+   ],
+   [
+    "kcj",
+    "the second letter is 1 too early (miscount)"
+   ]
+  ],
+  "method": "The steps are + 1, + 2, + 3 …; + 2, + 4, + 6 … (over z); − 1, − 3, − 5 … The first letter: a → b → d → g → k → p; the second letter: j → l → p → v → d → n; the third letter: z → y → v → q → j → a.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 55,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "gdj",
+   "B": "kcj",
+   "C": "kdk",
+   "D": "jdk",
+   "E": "kdj"
+  },
+  "why": {
+   "A": "the first letter is not moved at all",
+   "B": "the second letter is 1 too early (miscount)",
+   "C": "the third letter is 1 too far (miscount)",
+   "D": "the right letters, but in the reverse order"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "letters over z with a number",
+  "fmt": "terms of letters and numbers",
+  "stem": "Choose the term that fits.<br/>SD7, BY11, KT17, TO25, ?, LE47",
+  "correct": "CJ35",
+  "wrong": [
+   [
+    "CJ37",
+    "the number is 2 too far"
+   ],
+   [
+    "CI35",
+    "the second letter is 1 too early (miscount)"
+   ],
+   [
+    "TJ35",
+    "the first letter is not moved at all"
+   ],
+   [
+    "EJ35",
+    "the first letter is 2 too far"
+   ]
+  ],
+  "method": "The letters move + 9 and − 5 over the end of the alphabet; the number grows by 4, 6, 8, 10, 12. The first letter: S → B → K → T → C → L; the second letter: D → Y → T → O → J → E; the number: 7 → 11 → 17 → 25 → 35 → 47.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 56,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "EJ35",
+   "B": "CJ35",
+   "C": "TJ35",
+   "D": "CI35",
+   "E": "CJ37"
+  },
+  "why": {
+   "A": "the first letter is 2 too far",
+   "C": "the first letter is not moved at all",
+   "D": "the second letter is 1 too early (miscount)",
+   "E": "the number is 2 too far"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "three letters, all steps grow",
+  "fmt": "letter groups",
+  "stem": "Which term is missing?<br/>tiy, ulw, xpt, cup, ?, she",
+  "correct": "jak",
+  "wrong": [
+   [
+    "kak",
+    "the first letter is 1 too far (miscount)"
+   ],
+   [
+    "kaj",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "jzk",
+    "the second letter goes on with the step before, which is not right here"
+   ],
+   [
+    "lak",
+    "the first letter is 2 too far"
+   ]
+  ],
+  "method": "The steps are + 1, + 3, + 5 … (over z); + 3, + 4, + 5 … (over z); − 2, − 3, − 4 … The first letter: t → u → x → c → j → s; the second letter: i → l → p → u → a → h; the third letter: y → w → t → p → k → e.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 57,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "kak",
+   "B": "lak",
+   "C": "jzk",
+   "D": "kaj",
+   "E": "jak"
+  },
+  "why": {
+   "A": "the first letter is 1 too far (miscount)",
+   "B": "the first letter is 2 too far",
+   "C": "the second letter goes on with the step before, which is not right here",
+   "D": "the right letters, but in the reverse order"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "steps are prime numbers",
+  "fmt": "letter groups",
+  "stem": "Find the missing term.<br/>AZ, CY, FW, KT, ?, CK",
+  "correct": "RP",
+  "wrong": [
+   [
+    "RQ",
+    "the second letter is 1 too far (miscount)"
+   ],
+   [
+    "PR",
+    "the right letters, but in the reverse order"
+   ],
+   [
+    "DP",
+    "the first letter goes the wrong way"
+   ],
+   [
+    "RX",
+    "the second letter goes the wrong way"
+   ]
+  ],
+  "method": "The first letter moves + 2, + 3, + 5, + 7, + 11 (primes, over Z), the second − 1, − 2, − 3 … The first letter: A → C → F → K → R → C; the second letter: Z → Y → W → T → P → K.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 58,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "PR",
+   "B": "RQ",
+   "C": "RP",
+   "D": "DP",
+   "E": "RX"
+  },
+  "why": {
+   "A": "the right letters, but in the reverse order",
+   "B": "the second letter is 1 too far (miscount)",
+   "D": "the first letter goes the wrong way",
+   "E": "the second letter goes the wrong way"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "letters over z with a number",
+  "fmt": "terms of letters and numbers",
+  "stem": "Find the missing term.<br/>WO120, ER109, MW98, ?, CM76, KX65",
+  "correct": "UD87",
+  "wrong": [
+   [
+    "ED87",
+    "the first letter goes the wrong way"
+   ],
+   [
+    "UD88",
+    "the number is 1 too far (miscount)"
+   ],
+   [
+    "UD89",
+    "the number is 2 too far"
+   ],
+   [
+    "UD98",
+    "the number is not moved at all"
+   ]
+  ],
+  "method": "The letters move + 8 and + 3, + 5, + 7 … over the end of the alphabet; the number falls by 11. The first letter: W → E → M → U → C → K; the second letter: O → R → W → D → M → X; the number: 120 → 109 → 98 → 87 → 76 → 65.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 59,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "UD89",
+   "B": "UD87",
+   "C": "ED87",
+   "D": "UD88",
+   "E": "UD98"
+  },
+  "why": {
+   "A": "the number is 2 too far",
+   "C": "the first letter goes the wrong way",
+   "D": "the number is 1 too far (miscount)",
+   "E": "the number is not moved at all"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "number is the product of the places",
+  "fmt": "terms of letters and numbers",
+  "stem": "Complete the series.<br/>CD12, EE25, GF42, ?, KH88, MI117",
+  "correct": "IG63",
+  "wrong": [
+   [
+    "IG16",
+    "adds the places instead of multiplying"
+   ],
+   [
+    "GG63",
+    "the first letter is not moved at all"
+   ],
+   [
+    "II63",
+    "the second letter is 2 too far"
+   ],
+   [
+    "IG42",
+    "the number is not moved at all"
+   ]
+  ],
+  "method": "The number is the product of the places of the two letters. The first letter: C → E → G → I → K → M; the second letter: D → E → F → G → H → I; the number: 12 → 25 → 42 → 63 → 88 → 117.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 60,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "IG63",
+   "B": "GG63",
+   "C": "II63",
+   "D": "IG16",
+   "E": "IG42"
+  },
+  "why": {
+   "B": "the first letter is not moved at all",
+   "C": "the second letter is 2 too far",
+   "D": "adds the places instead of multiplying",
+   "E": "the number is not moved at all"
+  }
+ }
+]

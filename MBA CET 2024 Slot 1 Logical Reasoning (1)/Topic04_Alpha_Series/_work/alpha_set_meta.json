@@ -1,0 +1,11 @@
+{
+ "pattern": "2024 Slot 1 LR: one question: terms of three letters, every letter position with its own step, last term missing. Terms of one, two and four letters, letters with numbers, growing steps and mixed series follow the syllabus.",
+ "times": {
+  "easy": 25,
+  "medium": 45,
+  "difficult": 75
+ },
+ "sets": {},
+ "easy_text": "One letter or one step.",
+ "note": "<b>All questions:</b> a series of terms is given and one term is missing. Choose the term that must stand in place of the question mark. After z the alphabet starts again with a."
+}

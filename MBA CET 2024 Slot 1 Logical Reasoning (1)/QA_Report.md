@@ -210,3 +210,16 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 
 - 30 rules, two of each. Every option is put into the gap; only one fits any rule of the family.
 - Found and fixed while checking: in a series of primes the wrong option 28 also gave a rule (two mixed series); it was replaced. The program now rejects such options itself.
+
+## Topic04_Alpha_Series
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF, puts every option into the gap and tests each letter or number position against a family of rules (fixed step, steps that change evenly, steps by turns, two mixed series, primes, vowels, factors, number made from the letters); exactly one option may make all positions regular |
+| 2. Template check (by rule, because the wording is fixed) | max 2 questions per rule |
+| 3. Similarity to all 75 PYQs | max 0.2 (Q8 vs PYQ Q44); none over 0.60. With the frame included: max 0.485 (Q9 vs PYQ Q6), 0 questions over 0.60 because the frame itself is the same. Frame: the sentence before the series is left out, the terms are compared |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 17 pages viewed as images |
+
+- 30 patterns with terms of one to four letters, letters with numbers and mixed series; lower-case terms of three letters keep the form of the PYQ.
+- Every option is put into the gap; exactly one makes all letter and number positions regular. Wrong options change one position (wrong step, wrong way, miscount) or reverse the letters.

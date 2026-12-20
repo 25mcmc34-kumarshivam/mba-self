@@ -50,7 +50,7 @@ def s(d, concept, cols, h, rule, up=False, kinds=None, extra=()):
     """cols: one list per position (places of letters, or numbers where kinds has 'n')"""
     k = kinds or "l"*len(cols); n = len(cols[0]); ch = lambda p, v: str(v) if k[p] == "n" else (C(v).upper() if up else C(v))
     T = ["".join(ch(p, c[i]) for p, c in enumerate(cols)) for i in range(n)]; assert fits(T), (concept, T); key = T[h]; W = list(extra)
-    what = lambda p: ("the letter" if k[p] == "l" else "the number") if len(set(k)) == len(k) else f"the {PN[[i for i in range(len(k)) if k[i] == k[p]].index(p)]} {'letter' if k[p] == 'l' else 'number'}"
+    what = lambda p: ("the letter" if k[p] == "l" else "the number") if k.count(k[p]) == 1 else f"the {PN[[i for i in range(len(k)) if k[i] == k[p]].index(p)]} {'letter' if k[p] == 'l' else 'number'}"
     def put(ch_): return "".join(ch(p, ch_.get(p, cols[p][h])) for p in range(len(cols)))
     cand = []
     for p in range(len(cols)):
@@ -128,7 +128,7 @@ s("D", "two series of pairs mixed", [[x for p in zip(L(3, 2, 4), L(26, -3, 4)) f
 s("D", "two series of pairs mixed", [[x for p in zip(L(11, 3, 4), L(2, 5, 4)) for x in p], [x for p in zip(L(1, 6, 4), L(25, -2, 4)) for x in p]], 5, "Read every second term: in one series the letters move + 3 and + 6, in the other + 5 and − 2.", True)
 s("D", "steps are prime numbers", [st(1, PR[:5]), st(26, [-x for x in (1, 2, 3, 4, 5)])], 4, "The first letter moves + 2, + 3, + 5, + 7, + 11 (primes, over Z), the second − 1, − 2, − 3 …", True)
 s("D", "steps are prime numbers", [L(4, 3, 6), st(6, PR[1:6])], 5, "The first letter moves + 3; the second + 3, + 5, + 7, + 11, + 13 (primes, over Z).", True)
-s("D", "number is the product of the places", [L(2, 1, 6), L(12, -2, 6), num(lambda a, b: a*b, L(2, 1, 6), L(12, -2, 6))], 4, "The number is the product of the places of the two letters.", True, "lln", [("F438", "adds the steps only: the number falls by 2"), ("F410", "adds the places instead of multiplying")])
+s("D", "number is the product of the places", [L(2, 1, 6), L(12, -2, 6), num(lambda a, b: a*b, L(2, 1, 6), L(12, -2, 6))], 4, "The number is the product of the places of the two letters.", True, "lln", [("FD28", "goes on with the last step, − 2, for the number"), ("FD10", "adds the places instead of multiplying")])
 s("D", "number is the product of the places", [L(3, 2, 6), L(4, 1, 6), num(lambda a, b: a*b, L(3, 2, 6), L(4, 1, 6))], 3, "The number is the product of the places of the two letters.", True, "lln", [("IG16", "adds the places instead of multiplying")])
 s("D", "letters over z with a number", [L(19, 9, 6), L(4, -5, 6), st(7, [4, 6, 8, 10, 12])], 4, "The letters move + 9 and − 5 over the end of the alphabet; the number grows by 4, 6, 8, 10, 12.", True, "lln")
 s("D", "letters over z with a number", [L(23, 8, 6), st(15, [3, 5, 7, 9, 11]), L(120, -11, 6)], 3, "The letters move + 8 and + 3, + 5, + 7 … over the end of the alphabet; the number falls by 11.", True, "lln")
