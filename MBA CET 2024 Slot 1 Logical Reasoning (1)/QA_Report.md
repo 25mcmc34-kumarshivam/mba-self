@@ -62,3 +62,16 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 - 24 of the 60 questions are dictionary-order questions as in the paper (middle, last, fourth …); the rest (word formation, common letters, arrangements) follow the syllabus.
 - Found and fixed while checking: in one 'letter for all the gaps' question a second option also fitted (TEAT is a word). The word list was extended and both questions of this type were changed.
 - Limit of gate 1: for 'gap' and 'one word from chosen letters' the solver uses a hand-made word list.
+
+## Topic01_Order_and_Ranking
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF |
+| 2. Template check (digits → #) | max 2 questions with the same wording |
+| 3. Similarity to all 75 PYQs | max 0.556 (Q57 vs PYQ Q11); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 16 pages viewed as images |
+
+- 30 question types, two of each with different numbers and scenes. The solver reads the printed text and counts on a real row of places (or tries all orders), not with the formulas of the explanations.
+- Fixed while checking: five stems were too close to PYQ Q11 (up to 0.68) and were reworded.

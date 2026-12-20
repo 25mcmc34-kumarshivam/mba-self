@@ -9,14 +9,14 @@ def clean(t):
     return re.sub(r"\s+", " ", t).strip()
 def val(t): return re.sub(r"\s+", "", clean(t)).lower().rstrip(".").replace("−", "-")
 class Kit:
-    def __init__(s, seed=1): s.Q, s.SETS, s.rules, s.rng = [], {}, [], random.Random(seed)
+    def __init__(s, seed=1): s.Q, s.SETS, s.rules, s.ERR, s.rng = [], {}, [], [], random.Random(seed)
     def add(s, d, concept, stem, correct, wrong, method, fmt="numbers", set=None, data=None, img=None, width=60):
         w, seen = [], {val(correct)}
         for x, y in wrong:
             if x is None or val(x) in seen: continue
             seen.add(val(x)); w.append((str(x), y))
             if len(w) == 4: break
-        assert len(w) == 4, f"only {len(w)} wrong options: {concept}: {correct} / {wrong}"
+        if len(w) < 4: s.ERR.append(f"only {len(w)} wrong options: {concept}: {correct} / {wrong}"); w += [(f"??{i}", "?") for i in range(4-len(w))]
         s.Q.append(dict(diff=FULL[d], concept=concept, fmt=fmt, stem=stem, correct=str(correct), wrong=w, method=method, set=set, data=data, img=img, width=width))
     def fset(s, sid, text, d="M", **kw): s.SETS[sid] = dict(directions=text, diff=FULL[d], **kw)
     def rule(s, rx, flags=0):

@@ -1,0 +1,2766 @@
+[
+ {
+  "diff": "easy",
+  "concept": "persons between two",
+  "fmt": "numbers",
+  "stem": "In a row of 50 children, Arif is 13^{th} from the left and Bela is 18^{th} from the right. How many children stand between them?",
+  "correct": "19",
+  "wrong": [
+   [
+    "20",
+    "counts one of the two persons"
+   ],
+   [
+    "21",
+    "counts both persons"
+   ],
+   [
+    "18",
+    "subtracts 1 without need"
+   ],
+   [
+    "31",
+    "adds the two places"
+   ]
+  ],
+  "method": "50 − 13 − 18 = 19.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "19",
+   "B": "20",
+   "C": "31",
+   "D": "21",
+   "E": "18"
+  },
+  "why": {
+   "B": "counts one of the two persons",
+   "C": "adds the two places",
+   "D": "counts both persons",
+   "E": "subtracts 1 without need"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "place in a digit row",
+  "fmt": "digits",
+  "stem": "Look at the row of digits. Which digit is 5^{th} to the right of the digit 9?<br/>4 8 1 6 3 9 5 2 7 8 4 1",
+  "correct": "4",
+  "wrong": [
+   [
+    "1",
+    "one place too far"
+   ],
+   [
+    "8",
+    "one place short"
+   ],
+   [
+    "3",
+    "counts from the left end of the row"
+   ],
+   [
+    "2",
+    "counts from the right end of the row"
+   ]
+  ],
+  "method": "9 is at place 6. 6 + 5 = 11: the digit is 4.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "8",
+   "B": "2",
+   "C": "3",
+   "D": "1",
+   "E": "4"
+  },
+  "why": {
+   "A": "one place short",
+   "B": "counts from the right end of the row",
+   "C": "counts from the left end of the row",
+   "D": "one place too far"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "total from both places",
+  "fmt": "numbers",
+  "stem": "A book is 31^{st} from the top and 16^{th} from the bottom of a pile. How many books does the pile have?",
+  "correct": "46",
+  "wrong": [
+   [
+    "47",
+    "counts the same one twice"
+   ],
+   [
+    "48",
+    "adds 1 instead of subtracting it"
+   ],
+   [
+    "45",
+    "leaves the one itself out"
+   ],
+   [
+    "15",
+    "subtracts the places"
+   ]
+  ],
+  "method": "31 + 16 − 1 = 46.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "15",
+   "B": "48",
+   "C": "46",
+   "D": "47",
+   "E": "45"
+  },
+  "why": {
+   "A": "subtracts the places",
+   "B": "adds 1 instead of subtracting it",
+   "D": "counts the same one twice",
+   "E": "leaves the one itself out"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "digit followed by a digit",
+  "fmt": "numbers",
+  "stem": "How many 2s are there in the row which are followed at once by 9?<br/>2 9 4 2 2 9 7 9 2 9 5 2 1 9 2 9 9 2 6 2 9",
+  "correct": "5",
+  "wrong": [
+   [
+    "3",
+    "counts 2 after 9"
+   ],
+   [
+    "8",
+    "counts every 2"
+   ],
+   [
+    "6",
+    "one place counted too many"
+   ],
+   [
+    "4",
+    "one place missed"
+   ]
+  ],
+  "method": "Right groups: 29, 29, 29, 29, 29: 5.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "3",
+   "B": "8",
+   "C": "6",
+   "D": "5",
+   "E": "4"
+  },
+  "why": {
+   "A": "counts 2 after 9",
+   "B": "counts every 2",
+   "C": "one place counted too many",
+   "E": "one place missed"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "persons between two",
+  "fmt": "numbers",
+  "stem": "In a row of 72 passengers, Om is 25^{th} from the left and Pia is 29^{th} from the right. How many passengers stand between them?",
+  "correct": "18",
+  "wrong": [
+   [
+    "19",
+    "counts one of the two persons"
+   ],
+   [
+    "20",
+    "counts both persons"
+   ],
+   [
+    "17",
+    "subtracts 1 without need"
+   ],
+   [
+    "54",
+    "adds the two places"
+   ]
+  ],
+  "method": "72 − 25 − 29 = 18.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "18",
+   "B": "19",
+   "C": "54",
+   "D": "20",
+   "E": "17"
+  },
+  "why": {
+   "B": "counts one of the two persons",
+   "C": "adds the two places",
+   "D": "counts both persons",
+   "E": "subtracts 1 without need"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "place from the other end",
+  "fmt": "places",
+  "stem": "63 cyclists finish a race and Tarun comes in 28^{th}. If we count from the last cyclist, at which place is he?",
+  "correct": "36^{th}",
+  "wrong": [
+   [
+    "35^{th}",
+    "subtracts without adding 1"
+   ],
+   [
+    "37^{th}",
+    "adds 1 twice"
+   ],
+   [
+    "28^{th}",
+    "repeats the given place"
+   ],
+   [
+    "34^{th}",
+    "subtracts 1 instead of adding it"
+   ]
+  ],
+  "method": "63 − 28 + 1 = 36.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "34^{th}",
+   "B": "35^{th}",
+   "C": "37^{th}",
+   "D": "36^{th}",
+   "E": "28^{th}"
+  },
+  "why": {
+   "A": "subtracts 1 instead of adding it",
+   "B": "subtracts without adding 1",
+   "C": "adds 1 twice",
+   "E": "repeats the given place"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "digit followed by a digit",
+  "fmt": "numbers",
+  "stem": "How many 5s are there in the row which are followed at once by 3?<br/>5 3 7 5 3 2 5 8 3 5 3 9 5 1 3 5 5 3 6 5",
+  "correct": "4",
+  "wrong": [
+   [
+    "2",
+    "counts 5 after 3"
+   ],
+   [
+    "8",
+    "counts every 5"
+   ],
+   [
+    "5",
+    "one place counted too many"
+   ],
+   [
+    "3",
+    "one place missed"
+   ]
+  ],
+  "method": "Right groups: 53, 53, 53, 53: 4.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "2",
+   "B": "8",
+   "C": "3",
+   "D": "5",
+   "E": "4"
+  },
+  "why": {
+   "A": "counts 5 after 3",
+   "B": "counts every 5",
+   "C": "one place missed",
+   "D": "one place counted too many"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "total from both places",
+  "fmt": "numbers",
+  "stem": "Counting lockers along a wall, Nisha finds that her own locker is number 19 from one side and number 24 from the other. What is the number of lockers?",
+  "correct": "42",
+  "wrong": [
+   [
+    "43",
+    "counts the same one twice"
+   ],
+   [
+    "44",
+    "adds 1 instead of subtracting it"
+   ],
+   [
+    "41",
+    "leaves the one itself out"
+   ],
+   [
+    "5",
+    "subtracts the places"
+   ]
+  ],
+  "method": "19 + 24 − 1 = 42.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "43",
+   "B": "44",
+   "C": "41",
+   "D": "42",
+   "E": "5"
+  },
+  "why": {
+   "A": "counts the same one twice",
+   "B": "adds 1 instead of subtracting it",
+   "C": "leaves the one itself out",
+   "E": "subtracts the places"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "place from the other end",
+  "fmt": "places",
+  "stem": "In a queue of 45 persons, Meera is 17^{th} from the front. What is her place from the back?",
+  "correct": "29^{th}",
+  "wrong": [
+   [
+    "28^{th}",
+    "subtracts without adding 1"
+   ],
+   [
+    "30^{th}",
+    "adds 1 twice"
+   ],
+   [
+    "17^{th}",
+    "repeats the given place"
+   ],
+   [
+    "27^{th}",
+    "subtracts 1 instead of adding it"
+   ]
+  ],
+  "method": "45 − 17 + 1 = 29.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "29^{th}",
+   "B": "17^{th}",
+   "C": "27^{th}",
+   "D": "28^{th}",
+   "E": "30^{th}"
+  },
+  "why": {
+   "B": "repeats the given place",
+   "C": "subtracts 1 instead of adding it",
+   "D": "subtracts without adding 1",
+   "E": "adds 1 twice"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "place in a digit row",
+  "fmt": "digits",
+  "stem": "Look at the row of digits. Which digit is 4^{th} to the left of the digit 7?<br/>6 3 9 1 5 8 2 7 4 6 3 5",
+  "correct": "1",
+  "wrong": [
+   [
+    "5",
+    "goes to the right"
+   ],
+   [
+    "9",
+    "one place too far"
+   ],
+   [
+    "4",
+    "counts from the right end of the row"
+   ],
+   [
+    "2",
+    "neighbour of the given digit"
+   ]
+  ],
+  "method": "7 is at place 8. 8 − 4 = 4: the digit is 1.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "9",
+   "B": "2",
+   "C": "1",
+   "D": "5",
+   "E": "4"
+  },
+  "why": {
+   "A": "one place too far",
+   "B": "neighbour of the given digit",
+   "D": "goes to the right",
+   "E": "counts from the right end of the row"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "place in the alphabet from two sides",
+  "fmt": "letters",
+  "stem": "In the English alphabet, which letter is 8^{th} to the left of the 17^{th} letter from the right end?",
+  "correct": "B",
+  "wrong": [
+   [
+    "R",
+    "goes to the right instead"
+   ],
+   [
+    "I",
+    "counts the first place from the wrong end"
+   ],
+   [
+    "C",
+    "counts one place wrong"
+   ],
+   [
+    "A",
+    "counts one place wrong"
+   ]
+  ],
+  "method": "The 17^{th} letter from the right is J. 8 places to the left: B.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "R",
+   "B": "B",
+   "C": "I",
+   "D": "C",
+   "E": "A"
+  },
+  "why": {
+   "A": "goes to the right instead",
+   "C": "counts the first place from the wrong end",
+   "D": "counts one place wrong",
+   "E": "counts one place wrong"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "shifted in a row",
+  "fmt": "places",
+  "stem": "In a row of 44 players Zoya is moved 7 places to the left and is now 12^{th} from the left end. What was the earlier place from the right end?",
+  "correct": "26^{th}",
+  "wrong": [
+   [
+    "33^{rd}",
+    "gives the new place from the right"
+   ],
+   [
+    "19^{th}",
+    "gives the earlier place from the left"
+   ],
+   [
+    "40^{th}",
+    "shifts the wrong way"
+   ],
+   [
+    "25^{th}",
+    "forgets to add 1"
+   ]
+  ],
+  "method": "Earlier from the left: 12 + 7 = 19. From the right: 44 − 19 + 1 = 26.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "19^{th}",
+   "B": "40^{th}",
+   "C": "25^{th}",
+   "D": "33^{rd}",
+   "E": "26^{th}"
+  },
+  "why": {
+   "A": "gives the earlier place from the left",
+   "B": "shifts the wrong way",
+   "C": "forgets to add 1",
+   "D": "gives the new place from the right"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "places apart, other end",
+  "fmt": "places",
+  "stem": "There are 54 students in a class. Kavita is 9 ranks above Lokesh, and Lokesh is 21^{st} from the bottom. What is Kavita's rank from the top?",
+  "correct": "25^{th}",
+  "wrong": [
+   [
+    "43^{rd}",
+    "takes Kavita 9 ranks below Lokesh"
+   ],
+   [
+    "24^{th}",
+    "forgets to add 1"
+   ],
+   [
+    "30^{th}",
+    "gives the rank from the bottom"
+   ],
+   [
+    "34^{th}",
+    "gives Lokesh's rank from the top"
+   ]
+  ],
+  "method": "Kavita from the bottom: 21 + 9 = 30. From the top: 54 − 30 + 1 = 25.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "30^{th}",
+   "B": "25^{th}",
+   "C": "43^{rd}",
+   "D": "24^{th}",
+   "E": "34^{th}"
+  },
+  "why": {
+   "A": "gives the rank from the bottom",
+   "C": "takes Kavita 9 ranks below Lokesh",
+   "D": "forgets to add 1",
+   "E": "gives Lokesh's rank from the top"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "halves of a row exchanged",
+  "fmt": "digits",
+  "stem": "The first half and the second half of the row below change places, the order inside each half staying the same. Which digit is then 5^{th} from the left end?<br/>3 6 1 9 4 7 2 8 5 1 6 3 9 4",
+  "correct": "3",
+  "wrong": [
+   [
+    "4",
+    "uses the old row"
+   ],
+   [
+    "1",
+    "counts from the wrong end"
+   ],
+   [
+    "9",
+    "one place too far"
+   ],
+   [
+    "6",
+    "one place short"
+   ]
+  ],
+  "method": "New row: 8 5 1 6 3 9 4 3 6 1 9 4 7 2.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "9",
+   "B": "4",
+   "C": "6",
+   "D": "3",
+   "E": "1"
+  },
+  "why": {
+   "A": "one place too far",
+   "B": "uses the old row",
+   "C": "one place short",
+   "E": "counts from the wrong end"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "passed and failed",
+  "fmt": "numbers",
+  "stem": "Ritu is 16^{th} from the top and 29^{th} from the bottom among those who passed an examination. 7 candidates did not pass. How many candidates took the examination?",
+  "correct": "51",
+  "wrong": [
+   [
+    "44",
+    "leaves out those who did not pass"
+   ],
+   [
+    "52",
+    "does not subtract 1"
+   ],
+   [
+    "37",
+    "subtracts those who did not pass"
+   ],
+   [
+    "50",
+    "subtracts 1 twice"
+   ]
+  ],
+  "method": "Passed: 16 + 29 − 1 = 44. All: 44 + 7 = 51.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "50",
+   "B": "37",
+   "C": "51",
+   "D": "52",
+   "E": "44"
+  },
+  "why": {
+   "A": "subtracts 1 twice",
+   "B": "subtracts those who did not pass",
+   "D": "does not subtract 1",
+   "E": "leaves out those who did not pass"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "neighbours with a fixed sum or difference",
+  "fmt": "numbers",
+  "stem": "How many pairs of neighbouring digits in the row have the sum 10?<br/>4 6 1 9 7 3 8 5 5 2 8 6 4 7 3 3 1 9 2 5",
+  "correct": "8",
+  "wrong": [
+   [
+    "3",
+    "counts the sum 11"
+   ],
+   [
+    "9",
+    "one place counted too many"
+   ],
+   [
+    "7",
+    "one place missed"
+   ],
+   [
+    "10",
+    "two places counted too many"
+   ]
+  ],
+  "method": "Right groups: 46, 19, 73, 55, 28, 64, 73, 19: 8.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "10",
+   "B": "8",
+   "C": "9",
+   "D": "3",
+   "E": "7"
+  },
+  "why": {
+   "A": "two places counted too many",
+   "C": "one place counted too many",
+   "D": "counts the sum 11",
+   "E": "one place missed"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "overlap: total",
+  "fmt": "numbers",
+  "stem": "Facing a row of dancers, a teacher counts Sana as number 20 from the left. Another teacher counts Tina as number 17 from the right. Tina is on the left side of Sana, and 6 dancers are between the two. Find the total number of dancers.",
+  "correct": "29",
+  "wrong": [
+   [
+    "43",
+    "takes the places as not overlapping"
+   ],
+   [
+    "31",
+    "does not take the two persons themselves away"
+   ],
+   [
+    "30",
+    "subtracts 1 instead of 2"
+   ],
+   [
+    "28",
+    "subtracts 3 instead of 2"
+   ]
+  ],
+  "method": "The 6 persons between and the two themselves are counted twice: 20 + 17 − 6 − 2 = 29.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "30",
+   "B": "29",
+   "C": "31",
+   "D": "28",
+   "E": "43"
+  },
+  "why": {
+   "A": "subtracts 1 instead of 2",
+   "C": "does not take the two persons themselves away",
+   "D": "subtracts 3 instead of 2",
+   "E": "takes the places as not overlapping"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exchange of places: new place of the other",
+  "fmt": "places",
+  "stem": "In a line Dev stands 8^{th} from the front and Esha 17^{th} from the back. They change places, and now Dev is 23^{rd} from the front. At which place from the back is Esha now?",
+  "correct": "32^{nd}",
+  "wrong": [
+   [
+    "33^{rd}",
+    "adds 1 twice"
+   ],
+   [
+    "31^{st}",
+    "forgets to add 1"
+   ],
+   [
+    "8^{th}",
+    "gives Esha's place from the front"
+   ],
+   [
+    "17^{th}",
+    "gives Esha's old place"
+   ]
+  ],
+  "method": "Total = 23 + 17 − 1 = 39. Esha now stands 8^{th} from the front: 39 − 8 + 1 = 32 from the back.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "17^{th}",
+   "B": "33^{rd}",
+   "C": "8^{th}",
+   "D": "32^{nd}",
+   "E": "31^{st}"
+  },
+  "why": {
+   "A": "gives Esha's old place",
+   "B": "adds 1 twice",
+   "C": "gives Esha's place from the front",
+   "E": "forgets to add 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exchange of places: total",
+  "fmt": "numbers",
+  "stem": "A photographer asks Ajay, 12^{th} from the left, and Bunty, 19^{th} from the right, to exchange places. Ajay is now 26^{th} from the left. Find the number of persons in the line.",
+  "correct": "44",
+  "wrong": [
+   [
+    "30",
+    "uses Ajay's old place"
+   ],
+   [
+    "45",
+    "does not subtract 1"
+   ],
+   [
+    "43",
+    "subtracts 2"
+   ],
+   [
+    "38",
+    "adds the two places of Ajay"
+   ]
+  ],
+  "method": "Ajay's new place is Bunty's old place: 26 from the left and 19 from the right. 26 + 19 − 1 = 44.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "38",
+   "B": "45",
+   "C": "44",
+   "D": "43",
+   "E": "30"
+  },
+  "why": {
+   "A": "adds the two places of Ajay",
+   "B": "does not subtract 1",
+   "D": "subtracts 2",
+   "E": "uses Ajay's old place"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "order of five by comparison",
+  "fmt": "names",
+  "stem": "Among five brothers, Nikhil is older than Rohan but younger than Prem. Rohan is older than Omkar, and Prem is younger than Qadir. Who is the second youngest?",
+  "correct": "Rohan",
+  "wrong": [
+   [
+    "Nikhil",
+    "is number 3 from the top, above Rohan"
+   ],
+   [
+    "Omkar",
+    "is number 5 from the top, below Rohan"
+   ],
+   [
+    "Prem",
+    "is number 2 from the top, above Rohan"
+   ],
+   [
+    "Qadir",
+    "is number 1 from the top, above Rohan"
+   ]
+  ],
+  "method": "Order: Qadir > Prem > Nikhil > Rohan > Omkar.",
+  "set": null,
+  "data": {
+   "ask": 3
+  },
+  "img": null,
+  "width": 60,
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Rohan",
+   "B": "Omkar",
+   "C": "Prem",
+   "D": "Nikhil",
+   "E": "Qadir"
+  },
+  "why": {
+   "B": "is number 5 from the top, below Rohan",
+   "C": "is number 2 from the top, above Rohan",
+   "D": "is number 3 from the top, above Rohan",
+   "E": "is number 1 from the top, above Rohan"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "overlap: total",
+  "fmt": "numbers",
+  "stem": "Facing a row of dancers, a teacher counts Uday as number 25 from the left. Another teacher counts Vijay as number 22 from the right. Vijay is on the left side of Uday, and 10 dancers are between the two. Find the total number of dancers.",
+  "correct": "35",
+  "wrong": [
+   [
+    "57",
+    "takes the places as not overlapping"
+   ],
+   [
+    "37",
+    "does not take the two persons themselves away"
+   ],
+   [
+    "36",
+    "subtracts 1 instead of 2"
+   ],
+   [
+    "34",
+    "subtracts 3 instead of 2"
+   ]
+  ],
+  "method": "The 10 persons between and the two themselves are counted twice: 25 + 22 − 10 − 2 = 35.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "37",
+   "B": "35",
+   "C": "34",
+   "D": "57",
+   "E": "36"
+  },
+  "why": {
+   "A": "does not take the two persons themselves away",
+   "C": "subtracts 3 instead of 2",
+   "D": "takes the places as not overlapping",
+   "E": "subtracts 1 instead of 2"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exactly between two persons",
+  "fmt": "places",
+  "stem": "57 men stand in a row. Ram is 14^{th} from the left and Shyam is 20^{th} from the right. Mohan stands exactly midway between them. What is Mohan's place from the left?",
+  "correct": "26^{th}",
+  "wrong": [
+   [
+    "12^{th}",
+    "does not add the first place"
+   ],
+   [
+    "29^{th}",
+    "takes the middle of the whole row"
+   ],
+   [
+    "25^{th}",
+    "one place short"
+   ],
+   [
+    "32^{nd}",
+    "gives the place from the right"
+   ]
+  ],
+  "method": "Shyam from the left: 57 − 20 + 1 = 38. Midway: (14 + 38) ÷ 2 = 26.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "29^{th}",
+   "B": "12^{th}",
+   "C": "32^{nd}",
+   "D": "26^{th}",
+   "E": "25^{th}"
+  },
+  "why": {
+   "A": "takes the middle of the whole row",
+   "B": "does not add the first place",
+   "C": "gives the place from the right",
+   "E": "one place short"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exchange of places: total",
+  "fmt": "numbers",
+  "stem": "A photographer asks Rupa, 9^{th} from the left, and Seema, 21^{st} from the right, to exchange places. Rupa is now 24^{th} from the left. Find the number of persons in the line.",
+  "correct": "44",
+  "wrong": [
+   [
+    "29",
+    "uses Rupa's old place"
+   ],
+   [
+    "45",
+    "does not subtract 1"
+   ],
+   [
+    "43",
+    "subtracts 2"
+   ],
+   [
+    "33",
+    "adds the two places of Rupa"
+   ]
+  ],
+  "method": "Rupa's new place is Seema's old place: 24 from the left and 21 from the right. 24 + 21 − 1 = 44.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "29",
+   "B": "44",
+   "C": "33",
+   "D": "45",
+   "E": "43"
+  },
+  "why": {
+   "A": "uses Rupa's old place",
+   "C": "adds the two places of Rupa",
+   "D": "does not subtract 1",
+   "E": "subtracts 2"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "neighbours with a fixed sum or difference",
+  "fmt": "numbers",
+  "stem": "How many pairs of neighbouring digits in the row have the difference 3?<br/>9 6 2 5 8 4 1 2 7 3 6 1 5 2 7 4 8 7 1 3",
+  "correct": "7",
+  "wrong": [
+   [
+    "4",
+    "counts only pairs that go down"
+   ],
+   [
+    "8",
+    "one place counted too many"
+   ],
+   [
+    "6",
+    "one place missed"
+   ],
+   [
+    "9",
+    "two places counted too many"
+   ]
+  ],
+  "method": "Right groups: 96, 25, 58, 41, 36, 52, 74: 7.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "6",
+   "B": "4",
+   "C": "8",
+   "D": "9",
+   "E": "7"
+  },
+  "why": {
+   "A": "one place missed",
+   "B": "counts only pairs that go down",
+   "C": "one place counted too many",
+   "D": "two places counted too many"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "row of letters, digits and symbols",
+  "fmt": "numbers",
+  "stem": "How many digits in the row have a letter just before and a symbol just after them?<br/>B 4 @ K 7 $ 2 P # 9 D & 6 M 8 * R 3 % T 5 $ 1",
+  "correct": "5",
+  "wrong": [
+   [
+    "3",
+    "looks at the two sides the wrong way round"
+   ],
+   [
+    "6",
+    "one place too many"
+   ],
+   [
+    "4",
+    "misses one place"
+   ],
+   [
+    "7",
+    "two places too many"
+   ]
+  ],
+  "method": "Right groups: B 4 @, K 7 $, M 8 *, R 3 %, T 5 $: 5.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "7",
+   "B": "4",
+   "C": "5",
+   "D": "6",
+   "E": "3"
+  },
+  "why": {
+   "A": "two places too many",
+   "B": "misses one place",
+   "D": "one place too many",
+   "E": "looks at the two sides the wrong way round"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "boys and girls in one list",
+  "fmt": "numbers",
+  "stem": "In a class of 72 students the number of girls is three times the number of boys. Qasim, a boy, is 23^{rd} from the top, and 15 girls are ahead of him. How many boys are behind him in rank?",
+  "correct": "10",
+  "wrong": [
+   [
+    "11",
+    "counts Qasim as well"
+   ],
+   [
+    "7",
+    "gives the boys ahead of him"
+   ],
+   [
+    "49",
+    "counts all the students behind him"
+   ],
+   [
+    "39",
+    "counts the girls behind him"
+   ]
+  ],
+  "method": "Boys: 72 ÷ 4 = 18. Ahead of him: 22 students, 15 girls and 7 boys. Behind: 18 − 7 − 1 = 10.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "11",
+   "B": "10",
+   "C": "7",
+   "D": "49",
+   "E": "39"
+  },
+  "why": {
+   "A": "counts Qasim as well",
+   "C": "gives the boys ahead of him",
+   "D": "counts all the students behind him",
+   "E": "counts the girls behind him"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "place in the alphabet from two sides",
+  "fmt": "letters",
+  "stem": "In the English alphabet, which letter is 6^{th} to the right of the 9^{th} letter from the left end?",
+  "correct": "O",
+  "wrong": [
+   [
+    "C",
+    "goes to the left instead"
+   ],
+   [
+    "X",
+    "counts the first place from the wrong end"
+   ],
+   [
+    "P",
+    "counts one place wrong"
+   ],
+   [
+    "N",
+    "counts one place wrong"
+   ]
+  ],
+  "method": "The 9^{th} letter from the left is I. 6 places to the right: O.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "O",
+   "B": "C",
+   "C": "N",
+   "D": "P",
+   "E": "X"
+  },
+  "why": {
+   "B": "goes to the left instead",
+   "C": "counts one place wrong",
+   "D": "counts one place wrong",
+   "E": "counts the first place from the wrong end"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "list changes above a person",
+  "fmt": "places",
+  "stem": "Waman is 22^{nd} from the top in a list of 52 players. 8 new names are added above Waman's name and 5 of the old names above it are removed. What is Waman's place from the bottom now?",
+  "correct": "31^{st}",
+  "wrong": [
+   [
+    "25^{th}",
+    "gives the new place from the top"
+   ],
+   [
+    "28^{th}",
+    "uses the new place with the old total"
+   ],
+   [
+    "34^{th}",
+    "uses the old place with the new total"
+   ],
+   [
+    "30^{th}",
+    "forgets to add 1"
+   ]
+  ],
+  "method": "Changes above do not touch the names below: 52 − 22 + 1 = 31.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "34^{th}",
+   "B": "28^{th}",
+   "C": "31^{st}",
+   "D": "25^{th}",
+   "E": "30^{th}"
+  },
+  "why": {
+   "A": "uses the old place with the new total",
+   "B": "uses the new place with the old total",
+   "D": "gives the new place from the top",
+   "E": "forgets to add 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exchange of places: new place of the other",
+  "fmt": "places",
+  "stem": "In a line Hari stands 15^{th} from the front and Indu 11^{th} from the back. They change places, and now Hari is 34^{th} from the front. At which place from the back is Indu now?",
+  "correct": "30^{th}",
+  "wrong": [
+   [
+    "31^{st}",
+    "adds 1 twice"
+   ],
+   [
+    "29^{th}",
+    "forgets to add 1"
+   ],
+   [
+    "15^{th}",
+    "gives Indu's place from the front"
+   ],
+   [
+    "11^{th}",
+    "gives Indu's old place"
+   ]
+  ],
+  "method": "Total = 34 + 11 − 1 = 44. Indu now stands 15^{th} from the front: 44 − 15 + 1 = 30 from the back.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "15^{th}",
+   "B": "11^{th}",
+   "C": "30^{th}",
+   "D": "31^{st}",
+   "E": "29^{th}"
+  },
+  "why": {
+   "A": "gives Indu's place from the front",
+   "B": "gives Indu's old place",
+   "D": "adds 1 twice",
+   "E": "forgets to add 1"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two-digit numbers in a digit string",
+  "fmt": "numbers",
+  "stem": "Any two neighbouring digits of 3528471563, read from left to right, make a two-digit number. How many of these numbers are divisible by 7?",
+  "correct": "5",
+  "wrong": [
+   [
+    "4",
+    "misses one number"
+   ],
+   [
+    "6",
+    "counts one number too many"
+   ],
+   [
+    "3",
+    "uses only separate pairs (first-second, third-fourth …)"
+   ],
+   [
+    "7",
+    "counts two numbers too many"
+   ]
+  ],
+  "method": "Divisible by 7: 35, 28, 84, 56, 63.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "6",
+   "B": "7",
+   "C": "4",
+   "D": "5",
+   "E": "3"
+  },
+  "why": {
+   "A": "counts one number too many",
+   "B": "counts two numbers too many",
+   "C": "misses one number",
+   "E": "uses only separate pairs (first-second, third-fourth …)"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "order of five by comparison",
+  "fmt": "names",
+  "stem": "Among five friends, Asha is taller than Diya but shorter than Bina. Esha is taller than Bina, and Diya is taller than Charu. Who is in the middle when they stand in order of height?",
+  "correct": "Asha",
+  "wrong": [
+   [
+    "Bina",
+    "is number 2 from the top, above Asha"
+   ],
+   [
+    "Charu",
+    "is number 5 from the top, below Asha"
+   ],
+   [
+    "Diya",
+    "is number 4 from the top, below Asha"
+   ],
+   [
+    "Esha",
+    "is number 1 from the top, above Asha"
+   ]
+  ],
+  "method": "Order: Esha > Bina > Asha > Diya > Charu.",
+  "set": null,
+  "data": {
+   "ask": 2
+  },
+  "img": null,
+  "width": 60,
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Esha",
+   "B": "Charu",
+   "C": "Diya",
+   "D": "Bina",
+   "E": "Asha"
+  },
+  "why": {
+   "A": "is number 1 from the top, above Asha",
+   "B": "is number 5 from the top, below Asha",
+   "C": "is number 4 from the top, below Asha",
+   "D": "is number 2 from the top, above Asha"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "total with some between",
+  "fmt": "numbers",
+  "stem": "Along a straight road a fir tree is 27^{th} from the west end and a palm tree is 18^{th} from the east end. The first one is to the west of the second, and 11 other trees stand between them. How many trees are there along the road?",
+  "correct": "56",
+  "wrong": [
+   [
+    "55",
+    "subtracts 1 without need"
+   ],
+   [
+    "54",
+    "leaves the two named ones out"
+   ],
+   [
+    "34",
+    "takes the two as overlapping"
+   ],
+   [
+    "57",
+    "adds 1 without need"
+   ]
+  ],
+  "method": "27 + 11 + 18 = 56.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "54",
+   "B": "34",
+   "C": "56",
+   "D": "57",
+   "E": "55"
+  },
+  "why": {
+   "A": "leaves the two named ones out",
+   "B": "takes the two as overlapping",
+   "D": "adds 1 without need",
+   "E": "subtracts 1 without need"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "digit with conditions on both sides",
+  "fmt": "numbers",
+  "stem": "How many 7s in the row stand between two even digits?<br/>5 7 6 4 7 2 9 7 3 8 7 6 1 7 5 2 7 8 3 7 4 7 9 6 7 2",
+  "correct": "4",
+  "wrong": [
+   [
+    "2",
+    "counts 7s between two odd digits"
+   ],
+   [
+    "9",
+    "counts every such digit"
+   ],
+   [
+    "5",
+    "one place counted too many"
+   ],
+   [
+    "3",
+    "one place missed"
+   ]
+  ],
+  "method": "Right groups: 472, 876, 278, 672: 4.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "5",
+   "B": "3",
+   "C": "9",
+   "D": "2",
+   "E": "4"
+  },
+  "why": {
+   "A": "one place counted too many",
+   "B": "one place missed",
+   "C": "counts every such digit",
+   "D": "counts 7s between two odd digits"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "row of letters, digits and symbols",
+  "fmt": "numbers",
+  "stem": "How many symbols in the row have a letter just before and a digit just after them?<br/>7 A # 3 F * 8 & G % 5 H @ 2 L $ 4 9 N & 6 Q + 1",
+  "correct": "7",
+  "wrong": [
+   [
+    "1",
+    "looks at the two sides the wrong way round"
+   ],
+   [
+    "8",
+    "one place too many"
+   ],
+   [
+    "6",
+    "misses one place"
+   ],
+   [
+    "9",
+    "two places too many"
+   ]
+  ],
+  "method": "Right groups: A # 3, F * 8, G % 5, H @ 2, L $ 4, N & 6, Q + 1: 7.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "7",
+   "B": "9",
+   "C": "8",
+   "D": "1",
+   "E": "6"
+  },
+  "why": {
+   "B": "two places too many",
+   "C": "one place too many",
+   "D": "looks at the two sides the wrong way round",
+   "E": "misses one place"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "halves of a row exchanged",
+  "fmt": "digits",
+  "stem": "The first half and the second half of the row below change places, the order inside each half staying the same. Which digit is then 4^{th} from the right end?<br/>7 2 9 4 1 8 5 3 6 9 2 7",
+  "correct": "9",
+  "wrong": [
+   [
+    "6",
+    "uses the old row"
+   ],
+   [
+    "2",
+    "one place too far"
+   ],
+   [
+    "4",
+    "one place short"
+   ],
+   [
+    "5",
+    "takes the first digit of the new row"
+   ]
+  ],
+  "method": "New row: 5 3 6 9 2 7 7 2 9 4 1 8.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "4",
+   "B": "5",
+   "C": "9",
+   "D": "2",
+   "E": "6"
+  },
+  "why": {
+   "A": "one place short",
+   "B": "takes the first digit of the new row",
+   "D": "one place too far",
+   "E": "uses the old row"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "reversed row, from the middle",
+  "fmt": "digits",
+  "stem": "The row of digits is written in the reverse order. Which digit is then 5^{th} to the left of the middle digit?<br/>8 3 6 1 5 9 2 7 4 8 3 5 1 6 2 9 4",
+  "correct": "6",
+  "wrong": [
+   [
+    "1",
+    "does not reverse the row"
+   ],
+   [
+    "2",
+    "one place too far to the left"
+   ],
+   [
+    "4",
+    "takes the middle digit"
+   ],
+   [
+    "7",
+    "takes a neighbour of the middle"
+   ]
+  ],
+  "method": "The middle stays 4. Moving left in the new row is moving right in the old one: 6.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "6",
+   "B": "1",
+   "C": "4",
+   "D": "2",
+   "E": "7"
+  },
+  "why": {
+   "B": "does not reverse the row",
+   "C": "takes the middle digit",
+   "D": "one place too far to the left",
+   "E": "takes a neighbour of the middle"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "digit with conditions on both sides",
+  "fmt": "numbers",
+  "stem": "How many 8s in the row have an even digit just before and an odd digit just after them?<br/>3 8 5 2 6 7 4 8 1 6 8 9 2 8 3 5 8 4 8 7 6 8 1",
+  "correct": "5",
+  "wrong": [
+   [
+    "1",
+    "has odd before and even after"
+   ],
+   [
+    "7",
+    "counts every such digit"
+   ],
+   [
+    "6",
+    "one place counted too many"
+   ],
+   [
+    "4",
+    "one place missed"
+   ]
+  ],
+  "method": "Right groups: 481, 689, 283, 487, 681: 5.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "6",
+   "B": "7",
+   "C": "1",
+   "D": "4",
+   "E": "5"
+  },
+  "why": {
+   "A": "one place counted too many",
+   "B": "counts every such digit",
+   "C": "has odd before and even after",
+   "D": "one place missed"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "reversed row, from the middle",
+  "fmt": "digits",
+  "stem": "The row of digits is written in the reverse order. Which digit is then 3^{rd} to the right of the middle digit?<br/>2 7 4 9 1 6 3 8 5 2 9 7 4 1 6",
+  "correct": "1",
+  "wrong": [
+   [
+    "9",
+    "does not reverse the row"
+   ],
+   [
+    "6",
+    "one place too far to the left"
+   ],
+   [
+    "8",
+    "takes the middle digit"
+   ],
+   [
+    "3",
+    "takes a neighbour of the middle"
+   ]
+  ],
+  "method": "The middle stays 8. Moving right in the new row is moving left in the old one: 1.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "8",
+   "B": "9",
+   "C": "1",
+   "D": "3",
+   "E": "6"
+  },
+  "why": {
+   "A": "takes the middle digit",
+   "B": "does not reverse the row",
+   "D": "takes a neighbour of the middle",
+   "E": "one place too far to the left"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "boys and girls in one list",
+  "fmt": "numbers",
+  "stem": "In a class of 60 students the number of girls is twice the number of boys. Pawan, a boy, is 17^{th} from the top, and 9 girls are ahead of him. How many boys are behind him in rank?",
+  "correct": "12",
+  "wrong": [
+   [
+    "13",
+    "counts Pawan as well"
+   ],
+   [
+    "7",
+    "gives the boys ahead of him"
+   ],
+   [
+    "43",
+    "counts all the students behind him"
+   ],
+   [
+    "31",
+    "counts the girls behind him"
+   ]
+  ],
+  "method": "Boys: 60 ÷ 3 = 20. Ahead of him: 16 students, 9 girls and 7 boys. Behind: 20 − 7 − 1 = 12.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "12",
+   "B": "43",
+   "C": "7",
+   "D": "13",
+   "E": "31"
+  },
+  "why": {
+   "B": "counts all the students behind him",
+   "C": "gives the boys ahead of him",
+   "D": "counts Pawan as well",
+   "E": "counts the girls behind him"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two-digit numbers in a digit string",
+  "fmt": "numbers",
+  "stem": "Any two neighbouring digits of 6914285136, read from left to right, make a two-digit number. How many of these numbers are divisible by 4?",
+  "correct": "2",
+  "wrong": [
+   [
+    "4",
+    "also reads the pairs from right to left"
+   ],
+   [
+    "1",
+    "misses one number"
+   ],
+   [
+    "3",
+    "counts one number too many"
+   ],
+   [
+    "5",
+    "counts three numbers too many"
+   ]
+  ],
+  "method": "Divisible by 4: 28, 36.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "3",
+   "B": "4",
+   "C": "5",
+   "D": "2",
+   "E": "1"
+  },
+  "why": {
+   "A": "counts one number too many",
+   "B": "also reads the pairs from right to left",
+   "C": "counts three numbers too many",
+   "E": "misses one number"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "digits that keep their place",
+  "fmt": "counts",
+  "stem": "The digits of the number 9472631 are put in descending order, from left to right. How many digits stay in the same place?",
+  "correct": "Two",
+  "wrong": [
+   [
+    "None",
+    "counts 2 places too few; compare 9472631 with 9764321"
+   ],
+   [
+    "One",
+    "uses ascending order"
+   ],
+   [
+    "Three",
+    "counts 1 place too many; compare 9472631 with 9764321"
+   ],
+   [
+    "Four",
+    "counts 2 places too many; compare 9472631 with 9764321"
+   ]
+  ],
+  "method": "9472631 becomes 9764321. Same place: 9, 1.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "One",
+   "B": "Three",
+   "C": "Four",
+   "D": "Two",
+   "E": "None"
+  },
+  "why": {
+   "A": "uses ascending order",
+   "B": "counts 1 place too many; compare 9472631 with 9764321",
+   "C": "counts 2 places too many; compare 9472631 with 9764321",
+   "E": "counts 2 places too few; compare 9472631 with 9764321"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exactly between two persons",
+  "fmt": "places",
+  "stem": "48 men stand in a row. Anu is 10^{th} from the left and Binu is 15^{th} from the right. Chinu stands exactly midway between them. What is Chinu's place from the left?",
+  "correct": "22^{nd}",
+  "wrong": [
+   [
+    "12^{th}",
+    "does not add the first place"
+   ],
+   [
+    "24^{th}",
+    "takes the middle of the whole row"
+   ],
+   [
+    "21^{st}",
+    "one place short"
+   ],
+   [
+    "27^{th}",
+    "gives the place from the right"
+   ]
+  ],
+  "method": "Binu from the left: 48 − 15 + 1 = 34. Midway: (10 + 34) ÷ 2 = 22.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "27^{th}",
+   "B": "22^{nd}",
+   "C": "24^{th}",
+   "D": "12^{th}",
+   "E": "21^{st}"
+  },
+  "why": {
+   "A": "gives the place from the right",
+   "C": "takes the middle of the whole row",
+   "D": "does not add the first place",
+   "E": "one place short"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "places apart, other end",
+  "fmt": "places",
+  "stem": "There are 68 students in a class. Farhan is 13 ranks above Geeta, and Geeta is 30^{th} from the bottom. What is Farhan's rank from the top?",
+  "correct": "26^{th}",
+  "wrong": [
+   [
+    "52^{nd}",
+    "takes Farhan 13 ranks below Geeta"
+   ],
+   [
+    "25^{th}",
+    "forgets to add 1"
+   ],
+   [
+    "43^{rd}",
+    "gives the rank from the bottom"
+   ],
+   [
+    "39^{th}",
+    "gives Geeta's rank from the top"
+   ]
+  ],
+  "method": "Farhan from the bottom: 30 + 13 = 43. From the top: 68 − 43 + 1 = 26.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "26^{th}",
+   "B": "39^{th}",
+   "C": "52^{nd}",
+   "D": "25^{th}",
+   "E": "43^{rd}"
+  },
+  "why": {
+   "B": "gives Geeta's rank from the top",
+   "C": "takes Farhan 13 ranks below Geeta",
+   "D": "forgets to add 1",
+   "E": "gives the rank from the bottom"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three persons in a row",
+  "fmt": "numbers",
+  "stem": "Manu is 13^{th} from the left end of a row. 5 persons stand between Manu and Naina, who is to the right of Manu. Om is to the right of Naina, and 9 persons stand between them. Om is 16^{th} from the right end. How many persons are in the row?",
+  "correct": "44",
+  "wrong": [
+   [
+    "43",
+    "forgets Naina"
+   ],
+   [
+    "41",
+    "leaves the three named persons out"
+   ],
+   [
+    "45",
+    "adds 1 without need"
+   ],
+   [
+    "34",
+    "stops at Naina's gap"
+   ]
+  ],
+  "method": "13 + 5 + 1 (Naina) + 9 + 16 = 44.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "41",
+   "B": "45",
+   "C": "43",
+   "D": "34",
+   "E": "44"
+  },
+  "why": {
+   "A": "leaves the three named persons out",
+   "B": "adds 1 without need",
+   "C": "forgets Naina",
+   "D": "stops at Naina's gap"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "total with some between",
+  "fmt": "numbers",
+  "stem": "Along a straight road a red flag is 14^{th} from the west end and a blue flag is 22^{nd} from the east end. The first one is to the west of the second, and 9 other flags stand between them. How many flags are there along the road?",
+  "correct": "45",
+  "wrong": [
+   [
+    "44",
+    "subtracts 1 without need"
+   ],
+   [
+    "43",
+    "leaves the two named ones out"
+   ],
+   [
+    "27",
+    "takes the two as overlapping"
+   ],
+   [
+    "46",
+    "adds 1 without need"
+   ]
+  ],
+  "method": "14 + 9 + 22 = 45.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "45",
+   "B": "27",
+   "C": "46",
+   "D": "44",
+   "E": "43"
+  },
+  "why": {
+   "B": "takes the two as overlapping",
+   "C": "adds 1 without need",
+   "D": "subtracts 1 without need",
+   "E": "leaves the two named ones out"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "three persons in a row",
+  "fmt": "numbers",
+  "stem": "Jaya is 8^{th} from the left end of a row. 6 persons stand between Jaya and Kiran, who is to the right of Jaya. Leela is to the right of Kiran, and 4 persons stand between them. Leela is 11^{th} from the right end. How many persons are in the row?",
+  "correct": "30",
+  "wrong": [
+   [
+    "29",
+    "forgets Kiran"
+   ],
+   [
+    "27",
+    "leaves the three named persons out"
+   ],
+   [
+    "31",
+    "adds 1 without need"
+   ],
+   [
+    "25",
+    "stops at Kiran's gap"
+   ]
+  ],
+  "method": "8 + 6 + 1 (Kiran) + 4 + 11 = 30.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "31",
+   "B": "25",
+   "C": "27",
+   "D": "30",
+   "E": "29"
+  },
+  "why": {
+   "A": "adds 1 without need",
+   "B": "stops at Kiran's gap",
+   "C": "leaves the three named persons out",
+   "E": "forgets Kiran"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "shifted in a row",
+  "fmt": "places",
+  "stem": "In a row of 43 players Yash is moved 5 places to the left and is now 14^{th} from the left end. What was the earlier place from the right end?",
+  "correct": "25^{th}",
+  "wrong": [
+   [
+    "30^{th}",
+    "gives the new place from the right"
+   ],
+   [
+    "19^{th}",
+    "gives the earlier place from the left"
+   ],
+   [
+    "35^{th}",
+    "shifts the wrong way"
+   ],
+   [
+    "24^{th}",
+    "forgets to add 1"
+   ]
+  ],
+  "method": "Earlier from the left: 14 + 5 = 19. From the right: 43 − 19 + 1 = 25.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "30^{th}",
+   "B": "24^{th}",
+   "C": "25^{th}",
+   "D": "19^{th}",
+   "E": "35^{th}"
+  },
+  "why": {
+   "A": "gives the new place from the right",
+   "B": "forgets to add 1",
+   "D": "gives the earlier place from the left",
+   "E": "shifts the wrong way"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "digits that keep their place",
+  "fmt": "counts",
+  "stem": "The digits of the number 6837425 are put in ascending order, from left to right. How many digits stay in the same place?",
+  "correct": "None",
+  "wrong": [
+   [
+    "One",
+    "uses descending order"
+   ],
+   [
+    "Two",
+    "counts 2 places too many; compare 6837425 with 2345678"
+   ],
+   [
+    "Three",
+    "counts 3 places too many; compare 6837425 with 2345678"
+   ],
+   [
+    "Four",
+    "counts 4 places too many; compare 6837425 with 2345678"
+   ]
+  ],
+  "method": "6837425 becomes 2345678. No digit keeps its place.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Four",
+   "B": "None",
+   "C": "Two",
+   "D": "One",
+   "E": "Three"
+  },
+  "why": {
+   "A": "counts 4 places too many; compare 6837425 with 2345678",
+   "C": "counts 2 places too many; compare 6837425 with 2345678",
+   "D": "uses descending order",
+   "E": "counts 3 places too many; compare 6837425 with 2345678"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "passed and failed",
+  "fmt": "numbers",
+  "stem": "Salim is 21^{st} from the top and 35^{th} from the bottom among those who passed an examination. 12 candidates did not pass. How many candidates took the examination?",
+  "correct": "67",
+  "wrong": [
+   [
+    "55",
+    "leaves out those who did not pass"
+   ],
+   [
+    "68",
+    "does not subtract 1"
+   ],
+   [
+    "43",
+    "subtracts those who did not pass"
+   ],
+   [
+    "66",
+    "subtracts 1 twice"
+   ]
+  ],
+  "method": "Passed: 21 + 35 − 1 = 55. All: 55 + 12 = 67.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "66",
+   "B": "68",
+   "C": "55",
+   "D": "43",
+   "E": "67"
+  },
+  "why": {
+   "A": "subtracts 1 twice",
+   "B": "does not subtract 1",
+   "C": "leaves out those who did not pass",
+   "D": "subtracts those who did not pass"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "list changes above a person",
+  "fmt": "places",
+  "stem": "Veena is 14^{th} from the top in a list of 40 players. 6 new names are added above Veena's name and 3 of the old names above it are removed. What is Veena's place from the bottom now?",
+  "correct": "27^{th}",
+  "wrong": [
+   [
+    "17^{th}",
+    "gives the new place from the top"
+   ],
+   [
+    "24^{th}",
+    "uses the new place with the old total"
+   ],
+   [
+    "30^{th}",
+    "uses the old place with the new total"
+   ],
+   [
+    "26^{th}",
+    "forgets to add 1"
+   ]
+  ],
+  "method": "Changes above do not touch the names below: 40 − 14 + 1 = 27.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "26^{th}",
+   "B": "30^{th}",
+   "C": "17^{th}",
+   "D": "27^{th}",
+   "E": "24^{th}"
+  },
+  "why": {
+   "A": "forgets to add 1",
+   "B": "uses the old place with the new total",
+   "C": "gives the new place from the top",
+   "E": "uses the new place with the old total"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "numbers changed, then ranked",
+  "fmt": "numbers",
+  "stem": "582, 739, 416, 927 and 348: the digits of each number are written in the reverse order. Which of the original numbers then gives the second largest number?",
+  "correct": "348",
+  "wrong": [
+   [
+    "582",
+    "becomes 285, number 5 from the top"
+   ],
+   [
+    "739",
+    "becomes 937, number 1 from the top; it is the second largest before the change"
+   ],
+   [
+    "416",
+    "becomes 614, number 4 from the top"
+   ],
+   [
+    "927",
+    "becomes 729, number 3 from the top"
+   ]
+  ],
+  "method": "New numbers: 582 → 285, 739 → 937, 416 → 614, 927 → 729, 348 → 843.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "416",
+   "B": "739",
+   "C": "927",
+   "D": "348",
+   "E": "582"
+  },
+  "why": {
+   "A": "becomes 614, number 4 from the top",
+   "B": "becomes 937, number 1 from the top; it is the second largest before the change",
+   "C": "becomes 729, number 3 from the top",
+   "E": "becomes 285, number 5 from the top"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "rank among girls and in the whole class",
+  "fmt": "numbers",
+  "stem": "A class has 26 girls and 18 boys. Sneha, a girl, is 19^{th} in the whole class and 12^{th} among the girls. How many boys have a lower rank than Sneha?",
+  "correct": "11",
+  "wrong": [
+   [
+    "7",
+    "gives the boys with a higher rank"
+   ],
+   [
+    "10",
+    "takes Sneha's rank as the number above her"
+   ],
+   [
+    "12",
+    "counts one boy too many"
+   ],
+   [
+    "14",
+    "gives the girls with a lower rank"
+   ]
+  ],
+  "method": "Above her: 18 students, 11 of them girls, so 7 boys. Below: 18 − 7 = 11.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 52,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "12",
+   "B": "11",
+   "C": "14",
+   "D": "7",
+   "E": "10"
+  },
+  "why": {
+   "A": "counts one boy too many",
+   "C": "gives the girls with a lower rank",
+   "D": "gives the boys with a higher rank",
+   "E": "takes Sneha's rank as the number above her"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "order of six with a counting clue",
+  "fmt": "names",
+  "stem": "Six pens G, H, J, K, L and M have different prices. Exactly three pens are cheaper than K. H is costlier than K but cheaper than M. L is cheaper than K but costlier than G. J is cheaper than G. Which pen is fifth in order of price, starting with the costliest?",
+  "correct": "G",
+  "wrong": [
+   [
+    "H",
+    "is number 2 from the top"
+   ],
+   [
+    "J",
+    "is number 6 from the top"
+   ],
+   [
+    "K",
+    "is number 3 from the top"
+   ],
+   [
+    "L",
+    "is number 4 from the top"
+   ]
+  ],
+  "method": "Order: M > H > K > L > G > J.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 53,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "K",
+   "B": "L",
+   "C": "J",
+   "D": "H",
+   "E": "G"
+  },
+  "why": {
+   "A": "is number 3 from the top",
+   "B": "is number 4 from the top",
+   "C": "is number 6 from the top",
+   "D": "is number 2 from the top"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "numbers changed, then ranked",
+  "fmt": "numbers",
+  "stem": "694, 357, 826, 473 and 518: the first and second digits of each number are exchanged. Which of the original numbers then gives the second smallest number?",
+  "correct": "826",
+  "wrong": [
+   [
+    "694",
+    "becomes 964, number 1 from the top"
+   ],
+   [
+    "357",
+    "becomes 537, number 3 from the top"
+   ],
+   [
+    "473",
+    "becomes 743, number 2 from the top; it is the second smallest before the change"
+   ],
+   [
+    "518",
+    "becomes 158, number 5 from the top"
+   ]
+  ],
+  "method": "New numbers: 694 → 964, 357 → 537, 826 → 286, 473 → 743, 518 → 158.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 54,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "826",
+   "B": "473",
+   "C": "694",
+   "D": "357",
+   "E": "518"
+  },
+  "why": {
+   "B": "becomes 743, number 2 from the top; it is the second smallest before the change",
+   "C": "becomes 964, number 1 from the top",
+   "D": "becomes 537, number 3 from the top",
+   "E": "becomes 158, number 5 from the top"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "least number: two cases",
+  "fmt": "numbers",
+  "stem": "In a row Amit is 24^{th} from the left end and Bhanu is 19^{th} from the right end, with exactly 5 persons between the two. What is the least possible number of persons in the row?",
+  "correct": "36",
+  "wrong": [
+   [
+    "48",
+    "takes Amit to the left of Bhanu: this gives the greatest number"
+   ],
+   [
+    "38",
+    "does not take the two persons themselves away"
+   ],
+   [
+    "37",
+    "subtracts 1 instead of 2"
+   ],
+   [
+    "42",
+    "ignores the persons between"
+   ]
+  ],
+  "method": "If Bhanu is to the left of Amit, 5 + 2 persons are counted twice: 24 + 19 − 7 = 36. The other case gives 48.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 55,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "37",
+   "B": "42",
+   "C": "48",
+   "D": "38",
+   "E": "36"
+  },
+  "why": {
+   "A": "subtracts 1 instead of 2",
+   "B": "ignores the persons between",
+   "C": "takes Amit to the left of Bhanu: this gives the greatest number",
+   "D": "does not take the two persons themselves away"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "exchange, then a shift",
+  "fmt": "numbers",
+  "stem": "Irfan is 11^{th} from the left and Jatin is 15^{th} from the right in a row. They exchange places. Then Irfan moves 4 places to the left and is 24^{th} from the left. How many persons stand between Jatin's new place and Irfan's last place?",
+  "correct": "12",
+  "wrong": [
+   [
+    "16",
+    "forgets the shift to the left"
+   ],
+   [
+    "13",
+    "counts one of the two persons"
+   ],
+   [
+    "8",
+    "subtracts the shift instead of undoing it"
+   ],
+   [
+    "30",
+    "counts up to the end of the row"
+   ]
+  ],
+  "method": "After the exchange Jatin is 11^{th} from the left. Irfan ends 24^{th} from the left. Between them: 24 − 11 − 1 = 12. The other numbers are not needed.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 56,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "30",
+   "B": "12",
+   "C": "8",
+   "D": "13",
+   "E": "16"
+  },
+  "why": {
+   "A": "counts up to the end of the row",
+   "C": "subtracts the shift instead of undoing it",
+   "D": "counts one of the two persons",
+   "E": "forgets the shift to the left"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "least number: two cases",
+  "fmt": "numbers",
+  "stem": "In a row Chetan is 30^{th} from the left end and Disha is 26^{th} from the right end, with exactly 8 persons between the two. What is the least possible number of persons in the row?",
+  "correct": "46",
+  "wrong": [
+   [
+    "64",
+    "takes Chetan to the left of Disha: this gives the greatest number"
+   ],
+   [
+    "48",
+    "does not take the two persons themselves away"
+   ],
+   [
+    "47",
+    "subtracts 1 instead of 2"
+   ],
+   [
+    "55",
+    "ignores the persons between"
+   ]
+  ],
+  "method": "If Disha is to the left of Chetan, 8 + 2 persons are counted twice: 30 + 26 − 10 = 46. The other case gives 64.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 57,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "64",
+   "B": "55",
+   "C": "47",
+   "D": "48",
+   "E": "46"
+  },
+  "why": {
+   "A": "takes Chetan to the left of Disha: this gives the greatest number",
+   "B": "ignores the persons between",
+   "C": "subtracts 1 instead of 2",
+   "D": "does not take the two persons themselves away"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "order of six with a counting clue",
+  "fmt": "names",
+  "stem": "Six bags P, Q, R, S, T and U have different weights. Exactly two bags are heavier than R. S is heavier than P but lighter than T. Q is lighter than R but heavier than U. S is heavier than R, and P is the lightest. Which bag is fourth in order of weight, starting with the heaviest?",
+  "correct": "Q",
+  "wrong": [
+   [
+    "P",
+    "is number 6 from the top"
+   ],
+   [
+    "R",
+    "is number 3 from the top"
+   ],
+   [
+    "S",
+    "is number 2 from the top"
+   ],
+   [
+    "T",
+    "is number 1 from the top"
+   ]
+  ],
+  "method": "Order: T > S > R > Q > U > P.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 58,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "R",
+   "B": "P",
+   "C": "Q",
+   "D": "S",
+   "E": "T"
+  },
+  "why": {
+   "A": "is number 3 from the top",
+   "B": "is number 6 from the top",
+   "D": "is number 2 from the top",
+   "E": "is number 1 from the top"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "exchange, then a shift",
+  "fmt": "numbers",
+  "stem": "Komal is 16^{th} from the left and Latika is 13^{th} from the right in a row. They exchange places. Then Komal moves 6 places to the left and is 31^{st} from the left. How many persons stand between Latika's new place and Komal's last place?",
+  "correct": "14",
+  "wrong": [
+   [
+    "20",
+    "forgets the shift to the left"
+   ],
+   [
+    "15",
+    "counts one of the two persons"
+   ],
+   [
+    "8",
+    "subtracts the shift instead of undoing it"
+   ],
+   [
+    "32",
+    "counts up to the end of the row"
+   ]
+  ],
+  "method": "After the exchange Latika is 16^{th} from the left. Komal ends 31^{st} from the left. Between them: 31 − 16 − 1 = 14. The other numbers are not needed.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 59,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "8",
+   "B": "14",
+   "C": "20",
+   "D": "15",
+   "E": "32"
+  },
+  "why": {
+   "A": "subtracts the shift instead of undoing it",
+   "C": "forgets the shift to the left",
+   "D": "counts one of the two persons",
+   "E": "counts up to the end of the row"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "rank among girls and in the whole class",
+  "fmt": "numbers",
+  "stem": "A class has 33 girls and 27 boys. Tanvi, a girl, is 25^{th} in the whole class and 16^{th} among the girls. How many boys have a lower rank than Tanvi?",
+  "correct": "18",
+  "wrong": [
+   [
+    "9",
+    "gives the boys with a higher rank"
+   ],
+   [
+    "17",
+    "takes Tanvi's rank as the number above her"
+   ],
+   [
+    "19",
+    "counts one boy too many"
+   ],
+   [
+    "35",
+    "gives all students with a lower rank"
+   ]
+  ],
+  "method": "Above her: 24 students, 15 of them girls, so 9 boys. Below: 27 − 9 = 18.",
+  "set": null,
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 60,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "18",
+   "B": "17",
+   "C": "19",
+   "D": "9",
+   "E": "35"
+  },
+  "why": {
+   "B": "takes Tanvi's rank as the number above her",
+   "C": "counts one boy too many",
+   "D": "gives the boys with a higher rank",
+   "E": "gives all students with a lower rank"
+  }
+ }
+]

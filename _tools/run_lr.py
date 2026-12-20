@@ -9,8 +9,8 @@ from topics_lr import BY_NAME
 from pyq_2024_s1_lr import Q as PYQ
 HERE = os.path.dirname(os.path.abspath(__file__)); PAPER = "MBA CET 2024 Slot 1 Logical Reasoning (1)"; LABEL = "MAH MBA CET 2024 Slot 1 LR"
 M = importlib.import_module(sys.argv[1])
-if hasattr(M, "KIT"): M.Q, M.SETS = M.KIT.Q, M.KIT.SETS
-import_ok = True; seed = int(sys.argv[2]) if len(sys.argv) > 2 else 2024
+if hasattr(M, "KIT"): M.Q, M.SETS = M.KIT.Q, M.KIT.SETS; assert not M.KIT.ERR, M.KIT.ERR
+seed = int(sys.argv[2]) if len(sys.argv) > 2 else 2024
 T = BY_NAME[M.NAME]; folder = os.path.join(HERE, "..", PAPER, T["slug"]); W = os.path.join(folder, "_work"); os.makedirs(W, exist_ok=True)
 TIMES = getattr(M, "TIMES", {"easy": 25, "medium": 45, "difficult": 75}); DS = ("easy", "medium", "difficult")
 plain = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"[\^_]\{(.*?)\}", r"\1", s)).replace("&nbsp;", " ")).strip()
