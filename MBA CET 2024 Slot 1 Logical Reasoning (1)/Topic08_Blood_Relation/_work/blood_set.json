@@ -1,0 +1,2582 @@
+[
+ {
+  "diff": "easy",
+  "concept": "coded relation: two signs",
+  "fmt": "relation words",
+  "stem": "'P # Q' means P is the father of Q, and 'P @ Q' means P is the wife of Q. If X @ Y # Z is true, how is X related to Z?",
+  "correct": "Mother",
+  "wrong": [
+   [
+    "Aunt",
+    "right generation, but X is in the direct line, not on a side branch"
+   ],
+   [
+    "Grandmother",
+    "1 generation too high"
+   ],
+   [
+    "Sister",
+    "1 generation too low"
+   ],
+   [
+    "Daughter",
+    "read the wrong way round, from Z to X"
+   ]
+  ],
+  "method": "X is the wife of Y, and Y is the father of Z. So X is Z's mother.",
+  "set": null,
+  "no": 1,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "Daughter",
+   "B": "Grandmother",
+   "C": "Sister",
+   "D": "Aunt",
+   "E": "Mother"
+  },
+  "why": {
+   "A": "read the wrong way round, from Z to X",
+   "B": "1 generation too high",
+   "C": "1 generation too low",
+   "D": "right generation, but X is in the direct line, not on a side branch"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "pointing: one link through a brother",
+  "fmt": "relation words",
+  "stem": "Pointing to a boy, a woman said, \"This boy's father is my only brother.\" How is the boy related to the woman?",
+  "correct": "Nephew",
+  "wrong": [
+   [
+    "Son",
+    "right generation, but the boy is on a side branch, not in the direct line"
+   ],
+   [
+    "Cousin",
+    "1 generation too high"
+   ],
+   [
+    "Brother",
+    "1 generation too high"
+   ],
+   [
+    "Grandson",
+    "1 generation too low"
+   ]
+  ],
+  "method": "Her brother's son is her nephew.",
+  "set": null,
+  "no": 2,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "Nephew",
+   "B": "Brother",
+   "C": "Grandson",
+   "D": "Cousin",
+   "E": "Son"
+  },
+  "why": {
+   "B": "1 generation too high",
+   "C": "1 generation too low",
+   "D": "1 generation too high",
+   "E": "right generation, but the boy is on a side branch, not in the direct line"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "pointing: father of an aunt",
+  "fmt": "relation words",
+  "stem": "Pointing to a man in a photograph, a girl said, \"My father's sister is this man's daughter.\" How is the man related to the girl?",
+  "correct": "Grandfather",
+  "wrong": [
+   [
+    "Uncle",
+    "1 generation too low"
+   ],
+   [
+    "Father",
+    "1 generation too low"
+   ],
+   [
+    "Father-in-law",
+    "1 generation too low"
+   ],
+   [
+    "Grandson",
+    "read the wrong way round, from the girl to the man"
+   ]
+  ],
+  "method": "Her father and his sister have the same father: the girl's grandfather.",
+  "set": null,
+  "no": 3,
+  "key": "B",
+  "time": 25,
+  "options": {
+   "A": "Uncle",
+   "B": "Grandfather",
+   "C": "Father",
+   "D": "Grandson",
+   "E": "Father-in-law"
+  },
+  "why": {
+   "A": "1 generation too low",
+   "C": "1 generation too low",
+   "D": "read the wrong way round, from the girl to the man",
+   "E": "1 generation too low"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "husband's brother",
+  "fmt": "relation words",
+  "stem": "Sonal's husband and Vikram are brothers. How is Vikram related to Sonal?",
+  "correct": "Brother-in-law",
+  "wrong": [
+   [
+    "Brother",
+    "right generation, but Vikram is related through a marriage, not a child of the same parents"
+   ],
+   [
+    "Father-in-law",
+    "1 generation too high"
+   ],
+   [
+    "Cousin",
+    "right generation, but Vikram is related through a marriage, not on a side branch"
+   ],
+   [
+    "Son-in-law",
+    "1 generation too low"
+   ]
+  ],
+  "method": "A husband's brother is a brother-in-law.",
+  "set": null,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "Son-in-law",
+   "B": "Cousin",
+   "C": "Father-in-law",
+   "D": "Brother-in-law",
+   "E": "Brother"
+  },
+  "why": {
+   "A": "1 generation too low",
+   "B": "right generation, but Vikram is related through a marriage, not on a side branch",
+   "C": "1 generation too high",
+   "E": "right generation, but Vikram is related through a marriage, not a child of the same parents"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "introducing: son's wife",
+  "fmt": "relation words",
+  "stem": "Introducing a lady, a man said, \"My son is this lady's husband.\" How is the lady related to the man?",
+  "correct": "Daughter-in-law",
+  "wrong": [
+   [
+    "Daughter",
+    "right generation, but the lady is related through a marriage, not in the direct line"
+   ],
+   [
+    "Sister-in-law",
+    "1 generation too high"
+   ],
+   [
+    "Wife",
+    "1 generation too high"
+   ],
+   [
+    "Mother-in-law",
+    "read the wrong way round, from the man to the lady"
+   ]
+  ],
+  "method": "The wife of his son is his daughter-in-law.",
+  "set": null,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "Daughter-in-law",
+   "B": "Daughter",
+   "C": "Sister-in-law",
+   "D": "Wife",
+   "E": "Mother-in-law"
+  },
+  "why": {
+   "B": "right generation, but the lady is related through a marriage, not in the direct line",
+   "C": "1 generation too high",
+   "D": "1 generation too high",
+   "E": "read the wrong way round, from the man to the lady"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "children of a brother and a sister",
+  "fmt": "relation words",
+  "stem": "Ravi's mother is the sister of Sunita's father. How is Ravi related to Sunita?",
+  "correct": "Cousin",
+  "wrong": [
+   [
+    "Brother",
+    "right generation, but they have different parents"
+   ],
+   [
+    "Nephew",
+    "1 generation too low"
+   ],
+   [
+    "Uncle",
+    "1 generation too high"
+   ],
+   [
+    "Brother-in-law",
+    "right generation, but the link is by blood, not by marriage"
+   ]
+  ],
+  "method": "Their parents are sister and brother, so Ravi and Sunita are cousins.",
+  "set": null,
+  "no": 6,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "Brother",
+   "B": "Nephew",
+   "C": "Cousin",
+   "D": "Uncle",
+   "E": "Brother-in-law"
+  },
+  "why": {
+   "A": "right generation, but they have different parents",
+   "B": "1 generation too low",
+   "D": "1 generation too high",
+   "E": "right generation, but the link is by blood, not by marriage"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "introducing: uncle on the mother's side",
+  "fmt": "relation words",
+  "stem": "Introducing a girl, a man said, \"Her mother is my sister.\" How is the man related to the girl?",
+  "correct": "Maternal uncle",
+  "wrong": [
+   [
+    "Paternal uncle",
+    "wrong side of the family: the link goes through the mother"
+   ],
+   [
+    "Father",
+    "right generation, but the man is on a side branch, not in the direct line"
+   ],
+   [
+    "Cousin",
+    "1 generation too low"
+   ],
+   [
+    "Grandfather",
+    "1 generation too high"
+   ]
+  ],
+  "method": "The man is the brother of the girl's mother, so he is her maternal uncle.",
+  "set": null,
+  "no": 7,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "Maternal uncle",
+   "B": "Father",
+   "C": "Grandfather",
+   "D": "Paternal uncle",
+   "E": "Cousin"
+  },
+  "why": {
+   "B": "right generation, but the man is on a side branch, not in the direct line",
+   "C": "1 generation too high",
+   "D": "wrong side of the family: the link goes through the mother",
+   "E": "1 generation too low"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "daughter's husband",
+  "fmt": "relation words",
+  "stem": "If K is the husband of L, and L is the daughter of M, how is K related to M?",
+  "correct": "Son-in-law",
+  "wrong": [
+   [
+    "Son",
+    "right generation, but K is related through a marriage, not in the direct line"
+   ],
+   [
+    "Brother-in-law",
+    "1 generation too high"
+   ],
+   [
+    "Father-in-law",
+    "read the wrong way round, from M to K"
+   ],
+   [
+    "Nephew",
+    "right generation, but K is related through a marriage, not on a side branch"
+   ]
+  ],
+  "method": "K is the husband of M's daughter.",
+  "set": null,
+  "no": 8,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "Son",
+   "B": "Nephew",
+   "C": "Son-in-law",
+   "D": "Father-in-law",
+   "E": "Brother-in-law"
+  },
+  "why": {
+   "A": "right generation, but K is related through a marriage, not in the direct line",
+   "B": "right generation, but K is related through a marriage, not on a side branch",
+   "D": "read the wrong way round, from M to K",
+   "E": "1 generation too high"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "two links down",
+  "fmt": "relation words",
+  "stem": "B is A's son, and C is B's daughter. How is C related to A?",
+  "correct": "Granddaughter",
+  "wrong": [
+   [
+    "Daughter",
+    "1 generation too high"
+   ],
+   [
+    "Grandson",
+    "C is female"
+   ],
+   [
+    "Niece",
+    "1 generation too high"
+   ],
+   [
+    "Grandmother",
+    "read the wrong way round, from A to C"
+   ]
+  ],
+  "method": "A → son B → daughter C: two generations down, female.",
+  "set": null,
+  "no": 9,
+  "key": "B",
+  "time": 25,
+  "options": {
+   "A": "Grandmother",
+   "B": "Granddaughter",
+   "C": "Niece",
+   "D": "Daughter",
+   "E": "Grandson"
+  },
+  "why": {
+   "A": "read the wrong way round, from A to C",
+   "C": "1 generation too high",
+   "D": "1 generation too high",
+   "E": "C is female"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "father's mother",
+  "fmt": "relation words",
+  "stem": "Tara is a woman whose son is Neha's father. How is Tara related to Neha?",
+  "correct": "Paternal grandmother",
+  "wrong": [
+   [
+    "Maternal grandmother",
+    "wrong side of the family: the link goes through the father"
+   ],
+   [
+    "Mother-in-law",
+    "1 generation too low"
+   ],
+   [
+    "Aunt",
+    "1 generation too low"
+   ],
+   [
+    "Mother",
+    "1 generation too low"
+   ]
+  ],
+  "method": "Tara's son is Neha's father, so Tara is Neha's father's mother.",
+  "set": null,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "Aunt",
+   "B": "Mother-in-law",
+   "C": "Paternal grandmother",
+   "D": "Mother",
+   "E": "Maternal grandmother"
+  },
+  "why": {
+   "A": "1 generation too low",
+   "B": "1 generation too low",
+   "D": "1 generation too low",
+   "E": "wrong side of the family: the link goes through the father"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "photograph: 'only son' is the speaker",
+  "fmt": "relation words",
+  "stem": "Showing a photograph of a boy, a man said, \"The only son of my father is the father of this boy.\" How is the man related to the boy?",
+  "correct": "Father",
+  "wrong": [
+   [
+    "Uncle",
+    "right generation, but the man is in the direct line, not on a side branch"
+   ],
+   [
+    "Grandfather",
+    "1 generation too high"
+   ],
+   [
+    "Brother",
+    "1 generation too low"
+   ],
+   [
+    "Son",
+    "read the wrong way round, from the boy to the man"
+   ]
+  ],
+  "method": "The only son of his father is the man himself, so he is the boy's father.",
+  "set": null,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Brother",
+   "B": "Father",
+   "C": "Grandfather",
+   "D": "Son",
+   "E": "Uncle"
+  },
+  "why": {
+   "A": "1 generation too low",
+   "C": "1 generation too high",
+   "D": "read the wrong way round, from the boy to the man",
+   "E": "right generation, but the man is in the direct line, not on a side branch"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "introducing: through a child",
+  "fmt": "relation words",
+  "stem": "Introducing a woman, a man remarked, \"My son's sister is this woman's daughter.\" How is the woman related to the man?",
+  "correct": "Wife",
+  "wrong": [
+   [
+    "Sister",
+    "right generation, but the woman is the spouse, not a child of the same parents"
+   ],
+   [
+    "Daughter",
+    "1 generation too low"
+   ],
+   [
+    "Mother",
+    "1 generation too high"
+   ],
+   [
+    "Sister-in-law",
+    "right generation, but the woman is the spouse, not related through a marriage"
+   ]
+  ],
+  "method": "His son's sister is his daughter; her mother is his wife.",
+  "set": null,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Sister-in-law",
+   "B": "Mother",
+   "C": "Sister",
+   "D": "Daughter",
+   "E": "Wife"
+  },
+  "why": {
+   "A": "right generation, but the woman is the spouse, not related through a marriage",
+   "B": "1 generation too high",
+   "C": "right generation, but the woman is the spouse, not a child of the same parents",
+   "D": "1 generation too low"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "pointing: grandfather's only child",
+  "fmt": "relation words",
+  "stem": "Pointing to a girl, a man said, \"The only child of her grandfather is my father.\" How is the girl related to the man?",
+  "correct": "Sister",
+  "wrong": [
+   [
+    "Daughter",
+    "1 generation too low"
+   ],
+   [
+    "Cousin",
+    "right generation, but the girl is a child of the same parents, not on a side branch"
+   ],
+   [
+    "Niece",
+    "1 generation too low"
+   ],
+   [
+    "Wife",
+    "right generation, but the girl is a child of the same parents, not the spouse"
+   ]
+  ],
+  "method": "The only child of her grandfather is one of her parents, and he is the man's father. So both have the same father.",
+  "set": null,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Cousin",
+   "B": "Sister",
+   "C": "Wife",
+   "D": "Daughter",
+   "E": "Niece"
+  },
+  "why": {
+   "A": "right generation, but the girl is a child of the same parents, not on a side branch",
+   "C": "right generation, but the girl is a child of the same parents, not the spouse",
+   "D": "1 generation too low",
+   "E": "1 generation too low"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain with two children",
+  "fmt": "relation words",
+  "stem": "B and C are sisters. A is the mother of B. C is the wife of D. How is A related to D?",
+  "correct": "Mother-in-law",
+  "wrong": [
+   [
+    "Mother",
+    "right generation, but A is related through a marriage, not in the direct line"
+   ],
+   [
+    "Aunt",
+    "right generation, but A is related through a marriage, not on a side branch"
+   ],
+   [
+    "Sister-in-law",
+    "1 generation too low"
+   ],
+   [
+    "Daughter-in-law",
+    "read the wrong way round, from D to A"
+   ]
+  ],
+  "method": "A is the mother of D's wife C.",
+  "set": null,
+  "no": 14,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Daughter-in-law",
+   "B": "Sister-in-law",
+   "C": "Mother-in-law",
+   "D": "Aunt",
+   "E": "Mother"
+  },
+  "why": {
+   "A": "read the wrong way round, from D to A",
+   "B": "1 generation too low",
+   "D": "right generation, but A is related through a marriage, not on a side branch",
+   "E": "right generation, but A is related through a marriage, not in the direct line"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "pointing: 'only daughter' is the speaker",
+  "fmt": "relation words",
+  "stem": "Pointing to a boy, a lady said, \"This boy's mother is my mother's only daughter.\" How is the boy related to the lady?",
+  "correct": "Son",
+  "wrong": [
+   [
+    "Nephew",
+    "right generation, but the boy is in the direct line, not on a side branch"
+   ],
+   [
+    "Brother",
+    "1 generation too high"
+   ],
+   [
+    "Grandson",
+    "1 generation too low"
+   ],
+   [
+    "Cousin",
+    "1 generation too high"
+   ]
+  ],
+  "method": "The only daughter of her mother is the lady herself, so she is the boy's mother.",
+  "set": null,
+  "no": 15,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Cousin",
+   "B": "Brother",
+   "C": "Grandson",
+   "D": "Nephew",
+   "E": "Son"
+  },
+  "why": {
+   "A": "1 generation too high",
+   "B": "1 generation too high",
+   "C": "1 generation too low",
+   "D": "right generation, but the boy is in the direct line, not on a side branch"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "sex not given: child of a sister",
+  "fmt": "relation words",
+  "stem": "H is the child of I. I is the sister of J. How is H related to J?",
+  "correct": "Nephew or niece",
+  "wrong": [
+   [
+    "Nephew",
+    "H may be a girl; the statement only says 'child'"
+   ],
+   [
+    "Niece",
+    "H may be a boy; the statement only says 'child'"
+   ],
+   [
+    "Cousin",
+    "1 generation too high: H is a cousin of J's children, not of J"
+   ],
+   [
+    "Uncle or aunt",
+    "read the wrong way round, from J to H"
+   ]
+  ],
+  "method": "H is the child of J's sister. The sex of H is not given, so both words stay open.",
+  "set": null,
+  "no": 16,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Cousin",
+   "B": "Uncle or aunt",
+   "C": "Nephew",
+   "D": "Nephew or niece",
+   "E": "Niece"
+  },
+  "why": {
+   "A": "1 generation too high: H is a cousin of J's children, not of J",
+   "B": "read the wrong way round, from J to H",
+   "C": "H may be a girl; the statement only says 'child'",
+   "E": "H may be a boy; the statement only says 'child'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain with possessives",
+  "fmt": "relation words",
+  "stem": "X is the son of Y's brother. Z is the father of Y. How is Z related to X?",
+  "correct": "Grandfather",
+  "wrong": [
+   [
+    "Uncle",
+    "1 generation too low"
+   ],
+   [
+    "Father",
+    "1 generation too low"
+   ],
+   [
+    "Father-in-law",
+    "1 generation too low"
+   ],
+   [
+    "Grandson",
+    "read the wrong way round, from X to Z"
+   ]
+  ],
+  "method": "Y and Y's brother have the same father Z. X is the son of that brother.",
+  "set": null,
+  "no": 17,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Grandson",
+   "B": "Father",
+   "C": "Grandfather",
+   "D": "Uncle",
+   "E": "Father-in-law"
+  },
+  "why": {
+   "A": "read the wrong way round, from X to Z",
+   "B": "1 generation too low",
+   "D": "1 generation too low",
+   "E": "1 generation too low"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number of children",
+  "fmt": "numbers",
+  "stem": "In a family, each son has as many brothers as sisters, and each daughter has twice as many brothers as sisters. How many children are there in the family?",
+  "correct": "7",
+  "wrong": [
+   [
+    "5",
+    "3 sons and 2 daughters: each daughter would have 3 brothers and 1 sister"
+   ],
+   [
+    "6",
+    "3 sons and 3 daughters: each son would have 2 brothers and 3 sisters"
+   ],
+   [
+    "8",
+    "4 sons and 4 daughters: each son would have 3 brothers and 4 sisters"
+   ],
+   [
+    "9",
+    "5 sons and 4 daughters: each daughter would have 5 brothers and 3 sisters"
+   ]
+  ],
+  "method": "Sons s, daughters d: s − 1 = d and s = 2(d − 1). So d + 1 = 2d − 2, d = 3, s = 4 and the total is 7.",
+  "set": null,
+  "no": 18,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "7",
+   "B": "6",
+   "C": "5",
+   "D": "8",
+   "E": "9"
+  },
+  "why": {
+   "B": "3 sons and 3 daughters: each son would have 2 brothers and 3 sisters",
+   "C": "3 sons and 2 daughters: each daughter would have 3 brothers and 1 sister",
+   "D": "4 sons and 4 daughters: each son would have 3 brothers and 4 sisters",
+   "E": "5 sons and 4 daughters: each daughter would have 5 brothers and 3 sisters"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "introducing: only daughter-in-law",
+  "fmt": "relation words",
+  "stem": "Introducing a boy, a girl said, \"My father's mother has only one daughter-in-law, and she is this boy's mother.\" How is the boy related to the girl?",
+  "correct": "Brother",
+  "wrong": [
+   [
+    "Cousin",
+    "right generation, but the boy is a child of the same parents, not on a side branch"
+   ],
+   [
+    "Nephew",
+    "1 generation too low"
+   ],
+   [
+    "Son",
+    "1 generation too low"
+   ],
+   [
+    "Uncle",
+    "1 generation too high"
+   ]
+  ],
+  "method": "The only daughter-in-law of her father's mother is her father's wife, her own mother. The boy has the same mother.",
+  "set": null,
+  "no": 19,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Brother",
+   "B": "Nephew",
+   "C": "Uncle",
+   "D": "Son",
+   "E": "Cousin"
+  },
+  "why": {
+   "B": "1 generation too low",
+   "C": "1 generation too high",
+   "D": "1 generation too low",
+   "E": "right generation, but the boy is a child of the same parents, not on a side branch"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "coded: choose the expression (uncle)",
+  "fmt": "coded expressions",
+  "stem": "'P $ Q' means P is the mother of Q, 'P % Q' means P is the brother of Q, 'P & Q' means P is the wife of Q, and 'P * Q' means P is the son of Q. Which of the following means that R is the uncle of T?",
+  "correct": "R % S $ T",
+  "wrong": [
+   [
+    "R $ S % T",
+    "here R is the mother of S and T"
+   ],
+   [
+    "R * S % T",
+    "read the wrong way round: here R is the nephew of T"
+   ],
+   [
+    "R % S * T",
+    "here R and S are both children of T"
+   ],
+   [
+    "R & S % T",
+    "here R is the wife of T's brother, a sister-in-law"
+   ]
+  ],
+  "method": "R % S $ T: R is the brother of S, and S is the mother of T. A mother's brother is an uncle.",
+  "set": null,
+  "no": 20,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "R & S % T",
+   "B": "R $ S % T",
+   "C": "R * S % T",
+   "D": "R % S * T",
+   "E": "R % S $ T"
+  },
+  "why": {
+   "A": "here R is the wife of T's brother, a sister-in-law",
+   "B": "here R is the mother of S and T",
+   "C": "read the wrong way round: here R is the nephew of T",
+   "D": "here R and S are both children of T"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "pointing: father-in-law's only daughter",
+  "fmt": "relation words",
+  "stem": "Pointing to a gentleman, a girl said, \"My mother is his father-in-law's only daughter.\" How is the gentleman related to the girl?",
+  "correct": "Father",
+  "wrong": [
+   [
+    "Uncle",
+    "right generation, but the gentleman is in the direct line, not on a side branch"
+   ],
+   [
+    "Grandfather",
+    "1 generation too high"
+   ],
+   [
+    "Father-in-law",
+    "right generation, but the gentleman is in the direct line, not related through a marriage"
+   ],
+   [
+    "Brother",
+    "1 generation too low"
+   ]
+  ],
+  "method": "The only daughter of his father-in-law is his own wife. She is the girl's mother, so he is the girl's father.",
+  "set": null,
+  "no": 21,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Father-in-law",
+   "B": "Grandfather",
+   "C": "Uncle",
+   "D": "Father",
+   "E": "Brother"
+  },
+  "why": {
+   "A": "right generation, but the gentleman is in the direct line, not related through a marriage",
+   "B": "1 generation too high",
+   "C": "right generation, but the gentleman is in the direct line, not on a side branch",
+   "E": "1 generation too low"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain of three: brother's wife",
+  "fmt": "relation words",
+  "stem": "T is the wife of U. U is the only son of V. W is the daughter of V. How is T related to W?",
+  "correct": "Sister-in-law",
+  "wrong": [
+   [
+    "Sister",
+    "right generation, but T is related through a marriage, not a child of the same parents"
+   ],
+   [
+    "Daughter-in-law",
+    "1 generation too low"
+   ],
+   [
+    "Cousin",
+    "right generation, but T is related through a marriage, not on a side branch"
+   ],
+   [
+    "Mother-in-law",
+    "1 generation too high"
+   ]
+  ],
+  "method": "U and W are brother and sister. T is the wife of W's brother.",
+  "set": null,
+  "no": 22,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Sister-in-law",
+   "B": "Daughter-in-law",
+   "C": "Cousin",
+   "D": "Sister",
+   "E": "Mother-in-law"
+  },
+  "why": {
+   "B": "1 generation too low",
+   "C": "right generation, but T is related through a marriage, not on a side branch",
+   "D": "right generation, but T is related through a marriage, not a child of the same parents",
+   "E": "1 generation too high"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "pointing: uncle by marriage",
+  "fmt": "relation words",
+  "stem": "Pointing to a man at a wedding, a boy said, \"My father's only sister is married to this man.\" How is the man related to the boy?",
+  "correct": "Uncle",
+  "wrong": [
+   [
+    "Brother-in-law",
+    "1 generation too low"
+   ],
+   [
+    "Father",
+    "right generation, but the man is on a side branch, not in the direct line"
+   ],
+   [
+    "Cousin",
+    "1 generation too low"
+   ],
+   [
+    "Grandfather",
+    "1 generation too high"
+   ]
+  ],
+  "method": "The father's sister is the boy's aunt, and her husband is his uncle.",
+  "set": null,
+  "no": 23,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Cousin",
+   "B": "Brother-in-law",
+   "C": "Uncle",
+   "D": "Grandfather",
+   "E": "Father"
+  },
+  "why": {
+   "A": "1 generation too low",
+   "B": "1 generation too low",
+   "D": "1 generation too high",
+   "E": "right generation, but the man is on a side branch, not in the direct line"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "pointing: no brother or sister",
+  "fmt": "relation words",
+  "stem": "Pointing to a girl, a man said, \"I have no brother or sister. Her father is the son of my father.\" How is the girl related to the man?",
+  "correct": "Daughter",
+  "wrong": [
+   [
+    "Niece",
+    "right generation, but the girl is in the direct line, not on a side branch"
+   ],
+   [
+    "Sister",
+    "1 generation too high"
+   ],
+   [
+    "Granddaughter",
+    "1 generation too low"
+   ],
+   [
+    "Cousin",
+    "1 generation too high"
+   ]
+  ],
+  "method": "He has no brother, so the son of his father is the man himself. He is the girl's father.",
+  "set": null,
+  "no": 24,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Granddaughter",
+   "B": "Cousin",
+   "C": "Sister",
+   "D": "Daughter",
+   "E": "Niece"
+  },
+  "why": {
+   "A": "1 generation too low",
+   "B": "1 generation too high",
+   "C": "1 generation too high",
+   "E": "right generation, but the girl is in the direct line, not on a side branch"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "coded: three signs",
+  "fmt": "relation words",
+  "stem": "'A + B' means A is the father of B, 'A − B' means A is the sister of B, 'A × B' means A is the husband of B, and 'A ÷ B' means A is the daughter of B. If E − F + G ÷ H is true, how is E related to G?",
+  "correct": "Paternal aunt",
+  "wrong": [
+   [
+    "Maternal aunt",
+    "wrong side of the family: the link goes through the father"
+   ],
+   [
+    "Mother",
+    "right generation, but E is on a side branch, not in the direct line"
+   ],
+   [
+    "Sister",
+    "1 generation too low"
+   ],
+   [
+    "Grandmother",
+    "1 generation too high"
+   ]
+  ],
+  "method": "F is the father of G and E is F's sister. (G ÷ H only adds that H is G's mother.)",
+  "set": null,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "Mother",
+   "B": "Sister",
+   "C": "Paternal aunt",
+   "D": "Grandmother",
+   "E": "Maternal aunt"
+  },
+  "why": {
+   "A": "right generation, but E is on a side branch, not in the direct line",
+   "B": "1 generation too low",
+   "D": "1 generation too high",
+   "E": "wrong side of the family: the link goes through the father"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "portrait: the same father as my mother",
+  "fmt": "relation words",
+  "stem": "Looking at a portrait of a gentleman, a girl said, \"This gentleman's father is my mother's father.\" How is the gentleman related to the girl?",
+  "correct": "Maternal uncle",
+  "wrong": [
+   [
+    "Maternal grandfather",
+    "1 generation too high"
+   ],
+   [
+    "Father",
+    "right generation, but the gentleman is on a side branch, not in the direct line"
+   ],
+   [
+    "Paternal uncle",
+    "wrong side of the family: the link goes through the mother"
+   ],
+   [
+    "Cousin",
+    "1 generation too low"
+   ]
+  ],
+  "method": "The gentleman and her mother have the same father, so he is her mother's brother.",
+  "set": null,
+  "no": 26,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Paternal uncle",
+   "B": "Father",
+   "C": "Cousin",
+   "D": "Maternal grandfather",
+   "E": "Maternal uncle"
+  },
+  "why": {
+   "A": "wrong side of the family: the link goes through the mother",
+   "B": "right generation, but the gentleman is on a side branch, not in the direct line",
+   "C": "1 generation too low",
+   "D": "1 generation too high"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "pointing: my father is his brother",
+  "fmt": "relation words",
+  "stem": "Pointing to a man, a girl remarked, \"My father is this man's only brother.\" How is the man related to the girl?",
+  "correct": "Paternal uncle",
+  "wrong": [
+   [
+    "Maternal uncle",
+    "wrong side of the family: the link goes through the father"
+   ],
+   [
+    "Father",
+    "right generation, but the man is on a side branch, not in the direct line"
+   ],
+   [
+    "Grandfather",
+    "1 generation too high"
+   ],
+   [
+    "Cousin",
+    "1 generation too low"
+   ]
+  ],
+  "method": "The man is the brother of her father, so he is her paternal uncle.",
+  "set": null,
+  "no": 27,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Cousin",
+   "B": "Maternal uncle",
+   "C": "Grandfather",
+   "D": "Paternal uncle",
+   "E": "Father"
+  },
+  "why": {
+   "A": "1 generation too low",
+   "B": "wrong side of the family: the link goes through the father",
+   "C": "1 generation too high",
+   "E": "right generation, but the man is on a side branch, not in the direct line"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "pointing: wife's mother-in-law",
+  "fmt": "relation words",
+  "stem": "Pointing to a lady, a man said, \"This lady's mother is my wife's mother-in-law.\" How is the lady related to the man?",
+  "correct": "Sister",
+  "wrong": [
+   [
+    "Sister-in-law",
+    "right generation, but the lady is a child of the same parents, not related through a marriage"
+   ],
+   [
+    "Wife",
+    "right generation, but the lady is a child of the same parents, not the spouse"
+   ],
+   [
+    "Mother",
+    "1 generation too high"
+   ],
+   [
+    "Cousin",
+    "right generation, but the lady is a child of the same parents, not on a side branch"
+   ]
+  ],
+  "method": "His wife's mother-in-law is his own mother; her daughter is his sister.",
+  "set": null,
+  "no": 28,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Sister-in-law",
+   "B": "Mother",
+   "C": "Cousin",
+   "D": "Sister",
+   "E": "Wife"
+  },
+  "why": {
+   "A": "right generation, but the lady is a child of the same parents, not related through a marriage",
+   "B": "1 generation too high",
+   "C": "right generation, but the lady is a child of the same parents, not on a side branch",
+   "E": "right generation, but the lady is a child of the same parents, not the spouse"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "not determined: grandson of my father",
+  "fmt": "relation words",
+  "stem": "Introducing a woman, a man said, \"My father's grandson is this woman's son.\" How is the woman related to the man?",
+  "correct": "Cannot be determined",
+  "wrong": [
+   [
+    "Wife",
+    "true only if the boy is the man's own son"
+   ],
+   [
+    "Sister",
+    "true only if the boy is the son of the man's sister"
+   ],
+   [
+    "Sister-in-law",
+    "true only if the boy is his brother's son"
+   ],
+   [
+    "Daughter",
+    "her son would be the great-grandson of the man's father"
+   ]
+  ],
+  "method": "The grandson can be the son of the man, of his brother or of his sister. So the woman can be his wife, his sister-in-law or his sister.",
+  "set": null,
+  "no": 29,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Daughter",
+   "B": "Cannot be determined",
+   "C": "Sister",
+   "D": "Sister-in-law",
+   "E": "Wife"
+  },
+  "why": {
+   "A": "her son would be the great-grandson of the man's father",
+   "C": "true only if the boy is the son of the man's sister",
+   "D": "true only if the boy is his brother's son",
+   "E": "true only if the boy is the man's own son"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain with 'are brothers'",
+  "fmt": "relation words",
+  "stem": "D and E are brothers. F is the daughter of D. G is the wife of E. How is G related to F?",
+  "correct": "Aunt",
+  "wrong": [
+   [
+    "Mother",
+    "right generation, but G is on a side branch, not in the direct line"
+   ],
+   [
+    "Sister-in-law",
+    "1 generation too low"
+   ],
+   [
+    "Cousin",
+    "1 generation too low"
+   ],
+   [
+    "Niece",
+    "read the wrong way round, from F to G"
+   ]
+  ],
+  "method": "E is F's uncle, and his wife G is her aunt.",
+  "set": null,
+  "no": 30,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Mother",
+   "B": "Sister-in-law",
+   "C": "Cousin",
+   "D": "Niece",
+   "E": "Aunt"
+  },
+  "why": {
+   "A": "right generation, but G is on a side branch, not in the direct line",
+   "B": "1 generation too low",
+   "C": "1 generation too low",
+   "D": "read the wrong way round, from F to G"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain of three: up two generations",
+  "fmt": "relation words",
+  "stem": "P is the brother of Q. R is Q's mother. R's father is S. How is P related to S?",
+  "correct": "Grandson",
+  "wrong": [
+   [
+    "Son",
+    "1 generation too high"
+   ],
+   [
+    "Nephew",
+    "1 generation too high"
+   ],
+   [
+    "Grandfather",
+    "read the wrong way round, from S to P"
+   ],
+   [
+    "Son-in-law",
+    "1 generation too high"
+   ]
+  ],
+  "method": "P and Q have the same mother R, and S is R's father. So P is S's grandson.",
+  "set": null,
+  "no": 31,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Grandfather",
+   "B": "Grandson",
+   "C": "Son-in-law",
+   "D": "Son",
+   "E": "Nephew"
+  },
+  "why": {
+   "A": "read the wrong way round, from S to P",
+   "C": "1 generation too high",
+   "D": "1 generation too high",
+   "E": "1 generation too high"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "introducing: only daughter is my mother",
+  "fmt": "relation words",
+  "stem": "Introducing a lady, a boy said, \"My mother is this lady's only daughter.\" How is the boy related to the lady?",
+  "correct": "Grandson",
+  "wrong": [
+   [
+    "Son",
+    "1 generation too high"
+   ],
+   [
+    "Son-in-law",
+    "1 generation too high"
+   ],
+   [
+    "Nephew",
+    "1 generation too high"
+   ],
+   [
+    "Grandfather",
+    "read the wrong way round, from the lady to the boy"
+   ]
+  ],
+  "method": "The lady is the mother of the boy's mother, so he is her grandson.",
+  "set": null,
+  "no": 32,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Nephew",
+   "B": "Grandfather",
+   "C": "Son",
+   "D": "Son-in-law",
+   "E": "Grandson"
+  },
+  "why": {
+   "A": "1 generation too high",
+   "B": "read the wrong way round, from the lady to the boy",
+   "C": "1 generation too high",
+   "D": "1 generation too high"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "chain of three: aunt's son",
+  "fmt": "relation words",
+  "stem": "J is the sister of K. K is the father of L. M is the son of J. How is M related to L?",
+  "correct": "Cousin",
+  "wrong": [
+   [
+    "Nephew",
+    "1 generation too low: M is K's nephew, not L's"
+   ],
+   [
+    "Brother",
+    "right generation, but they have different parents"
+   ],
+   [
+    "Uncle",
+    "1 generation too high"
+   ],
+   [
+    "Brother-in-law",
+    "right generation, but the link is by blood, not by marriage"
+   ]
+  ],
+  "method": "J and K are sister and brother, so their children M and L are cousins.",
+  "set": null,
+  "no": 33,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Brother",
+   "B": "Cousin",
+   "C": "Brother-in-law",
+   "D": "Uncle",
+   "E": "Nephew"
+  },
+  "why": {
+   "A": "right generation, but they have different parents",
+   "C": "right generation, but the link is by blood, not by marriage",
+   "D": "1 generation too high",
+   "E": "1 generation too low: M is K's nephew, not L's"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "coded: choose the expression (daughter-in-law)",
+  "fmt": "coded expressions",
+  "stem": "'P $ Q' means P is the mother of Q, 'P % Q' means P is the brother of Q, 'P & Q' means P is the wife of Q, and 'P * Q' means P is the son of Q. Which of the following means that K is the daughter-in-law of M?",
+  "correct": "K & L * M",
+  "wrong": [
+   [
+    "K * L & M",
+    "here K is the son of M's wife"
+   ],
+   [
+    "K & L % M",
+    "here K is the wife of M's brother, a sister-in-law"
+   ],
+   [
+    "K $ L * M",
+    "here K and M are the parents of L"
+   ],
+   [
+    "K % L & M",
+    "here K is the brother of M's wife, a brother-in-law"
+   ]
+  ],
+  "method": "K & L * M: K is the wife of L, and L is the son of M. So K is the daughter-in-law of M.",
+  "set": null,
+  "no": 34,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "K % L & M",
+   "B": "K * L & M",
+   "C": "K & L * M",
+   "D": "K & L % M",
+   "E": "K $ L * M"
+  },
+  "why": {
+   "A": "here K is the brother of M's wife, a brother-in-law",
+   "B": "here K is the son of M's wife",
+   "D": "here K is the wife of M's brother, a sister-in-law",
+   "E": "here K and M are the parents of L"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "coded: relation from an expression",
+  "fmt": "relation words",
+  "stem": "'A + B' means A is the father of B, 'A − B' means A is the sister of B, 'A × B' means A is the husband of B, and 'A ÷ B' means A is the daughter of B. If M ÷ N × O is true, how is O related to M?",
+  "correct": "Mother",
+  "wrong": [
+   [
+    "Father",
+    "O is female"
+   ],
+   [
+    "Sister",
+    "1 generation too low"
+   ],
+   [
+    "Daughter",
+    "read the wrong way round, from M to O"
+   ],
+   [
+    "Aunt",
+    "right generation, but O is in the direct line, not on a side branch"
+   ]
+  ],
+  "method": "M is the daughter of N, and N is the husband of O. So O is M's mother.",
+  "set": null,
+  "no": 35,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Mother",
+   "B": "Daughter",
+   "C": "Father",
+   "D": "Sister",
+   "E": "Aunt"
+  },
+  "why": {
+   "B": "read the wrong way round, from M to O",
+   "C": "O is female",
+   "D": "1 generation too low",
+   "E": "right generation, but O is in the direct line, not on a side branch"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 1: grandchild",
+  "fmt": "relation words",
+  "stem": "How is B related to C?",
+  "correct": "Grandson",
+  "wrong": [
+   [
+    "Son",
+    "1 generation too high"
+   ],
+   [
+    "Granddaughter",
+    "B is male"
+   ],
+   [
+    "Grandfather",
+    "read the wrong way round, from C to B"
+   ],
+   [
+    "Nephew",
+    "1 generation too high"
+   ]
+  ],
+  "method": "C (banker) and F (doctor) are married; their son E (pilot) is married to A (teacher); their children are B (student, boy) and D (artist, girl). B is the son of C's son.",
+  "set": "S1",
+  "no": 36,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Son",
+   "B": "Grandfather",
+   "C": "Granddaughter",
+   "D": "Nephew",
+   "E": "Grandson"
+  },
+  "why": {
+   "A": "1 generation too high",
+   "B": "read the wrong way round, from C to B",
+   "C": "B is male",
+   "D": "1 generation too high"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 1: job by elimination",
+  "fmt": "names",
+  "stem": "Who is the banker?",
+  "correct": "C",
+  "wrong": [
+   [
+    "E",
+    "E is the pilot, the son of the doctor"
+   ],
+   [
+    "F",
+    "F is the mother of the pilot, so F is the doctor"
+   ],
+   [
+    "B",
+    "B is the student, the brother of the artist"
+   ],
+   [
+    "D",
+    "D is the sister, so D is the artist"
+   ]
+  ],
+  "method": "C (banker) and F (doctor) are married; their son E (pilot) is married to A (teacher); their children are B (student, boy) and D (artist, girl). The clues fix five jobs, and banker is left for C.",
+  "set": "S1",
+  "no": 37,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "C",
+   "B": "D",
+   "C": "F",
+   "D": "B",
+   "E": "E"
+  },
+  "why": {
+   "B": "D is the sister, so D is the artist",
+   "C": "F is the mother of the pilot, so F is the doctor",
+   "D": "B is the student, the brother of the artist",
+   "E": "E is the pilot, the son of the doctor"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 1: in-law",
+  "fmt": "relation words",
+  "stem": "How is F related to A?",
+  "correct": "Mother-in-law",
+  "wrong": [
+   [
+    "Mother",
+    "right generation, but F is related through a marriage, not in the direct line"
+   ],
+   [
+    "Daughter-in-law",
+    "read the wrong way round, from A to F"
+   ],
+   [
+    "Aunt",
+    "right generation, but F is related through a marriage, not on a side branch"
+   ],
+   [
+    "Father-in-law",
+    "F is female"
+   ]
+  ],
+  "method": "C (banker) and F (doctor) are married; their son E (pilot) is married to A (teacher); their children are B (student, boy) and D (artist, girl). F is the mother of A's husband E.",
+  "set": "S1",
+  "no": 38,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Daughter-in-law",
+   "B": "Mother-in-law",
+   "C": "Mother",
+   "D": "Father-in-law",
+   "E": "Aunt"
+  },
+  "why": {
+   "A": "read the wrong way round, from A to F",
+   "C": "right generation, but F is related through a marriage, not in the direct line",
+   "D": "F is female",
+   "E": "right generation, but F is related through a marriage, not on a side branch"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 1: couple",
+  "fmt": "pairs of names",
+  "stem": "Which of the following is a married couple?",
+  "correct": "C and F",
+  "wrong": [
+   [
+    "A and C",
+    "C is the father-in-law of A"
+   ],
+   [
+    "E and F",
+    "E is the son of F"
+   ],
+   [
+    "B and D",
+    "B and D are brother and sister"
+   ],
+   [
+    "C and D",
+    "D is the granddaughter of C"
+   ]
+  ],
+  "method": "C (banker) and F (doctor) are married; their son E (pilot) is married to A (teacher); their children are B (student, boy) and D (artist, girl). The couples are C and F, and E and A.",
+  "set": "S1",
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "C and F",
+   "B": "C and D",
+   "C": "E and F",
+   "D": "A and C",
+   "E": "B and D"
+  },
+  "why": {
+   "B": "D is the granddaughter of C",
+   "C": "E is the son of F",
+   "D": "C is the father-in-law of A",
+   "E": "B and D are brother and sister"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 1: count",
+  "fmt": "numbers",
+  "stem": "How many women are there in the family?",
+  "correct": "3",
+  "wrong": [
+   [
+    "2",
+    "counts only the two mothers and forgets the girl D"
+   ],
+   [
+    "4",
+    "counts B as a girl, but the student is a brother"
+   ],
+   [
+    "1",
+    "counts only the mother named in clue 4"
+   ],
+   [
+    "5",
+    "counts everybody except the grandfather"
+   ]
+  ],
+  "method": "C (banker) and F (doctor) are married; their son E (pilot) is married to A (teacher); their children are B (student, boy) and D (artist, girl). Women: F, A and D.",
+  "set": "S1",
+  "no": 40,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "5",
+   "B": "3",
+   "C": "1",
+   "D": "4",
+   "E": "2"
+  },
+  "why": {
+   "A": "counts everybody except the grandfather",
+   "C": "counts only the mother named in clue 4",
+   "D": "counts B as a girl, but the student is a brother",
+   "E": "counts only the two mothers and forgets the girl D"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 2: uncle",
+  "fmt": "relation words",
+  "stem": "How is S related to U?",
+  "correct": "Maternal uncle",
+  "wrong": [
+   [
+    "Paternal uncle",
+    "wrong side of the family: the link goes through the mother"
+   ],
+   [
+    "Father",
+    "right generation, but S is on a side branch, not in the direct line"
+   ],
+   [
+    "Cousin",
+    "1 generation too low"
+   ],
+   [
+    "Nephew",
+    "read the wrong way round, from U to S"
+   ]
+  ],
+  "method": "P and Q are married; their children are the daughter R and the son S. R is married to T, and U is their child. S is the brother of U's mother R.",
+  "set": "S2",
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Father",
+   "B": "Nephew",
+   "C": "Cousin",
+   "D": "Maternal uncle",
+   "E": "Paternal uncle"
+  },
+  "why": {
+   "A": "right generation, but S is on a side branch, not in the direct line",
+   "B": "read the wrong way round, from U to S",
+   "C": "1 generation too low",
+   "E": "wrong side of the family: the link goes through the mother"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 2: wife's brother",
+  "fmt": "relation words",
+  "stem": "How is S related to T?",
+  "correct": "Brother-in-law",
+  "wrong": [
+   [
+    "Brother",
+    "right generation, but S is related through a marriage, not a child of the same parents"
+   ],
+   [
+    "Father-in-law",
+    "1 generation too high"
+   ],
+   [
+    "Cousin",
+    "right generation, but S is related through a marriage, not on a side branch"
+   ],
+   [
+    "Son-in-law",
+    "1 generation too low"
+   ]
+  ],
+  "method": "P and Q are married; their children are the daughter R and the son S. R is married to T, and U is their child. S is the brother of T's wife.",
+  "set": "S2",
+  "no": 42,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Son-in-law",
+   "B": "Brother",
+   "C": "Cousin",
+   "D": "Father-in-law",
+   "E": "Brother-in-law"
+  },
+  "why": {
+   "A": "1 generation too low",
+   "B": "right generation, but S is related through a marriage, not a child of the same parents",
+   "C": "right generation, but S is related through a marriage, not on a side branch",
+   "D": "1 generation too high"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 2: sex not given",
+  "fmt": "relation words",
+  "stem": "How is U related to P?",
+  "correct": "Grandson or granddaughter",
+  "wrong": [
+   [
+    "Grandson",
+    "the sex of U is not given"
+   ],
+   [
+    "Granddaughter",
+    "the sex of U is not given"
+   ],
+   [
+    "Nephew or niece",
+    "U is a nephew or niece of S, not of P"
+   ],
+   [
+    "Son or daughter",
+    "1 generation too high: U is a child of P's daughter"
+   ]
+  ],
+  "method": "P and Q are married; their children are the daughter R and the son S. R is married to T, and U is their child. U is the child of P's daughter. No clue gives the sex of U.",
+  "set": "S2",
+  "no": 43,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Nephew or niece",
+   "B": "Granddaughter",
+   "C": "Grandson",
+   "D": "Grandson or granddaughter",
+   "E": "Son or daughter"
+  },
+  "why": {
+   "A": "U is a nephew or niece of S, not of P",
+   "B": "the sex of U is not given",
+   "C": "the sex of U is not given",
+   "E": "1 generation too high: U is a child of P's daughter"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 2: wife's father",
+  "fmt": "relation words",
+  "stem": "How is P related to T?",
+  "correct": "Father-in-law",
+  "wrong": [
+   [
+    "Father",
+    "right generation, but P is related through a marriage, not in the direct line"
+   ],
+   [
+    "Uncle",
+    "right generation, but P is related through a marriage, not on a side branch"
+   ],
+   [
+    "Son-in-law",
+    "read the wrong way round, from T to P"
+   ],
+   [
+    "Brother-in-law",
+    "1 generation too low"
+   ]
+  ],
+  "method": "P and Q are married; their children are the daughter R and the son S. R is married to T, and U is their child. P is the father of T's wife.",
+  "set": "S2",
+  "no": 44,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Father",
+   "B": "Father-in-law",
+   "C": "Uncle",
+   "D": "Son-in-law",
+   "E": "Brother-in-law"
+  },
+  "why": {
+   "A": "right generation, but P is related through a marriage, not in the direct line",
+   "C": "right generation, but P is related through a marriage, not on a side branch",
+   "D": "read the wrong way round, from T to P",
+   "E": "1 generation too low"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 2: true statement",
+  "fmt": "statements",
+  "stem": "Which of the following statements is true?",
+  "correct": "R is the sister of S.",
+  "wrong": [
+   [
+    "S is the father of U.",
+    "the father of U is T; S is unmarried"
+   ],
+   [
+    "T is the brother of R.",
+    "T is the husband of R"
+   ],
+   [
+    "Q is the mother of T.",
+    "Q is the mother-in-law of T"
+   ],
+   [
+    "U is the niece of S.",
+    "U is the child of S's sister, but may be a boy"
+   ]
+  ],
+  "method": "P and Q are married; their children are the daughter R and the son S. R is married to T, and U is their child. R and S are the daughter and the son of Q.",
+  "set": "S2",
+  "no": 45,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "S is the father of U.",
+   "B": "Q is the mother of T.",
+   "C": "R is the sister of S.",
+   "D": "T is the brother of R.",
+   "E": "U is the niece of S."
+  },
+  "why": {
+   "A": "the father of U is T; S is unmarried",
+   "B": "Q is the mother-in-law of T",
+   "D": "T is the husband of R",
+   "E": "U is the child of S's sister, but may be a boy"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 3: brother's wife",
+  "fmt": "relation words",
+  "stem": "How is Y related to X?",
+  "correct": "Sister-in-law",
+  "wrong": [
+   [
+    "Sister",
+    "right generation, but Y is related through a marriage, not a child of the same parents"
+   ],
+   [
+    "Aunt",
+    "1 generation too high"
+   ],
+   [
+    "Mother-in-law",
+    "1 generation too high"
+   ],
+   [
+    "Cousin",
+    "right generation, but Y is related through a marriage, not on a side branch"
+   ]
+  ],
+  "method": "Z (writer) is the mother of V (chef) and X (lawyer). V is married to Y (nurse); their children are U (driver, boy) and W (student, girl). Y is the wife of X's brother V.",
+  "set": "S3",
+  "no": 46,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "Aunt",
+   "B": "Sister-in-law",
+   "C": "Sister",
+   "D": "Cousin",
+   "E": "Mother-in-law"
+  },
+  "why": {
+   "A": "1 generation too high",
+   "C": "right generation, but Y is related through a marriage, not a child of the same parents",
+   "D": "right generation, but Y is related through a marriage, not on a side branch",
+   "E": "1 generation too high"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 3: job",
+  "fmt": "names",
+  "stem": "Who is the student?",
+  "correct": "W",
+  "wrong": [
+   [
+    "U",
+    "clue 11 rules U out"
+   ],
+   [
+    "X",
+    "X is the aunt of the student, so X is the lawyer"
+   ],
+   [
+    "V",
+    "V is the chef, the father of the driver"
+   ],
+   [
+    "Z",
+    "nobody in the family is Z's aunt"
+   ]
+  ],
+  "method": "Z (writer) is the mother of V (chef) and X (lawyer). V is married to Y (nurse); their children are U (driver, boy) and W (student, girl). The lawyer X is the aunt of U and W. U is not the student, so W is.",
+  "set": "S3",
+  "no": 47,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "W",
+   "B": "V",
+   "C": "Z",
+   "D": "U",
+   "E": "X"
+  },
+  "why": {
+   "B": "V is the chef, the father of the driver",
+   "C": "nobody in the family is Z's aunt",
+   "D": "clue 11 rules U out",
+   "E": "X is the aunt of the student, so X is the lawyer"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 3: father's sister",
+  "fmt": "relation words",
+  "stem": "How is X related to U?",
+  "correct": "Paternal aunt",
+  "wrong": [
+   [
+    "Maternal aunt",
+    "wrong side of the family: the link goes through the father"
+   ],
+   [
+    "Mother",
+    "right generation, but X is on a side branch, not in the direct line"
+   ],
+   [
+    "Sister",
+    "1 generation too low"
+   ],
+   [
+    "Grandmother",
+    "1 generation too high"
+   ]
+  ],
+  "method": "Z (writer) is the mother of V (chef) and X (lawyer). V is married to Y (nurse); their children are U (driver, boy) and W (student, girl). X is the sister of U's father V.",
+  "set": "S3",
+  "no": 48,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Grandmother",
+   "B": "Mother",
+   "C": "Sister",
+   "D": "Paternal aunt",
+   "E": "Maternal aunt"
+  },
+  "why": {
+   "A": "1 generation too high",
+   "B": "right generation, but X is on a side branch, not in the direct line",
+   "C": "1 generation too low",
+   "E": "wrong side of the family: the link goes through the father"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 3: job left over",
+  "fmt": "professions",
+  "stem": "What is the profession of Z?",
+  "correct": "Writer",
+  "wrong": [
+   [
+    "Lawyer",
+    "the lawyer is the aunt of the student: X"
+   ],
+   [
+    "Chef",
+    "the chef is a father: V"
+   ],
+   [
+    "Nurse",
+    "Y is the nurse by clue 8"
+   ],
+   [
+    "Driver",
+    "the driver is the child of the chef: U"
+   ]
+  ],
+  "method": "Z (writer) is the mother of V (chef) and X (lawyer). V is married to Y (nurse); their children are U (driver, boy) and W (student, girl). The other five jobs are taken, so Z is the writer.",
+  "set": "S3",
+  "no": 49,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "Writer",
+   "B": "Driver",
+   "C": "Chef",
+   "D": "Lawyer",
+   "E": "Nurse"
+  },
+  "why": {
+   "B": "the driver is the child of the chef: U",
+   "C": "the chef is a father: V",
+   "D": "the lawyer is the aunt of the student: X",
+   "E": "Y is the nurse by clue 8"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "family set 3: count of men",
+  "fmt": "numbers",
+  "stem": "How many men are there in the family?",
+  "correct": "2",
+  "wrong": [
+   [
+    "1",
+    "counts V only and forgets his son U"
+   ],
+   [
+    "3",
+    "takes W or X as a man; W is a niece and X is a woman"
+   ],
+   [
+    "4",
+    "gives the number of women"
+   ],
+   [
+    "5",
+    "counts everybody except the widow"
+   ]
+  ],
+  "method": "Z (writer) is the mother of V (chef) and X (lawyer). V is married to Y (nurse); their children are U (driver, boy) and W (student, girl). Men: V and U.",
+  "set": "S3",
+  "no": 50,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "1",
+   "B": "5",
+   "C": "2",
+   "D": "4",
+   "E": "3"
+  },
+  "why": {
+   "A": "counts V only and forgets his son U",
+   "B": "counts everybody except the widow",
+   "D": "gives the number of women",
+   "E": "takes W or X as a man; W is a niece and X is a woman"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two 'only' words: the husband",
+  "fmt": "relation words",
+  "stem": "Pointing to a boy, a lady said, \"The only brother of my husband's only sister is the father of this boy.\" How is the boy related to the lady?",
+  "correct": "Son",
+  "wrong": [
+   [
+    "Nephew",
+    "right generation, but the boy is in the direct line, not on a side branch"
+   ],
+   [
+    "Grandson",
+    "1 generation too low"
+   ],
+   [
+    "Brother-in-law",
+    "1 generation too high"
+   ],
+   [
+    "Cousin",
+    "1 generation too high"
+   ]
+  ],
+  "method": "The only brother of her husband's only sister is her husband. The boy is their son, not a nephew.",
+  "set": null,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "Brother-in-law",
+   "B": "Cousin",
+   "C": "Nephew",
+   "D": "Son",
+   "E": "Grandson"
+  },
+  "why": {
+   "A": "1 generation too high",
+   "B": "1 generation too high",
+   "C": "right generation, but the boy is in the direct line, not on a side branch",
+   "E": "1 generation too low"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "coded: choose the expression (four persons)",
+  "fmt": "coded expressions",
+  "stem": "'A @ B' means A is the son of B, 'A # B' means A is the wife of B, 'A & B' means A is the brother of B, and 'A % B' means A is the mother of B. Which of the following means that P is the grandmother of S?",
+  "correct": "P % Q & R % S",
+  "wrong": [
+   [
+    "P # Q @ R % S",
+    "here P is the wife of a son of S's mother"
+   ],
+   [
+    "P % Q # R @ S",
+    "here P is the mother of S's daughter-in-law"
+   ],
+   [
+    "P % Q @ R & S",
+    "here P is the wife of S's brother R, a sister-in-law"
+   ],
+   [
+    "P & Q % R & S",
+    "here P is the brother of S's mother, an uncle"
+   ]
+  ],
+  "method": "P % Q & R: P is the mother of Q, and Q is R's brother, so P is also R's mother. R % S: R is the mother of S. So P is S's grandmother.",
+  "set": null,
+  "no": 52,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "P % Q @ R & S",
+   "B": "P # Q @ R % S",
+   "C": "P % Q # R @ S",
+   "D": "P & Q % R & S",
+   "E": "P % Q & R % S"
+  },
+  "why": {
+   "A": "here P is the wife of S's brother R, a sister-in-law",
+   "B": "here P is the wife of a son of S's mother",
+   "C": "here P is the mother of S's daughter-in-law",
+   "D": "here P is the brother of S's mother, an uncle"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "not determined: only son-in-law",
+  "fmt": "relation words",
+  "stem": "Pointing to a lady, a boy said, \"My father is her mother's only son-in-law.\" How is the lady related to the boy?",
+  "correct": "Cannot be determined",
+  "wrong": [
+   [
+    "Mother",
+    "true only if the lady herself is the wife of that son-in-law"
+   ],
+   [
+    "Aunt",
+    "true only if the son-in-law is the husband of her sister"
+   ],
+   [
+    "Grandmother",
+    "the boy's grandmother is the lady's mother"
+   ],
+   [
+    "Sister",
+    "1 generation too low: her mother is the boy's grandmother"
+   ]
+  ],
+  "method": "The son-in-law is the husband of the lady or of her sister. In the first case she is the boy's mother, in the second his aunt.",
+  "set": null,
+  "no": 53,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "Mother",
+   "B": "Aunt",
+   "C": "Grandmother",
+   "D": "Cannot be determined",
+   "E": "Sister"
+  },
+  "why": {
+   "A": "true only if the lady herself is the wife of that son-in-law",
+   "B": "true only if the son-in-law is the husband of her sister",
+   "C": "the boy's grandmother is the lady's mother",
+   "E": "1 generation too low: her mother is the boy's grandmother"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two 'only' words: the speaker himself",
+  "fmt": "relation words",
+  "stem": "Introducing a woman, a man said, \"My only sister's only brother is this woman's husband.\" How is the woman related to the man?",
+  "correct": "Wife",
+  "wrong": [
+   [
+    "Sister-in-law",
+    "right generation, but the woman is the spouse, not related through a marriage"
+   ],
+   [
+    "Sister",
+    "right generation, but the woman is the spouse, not a child of the same parents"
+   ],
+   [
+    "Cousin",
+    "right generation, but the woman is the spouse, not on a side branch"
+   ],
+   [
+    "Daughter-in-law",
+    "1 generation too low"
+   ]
+  ],
+  "method": "The only brother of his only sister is the man himself. So the woman is his own wife, not his brother's wife.",
+  "set": null,
+  "no": 54,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "Sister",
+   "B": "Daughter-in-law",
+   "C": "Wife",
+   "D": "Sister-in-law",
+   "E": "Cousin"
+  },
+  "why": {
+   "A": "right generation, but the woman is the spouse, not a child of the same parents",
+   "B": "1 generation too low",
+   "D": "right generation, but the woman is the spouse, not related through a marriage",
+   "E": "right generation, but the woman is the spouse, not on a side branch"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "long chain: one marriage must be deduced",
+  "fmt": "relation words",
+  "stem": "F is the only son-in-law of G. H is the only child of G. E is the daughter of F. J is the brother of F. How is H related to J?",
+  "correct": "Sister-in-law",
+  "wrong": [
+   [
+    "Sister",
+    "right generation, but H is related through a marriage, not a child of the same parents"
+   ],
+   [
+    "Wife",
+    "right generation, but H is related through a marriage, not the spouse"
+   ],
+   [
+    "Niece",
+    "1 generation too low"
+   ],
+   [
+    "Brother-in-law",
+    "H is female"
+   ]
+  ],
+  "method": "G has one child H and a son-in-law F, so H is a woman and the wife of F. J is F's brother, so H is his sister-in-law.",
+  "set": null,
+  "no": 55,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "Niece",
+   "B": "Sister-in-law",
+   "C": "Wife",
+   "D": "Sister",
+   "E": "Brother-in-law"
+  },
+  "why": {
+   "A": "1 generation too low",
+   "C": "right generation, but H is related through a marriage, not the spouse",
+   "D": "right generation, but H is related through a marriage, not a child of the same parents",
+   "E": "H is female"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "family set 4: wife's brother's son",
+  "fmt": "relation words",
+  "stem": "How is V related to P?",
+  "correct": "Nephew",
+  "wrong": [
+   [
+    "Son",
+    "right generation, but V is on a side branch, not in the direct line"
+   ],
+   [
+    "Cousin",
+    "1 generation too high"
+   ],
+   [
+    "Uncle",
+    "read the wrong way round, from P to V"
+   ],
+   [
+    "Brother-in-law",
+    "1 generation too high"
+   ]
+  ],
+  "method": "H (doctor) and K (lawyer) have a daughter L (chef) and a son R (teacher). L is married to P (pilot); their daughter is T (student). R is married to S (singer); their son is V (engineer). V is the son of the brother of P's wife.",
+  "set": "S4",
+  "no": 56,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "Uncle",
+   "B": "Son",
+   "C": "Nephew",
+   "D": "Cousin",
+   "E": "Brother-in-law"
+  },
+  "why": {
+   "A": "read the wrong way round, from P to V",
+   "B": "right generation, but V is on a side branch, not in the direct line",
+   "D": "1 generation too high",
+   "E": "1 generation too high"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "family set 4: job by elimination",
+  "fmt": "names",
+  "stem": "Who is the teacher?",
+  "correct": "R",
+  "wrong": [
+   [
+    "T",
+    "the teacher is an uncle, and T is a niece"
+   ],
+   [
+    "P",
+    "P is the brother-in-law of R, so P is the pilot"
+   ],
+   [
+    "S",
+    "S is the mother of V, so S is the singer"
+   ],
+   [
+    "L",
+    "L is the sister of R, so L is the chef"
+   ]
+  ],
+  "method": "H (doctor) and K (lawyer) have a daughter L (chef) and a son R (teacher). L is married to P (pilot); their daughter is T (student). R is married to S (singer); their son is V (engineer). Only R and T are left for teacher and student. The teacher is an uncle, so he is R.",
+  "set": "S4",
+  "no": 57,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "R",
+   "B": "T",
+   "C": "S",
+   "D": "L",
+   "E": "P"
+  },
+  "why": {
+   "B": "the teacher is an uncle, and T is a niece",
+   "C": "S is the mother of V, so S is the singer",
+   "D": "L is the sister of R, so L is the chef",
+   "E": "P is the brother-in-law of R, so P is the pilot"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "family set 4: children of brother and sister",
+  "fmt": "relation words",
+  "stem": "How is T related to V?",
+  "correct": "Cousin",
+  "wrong": [
+   [
+    "Sister",
+    "right generation, but T is L's child and V is R's child"
+   ],
+   [
+    "Niece",
+    "1 generation too low: T is the niece of R and S"
+   ],
+   [
+    "Aunt",
+    "1 generation too high"
+   ],
+   [
+    "Sister-in-law",
+    "right generation, but the link is by blood through L and R"
+   ]
+  ],
+  "method": "H (doctor) and K (lawyer) have a daughter L (chef) and a son R (teacher). L is married to P (pilot); their daughter is T (student). R is married to S (singer); their son is V (engineer). Their parents L and R are sister and brother.",
+  "set": "S4",
+  "no": 58,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "Sister",
+   "B": "Sister-in-law",
+   "C": "Niece",
+   "D": "Aunt",
+   "E": "Cousin"
+  },
+  "why": {
+   "A": "right generation, but T is L's child and V is R's child",
+   "B": "right generation, but the link is by blood through L and R",
+   "C": "1 generation too low: T is the niece of R and S",
+   "D": "1 generation too high"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "family set 4: group of women",
+  "fmt": "groups of names",
+  "stem": "Which of the following groups has only women?",
+  "correct": "K, S and T",
+  "wrong": [
+   [
+    "K, L and V",
+    "V is the engineer, the son of R"
+   ],
+   [
+    "L, S and P",
+    "P is a son-in-law, so a man"
+   ],
+   [
+    "H, L and T",
+    "H is the husband of K, the grandmother"
+   ],
+   [
+    "R, S and K",
+    "R is the only son of K"
+   ]
+  ],
+  "method": "H (doctor) and K (lawyer) have a daughter L (chef) and a son R (teacher). L is married to P (pilot); their daughter is T (student). R is married to S (singer); their son is V (engineer). Women: K, L, S and T.",
+  "set": "S4",
+  "no": 59,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "L, S and P",
+   "B": "H, L and T",
+   "C": "R, S and K",
+   "D": "K, L and V",
+   "E": "K, S and T"
+  },
+  "why": {
+   "A": "P is a son-in-law, so a man",
+   "B": "H is the husband of K, the grandmother",
+   "C": "R is the only son of K",
+   "D": "V is the engineer, the son of R"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "family set 4: true statement",
+  "fmt": "statements",
+  "stem": "Which of the following statements is true?",
+  "correct": "The chef is the sister-in-law of the singer.",
+  "wrong": [
+   [
+    "The doctor is the father of the pilot.",
+    "the doctor H is the father-in-law of the pilot P"
+   ],
+   [
+    "The student is the daughter of the teacher.",
+    "the student T is the niece of the teacher R"
+   ],
+   [
+    "The lawyer is the mother of the singer.",
+    "the lawyer K is the mother-in-law of the singer S"
+   ],
+   [
+    "The pilot is the uncle of the student.",
+    "the pilot P is the father of the student T"
+   ]
+  ],
+  "method": "H (doctor) and K (lawyer) have a daughter L (chef) and a son R (teacher). L is married to P (pilot); their daughter is T (student). R is married to S (singer); their son is V (engineer). The chef L is the sister of R, and the singer S is R's wife.",
+  "set": "S4",
+  "no": 60,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "The student is the daughter of the teacher.",
+   "B": "The pilot is the uncle of the student.",
+   "C": "The lawyer is the mother of the singer.",
+   "D": "The chef is the sister-in-law of the singer.",
+   "E": "The doctor is the father of the pilot."
+  },
+  "why": {
+   "A": "the student T is the niece of the teacher R",
+   "B": "the pilot P is the father of the student T",
+   "C": "the lawyer K is the mother-in-law of the singer S",
+   "E": "the doctor H is the father-in-law of the pilot P"
+  }
+ }
+]

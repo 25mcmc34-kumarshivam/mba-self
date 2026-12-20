@@ -1,0 +1,47 @@
+{
+ "topic": "Blood Relation",
+ "slug": "Topic08_Blood_Relation",
+ "pdf": "Blood_Relation_60_Practice.pdf",
+ "pages": 22,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  6,
+  0.6,
+  56
+ ],
+ "sim_over": [],
+ "sim_raw": [
+  12,
+  0.755,
+  56
+ ],
+ "sim_raw_over": 24,
+ "frame": "the fixed exam wording around the statement ('Pointing to ..., a man said', 'How is ... related to ...?') is left out on both sides",
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "n_sets": 4,
+ "formats": {
+  "relation words": 46,
+  "numbers": 3,
+  "coded expressions": 3,
+  "names": 3,
+  "pairs of names": 1,
+  "statements": 2,
+  "professions": 1,
+  "groups of names": 1
+ }
+}

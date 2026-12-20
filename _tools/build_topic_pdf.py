@@ -4,7 +4,8 @@ import sys, os, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pdfkit import *
 from reportlab.platypus import CondPageBreak
-from topics_qa import BY_NAME
+import importlib
+BY_NAME = importlib.import_module(os.environ.get('TOPICS', 'topics_qa')).BY_NAME
 from collections import Counter
 
 folder, jname, topic, paper, pdfname = sys.argv[1:6]
@@ -41,7 +42,7 @@ st = [Spacer(1, 10*mm), P(f"Topic {T['no']:02d} · {topic}", "title"), Spacer(1,
             [38, 142], header=False),
       PageBreak()]
 
-SEC = {"easy": ("Section A · Easy", "One formula, one step.", TIMES["easy"]), "medium": ("Section B · Medium", "CET level: same concepts and formats as the paper.", TIMES["medium"]),
+SEC = {"easy": ("Section A · Easy", META.get("easy_text", "One formula, one step."), TIMES["easy"]), "medium": ("Section B · Medium", "CET level: same concepts and formats as the paper.", TIMES["medium"]),
        "difficult": ("Section C · Difficult", "Two concepts or a hidden trap; harder than the paper.", TIMES["difficult"])}
 
 def set_block(sid):
@@ -56,7 +57,7 @@ cur_set = None
 
 def opts_block(q):
     o = q["options"]
-    short = all(len(v.replace("<frac>", "").replace("</frac>", "")) <= 11 for v in o.values())
+    short = all(len(v.replace("<frac>", "").replace("</frac>", "")) <= 11 and pdfmetrics.stringWidth(re.sub(r"<[^>]+>|[{}^]", "", v), ST["opt"].fontName, ST["opt"].fontSize) < 21.5*mm for v in o.values())
     if short:
         row = [Paragraph(mk(f"<b>({L})</b>&nbsp;&nbsp;{o[L]}"), ST["opt"]) for L in "ABCDE"]
         t = Table([row], colWidths=[33.4*mm]*5)
@@ -97,7 +98,7 @@ st.append(P("Sections: Q1–10 easy · Q11–50 medium · Q51–60 difficult.", 
 st += [Spacer(1, 6*mm), band("Explanations"), Spacer(1, 2*mm),
        P("Each explanation gives the correct method, then the mistake behind every wrong option.", "note"), Spacer(1, 2*mm)]
 for q in Q:
-    wrong = "<br/>".join(f"<b>({L})</b> {q['options'][L]}: {q['why'][L]}" for L in "ABCDE" if L != q["key"])
+    wrong = "<br/>".join(f"<b>({L})</b> {q['options'][L].rstrip('.')}: {q['why'][L]}" for L in "ABCDE" if L != q["key"])
     blk = [P(f"<b>Q{q['no']}</b> · <font color='#0f766e'><b>Answer ({q['key']}) {q['options'][q['key']]}</b></font> "
              f"<font color='#555555' size='8'>· {q['diff']} · {q['concept']}</font>", "body"),
            P(f"<b>Method:</b> {q['method']}", "small"),

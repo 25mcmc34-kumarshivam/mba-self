@@ -9,7 +9,7 @@ Syllabus used: `MAH_MBA_CET_Syllabus.pdf` (this folder). Maths has 24 topics; 'M
 | # | PDF | Status | Output folder |
 |---|---|---|---|
 | 1 | MBA CET 2024 Slot 1 Quantitative Aptitude (1).pdf | done (28 of 28 topic sets, QA passed; see QA_Report.md) | MBA CET 2024 Slot 1 Quantitative Aptitude (1)/ |
-| 2 | MBA CET 2024 Slot 1 Logical Reasoning (1).pdf | in progress (Steps 1-3 done, 0 of 22 topic sets) | MBA CET 2024 Slot 1 Logical Reasoning (1)/ |
+| 2 | MBA CET 2024 Slot 1 Logical Reasoning (1).pdf | in progress (Steps 1-3 done, 1 of 22 topic sets) | MBA CET 2024 Slot 1 Logical Reasoning (1)/ |
 | 3 | MBA CET 2024 Slot 1 Abstract Reasoning.pdf | done | MBA CET 2024 Slot 1 Abstract Reasoning/ |
 | 4 | MBA CET 2024 Slot 1 Verbal Ability.pdf | todo |  |
 | 5 | MBA CET 2024 Slot 2 Quantitative Aptitude (1).pdf | todo |  |
@@ -148,7 +148,7 @@ Topics = the syllabus Reasoning list without the four figure topics, which were 
 | Topic05_Coding_Decoding | 5 | todo |  |  |
 | Topic06_Pair_Formation | 0 | todo |  |  |
 | Topic07_Syllogism | 5 | todo |  |  |
-| Topic08_Blood_Relation | 10 | todo |  |  |
+| Topic08_Blood_Relation | 10 | done, QA passed | 60 (10/40/10) | Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf |
 | Topic09_Seating_Arrangement | 5 | todo |  |  |
 | Topic10_Puzzles | 7 | todo |  |  |
 | Topic11_Input_Output | 0 | todo |  |  |
@@ -166,4 +166,4 @@ Topics = the syllabus Reasoning list without the four figure topics, which were 
 
 ## Resume point
 
-PDF #1 and PDF #3 done. PDF #2 (Logical Reasoning): Steps 1-3 done, no topic set built yet. Next: the first LR topic set (Steps 4-6), then one at a time. LR tools: _tools/pyq_2024_s1_lr.py, verify_pyq_2024_s1_lr.py, topics_lr.py, build_lr_docs.py; set tools: qengine.py, run_topic.py, build_topic_pdf.py; a mark script for LR is still to be written (mark.py and mark_ar.py serve QA and AR).
+PDF #1 and PDF #3 done. PDF #2 (Logical Reasoning): Steps 1-3 done, 1 of 22 topic sets done (Blood Relation). Next: one topic at a time, the rows marked todo in the table above. LR set tools: gen_<topic>.py (questions + solve()), run_lr.py <gen> (build and QA), mark_lr.py <no> <notes> (report and checklist), kin.py (kinship solver).

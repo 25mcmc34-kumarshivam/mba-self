@@ -19,3 +19,18 @@ Misprints and weak points in the paper (no key is affected):
 - Q56 has no direction line. The printed page number 7 appears twice.
 
 Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed as images.
+
+## Topic08_Blood_Relation
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF |
+| 2. Template check (digits → #) | max 2 questions with the same wording |
+| 3. Similarity to all 75 PYQs | max 0.6 (Q6 vs PYQ Q56); none over 0.60. With the frame included: max 0.755 (Q12 vs PYQ Q56), 24 questions over 0.60 because the frame itself is the same. Frame: the fixed exam wording around the statement ('Pointing to ..., a man said', 'How is ... related to ...?') is left out on both sides |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 22 pages viewed as images |
+
+- 40 single questions and 4 family sets of 5. The questions were written by hand; `kin.py` reads the printed English, lists every family that fits and accepts an answer only if it holds in all of them.
+- Found and fixed while building: 19 statements were too close to PYQs (the worst was one word away from PYQ Q56) and were reworded; the solver missed cases where an unnamed parent is the speaker, so it was corrected and all 60 were solved again.
+- Limit of gate 1: the solver uses the same conventions as the set (a couple is one man and one woman, children belong to both, no second marriages).
+- This paper asked no coded relations, letter chains or 'Cannot be determined'; those questions follow the syllabus.

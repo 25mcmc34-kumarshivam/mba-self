@@ -1,0 +1,35 @@
+{
+ "pattern": "2024 Slot 1 LR: pointing and introducing statements, one short statement, and family sets with jobs and five questions each. Chains of letters, coded relations and 'Cannot be determined' come from the syllabus; this paper did not ask them. A couple is one man and one woman, and children belong to both.",
+ "times": {
+  "easy": 25,
+  "medium": 45,
+  "difficult": 75
+ },
+ "sets": {
+  "S1": {
+   "directions": "Study the information and answer the questions. There are six members in a family: A, B, C, D, E and F. They are, in some order, a doctor, a pilot, a teacher, a banker, a student and an artist.<br/>Clues:<br/>1. There are two married couples.<br/>2. C is the grandfather of D.<br/>3. E is the only son of F.<br/>4. A is the mother of B.<br/>5. D is the sister of B.<br/>6. The doctor is the mother of the pilot.<br/>7. A is the teacher.<br/>8. The student is the brother of the artist.",
+   "diff": "medium",
+   "first": 36,
+   "last": 40
+  },
+  "S2": {
+   "directions": "Study the information and answer the questions. There are six members in a family: P, Q, R, S, T and U.<br/>Clues:<br/>1. There are two married couples.<br/>2. Q has one son and one daughter.<br/>3. R is the daughter of P.<br/>4. S is unmarried.<br/>5. T is the son-in-law of Q.<br/>6. U is the child of T.<br/>7. P is a man.",
+   "diff": "medium",
+   "first": 41,
+   "last": 45
+  },
+  "S3": {
+   "directions": "Study the information and answer the questions. There are six members in a family: U, V, W, X, Y and Z. They are, in some order, a lawyer, a nurse, a chef, a writer, a student and a driver.<br/>Clues:<br/>1. There is only one married couple.<br/>2. Z is a widow.<br/>3. Z is the mother of V and X.<br/>4. Y is the daughter-in-law of Z.<br/>5. W is the niece of X.<br/>6. U is the brother of W.<br/>7. X is a woman.<br/>8. Y is the nurse.<br/>9. The lawyer is the aunt of the student.<br/>10. The chef is the father of the driver.<br/>11. U is not the student.",
+   "diff": "medium",
+   "first": 46,
+   "last": 50
+  },
+  "S4": {
+   "directions": "Study the information and answer the questions. There are eight members in a family: H, K, L, P, R, S, T and V. They are, in some order, a doctor, a lawyer, a chef, a pilot, a teacher, a singer, a student and an engineer.<br/>Clues:<br/>1. There are three married couples.<br/>2. K is the grandmother of T and V.<br/>3. P is the son-in-law of H.<br/>4. L is the mother of T.<br/>5. S is the aunt of T.<br/>6. R is the only son of K.<br/>7. T is the niece of S.<br/>8. H is the doctor.<br/>9. The lawyer is married to the doctor.<br/>10. The chef is the sister of R.<br/>11. The singer is the mother of V.<br/>12. The pilot is the brother-in-law of R.<br/>13. The engineer is the son of R.<br/>14. The teacher is the uncle of the student.",
+   "diff": "difficult",
+   "first": 56,
+   "last": 60
+  }
+ },
+ "easy_text": "One or two links, read once."
+}
