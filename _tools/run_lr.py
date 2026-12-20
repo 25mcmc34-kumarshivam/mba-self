@@ -13,7 +13,7 @@ if hasattr(M, "KIT"): M.Q, M.SETS = M.KIT.Q, M.KIT.SETS; assert not M.KIT.ERR, M
 seed = int(sys.argv[2]) if len(sys.argv) > 2 else 2024
 T = BY_NAME[M.NAME]; folder = os.path.join(HERE, "..", PAPER, T["slug"]); W = os.path.join(folder, "_work"); os.makedirs(W, exist_ok=True)
 TIMES = getattr(M, "TIMES", {"easy": 25, "medium": 45, "difficult": 75}); DS = ("easy", "medium", "difficult")
-plain = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"[\^_]\{(.*?)\}", r"\1", s)).replace("&nbsp;", " ")).strip()
+plain = lambda s: re.sub(r"\s+", " ", re.sub(r"</?[A-Za-z][^>]*>", " ", re.sub(r"[\^_]\{(.*?)\}", r"\1", s)).replace("&nbsp;", " ")).strip()
 norm = lambda s: re.sub(r"\s+", "", plain(s)).lower()          # symbols count too
 cnt = Counter(q["diff"] for q in M.Q); assert cnt == {"easy": 10, "medium": 40, "difficult": 10}, cnt
 assert max(Counter(q["concept"] for q in M.Q).values()) <= 2, Counter(q["concept"] for q in M.Q).most_common(4)

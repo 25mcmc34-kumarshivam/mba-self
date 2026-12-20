@@ -237,3 +237,16 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 - 30 question forms: weekdays after days, months and years, leap years, same calendar, dates, angles, mirror time, hands together, wrong clocks, striking clock.
 - Weekdays are checked with the Python calendar; hand positions by running the clock in steps of 1/11 minute.
 - While building, an older tool file of the QA Clock set (gen_clock.py) was overwritten for a few minutes and then restored from git; no PDF was touched. The tool of this set is gen_lclock.py.
+
+## Topic06_Pair_Formation
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF; for every two letters it lists the letters between them in the word and in the alphabet and compares the two lists by length; changes of the word are carried out letter by letter |
+| 2. Template check (by rule, because the wording is fixed) | max 2 questions per rule |
+| 3. Similarity to all 75 PYQs | max 0.387 (Q1 vs PYQ Q72); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 16 pages viewed as images |
+
+- No pattern in this paper: the 2024 Slot 1 paper did not ask this topic; the set follows the usual CET form.
+- 30 question forms: both directions, one direction, digits, only consonants, sorted or changed words, finding the pair. Words have no repeated letter, so every count is clear.

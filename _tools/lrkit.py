@@ -5,7 +5,7 @@ rule(): solver for one wording; it gets the regex match on the text printed in t
 import re, random
 FULL = {"E": "easy", "M": "medium", "D": "difficult"}
 def clean(t):
-    t = re.sub(r"<[^>]+>", " ", re.sub(r"[\^_]\{(.*?)\}", r"\1", str(t))).replace("&nbsp;", " ").replace("“", '"').replace("”", '"').replace("’", "'").replace("‘", "'")
+    t = re.sub(r"</?[A-Za-z][^>]*>", " ", re.sub(r"[\^_]\{(.*?)\}", r"\1", str(t))).replace("&nbsp;", " ").replace("“", '"').replace("”", '"').replace("’", "'").replace("‘", "'")
     return re.sub(r"\s+", " ", t).strip()
 def val(t): return re.sub(r"\s+", "", clean(t)).lower().rstrip(".").replace("−", "-")
 class Kit:

@@ -1,0 +1,45 @@
+{
+ "topic": "Pair Formation",
+ "slug": "Topic06_Pair_Formation",
+ "pdf": "Pair_Formation_60_Practice.pdf",
+ "pages": 16,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  1,
+  0.387,
+  72
+ ],
+ "sim_over": [],
+ "sim_raw": [
+  22,
+  0.443,
+  24
+ ],
+ "sim_raw_over": 0,
+ "frame": "",
+ "rulewise": true,
+ "solver": "The solver gets only the text read back from the final PDF; for every two letters it lists the letters between them in the word and in the alphabet and compares the two lists by length; changes of the word are carried out letter by letter",
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "n_sets": 0,
+ "formats": {
+  "number words": 50,
+  "words": 4,
+  "letter pairs": 4,
+  "numbers": 2
+ }
+}

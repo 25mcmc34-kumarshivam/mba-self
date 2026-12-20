@@ -51,6 +51,7 @@ def mk(s):
     if s is None: return ""
     s = str(s)
     s = re.sub(r"&(?!#?\w+;)", "&amp;", s)
+    s = re.sub(r"<(?!/?[A-Za-z])", "&lt;", s)          # a sign, not a tag
     s = re.sub(r"<frac>\s*([^/<]+?)\s*/\s*([^<]+?)\s*</frac>",
                lambda m: f"<super rise='3.2' size='75%'>{m[1]}</super>\u2044<sub rise='1.6' size='75%'>{m[2]}</sub>", s)
     s = re.sub(r"\^\{([^}]*)\}", r"<super>\1</super>", s)

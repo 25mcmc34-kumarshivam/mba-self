@@ -155,6 +155,21 @@ for n, k in ((1, 2), (2, 1)):
     w = word(lambda w: len(g2(w, k)) == n and len(prs(w)) > n, 7, 11); ask("M", "pairs with a fixed number of letters between", f"How many pairs of letters of the word {w} have exactly {'two letters' if k == 2 else 'one letter'} between them in the word and also exactly {'two letters' if k == 2 else 'one letter'} between them in the alphabet, in either direction?", n, f"All pairs with equal distance: {show(prs(w))}. With {k} between: {show(g2(w, k))}.", [(len(prs(w)), "counts pairs with any distance")])
 @K.rule(r"How many pairs of letters of the word (\w+) have exactly (two|one) letters? between them in the word and also")
 def _(m, o, d, x): k = {"two": 2, "one": 1}[m[2]]; return num(sum(gap(m[1][i], m[1][i+k+1]) == k for i in range(len(m[1])-k-1)))
+cp = lambda w: "".join(c if isv(c) else nx(c, -1) for c in w)
+for n in (1, 3):
+    w = word(lambda w: len(prs(cp(w))) == n and len(prs(w)) != n and len(set(cp(w))) == len(w), 6, 9); c = cp(w); ask("M", "pairs after a change of the consonants", f"In the word {w} every consonant is replaced by the letter just before it in the alphabet and the vowels are kept. Counting {BOTH}, how many pairs of letters are now as far apart as in the alphabet?", n, f"{w} becomes {c}. Pairs: {show(prs(c))}.", [(len(prs(w)), "counts the pairs of the old word"), (len(prs(c, "fwd")), "counts forwards only")])
+@K.rule(r"In the word (\w+) every consonant is replaced by the letter just before it")
+def _(m, o, d, x): return num(count(re.sub(r"[^AEIOU]", lambda z: AZ[AZ.find(z[0])-1], m[1]))[0])
+mv = lambda t: t[2:]+t[:2]
+for n in (2, 3):
+    t = number(lambda t: len(prs(mv(t))) == n and len(prs(t)) != n, 7); c = mv(t); ask("M", "pairs of digits after a move", f"The first two digits of the number {t} are moved to the end without changing their order. How many pairs of digits in the new number have as many digits between them as in the row 1 to 9, {BOTH}?", n, f"{t} becomes {c}. Pairs: {show(prs(c))}.", [(len(prs(t)), "counts the pairs of the old number"), (len(prs(c, "fwd")), "counts forwards only")])
+@K.rule(r"The first two digits of the number (\d+) are moved to the end")
+def _(m, o, d, x): l = list(m[1]); l.append(l.pop(0)); l.append(l.pop(0)); return num(count("".join(l))[0])
+vc = lambda w: "".join(sorted(c for c in w if isv(c)))+"".join(sorted(c for c in w if not isv(c))); kp = lambda w: [a for a, b in zip(w, vc(w)) if a == b]
+for n in (1, 2):
+    w = word(lambda w: len(kp(w)) == n and len(stay(w)) != n, 6, 9); ask("M", "vowels first, then consonants", f"The vowels of the word {w} are written first in the order of the alphabet, and then the consonants in the order of the alphabet. For how many letters is the place the same as in the word?", n, f"{w} becomes {vc(w)}. Same place: {', '.join(kp(w))}.", [(len(stay(w)), "arranges all letters together")])
+@K.rule(r"The vowels of the word (\w+) are written first in the order of the alphabet")
+def _(m, o, d, x): b = sorted(m[1], key=lambda c: (c not in "AEIOU", c)); return num(sum(p == q for p, q in zip(m[1], b)))
 # ---- difficult
 srt = lambda w: "".join(sorted(w))
 for n in (3, 4):
