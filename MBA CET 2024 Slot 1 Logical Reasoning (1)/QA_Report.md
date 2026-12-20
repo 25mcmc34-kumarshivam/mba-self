@@ -279,3 +279,17 @@ Rendered pages checked: all 14 transcription pages and 6 analysis pages viewed a
 - No pattern in this paper: the 2024 Slot 1 paper did not ask this topic; the set follows the usual CET forms.
 - 30 question forms: coded signs, exchanged signs, exchanged numbers, signs in gaps, true and false equations, new operations, finding the code from examples.
 - The generator works with exact fractions; the solver has its own parser. Where a pair or a row of signs is asked, all options are tried.
+
+## Topic11_Input_Output
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the text read back from the final PDF; it tests about 70 rules on the printed example, keeps those that give every printed step, and builds the steps of the new input by a closed formula; all rules that fit the example must give the same answer |
+| 2. Template check (digits → #) | max 2 questions with the same wording |
+| 3. Similarity to all 75 PYQs | max 0.33 (Q14 vs PYQ Q73); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 22 pages viewed as images |
+
+- No pattern in this paper: the 2024 Slot 1 paper did not ask this topic; the set follows the usual CET form.
+- 12 machines with 5 questions each: words, numbers and mixed lines; one or two items a step; left end, right end, both ends, exchange of two items, steps that also change the numbers.
+- The example fixes the rule: about 70 rules were tested on each example, and all that fit it give the same steps for the new input.

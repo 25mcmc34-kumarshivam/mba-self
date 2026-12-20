@@ -1,0 +1,2762 @@
+[
+ {
+  "diff": "easy",
+  "concept": "words from A to Z: a full step",
+  "fmt": "lines",
+  "stem": "Which line is step II of the new input?",
+  "correct": "computer market tree plant orange silver",
+  "wrong": [
+   [
+    "computer market orange tree plant silver",
+    "this is step III"
+   ],
+   [
+    "computer tree plant market orange silver",
+    "this is step I"
+   ],
+   [
+    "computer market plant tree orange silver",
+    "exchanges two items instead of shifting the line"
+   ],
+   [
+    "computer market tree orange plant silver",
+    "plant and orange stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the next word in the order of the dictionary goes to the left, the others move on. Steps: I: computer tree plant market orange silver; II: computer market tree plant orange silver; III: computer market orange tree plant silver; IV: computer market orange plant tree silver; V: computer market orange plant silver tree.",
+  "set": "S1",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "computer market tree plant orange silver",
+   "B": "computer market orange tree plant silver",
+   "C": "computer market tree orange plant silver",
+   "D": "computer tree plant market orange silver",
+   "E": "computer market plant tree orange silver"
+  },
+  "why": {
+   "B": "this is step III",
+   "C": "plant and orange stand in the wrong order",
+   "D": "this is step I",
+   "E": "exchanges two items instead of shifting the line"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "words from A to Z: item at a place",
+  "fmt": "items",
+  "stem": "Which word is third from the right in step III?",
+  "correct": "tree",
+  "wrong": [
+   [
+    "orange",
+    "counts from the left"
+   ],
+   [
+    "plant",
+    "reads step II"
+   ],
+   [
+    "computer",
+    "reads the input"
+   ],
+   [
+    "market",
+    "stands in another place"
+   ]
+  ],
+  "method": "Rule: in each step the next word in the order of the dictionary goes to the left, the others move on. Step III: computer market orange tree plant silver.",
+  "set": "S1",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "plant",
+   "B": "market",
+   "C": "computer",
+   "D": "orange",
+   "E": "tree"
+  },
+  "why": {
+   "A": "reads step II",
+   "B": "stands in another place",
+   "C": "reads the input",
+   "D": "counts from the left"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "words from A to Z: number of steps",
+  "fmt": "numbers",
+  "stem": "How many steps are needed to complete the arrangement?",
+  "correct": "5",
+  "wrong": [
+   [
+    "6",
+    "counts the input or an empty step"
+   ],
+   [
+    "4",
+    "stops one step too early"
+   ],
+   [
+    "7",
+    "counts two steps too many"
+   ],
+   [
+    "3",
+    "stops two steps too early"
+   ]
+  ],
+  "method": "Rule: in each step the next word in the order of the dictionary goes to the left, the others move on. Steps: I: computer tree plant market orange silver; II: computer market tree plant orange silver; III: computer market orange tree plant silver; IV: computer market orange plant tree silver; V: computer market orange plant silver tree. So 5 steps.",
+  "set": "S1",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "3",
+   "B": "4",
+   "C": "5",
+   "D": "6",
+   "E": "7"
+  },
+  "why": {
+   "A": "stops two steps too early",
+   "B": "stops one step too early",
+   "D": "counts the input or an empty step",
+   "E": "counts two steps too many"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "words from A to Z: number of a given line",
+  "fmt": "steps",
+  "stem": "'computer market orange tree plant silver': which step of the new input is this?",
+  "correct": "Step III",
+  "wrong": [
+   [
+    "Step II",
+    "gives 'computer market tree plant orange silver'"
+   ],
+   [
+    "Step IV",
+    "gives 'computer market orange plant tree silver'"
+   ],
+   [
+    "Step I",
+    "gives 'computer tree plant market orange silver'"
+   ],
+   [
+    "Step V",
+    "gives 'computer market orange plant silver tree'"
+   ]
+  ],
+  "method": "Rule: in each step the next word in the order of the dictionary goes to the left, the others move on. Steps: I: computer tree plant market orange silver; II: computer market tree plant orange silver; III: computer market orange tree plant silver; IV: computer market orange plant tree silver; V: computer market orange plant silver tree.",
+  "set": "S1",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "Step II",
+   "B": "Step IV",
+   "C": "Step I",
+   "D": "Step III",
+   "E": "Step V"
+  },
+  "why": {
+   "A": "gives 'computer market tree plant orange silver'",
+   "B": "gives 'computer market orange plant tree silver'",
+   "C": "gives 'computer tree plant market orange silver'",
+   "E": "gives 'computer market orange plant silver tree'"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "words from A to Z: place of an item",
+  "fmt": "places",
+  "stem": "In which place from the left is 'plant' in step I?",
+  "correct": "3rd",
+  "wrong": [
+   [
+    "4th",
+    "counts from the right"
+   ],
+   [
+    "2nd",
+    "counts one place too few"
+   ],
+   [
+    "5th",
+    "counts two places too many"
+   ],
+   [
+    "1st",
+    "counts two places too few"
+   ]
+  ],
+  "method": "Rule: in each step the next word in the order of the dictionary goes to the left, the others move on. Step I: computer tree plant market orange silver.",
+  "set": "S1",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "3rd",
+   "B": "4th",
+   "C": "1st",
+   "D": "2nd",
+   "E": "5th"
+  },
+  "why": {
+   "B": "counts from the right",
+   "C": "counts two places too few",
+   "D": "counts one place too few",
+   "E": "counts two places too many"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "numbers from small to large: a full step",
+  "fmt": "lines",
+  "stem": "What does the machine give in step III?",
+  "correct": "16 21 42 53 78 49",
+  "wrong": [
+   [
+    "16 21 42 49 53 78",
+    "this is step IV"
+   ],
+   [
+    "16 21 53 42 78 49",
+    "this is step II"
+   ],
+   [
+    "16 21 42 53 49 78",
+    "78 and 49 stand in the wrong order"
+   ],
+   [
+    "21 16 42 53 78 49",
+    "16 and 21 stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the next smallest number goes to the left, the others move on. Steps: I: 16 53 42 78 49 21; II: 16 21 53 42 78 49; III: 16 21 42 53 78 49; IV: 16 21 42 49 53 78.",
+  "set": "S2",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "21 16 42 53 78 49",
+   "B": "16 21 42 49 53 78",
+   "C": "16 21 53 42 78 49",
+   "D": "16 21 42 53 78 49",
+   "E": "16 21 42 53 49 78"
+  },
+  "why": {
+   "A": "16 and 21 stand in the wrong order",
+   "B": "this is step IV",
+   "C": "this is step II",
+   "E": "78 and 49 stand in the wrong order"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "numbers from small to large: item at a place",
+  "fmt": "items",
+  "stem": "Which number stands fifth from the left end in step II?",
+  "correct": "78",
+  "wrong": [
+   [
+    "21",
+    "counts from the right"
+   ],
+   [
+    "49",
+    "reads step I"
+   ],
+   [
+    "42",
+    "one place too far to the left"
+   ],
+   [
+    "16",
+    "reads the input"
+   ]
+  ],
+  "method": "Rule: in each step the next smallest number goes to the left, the others move on. Step II: 16 21 53 42 78 49.",
+  "set": "S2",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "options": {
+   "A": "21",
+   "B": "49",
+   "C": "16",
+   "D": "42",
+   "E": "78"
+  },
+  "why": {
+   "A": "counts from the right",
+   "B": "reads step I",
+   "C": "reads the input",
+   "D": "one place too far to the left"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "numbers from small to large: calculation with two numbers",
+  "fmt": "numbers",
+  "stem": "What is the sum of the first and the sixth number from the left in step I?",
+  "correct": "37",
+  "wrong": [
+   [
+    "74",
+    "reads the input"
+   ],
+   [
+    "65",
+    "reads step II"
+   ],
+   [
+    "38",
+    "slip of 1"
+   ],
+   [
+    "36",
+    "slip of 1"
+   ]
+  ],
+  "method": "Rule: in each step the next smallest number goes to the left, the others move on. Step I: 16 53 42 78 49 21. 16 and 21: 37.",
+  "set": "S2",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "options": {
+   "A": "74",
+   "B": "65",
+   "C": "38",
+   "D": "37",
+   "E": "36"
+  },
+  "why": {
+   "A": "reads the input",
+   "B": "reads step II",
+   "C": "slip of 1",
+   "E": "slip of 1"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "numbers from small to large: last line",
+  "fmt": "lines",
+  "stem": "Give the finished line for the new input.",
+  "correct": "16 21 42 49 53 78",
+  "wrong": [
+   [
+    "16 21 42 53 78 49",
+    "this is step III"
+   ],
+   [
+    "16 21 42 53 49 78",
+    "49 and 53 stand in the wrong order"
+   ],
+   [
+    "21 16 42 49 53 78",
+    "16 and 21 stand in the wrong order"
+   ],
+   [
+    "16 21 42 49 78 53",
+    "53 and 78 stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the next smallest number goes to the left, the others move on. Steps: I: 16 53 42 78 49 21; II: 16 21 53 42 78 49; III: 16 21 42 53 78 49; IV: 16 21 42 49 53 78.",
+  "set": "S2",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "options": {
+   "A": "16 21 42 49 53 78",
+   "B": "21 16 42 49 53 78",
+   "C": "16 21 42 49 78 53",
+   "D": "16 21 42 53 78 49",
+   "E": "16 21 42 53 49 78"
+  },
+  "why": {
+   "B": "16 and 21 stand in the wrong order",
+   "C": "53 and 78 stand in the wrong order",
+   "D": "this is step III",
+   "E": "49 and 53 stand in the wrong order"
+  }
+ },
+ {
+  "diff": "easy",
+  "concept": "numbers from small to large: number of steps",
+  "fmt": "steps",
+  "stem": "Which step is the last one for this input?",
+  "correct": "Step IV",
+  "wrong": [
+   [
+    "Step V",
+    "counts a step for every item and forgets that some are already in place"
+   ],
+   [
+    "Step III",
+    "stops one step too early"
+   ],
+   [
+    "Step VI",
+    "counts two steps too many"
+   ],
+   [
+    "Step II",
+    "stops two steps too early"
+   ]
+  ],
+  "method": "Rule: in each step the next smallest number goes to the left, the others move on. Steps: I: 16 53 42 78 49 21; II: 16 21 53 42 78 49; III: 16 21 42 53 78 49; IV: 16 21 42 49 53 78. So 4 steps.",
+  "set": "S2",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "options": {
+   "A": "Step III",
+   "B": "Step II",
+   "C": "Step IV",
+   "D": "Step V",
+   "E": "Step VI"
+  },
+  "why": {
+   "A": "stops one step too early",
+   "B": "stops two steps too early",
+   "D": "counts a step for every item and forgets that some are already in place",
+   "E": "counts two steps too many"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "numbers from large to small: a full step",
+  "fmt": "lines",
+  "stem": "Choose the correct step III.",
+  "correct": "93 91 62 52 36 32 42",
+  "wrong": [
+   [
+    "93 91 62 52 42 36 32",
+    "this is step IV"
+   ],
+   [
+    "93 91 62 36 32 52 42",
+    "this is step II"
+   ],
+   [
+    "93 91 62 52 32 42 36",
+    "exchanges two items instead of shifting the line"
+   ],
+   [
+    "93 62 91 52 36 32 42",
+    "91 and 62 stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the next largest number goes to the left, the others move on. Steps: I: 93 62 36 32 52 42 91; II: 93 91 62 36 32 52 42; III: 93 91 62 52 36 32 42; IV: 93 91 62 52 42 36 32.",
+  "set": "S3",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "93 91 62 52 42 36 32",
+   "B": "93 91 62 52 36 32 42",
+   "C": "93 91 62 36 32 52 42",
+   "D": "93 91 62 52 32 42 36",
+   "E": "93 62 91 52 36 32 42"
+  },
+  "why": {
+   "A": "this is step IV",
+   "C": "this is step II",
+   "D": "exchanges two items instead of shifting the line",
+   "E": "91 and 62 stand in the wrong order"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "numbers from large to small: number of steps",
+  "fmt": "numbers",
+  "stem": "How many steps does the machine take for this input?",
+  "correct": "4",
+  "wrong": [
+   [
+    "6",
+    "counts a step for every item and forgets that some are already in place"
+   ],
+   [
+    "5",
+    "counts the input or an empty step"
+   ],
+   [
+    "3",
+    "stops one step too early"
+   ],
+   [
+    "2",
+    "stops two steps too early"
+   ]
+  ],
+  "method": "Rule: in each step the next largest number goes to the left, the others move on. Steps: I: 93 62 36 32 52 42 91; II: 93 91 62 36 32 52 42; III: 93 91 62 52 36 32 42; IV: 93 91 62 52 42 36 32. So 4 steps.",
+  "set": "S3",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "5",
+   "B": "3",
+   "C": "2",
+   "D": "6",
+   "E": "4"
+  },
+  "why": {
+   "A": "counts the input or an empty step",
+   "B": "stops one step too early",
+   "C": "stops two steps too early",
+   "D": "counts a step for every item and forgets that some are already in place"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "numbers from large to small: items between two",
+  "fmt": "numbers",
+  "stem": "How many items stand between '32' and '52' in step II?",
+  "correct": "0",
+  "wrong": [
+   [
+    "1",
+    "reads step III"
+   ],
+   [
+    "2",
+    "counts both ends as well"
+   ],
+   [
+    "3",
+    "counts three too many"
+   ],
+   [
+    "4",
+    "counts four too many"
+   ]
+  ],
+  "method": "Rule: in each step the next largest number goes to the left, the others move on. Step II: 93 91 62 36 32 52 42.",
+  "set": "S3",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "3",
+   "B": "0",
+   "C": "1",
+   "D": "2",
+   "E": "4"
+  },
+  "why": {
+   "A": "counts three too many",
+   "C": "reads step III",
+   "D": "counts both ends as well",
+   "E": "counts four too many"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "numbers from large to small: calculation with two numbers",
+  "fmt": "numbers",
+  "stem": "What is the difference of the second and the seventh number from the left in step IV?",
+  "correct": "59",
+  "wrong": [
+   [
+    "55",
+    "reads the input"
+   ],
+   [
+    "49",
+    "reads step III"
+   ],
+   [
+    "57",
+    "counts the places from the right"
+   ],
+   [
+    "60",
+    "slip of 1"
+   ]
+  ],
+  "method": "Rule: in each step the next largest number goes to the left, the others move on. Step IV: 93 91 62 52 42 36 32. 91 and 32: 59.",
+  "set": "S3",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "57",
+   "B": "55",
+   "C": "60",
+   "D": "59",
+   "E": "49"
+  },
+  "why": {
+   "A": "counts the places from the right",
+   "B": "reads the input",
+   "C": "slip of 1",
+   "E": "reads step III"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "numbers from large to small: steps that are still needed",
+  "fmt": "numbers",
+  "stem": "For another input, step II is: 82 79 71 69 72 23 78. How many more steps are needed?",
+  "correct": "2",
+  "wrong": [
+   [
+    "4",
+    "gives the number of all steps, not of those still needed"
+   ],
+   [
+    "3",
+    "counts the given step again"
+   ],
+   [
+    "1",
+    "stops one step too early"
+   ],
+   [
+    "5",
+    "counts three steps too many"
+   ]
+  ],
+  "method": "Rule: in each step the next largest number goes to the left, the others move on. Go on from the given step: III: 82 79 78 71 69 72 23; IV: 82 79 78 72 71 69 23. So 2 more.",
+  "set": "S3",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "5",
+   "B": "1",
+   "C": "2",
+   "D": "3",
+   "E": "4"
+  },
+  "why": {
+   "A": "counts three steps too many",
+   "B": "stops one step too early",
+   "D": "counts the given step again",
+   "E": "gives the number of all steps, not of those still needed"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "words filled from the right end: a full step",
+  "fmt": "lines",
+  "stem": "What does the machine give in step II?",
+  "correct": "candle engine kettle hotel flower river tree",
+  "wrong": [
+   [
+    "candle engine hotel flower kettle river tree",
+    "this is step III"
+   ],
+   [
+    "candle engine river kettle hotel flower tree",
+    "this is step I"
+   ],
+   [
+    "candle engine flower hotel river kettle tree",
+    "starts at the wrong end"
+   ],
+   [
+    "candle engine hotel kettle flower river tree",
+    "kettle and hotel stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the last word of the dictionary order that is not yet placed goes to the right end, in front of those already placed. Steps: I: candle engine river kettle hotel flower tree; II: candle engine kettle hotel flower river tree; III: candle engine hotel flower kettle river tree; IV: candle engine flower hotel kettle river tree.",
+  "set": "S4",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "candle engine hotel kettle flower river tree",
+   "B": "candle engine kettle hotel flower river tree",
+   "C": "candle engine river kettle hotel flower tree",
+   "D": "candle engine hotel flower kettle river tree",
+   "E": "candle engine flower hotel river kettle tree"
+  },
+  "why": {
+   "A": "kettle and hotel stand in the wrong order",
+   "C": "this is step I",
+   "D": "this is step III",
+   "E": "starts at the wrong end"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "words filled from the right end: neighbours of an item",
+  "fmt": "pairs of items",
+  "stem": "Which two items stand next to 'river' in step III?",
+  "correct": "kettle and tree",
+  "wrong": [
+   [
+    "engine and kettle",
+    "reads the input"
+   ],
+   [
+    "flower and tree",
+    "reads step II"
+   ],
+   [
+    "kettle and candle",
+    "candle does not stand beside river"
+   ],
+   [
+    "kettle and engine",
+    "engine does not stand beside river"
+   ]
+  ],
+  "method": "Rule: in each step the last word of the dictionary order that is not yet placed goes to the right end, in front of those already placed. Step III: candle engine hotel flower kettle river tree.",
+  "set": "S4",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "kettle and candle",
+   "B": "kettle and tree",
+   "C": "flower and tree",
+   "D": "kettle and engine",
+   "E": "engine and kettle"
+  },
+  "why": {
+   "A": "candle does not stand beside river",
+   "C": "reads step II",
+   "D": "engine does not stand beside river",
+   "E": "reads the input"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "words filled from the right end: number of steps",
+  "fmt": "steps",
+  "stem": "Which step is the last one for this input?",
+  "correct": "Step IV",
+  "wrong": [
+   [
+    "Step VI",
+    "counts a step for every item and forgets that some are already in place"
+   ],
+   [
+    "Step V",
+    "counts the input or an empty step"
+   ],
+   [
+    "Step III",
+    "stops one step too early"
+   ],
+   [
+    "Step II",
+    "stops two steps too early"
+   ]
+  ],
+  "method": "Rule: in each step the last word of the dictionary order that is not yet placed goes to the right end, in front of those already placed. Steps: I: candle engine river kettle hotel flower tree; II: candle engine kettle hotel flower river tree; III: candle engine hotel flower kettle river tree; IV: candle engine flower hotel kettle river tree. So 4 steps.",
+  "set": "S4",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Step II",
+   "B": "Step VI",
+   "C": "Step III",
+   "D": "Step IV",
+   "E": "Step V"
+  },
+  "why": {
+   "A": "stops two steps too early",
+   "B": "counts a step for every item and forgets that some are already in place",
+   "C": "stops one step too early",
+   "E": "counts the input or an empty step"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "words filled from the right end: item at a place",
+  "fmt": "items",
+  "stem": "Which word is fourth from the left in step IV?",
+  "correct": "hotel",
+  "wrong": [
+   [
+    "flower",
+    "reads step III"
+   ],
+   [
+    "kettle",
+    "one place too far to the right"
+   ],
+   [
+    "candle",
+    "stands in another place"
+   ],
+   [
+    "engine",
+    "stands in another place"
+   ]
+  ],
+  "method": "Rule: in each step the last word of the dictionary order that is not yet placed goes to the right end, in front of those already placed. Step IV: candle engine flower hotel kettle river tree.",
+  "set": "S4",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "engine",
+   "B": "kettle",
+   "C": "hotel",
+   "D": "candle",
+   "E": "flower"
+  },
+  "why": {
+   "A": "stands in another place",
+   "B": "one place too far to the right",
+   "D": "stands in another place",
+   "E": "reads step III"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "words filled from the right end: going on from a given step",
+  "fmt": "lines",
+  "stem": "Step II of another input reads: engine candle river school daughter tree umbrella. What will step IV be?",
+  "correct": "engine candle daughter river school tree umbrella",
+  "wrong": [
+   [
+    "engine candle river daughter school tree umbrella",
+    "this is step III"
+   ],
+   [
+    "candle daughter engine river school tree umbrella",
+    "this is step V"
+   ],
+   [
+    "engine candle daughter river school umbrella tree",
+    "tree and umbrella stand in the wrong order"
+   ],
+   [
+    "engine candle daughter river tree school umbrella",
+    "school and tree stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the last word of the dictionary order that is not yet placed goes to the right end, in front of those already placed. Go on from the given step: III: engine candle river daughter school tree umbrella; IV: engine candle daughter river school tree umbrella; V: candle daughter engine river school tree umbrella.",
+  "set": "S4",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "engine candle daughter river school tree umbrella",
+   "B": "candle daughter engine river school tree umbrella",
+   "C": "engine candle daughter river school umbrella tree",
+   "D": "engine candle river daughter school tree umbrella",
+   "E": "engine candle daughter river tree school umbrella"
+  },
+  "why": {
+   "B": "this is step V",
+   "C": "tree and umbrella stand in the wrong order",
+   "D": "this is step III",
+   "E": "school and tree stand in the wrong order"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word and number by turns: a full step",
+  "fmt": "lines",
+  "stem": "Which line is step IV of the new input?",
+  "correct": "forest 83 needle 69 pencil 17 zebra 56",
+  "wrong": [
+   [
+    "forest 83 needle 69 pencil 56 17 zebra",
+    "this is step V"
+   ],
+   [
+    "forest 83 needle pencil 69 17 zebra 56",
+    "this is step III"
+   ],
+   [
+    "83 forest needle 69 pencil 17 zebra 56",
+    "forest and 83 stand in the wrong order"
+   ],
+   [
+    "forest needle 83 69 pencil 17 zebra 56",
+    "83 and needle stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: the line is filled from the left with a word (A to Z) and a number (large to small) by turns, one item a step. Steps: I: forest pencil 69 17 needle zebra 83 56; II: forest 83 pencil 69 17 needle zebra 56; III: forest 83 needle pencil 69 17 zebra 56; IV: forest 83 needle 69 pencil 17 zebra 56; V: forest 83 needle 69 pencil 56 17 zebra; VI: forest 83 needle 69 pencil 56 zebra 17.",
+  "set": "S5",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "forest 83 needle pencil 69 17 zebra 56",
+   "B": "forest 83 needle 69 pencil 17 zebra 56",
+   "C": "forest needle 83 69 pencil 17 zebra 56",
+   "D": "forest 83 needle 69 pencil 56 17 zebra",
+   "E": "83 forest needle 69 pencil 17 zebra 56"
+  },
+  "why": {
+   "A": "this is step III",
+   "C": "83 and needle stand in the wrong order",
+   "D": "this is step V",
+   "E": "forest and 83 stand in the wrong order"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word and number by turns: item at a place",
+  "fmt": "items",
+  "stem": "Which item stands sixth from the left end in step III?",
+  "correct": "17",
+  "wrong": [
+   [
+    "needle",
+    "counts from the right"
+   ],
+   [
+    "zebra",
+    "one place too far to the right"
+   ],
+   [
+    "69",
+    "one place too far to the left"
+   ],
+   [
+    "forest",
+    "stands in another place"
+   ]
+  ],
+  "method": "Rule: the line is filled from the left with a word (A to Z) and a number (large to small) by turns, one item a step. Step III: forest 83 needle pencil 69 17 zebra 56.",
+  "set": "S5",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "zebra",
+   "B": "needle",
+   "C": "forest",
+   "D": "17",
+   "E": "69"
+  },
+  "why": {
+   "A": "one place too far to the right",
+   "B": "counts from the right",
+   "C": "stands in another place",
+   "E": "one place too far to the left"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word and number by turns: place of an item",
+  "fmt": "places",
+  "stem": "In which place from the right is 'needle' in step V?",
+  "correct": "6th",
+  "wrong": [
+   [
+    "3rd",
+    "counts from the left"
+   ],
+   [
+    "7th",
+    "counts one place too many"
+   ],
+   [
+    "5th",
+    "counts one place too few"
+   ],
+   [
+    "8th",
+    "counts two places too many"
+   ]
+  ],
+  "method": "Rule: the line is filled from the left with a word (A to Z) and a number (large to small) by turns, one item a step. Step V: forest 83 needle 69 pencil 56 17 zebra.",
+  "set": "S5",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "3rd",
+   "B": "6th",
+   "C": "8th",
+   "D": "7th",
+   "E": "5th"
+  },
+  "why": {
+   "A": "counts from the left",
+   "C": "counts two places too many",
+   "D": "counts one place too many",
+   "E": "counts one place too few"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word and number by turns: number of a given line",
+  "fmt": "steps",
+  "stem": "'forest 83 pencil 69 17 needle zebra 56': which step of the new input is this?",
+  "correct": "Step II",
+  "wrong": [
+   [
+    "Step I",
+    "gives 'forest pencil 69 17 needle zebra 83 56'"
+   ],
+   [
+    "Step III",
+    "gives 'forest 83 needle pencil 69 17 zebra 56'"
+   ],
+   [
+    "Step IV",
+    "gives 'forest 83 needle 69 pencil 17 zebra 56'"
+   ],
+   [
+    "Step V",
+    "gives 'forest 83 needle 69 pencil 56 17 zebra'"
+   ]
+  ],
+  "method": "Rule: the line is filled from the left with a word (A to Z) and a number (large to small) by turns, one item a step. Steps: I: forest pencil 69 17 needle zebra 83 56; II: forest 83 pencil 69 17 needle zebra 56; III: forest 83 needle pencil 69 17 zebra 56; IV: forest 83 needle 69 pencil 17 zebra 56; V: forest 83 needle 69 pencil 56 17 zebra; VI: forest 83 needle 69 pencil 56 zebra 17.",
+  "set": "S5",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "Step IV",
+   "B": "Step I",
+   "C": "Step III",
+   "D": "Step V",
+   "E": "Step II"
+  },
+  "why": {
+   "A": "gives 'forest 83 needle 69 pencil 17 zebra 56'",
+   "B": "gives 'forest pencil 69 17 needle zebra 83 56'",
+   "C": "gives 'forest 83 needle pencil 69 17 zebra 56'",
+   "D": "gives 'forest 83 needle 69 pencil 56 17 zebra'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "word and number by turns: number of steps",
+  "fmt": "numbers",
+  "stem": "How many steps are needed to complete the arrangement?",
+  "correct": "6",
+  "wrong": [
+   [
+    "7",
+    "counts a step for every item and forgets that some are already in place"
+   ],
+   [
+    "5",
+    "stops one step too early"
+   ],
+   [
+    "8",
+    "counts two steps too many"
+   ],
+   [
+    "4",
+    "stops two steps too early"
+   ]
+  ],
+  "method": "Rule: the line is filled from the left with a word (A to Z) and a number (large to small) by turns, one item a step. Steps: I: forest pencil 69 17 needle zebra 83 56; II: forest 83 pencil 69 17 needle zebra 56; III: forest 83 needle pencil 69 17 zebra 56; IV: forest 83 needle 69 pencil 17 zebra 56; V: forest 83 needle 69 pencil 56 17 zebra; VI: forest 83 needle 69 pencil 56 zebra 17. So 6 steps.",
+  "set": "S5",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "4",
+   "B": "8",
+   "C": "6",
+   "D": "5",
+   "E": "7"
+  },
+  "why": {
+   "A": "stops two steps too early",
+   "B": "counts two steps too many",
+   "D": "stops one step too early",
+   "E": "counts a step for every item and forgets that some are already in place"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number and word by turns: a full step",
+  "fmt": "lines",
+  "stem": "Choose the correct step III.",
+  "correct": "14 market 42 jacket 54 49 bridge candle",
+  "wrong": [
+   [
+    "14 market 42 jacket 49 54 bridge candle",
+    "this is step IV"
+   ],
+   [
+    "14 market 42 54 49 bridge jacket candle",
+    "this is step II"
+   ],
+   [
+    "14 market 42 jacket 54 49 candle bridge",
+    "bridge and candle stand in the wrong order"
+   ],
+   [
+    "14 market 42 jacket 54 bridge 49 candle",
+    "49 and bridge stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: the line is filled from the left with a number (small to large) and a word (Z to A) by turns, one item a step. Steps: I: 14 market 54 49 bridge jacket 42 candle; II: 14 market 42 54 49 bridge jacket candle; III: 14 market 42 jacket 54 49 bridge candle; IV: 14 market 42 jacket 49 54 bridge candle; V: 14 market 42 jacket 49 candle 54 bridge.",
+  "set": "S6",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "14 market 42 jacket 49 54 bridge candle",
+   "B": "14 market 42 jacket 54 49 bridge candle",
+   "C": "14 market 42 54 49 bridge jacket candle",
+   "D": "14 market 42 jacket 54 49 candle bridge",
+   "E": "14 market 42 jacket 54 bridge 49 candle"
+  },
+  "why": {
+   "A": "this is step IV",
+   "C": "this is step II",
+   "D": "bridge and candle stand in the wrong order",
+   "E": "49 and bridge stand in the wrong order"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number and word by turns: neighbours of an item",
+  "fmt": "pairs of items",
+  "stem": "Which two items stand next to 'market' in step II?",
+  "correct": "14 and 42",
+  "wrong": [
+   [
+    "14 and 54",
+    "reads step I"
+   ],
+   [
+    "14 and 49",
+    "49 does not stand beside market"
+   ],
+   [
+    "candle and 42",
+    "candle does not stand beside market"
+   ],
+   [
+    "jacket and 42",
+    "jacket does not stand beside market"
+   ]
+  ],
+  "method": "Rule: the line is filled from the left with a number (small to large) and a word (Z to A) by turns, one item a step. Step II: 14 market 42 54 49 bridge jacket candle.",
+  "set": "S6",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "14 and 42",
+   "B": "14 and 54",
+   "C": "jacket and 42",
+   "D": "candle and 42",
+   "E": "14 and 49"
+  },
+  "why": {
+   "B": "reads step I",
+   "C": "jacket does not stand beside market",
+   "D": "candle does not stand beside market",
+   "E": "49 does not stand beside market"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number and word by turns: last line",
+  "fmt": "lines",
+  "stem": "How does the line look when no item has to move any more?",
+  "correct": "14 market 42 jacket 49 candle 54 bridge",
+  "wrong": [
+   [
+    "14 market 42 jacket 49 54 bridge candle",
+    "this is step IV"
+   ],
+   [
+    "14 market 42 49 jacket candle 54 bridge",
+    "jacket and 49 stand in the wrong order"
+   ],
+   [
+    "14 market 42 jacket 49 54 candle bridge",
+    "candle and 54 stand in the wrong order"
+   ],
+   [
+    "14 market 42 jacket 49 candle bridge 54",
+    "54 and bridge stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: the line is filled from the left with a number (small to large) and a word (Z to A) by turns, one item a step. Steps: I: 14 market 54 49 bridge jacket 42 candle; II: 14 market 42 54 49 bridge jacket candle; III: 14 market 42 jacket 54 49 bridge candle; IV: 14 market 42 jacket 49 54 bridge candle; V: 14 market 42 jacket 49 candle 54 bridge.",
+  "set": "S6",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "14 market 42 jacket 49 54 candle bridge",
+   "B": "14 market 42 49 jacket candle 54 bridge",
+   "C": "14 market 42 jacket 49 candle 54 bridge",
+   "D": "14 market 42 jacket 49 54 bridge candle",
+   "E": "14 market 42 jacket 49 candle bridge 54"
+  },
+  "why": {
+   "A": "candle and 54 stand in the wrong order",
+   "B": "jacket and 49 stand in the wrong order",
+   "D": "this is step IV",
+   "E": "54 and bridge stand in the wrong order"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number and word by turns: items between two",
+  "fmt": "numbers",
+  "stem": "How many items stand between 'bridge' and 'candle' in step IV?",
+  "correct": "0",
+  "wrong": [
+   [
+    "2",
+    "reads the input"
+   ],
+   [
+    "1",
+    "reads step V"
+   ],
+   [
+    "3",
+    "counts three too many"
+   ],
+   [
+    "4",
+    "counts four too many"
+   ]
+  ],
+  "method": "Rule: the line is filled from the left with a number (small to large) and a word (Z to A) by turns, one item a step. Step IV: 14 market 42 jacket 49 54 bridge candle.",
+  "set": "S6",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "3",
+   "B": "4",
+   "C": "0",
+   "D": "2",
+   "E": "1"
+  },
+  "why": {
+   "A": "counts three too many",
+   "B": "counts four too many",
+   "D": "reads the input",
+   "E": "reads step V"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "number and word by turns: number of steps",
+  "fmt": "numbers",
+  "stem": "How many steps does the machine take for this input?",
+  "correct": "5",
+  "wrong": [
+   [
+    "7",
+    "counts a step for every item and forgets that some are already in place"
+   ],
+   [
+    "6",
+    "counts the input or an empty step"
+   ],
+   [
+    "4",
+    "stops one step too early"
+   ],
+   [
+    "3",
+    "stops two steps too early"
+   ]
+  ],
+  "method": "Rule: the line is filled from the left with a number (small to large) and a word (Z to A) by turns, one item a step. Steps: I: 14 market 54 49 bridge jacket 42 candle; II: 14 market 42 54 49 bridge jacket candle; III: 14 market 42 jacket 54 49 bridge candle; IV: 14 market 42 jacket 49 54 bridge candle; V: 14 market 42 jacket 49 candle 54 bridge. So 5 steps.",
+  "set": "S6",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "6",
+   "B": "3",
+   "C": "7",
+   "D": "5",
+   "E": "4"
+  },
+  "why": {
+   "A": "counts the input or an empty step",
+   "B": "stops two steps too early",
+   "C": "counts a step for every item and forgets that some are already in place",
+   "E": "stops one step too early"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two numbers a step, both ends: a full step",
+  "fmt": "lines",
+  "stem": "Which line is step II of the new input?",
+  "correct": "36 41 73 69 48 64 78 89",
+  "wrong": [
+   [
+    "36 41 48 69 64 73 78 89",
+    "this is step III"
+   ],
+   [
+    "36 73 78 41 69 48 64 89",
+    "this is step I"
+   ],
+   [
+    "36 73 41 69 48 64 78 89",
+    "41 and 73 stand in the wrong order"
+   ],
+   [
+    "36 41 69 73 48 64 78 89",
+    "73 and 69 stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the smallest free number goes to the left end and the largest free number to the right end. Steps: I: 36 73 78 41 69 48 64 89; II: 36 41 73 69 48 64 78 89; III: 36 41 48 69 64 73 78 89; IV: 36 41 48 64 69 73 78 89.",
+  "set": "S7",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "36 41 69 73 48 64 78 89",
+   "B": "36 73 78 41 69 48 64 89",
+   "C": "36 73 41 69 48 64 78 89",
+   "D": "36 41 48 69 64 73 78 89",
+   "E": "36 41 73 69 48 64 78 89"
+  },
+  "why": {
+   "A": "73 and 69 stand in the wrong order",
+   "B": "this is step I",
+   "C": "41 and 73 stand in the wrong order",
+   "D": "this is step III"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two numbers a step, both ends: calculation with two numbers",
+  "fmt": "numbers",
+  "stem": "What is the sum of the third and the sixth number from the left in step III?",
+  "correct": "121",
+  "wrong": [
+   [
+    "114",
+    "reads the input"
+   ],
+   [
+    "137",
+    "reads step II"
+   ],
+   [
+    "122",
+    "slip of 1"
+   ],
+   [
+    "120",
+    "slip of 1"
+   ]
+  ],
+  "method": "Rule: in each step the smallest free number goes to the left end and the largest free number to the right end. Step III: 36 41 48 69 64 73 78 89. 48 and 73: 121.",
+  "set": "S7",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "137",
+   "B": "122",
+   "C": "121",
+   "D": "120",
+   "E": "114"
+  },
+  "why": {
+   "A": "reads step II",
+   "B": "slip of 1",
+   "D": "slip of 1",
+   "E": "reads the input"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two numbers a step, both ends: place of an item",
+  "fmt": "places",
+  "stem": "In which place from the left is '41' in step I?",
+  "correct": "4th",
+  "wrong": [
+   [
+    "5th",
+    "counts from the right"
+   ],
+   [
+    "2nd",
+    "reads step II"
+   ],
+   [
+    "3rd",
+    "counts one place too few"
+   ],
+   [
+    "6th",
+    "counts two places too many"
+   ]
+  ],
+  "method": "Rule: in each step the smallest free number goes to the left end and the largest free number to the right end. Step I: 36 73 78 41 69 48 64 89.",
+  "set": "S7",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "3rd",
+   "B": "6th",
+   "C": "2nd",
+   "D": "5th",
+   "E": "4th"
+  },
+  "why": {
+   "A": "counts one place too few",
+   "B": "counts two places too many",
+   "C": "reads step II",
+   "D": "counts from the right"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two numbers a step, both ends: item at a place",
+  "fmt": "items",
+  "stem": "Which number is fourth from the right in step II?",
+  "correct": "48",
+  "wrong": [
+   [
+    "69",
+    "counts from the left"
+   ],
+   [
+    "64",
+    "reads step III"
+   ],
+   [
+    "36",
+    "stands in another place"
+   ],
+   [
+    "41",
+    "stands in another place"
+   ]
+  ],
+  "method": "Rule: in each step the smallest free number goes to the left end and the largest free number to the right end. Step II: 36 41 73 69 48 64 78 89.",
+  "set": "S7",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "48",
+   "B": "41",
+   "C": "64",
+   "D": "69",
+   "E": "36"
+  },
+  "why": {
+   "B": "stands in another place",
+   "C": "reads step III",
+   "D": "counts from the left",
+   "E": "stands in another place"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "two numbers a step, both ends: going on from a given step",
+  "fmt": "lines",
+  "stem": "Step I of another input reads: 17 21 84 59 54 74 79 95. What will step III be?",
+  "correct": "17 21 54 59 74 79 84 95",
+  "wrong": [
+   [
+    "17 21 59 54 74 79 84 95",
+    "this is step II"
+   ],
+   [
+    "17 21 54 59 79 74 84 95",
+    "74 and 79 stand in the wrong order"
+   ],
+   [
+    "17 21 54 59 74 84 79 95",
+    "79 and 84 stand in the wrong order"
+   ],
+   [
+    "17 54 21 59 74 79 84 95",
+    "21 and 54 stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the smallest free number goes to the left end and the largest free number to the right end. Go on from the given step: II: 17 21 59 54 74 79 84 95; III: 17 21 54 59 74 79 84 95.",
+  "set": "S7",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "17 21 54 59 74 84 79 95",
+   "B": "17 54 21 59 74 79 84 95",
+   "C": "17 21 54 59 74 79 84 95",
+   "D": "17 21 54 59 79 74 84 95",
+   "E": "17 21 59 54 74 79 84 95"
+  },
+  "why": {
+   "A": "79 and 84 stand in the wrong order",
+   "B": "21 and 54 stand in the wrong order",
+   "D": "74 and 79 stand in the wrong order",
+   "E": "this is step II"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exchange of two numbers: a full step",
+  "fmt": "lines",
+  "stem": "What does the machine give in step II?",
+  "correct": "24 42 72 59 52 56 91",
+  "wrong": [
+   [
+    "24 42 52 59 72 56 91",
+    "this is step III"
+   ],
+   [
+    "24 72 42 59 52 56 91",
+    "this is step I"
+   ],
+   [
+    "42 24 72 59 52 56 91",
+    "24 and 42 stand in the wrong order"
+   ],
+   [
+    "24 42 72 59 52 91 56",
+    "56 and 91 stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the next smallest number changes places with the number that stands in its place; the others do not move. Steps: I: 24 72 42 59 52 56 91; II: 24 42 72 59 52 56 91; III: 24 42 52 59 72 56 91; IV: 24 42 52 56 72 59 91; V: 24 42 52 56 59 72 91.",
+  "set": "S8",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "24 42 72 59 52 56 91",
+   "B": "24 42 52 59 72 56 91",
+   "C": "42 24 72 59 52 56 91",
+   "D": "24 72 42 59 52 56 91",
+   "E": "24 42 72 59 52 91 56"
+  },
+  "why": {
+   "B": "this is step III",
+   "C": "24 and 42 stand in the wrong order",
+   "D": "this is step I",
+   "E": "56 and 91 stand in the wrong order"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exchange of two numbers: items between two",
+  "fmt": "numbers",
+  "stem": "How many items stand between '52' and '56' in step III?",
+  "correct": "2",
+  "wrong": [
+   [
+    "0",
+    "reads the input"
+   ],
+   [
+    "3",
+    "counts one item too many"
+   ],
+   [
+    "1",
+    "counts one item too few"
+   ],
+   [
+    "4",
+    "counts both ends as well"
+   ]
+  ],
+  "method": "Rule: in each step the next smallest number changes places with the number that stands in its place; the others do not move. Step III: 24 42 52 59 72 56 91.",
+  "set": "S8",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "1",
+   "B": "3",
+   "C": "0",
+   "D": "4",
+   "E": "2"
+  },
+  "why": {
+   "A": "counts one item too few",
+   "B": "counts one item too many",
+   "C": "reads the input",
+   "D": "counts both ends as well"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exchange of two numbers: number of steps",
+  "fmt": "numbers",
+  "stem": "After how many steps is the new input in order?",
+  "correct": "5",
+  "wrong": [
+   [
+    "6",
+    "counts a step for every item and forgets that some are already in place"
+   ],
+   [
+    "4",
+    "stops one step too early"
+   ],
+   [
+    "7",
+    "counts two steps too many"
+   ],
+   [
+    "3",
+    "stops two steps too early"
+   ]
+  ],
+  "method": "Rule: in each step the next smallest number changes places with the number that stands in its place; the others do not move. Steps: I: 24 72 42 59 52 56 91; II: 24 42 72 59 52 56 91; III: 24 42 52 59 72 56 91; IV: 24 42 52 56 72 59 91; V: 24 42 52 56 59 72 91. So 5 steps.",
+  "set": "S8",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "7",
+   "B": "6",
+   "C": "5",
+   "D": "3",
+   "E": "4"
+  },
+  "why": {
+   "A": "counts two steps too many",
+   "B": "counts a step for every item and forgets that some are already in place",
+   "D": "stops two steps too early",
+   "E": "stops one step too early"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exchange of two numbers: calculation with two numbers",
+  "fmt": "numbers",
+  "stem": "What is the sum of the fourth and the fifth number from the left in step II?",
+  "correct": "111",
+  "wrong": [
+   [
+    "131",
+    "reads step III"
+   ],
+   [
+    "112",
+    "slip of 1"
+   ],
+   [
+    "110",
+    "slip of 1"
+   ],
+   [
+    "121",
+    "slip of 10"
+   ]
+  ],
+  "method": "Rule: in each step the next smallest number changes places with the number that stands in its place; the others do not move. Step II: 24 42 72 59 52 56 91. 59 and 52: 111.",
+  "set": "S8",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "111",
+   "B": "110",
+   "C": "112",
+   "D": "131",
+   "E": "121"
+  },
+  "why": {
+   "B": "slip of 1",
+   "C": "slip of 1",
+   "D": "reads step III",
+   "E": "slip of 10"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "exchange of two numbers: number of a given line",
+  "fmt": "steps",
+  "stem": "'24 42 52 56 72 59 91': which step of the new input is this?",
+  "correct": "Step IV",
+  "wrong": [
+   [
+    "Step III",
+    "gives '24 42 52 59 72 56 91'"
+   ],
+   [
+    "Step V",
+    "gives '24 42 52 56 59 72 91'"
+   ],
+   [
+    "Step II",
+    "gives '24 42 72 59 52 56 91'"
+   ],
+   [
+    "Step I",
+    "gives '24 72 42 59 52 56 91'"
+   ]
+  ],
+  "method": "Rule: in each step the next smallest number changes places with the number that stands in its place; the others do not move. Steps: I: 24 72 42 59 52 56 91; II: 24 42 72 59 52 56 91; III: 24 42 52 59 72 56 91; IV: 24 42 52 56 72 59 91; V: 24 42 52 56 59 72 91.",
+  "set": "S8",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Step II",
+   "B": "Step III",
+   "C": "Step I",
+   "D": "Step IV",
+   "E": "Step V"
+  },
+  "why": {
+   "A": "gives '24 42 72 59 52 56 91'",
+   "B": "gives '24 42 52 59 72 56 91'",
+   "C": "gives '24 72 42 59 52 56 91'",
+   "E": "gives '24 42 52 56 59 72 91'"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "words by number of letters: a full step",
+  "fmt": "lines",
+  "stem": "Which line is step III of the new input?",
+  "correct": "fog tree apple hospital market chocolate",
+  "wrong": [
+   [
+    "fog tree apple market hospital chocolate",
+    "this is step IV"
+   ],
+   [
+    "fog tree hospital apple market chocolate",
+    "this is step II"
+   ],
+   [
+    "tree fog apple hospital market chocolate",
+    "fog and tree stand in the wrong order"
+   ],
+   [
+    "fog tree apple hospital chocolate market",
+    "market and chocolate stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the next shortest word goes to the left, the others move on. Steps: I: fog hospital tree apple market chocolate; II: fog tree hospital apple market chocolate; III: fog tree apple hospital market chocolate; IV: fog tree apple market hospital chocolate.",
+  "set": "S9",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "fog tree hospital apple market chocolate",
+   "B": "tree fog apple hospital market chocolate",
+   "C": "fog tree apple hospital chocolate market",
+   "D": "fog tree apple hospital market chocolate",
+   "E": "fog tree apple market hospital chocolate"
+  },
+  "why": {
+   "A": "this is step II",
+   "B": "fog and tree stand in the wrong order",
+   "C": "market and chocolate stand in the wrong order",
+   "E": "this is step IV"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "words by number of letters: item at a place",
+  "fmt": "items",
+  "stem": "Which word stands fourth from the left end in step II?",
+  "correct": "apple",
+  "wrong": [
+   [
+    "hospital",
+    "counts from the right"
+   ],
+   [
+    "market",
+    "one place too far to the right"
+   ],
+   [
+    "fog",
+    "reads the input"
+   ],
+   [
+    "tree",
+    "stands in another place"
+   ]
+  ],
+  "method": "Rule: in each step the next shortest word goes to the left, the others move on. Step II: fog tree hospital apple market chocolate.",
+  "set": "S9",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "tree",
+   "B": "apple",
+   "C": "market",
+   "D": "hospital",
+   "E": "fog"
+  },
+  "why": {
+   "A": "stands in another place",
+   "C": "one place too far to the right",
+   "D": "counts from the right",
+   "E": "reads the input"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "words by number of letters: last line",
+  "fmt": "lines",
+  "stem": "Give the finished line for the new input.",
+  "correct": "fog tree apple market hospital chocolate",
+  "wrong": [
+   [
+    "fog tree apple hospital market chocolate",
+    "this is step III"
+   ],
+   [
+    "fog tree market apple hospital chocolate",
+    "apple and market stand in the wrong order"
+   ],
+   [
+    "tree fog apple market hospital chocolate",
+    "fog and tree stand in the wrong order"
+   ],
+   [
+    "fog apple tree market hospital chocolate",
+    "tree and apple stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the next shortest word goes to the left, the others move on. Steps: I: fog hospital tree apple market chocolate; II: fog tree hospital apple market chocolate; III: fog tree apple hospital market chocolate; IV: fog tree apple market hospital chocolate.",
+  "set": "S9",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "fog tree apple market hospital chocolate",
+   "B": "fog apple tree market hospital chocolate",
+   "C": "fog tree apple hospital market chocolate",
+   "D": "fog tree market apple hospital chocolate",
+   "E": "tree fog apple market hospital chocolate"
+  },
+  "why": {
+   "B": "tree and apple stand in the wrong order",
+   "C": "this is step III",
+   "D": "apple and market stand in the wrong order",
+   "E": "fog and tree stand in the wrong order"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "words by number of letters: place of an item",
+  "fmt": "places",
+  "stem": "In which place from the right is 'market' in step I?",
+  "correct": "2nd",
+  "wrong": [
+   [
+    "5th",
+    "counts from the left"
+   ],
+   [
+    "3rd",
+    "counts one place too many"
+   ],
+   [
+    "1st",
+    "counts one place too few"
+   ],
+   [
+    "4th",
+    "counts two places too many"
+   ]
+  ],
+  "method": "Rule: in each step the next shortest word goes to the left, the others move on. Step I: fog hospital tree apple market chocolate.",
+  "set": "S9",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "3rd",
+   "B": "1st",
+   "C": "5th",
+   "D": "4th",
+   "E": "2nd"
+  },
+  "why": {
+   "A": "counts one place too many",
+   "B": "counts one place too few",
+   "C": "counts from the left",
+   "D": "counts two places too many"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "words by number of letters: steps that are still needed",
+  "fmt": "numbers",
+  "stem": "For another input, step I is: ink lemon kingdom butterfly flower hospital. How many more steps are needed?",
+  "correct": "2",
+  "wrong": [
+   [
+    "3",
+    "gives the number of all steps, not of those still needed"
+   ],
+   [
+    "1",
+    "stops one step too early"
+   ],
+   [
+    "4",
+    "counts two steps too many"
+   ],
+   [
+    "5",
+    "counts three steps too many"
+   ]
+  ],
+  "method": "Rule: in each step the next shortest word goes to the left, the others move on. Go on from the given step: II: ink lemon flower kingdom butterfly hospital; III: ink lemon flower kingdom hospital butterfly. So 2 more.",
+  "set": "S9",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "options": {
+   "A": "2",
+   "B": "4",
+   "C": "5",
+   "D": "3",
+   "E": "1"
+  },
+  "why": {
+   "B": "counts two steps too many",
+   "C": "counts three steps too many",
+   "D": "gives the number of all steps, not of those still needed",
+   "E": "stops one step too early"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "numbers by the sum of the digits: a full step",
+  "fmt": "lines",
+  "stem": "Choose the correct step II.",
+  "correct": "14 71 73 97 89 83 81",
+  "wrong": [
+   [
+    "14 71 81 73 97 89 83",
+    "this is step III"
+   ],
+   [
+    "14 73 97 89 83 71 81",
+    "this is step I"
+   ],
+   [
+    "14 71 97 89 83 73 81",
+    "exchanges two items instead of shifting the line"
+   ],
+   [
+    "14 71 97 73 89 83 81",
+    "73 and 97 stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the number with the next smallest sum of digits goes to the left, the others move on. Steps: I: 14 73 97 89 83 71 81; II: 14 71 73 97 89 83 81; III: 14 71 81 73 97 89 83; IV: 14 71 81 73 83 97 89.",
+  "set": "S10",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "14 71 97 89 83 73 81",
+   "B": "14 71 97 73 89 83 81",
+   "C": "14 73 97 89 83 71 81",
+   "D": "14 71 73 97 89 83 81",
+   "E": "14 71 81 73 97 89 83"
+  },
+  "why": {
+   "A": "exchanges two items instead of shifting the line",
+   "B": "73 and 97 stand in the wrong order",
+   "C": "this is step I",
+   "E": "this is step III"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "numbers by the sum of the digits: neighbours of an item",
+  "fmt": "pairs of items",
+  "stem": "Which two items stand next to '89' in step III?",
+  "correct": "97 and 83",
+  "wrong": [
+   [
+    "97 and 14",
+    "14 does not stand beside 89"
+   ],
+   [
+    "97 and 71",
+    "71 does not stand beside 89"
+   ],
+   [
+    "73 and 83",
+    "73 does not stand beside 89"
+   ],
+   [
+    "81 and 83",
+    "81 does not stand beside 89"
+   ]
+  ],
+  "method": "Rule: in each step the number with the next smallest sum of digits goes to the left, the others move on. Step III: 14 71 81 73 97 89 83.",
+  "set": "S10",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "options": {
+   "A": "97 and 14",
+   "B": "81 and 83",
+   "C": "97 and 83",
+   "D": "97 and 71",
+   "E": "73 and 83"
+  },
+  "why": {
+   "A": "14 does not stand beside 89",
+   "B": "81 does not stand beside 89",
+   "D": "71 does not stand beside 89",
+   "E": "73 does not stand beside 89"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "numbers by the sum of the digits: number of steps",
+  "fmt": "numbers",
+  "stem": "After how many steps is the new input in order?",
+  "correct": "4",
+  "wrong": [
+   [
+    "6",
+    "counts a step for every item and forgets that some are already in place"
+   ],
+   [
+    "5",
+    "counts the input or an empty step"
+   ],
+   [
+    "3",
+    "stops one step too early"
+   ],
+   [
+    "2",
+    "stops two steps too early"
+   ]
+  ],
+  "method": "Rule: in each step the number with the next smallest sum of digits goes to the left, the others move on. Steps: I: 14 73 97 89 83 71 81; II: 14 71 73 97 89 83 81; III: 14 71 81 73 97 89 83; IV: 14 71 81 73 83 97 89. So 4 steps.",
+  "set": "S10",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "options": {
+   "A": "2",
+   "B": "4",
+   "C": "5",
+   "D": "6",
+   "E": "3"
+  },
+  "why": {
+   "A": "stops two steps too early",
+   "C": "counts the input or an empty step",
+   "D": "counts a step for every item and forgets that some are already in place",
+   "E": "stops one step too early"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "numbers by the sum of the digits: calculation with two numbers",
+  "fmt": "numbers",
+  "stem": "What is the sum of the first and the sixth number from the left in step IV?",
+  "correct": "111",
+  "wrong": [
+   [
+    "144",
+    "reads the input"
+   ],
+   [
+    "103",
+    "reads step III"
+   ],
+   [
+    "160",
+    "counts the places from the right"
+   ],
+   [
+    "112",
+    "slip of 1"
+   ]
+  ],
+  "method": "Rule: in each step the number with the next smallest sum of digits goes to the left, the others move on. Step IV: 14 71 81 73 83 97 89. 14 and 97: 111.",
+  "set": "S10",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "options": {
+   "A": "112",
+   "B": "103",
+   "C": "144",
+   "D": "160",
+   "E": "111"
+  },
+  "why": {
+   "A": "slip of 1",
+   "B": "reads step III",
+   "C": "reads the input",
+   "D": "counts the places from the right"
+  }
+ },
+ {
+  "diff": "medium",
+  "concept": "numbers by the sum of the digits: number of a given line",
+  "fmt": "steps",
+  "stem": "'14 71 81 73 97 89 83': which step of the new input is this?",
+  "correct": "Step III",
+  "wrong": [
+   [
+    "Step II",
+    "gives '14 71 73 97 89 83 81'"
+   ],
+   [
+    "Step IV",
+    "gives '14 71 81 73 83 97 89'"
+   ],
+   [
+    "Step I",
+    "gives '14 73 97 89 83 71 81'"
+   ],
+   [
+    "Step V",
+    "the arrangement is complete before this step"
+   ]
+  ],
+  "method": "Rule: in each step the number with the next smallest sum of digits goes to the left, the others move on. Steps: I: 14 73 97 89 83 71 81; II: 14 71 73 97 89 83 81; III: 14 71 81 73 97 89 83; IV: 14 71 81 73 83 97 89.",
+  "set": "S10",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "options": {
+   "A": "Step V",
+   "B": "Step I",
+   "C": "Step II",
+   "D": "Step III",
+   "E": "Step IV"
+  },
+  "why": {
+   "A": "the arrangement is complete before this step",
+   "B": "gives '14 73 97 89 83 71 81'",
+   "C": "gives '14 71 73 97 89 83 81'",
+   "E": "gives '14 71 81 73 83 97 89'"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two numbers a step with a change: a full step",
+  "fmt": "lines",
+  "stem": "Which line is step III of the new input?",
+  "correct": "96 88 82 76 72 44 38 28",
+  "wrong": [
+   [
+    "96 88 82 77 71 44 38 28",
+    "this is step IV"
+   ],
+   [
+    "96 88 76 81 45 72 38 28",
+    "this is step II"
+   ],
+   [
+    "95 87 81 76 72 45 39 29",
+    "moves the items but does not change the numbers"
+   ],
+   [
+    "96 88 82 76 72 38 44 28",
+    "44 and 38 stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the largest free number goes to the left end and 1 is added to it, the smallest free number goes to the right end and 1 is taken from it. Steps: I: 96 39 76 81 45 87 72 28; II: 96 88 76 81 45 72 38 28; III: 96 88 82 76 72 44 38 28; IV: 96 88 82 77 71 44 38 28.",
+  "set": "S11",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 51,
+  "key": "D",
+  "time": 75,
+  "options": {
+   "A": "95 87 81 76 72 45 39 29",
+   "B": "96 88 76 81 45 72 38 28",
+   "C": "96 88 82 76 72 38 44 28",
+   "D": "96 88 82 76 72 44 38 28",
+   "E": "96 88 82 77 71 44 38 28"
+  },
+  "why": {
+   "A": "moves the items but does not change the numbers",
+   "B": "this is step II",
+   "C": "44 and 38 stand in the wrong order",
+   "E": "this is step IV"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two numbers a step with a change: calculation with two numbers",
+  "fmt": "numbers",
+  "stem": "What is the sum of the second and the seventh number from the left in step II?",
+  "correct": "126",
+  "wrong": [
+   [
+    "148",
+    "reads the input"
+   ],
+   [
+    "111",
+    "reads step I"
+   ],
+   [
+    "127",
+    "slip of 1"
+   ],
+   [
+    "125",
+    "slip of 1"
+   ]
+  ],
+  "method": "Rule: in each step the largest free number goes to the left end and 1 is added to it, the smallest free number goes to the right end and 1 is taken from it. Step II: 96 88 76 81 45 72 38 28. 88 and 38: 126.",
+  "set": "S11",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 52,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "127",
+   "B": "126",
+   "C": "125",
+   "D": "148",
+   "E": "111"
+  },
+  "why": {
+   "A": "slip of 1",
+   "C": "slip of 1",
+   "D": "reads the input",
+   "E": "reads step I"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two numbers a step with a change: item at a place",
+  "fmt": "items",
+  "stem": "Which number is fifth from the left in step IV?",
+  "correct": "71",
+  "wrong": [
+   [
+    "77",
+    "counts from the right"
+   ],
+   [
+    "72",
+    "reads step III"
+   ],
+   [
+    "44",
+    "one place too far to the right"
+   ],
+   [
+    "87",
+    "reads the input"
+   ]
+  ],
+  "method": "Rule: in each step the largest free number goes to the left end and 1 is added to it, the smallest free number goes to the right end and 1 is taken from it. Step IV: 96 88 82 77 71 44 38 28.",
+  "set": "S11",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 53,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "44",
+   "B": "87",
+   "C": "72",
+   "D": "77",
+   "E": "71"
+  },
+  "why": {
+   "A": "one place too far to the right",
+   "B": "reads the input",
+   "C": "reads step III",
+   "D": "counts from the right"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two numbers a step with a change: last line",
+  "fmt": "lines",
+  "stem": "How does the line look when no item has to move any more?",
+  "correct": "96 88 82 77 71 44 38 28",
+  "wrong": [
+   [
+    "96 88 82 76 72 44 38 28",
+    "this is step III"
+   ],
+   [
+    "96 88 82 77 44 71 38 28",
+    "71 and 44 stand in the wrong order"
+   ],
+   [
+    "96 88 82 77 71 38 44 28",
+    "44 and 38 stand in the wrong order"
+   ],
+   [
+    "96 88 82 71 77 44 38 28",
+    "77 and 71 stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the largest free number goes to the left end and 1 is added to it, the smallest free number goes to the right end and 1 is taken from it. Steps: I: 96 39 76 81 45 87 72 28; II: 96 88 76 81 45 72 38 28; III: 96 88 82 76 72 44 38 28; IV: 96 88 82 77 71 44 38 28.",
+  "set": "S11",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 54,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "96 88 82 77 71 44 38 28",
+   "B": "96 88 82 77 71 38 44 28",
+   "C": "96 88 82 76 72 44 38 28",
+   "D": "96 88 82 77 44 71 38 28",
+   "E": "96 88 82 71 77 44 38 28"
+  },
+  "why": {
+   "B": "44 and 38 stand in the wrong order",
+   "C": "this is step III",
+   "D": "71 and 44 stand in the wrong order",
+   "E": "77 and 71 stand in the wrong order"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "two numbers a step with a change: neighbours of an item",
+  "fmt": "pairs of items",
+  "stem": "Which two items stand next to '81' in step II?",
+  "correct": "76 and 45",
+  "wrong": [
+   [
+    "76 and 96",
+    "96 does not stand beside 81"
+   ],
+   [
+    "76 and 88",
+    "88 does not stand beside 81"
+   ],
+   [
+    "28 and 45",
+    "28 does not stand beside 81"
+   ],
+   [
+    "38 and 45",
+    "38 does not stand beside 81"
+   ]
+  ],
+  "method": "Rule: in each step the largest free number goes to the left end and 1 is added to it, the smallest free number goes to the right end and 1 is taken from it. Step II: 96 88 76 81 45 72 38 28.",
+  "set": "S11",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 55,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "28 and 45",
+   "B": "38 and 45",
+   "C": "76 and 96",
+   "D": "76 and 88",
+   "E": "76 and 45"
+  },
+  "why": {
+   "A": "28 does not stand beside 81",
+   "B": "38 does not stand beside 81",
+   "C": "96 does not stand beside 81",
+   "D": "88 does not stand beside 81"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "words left, turned numbers right: a full step",
+  "fmt": "lines",
+  "stem": "Choose the correct step II.",
+  "correct": "chocolate daughter 63 16 river fog 18 19",
+  "wrong": [
+   [
+    "chocolate daughter fog 16 river 36 18 19",
+    "this is step III"
+   ],
+   [
+    "chocolate 63 16 river fog daughter 81 19",
+    "this is step I"
+   ],
+   [
+    "chocolate daughter 63 16 river fog 81 91",
+    "moves the items but does not change the numbers"
+   ],
+   [
+    "chocolate daughter 63 16 river fog 19 18",
+    "18 and 19 stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the next word (A to Z) goes to the left end and the next largest number goes to the right end with its digits turned round. Steps: I: chocolate 63 16 river fog daughter 81 19; II: chocolate daughter 63 16 river fog 18 19; III: chocolate daughter fog 16 river 36 18 19; IV: chocolate daughter fog river 61 36 18 19.",
+  "set": "S12",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 56,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "chocolate daughter 63 16 river fog 19 18",
+   "B": "chocolate daughter 63 16 river fog 18 19",
+   "C": "chocolate daughter 63 16 river fog 81 91",
+   "D": "chocolate 63 16 river fog daughter 81 19",
+   "E": "chocolate daughter fog 16 river 36 18 19"
+  },
+  "why": {
+   "A": "18 and 19 stand in the wrong order",
+   "C": "moves the items but does not change the numbers",
+   "D": "this is step I",
+   "E": "this is step III"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "words left, turned numbers right: item at a place",
+  "fmt": "items",
+  "stem": "Which item stands third from the right end in step III?",
+  "correct": "36",
+  "wrong": [
+   [
+    "fog",
+    "counts from the left"
+   ],
+   [
+    "18",
+    "one place too far to the right"
+   ],
+   [
+    "river",
+    "one place too far to the left"
+   ],
+   [
+    "chocolate",
+    "stands in another place"
+   ]
+  ],
+  "method": "Rule: in each step the next word (A to Z) goes to the left end and the next largest number goes to the right end with its digits turned round. Step III: chocolate daughter fog 16 river 36 18 19.",
+  "set": "S12",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 57,
+  "key": "E",
+  "time": 75,
+  "options": {
+   "A": "fog",
+   "B": "chocolate",
+   "C": "river",
+   "D": "18",
+   "E": "36"
+  },
+  "why": {
+   "A": "counts from the left",
+   "B": "stands in another place",
+   "C": "one place too far to the left",
+   "D": "one place too far to the right"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "words left, turned numbers right: neighbours of an item",
+  "fmt": "pairs of items",
+  "stem": "Which two items stand next to 'fog' in step I?",
+  "correct": "river and daughter",
+  "wrong": [
+   [
+    "chocolate and daughter",
+    "reads the input"
+   ],
+   [
+    "river and 18",
+    "reads step II"
+   ],
+   [
+    "river and chocolate",
+    "chocolate does not stand beside fog"
+   ],
+   [
+    "river and 63",
+    "63 does not stand beside fog"
+   ]
+  ],
+  "method": "Rule: in each step the next word (A to Z) goes to the left end and the next largest number goes to the right end with its digits turned round. Step I: chocolate 63 16 river fog daughter 81 19.",
+  "set": "S12",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 58,
+  "key": "C",
+  "time": 75,
+  "options": {
+   "A": "river and 18",
+   "B": "chocolate and daughter",
+   "C": "river and daughter",
+   "D": "river and chocolate",
+   "E": "river and 63"
+  },
+  "why": {
+   "A": "reads step II",
+   "B": "reads the input",
+   "D": "chocolate does not stand beside fog",
+   "E": "63 does not stand beside fog"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "words left, turned numbers right: last line",
+  "fmt": "lines",
+  "stem": "Which is the last line, when the arrangement is complete?",
+  "correct": "chocolate daughter fog river 61 36 18 19",
+  "wrong": [
+   [
+    "chocolate daughter fog 16 river 36 18 19",
+    "this is step III"
+   ],
+   [
+    "chocolate daughter fog river 16 63 81 91",
+    "moves the items but does not change the numbers"
+   ],
+   [
+    "chocolate daughter river fog 61 36 18 19",
+    "fog and river stand in the wrong order"
+   ],
+   [
+    "chocolate daughter fog river 36 61 18 19",
+    "61 and 36 stand in the wrong order"
+   ]
+  ],
+  "method": "Rule: in each step the next word (A to Z) goes to the left end and the next largest number goes to the right end with its digits turned round. Steps: I: chocolate 63 16 river fog daughter 81 19; II: chocolate daughter 63 16 river fog 18 19; III: chocolate daughter fog 16 river 36 18 19; IV: chocolate daughter fog river 61 36 18 19.",
+  "set": "S12",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 59,
+  "key": "B",
+  "time": 75,
+  "options": {
+   "A": "chocolate daughter river fog 61 36 18 19",
+   "B": "chocolate daughter fog river 61 36 18 19",
+   "C": "chocolate daughter fog 16 river 36 18 19",
+   "D": "chocolate daughter fog river 16 63 81 91",
+   "E": "chocolate daughter fog river 36 61 18 19"
+  },
+  "why": {
+   "A": "fog and river stand in the wrong order",
+   "C": "this is step III",
+   "D": "moves the items but does not change the numbers",
+   "E": "61 and 36 stand in the wrong order"
+  }
+ },
+ {
+  "diff": "difficult",
+  "concept": "words left, turned numbers right: items between two",
+  "fmt": "numbers",
+  "stem": "How many items stand between 'daughter' and '36' in step III?",
+  "correct": "3",
+  "wrong": [
+   [
+    "4",
+    "counts one item too many"
+   ],
+   [
+    "2",
+    "counts one item too few"
+   ],
+   [
+    "5",
+    "counts both ends as well"
+   ],
+   [
+    "6",
+    "counts three too many"
+   ]
+  ],
+  "method": "Rule: in each step the next word (A to Z) goes to the left end and the next largest number goes to the right end with its digits turned round. Step III: chocolate daughter fog 16 river 36 18 19.",
+  "set": "S12",
+  "data": null,
+  "img": null,
+  "width": 60,
+  "no": 60,
+  "key": "A",
+  "time": 75,
+  "options": {
+   "A": "3",
+   "B": "2",
+   "C": "5",
+   "D": "4",
+   "E": "6"
+  },
+  "why": {
+   "B": "counts one item too few",
+   "C": "counts both ends as well",
+   "D": "counts one item too many",
+   "E": "counts three too many"
+  }
+ }
+]

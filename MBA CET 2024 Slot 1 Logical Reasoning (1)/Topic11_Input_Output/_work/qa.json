@@ -1,0 +1,47 @@
+{
+ "topic": "Input-Output",
+ "slug": "Topic11_Input_Output",
+ "pdf": "Input_Output_60_Practice.pdf",
+ "pages": 22,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": [
+  14,
+  0.33,
+  73
+ ],
+ "sim_over": [],
+ "sim_raw": [
+  14,
+  0.33,
+  73
+ ],
+ "sim_raw_over": 0,
+ "frame": "",
+ "rulewise": false,
+ "solver": "The solver gets only the text read back from the final PDF; it tests about 70 rules on the printed example, keeps those that give every printed step, and builds the steps of the new input by a closed formula; all rules that fit the example must give the same answer",
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "n_sets": 12,
+ "formats": {
+  "lines": 19,
+  "items": 8,
+  "numbers": 18,
+  "steps": 6,
+  "places": 4,
+  "pairs of items": 5
+ }
+}

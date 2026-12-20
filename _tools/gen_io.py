@@ -84,7 +84,7 @@ def idx(p, side, n): return p-1 if side == "left" else n-p
 # rules for the questions
 @K.rule(r"^(?:Which line is|What does the machine give in|Choose the correct) [Ss]tep (\w+)")
 def _(m, o, d, x): return " ".join(steps(d)[1][st_(m[1])-1])
-@K.rule(r"^How many steps (?:are needed|does the machine take) ")
+@K.rule(r"^(?:How many steps (?:are needed|does the machine take) |After how many steps is the new input)")
 def _(m, o, d, x): return str(len(steps(d)[1]))
 @K.rule(r"^Which step is the last one")
 def _(m, o, d, x): return "Step "+RO[len(steps(d)[1])]
@@ -98,7 +98,7 @@ def _(m, o, d, x): s = steps(d)[1][st_(m[3])-1]; return str(abs(s.index(m[1])-s.
 def _(m, o, d, x): return "Step "+RO[[" ".join(s) for s in steps(d)[1]].index(m[1])+1]
 @K.rule(r"^What is the (sum|difference) of the (\w+) and the (\w+) number from the left in step (\w+)")
 def _(m, o, d, x): s = steps(d)[1][st_(m[4])-1]; a, b = (int(s[ONUM[m[i]]-1]) for i in (2, 3)); return str(a+b if m[1] == "sum" else abs(a-b))
-@K.rule(r"^Which is the last line")
+@K.rule(r"^(?:Which is the last line|Give the finished line|How does the line look)")
 def _(m, o, d, x): return " ".join(steps(d)[1][-1])
 @K.rule(r"^For another input, step (\w+) is: (.+?)\. How many more steps are needed")
 def _(m, o, d, x): rs, _i = read(d); w = work(rs, m[2].split()); assert len({len(y) for y in w}) == 1; return str(len(w[0]))
@@ -138,11 +138,11 @@ class Set:
         for i in rng.sample(range(s.n-1), s.n-1): x = c[:]; x[i], x[i+1] = x[i+1], x[i]; w.append((" ".join(x), f"{x[i+1]} and {x[i]} stand in the wrong order"))
         lines = {" ".join(x) for x in B}; return [(a, b) for a, b in w if a != " ".join(c) and (a not in lines or "this is step" in b)]
     def step(s, k, v=0): s.q("a full step", [f"Which line is step {RO[k]} of the new input?", f"What does the machine give in step {RO[k]}?", f"Choose the correct step {RO[k]}."][v], " ".join(s.B[k-1]), s.lines(k), f"Steps: {s.all()}.", "lines")
-    def last(s): k = len(s.B); s.q("last line", "Which is the last line, when the arrangement is complete?", " ".join(s.B[-1]), s.lines(k), f"Steps: {s.all()}.", "lines")
+    def last(s, v=0): k = len(s.B); s.q("last line", ["Which is the last line, when the arrangement is complete?", "Give the finished line for the new input.", "How does the line look when no item has to move any more?"][v], " ".join(s.B[-1]), s.lines(k), f"Steps: {s.all()}.", "lines")
     def count(s, v=0):
-        k = len(s.B); f = (lambda x: str(x)) if v < 2 else (lambda x: "Step "+RO[x]); miss = s.n-1-k if s.r["kind"] not in ("both", "split") else 0
+        k = len(s.B); f = (lambda x: str(x)) if v != 2 else (lambda x: "Step "+RO[x]); miss = s.n-1-k if s.r["kind"] not in ("both", "split") else 0
         w = [(f(s.n-1) if miss > 0 else None, "counts a step for every item and forgets that some are already in place"), (f(k+1), "counts the input or an empty step"), (f(k-1), "stops one step too early"), (f(k+2), "counts two steps too many"), (f(k-2), "stops two steps too early"), (f(k+3) if k+3 < 10 else None, "counts three steps too many")]
-        s.q("number of steps", ["How many steps are needed to complete the arrangement?", "How many steps does the machine take for this input?", "Which step is the last one for this input?"][v], f(k), w, f"Steps: {s.all()}. So {k} steps.", "steps" if v == 2 else "numbers")
+        s.q("number of steps", ["How many steps are needed to complete the arrangement?", "How many steps does the machine take for this input?", "Which step is the last one for this input?", "After how many steps is the new input in order?"][v], f(k), w, f"Steps: {s.all()}. So {k} steps.", "steps" if v == 2 else "numbers")
     def at(s, k, p, side, v=0):
         c = s.B[k-1]; i = idx(p, side, s.n); j = s.n-1-i; w = [(c[j] if j != i else None, f"counts from the {'right' if side == 'left' else 'left'}")]; w += [(s.B[q][i], f"reads step {RO[q+1]}") for q in (k-2, k) if 0 <= q < len(s.B)]+[(c[i+1] if i+1 < s.n else None, "one place too far to the right"), (c[i-1] if i else None, "one place too far to the left"), (s.it[i], "reads the input")]+[(x, "stands in another place") for x in c]
         s.q("item at a place", f"Which {IT[s.kind]} {['is', 'stands'][v]} {OW[p]} from the {side}{['', ' end'][v]} in step {RO[k]}?", c[i], w, f"Step {RO[k]}: {' '.join(c)}.", "items")
@@ -205,15 +205,15 @@ def MP(n, r):
 def mid(s, k): return rng.choice(s.B[k-1][1:-1])
 # ------------- the twelve machines
 a = Set("S1", "E", "words from A to Z", dict(kind="left", key="alpha", rev=False), WP, 6, "in each step the next word in the order of the dictionary goes to the left, the others move on.", 4); a.step(2); a.at(3, 3, "right"); a.count(); a.which(3); a.place(1, a.it[1], "left")
-b = Set("S2", "E", "numbers from small to large", dict(kind="left", key="value", rev=False), NP, 6, "in each step the next smallest number goes to the left, the others move on.", 4); b.step(3, 1); b.at(2, 5, "left", 1); b.calc(1, 1, 6); b.last(); b.count(2)
+b = Set("S2", "E", "numbers from small to large", dict(kind="left", key="value", rev=False), NP, 6, "in each step the next smallest number goes to the left, the others move on.", 4); b.step(3, 1); b.at(2, 5, "left", 1); b.calc(1, 1, 6); b.last(1); b.count(2)
 c = Set("S3", "M", "numbers from large to small", dict(kind="left", key="value", rev=True), NP, 7, "in each step the next largest number goes to the left, the others move on.", 4); c.step(3, 2); c.count(1); c.between(2, *rng.sample(c.it, 2)); c.calc(4, 2, 7, "difference"); c.other(2, True)
 e = Set("S4", "M", "words filled from the right end", dict(kind="right", key="alpha", rev=False), WP, 7, "in each step the last word of the dictionary order that is not yet placed goes to the right end, in front of those already placed.", 4); e.step(2, 1); e.near(3, mid(e, 3)); e.count(2); e.at(4, 4, "left"); e.other(2)
 f = Set("S5", "M", "word and number by turns", dict(kind="turns", first="w", wrev=False, nrev=True), MP, 8, "the line is filled from the left with a word (A to Z) and a number (large to small) by turns, one item a step.", 5, 7); f.step(4); f.at(3, 6, "left", 1); f.place(5, mid(f, 5), "right"); f.which(2); f.count()
-g = Set("S6", "M", "number and word by turns", dict(kind="turns", first="n", wrev=True, nrev=False), MP, 8, "the line is filled from the left with a number (small to large) and a word (Z to A) by turns, one item a step.", 5, 7); g.step(3, 2); g.near(2, mid(g, 2)); g.last(); g.between(4, *rng.sample(g.it, 2)); g.count(1)
+g = Set("S6", "M", "number and word by turns", dict(kind="turns", first="n", wrev=True, nrev=False), MP, 8, "the line is filled from the left with a number (small to large) and a word (Z to A) by turns, one item a step.", 5, 7); g.step(3, 2); g.near(2, mid(g, 2)); g.last(2); g.between(4, *rng.sample(g.it, 2)); g.count(1)
 h = Set("S7", "M", "two numbers a step, both ends", dict(kind="both", key="value", rev=False, op1="same", op2="same"), NP, 8, "in each step the smallest free number goes to the left end and the largest free number to the right end.", 3, 4); h.step(2); h.calc(3, 3, 6); h.place(1, mid(h, 1), "left"); h.at(2, 4, "right"); h.other(1)
-i = Set("S8", "M", "exchange of two numbers", dict(kind="swap", key="value", rev=False), NP, 7, "in each step the next smallest number changes places with the number that stands in its place; the others do not move.", 4); i.step(2, 1); i.between(3, *rng.sample(i.it, 2)); i.count(2); i.calc(2, 4, 5); i.which(4)
-j = Set("S9", "M", "words by number of letters", dict(kind="left", key="length", rev=False), WP, 6, "in each step the next shortest word goes to the left, the others move on.", 4); j.step(3); j.at(2, 4, "left", 1); j.last(); j.place(1, mid(j, 1), "right"); j.other(1, True)
-l = Set("S10", "M", "numbers by the sum of the digits", dict(kind="left", key="digits", rev=False), NP, 7, "in each step the number with the next smallest sum of digits goes to the left, the others move on.", 4); l.step(2, 2); l.near(3, mid(l, 3)); l.count(); l.calc(4, 1, 6); l.which(3)
-m = Set("S11", "D", "two numbers a step with a change", dict(kind="both", key="value", rev=True, op1="plus1", op2="minus1"), NP, 8, "in each step the largest free number goes to the left end and 1 is added to it, the smallest free number goes to the right end and 1 is taken from it.", 4, 4); m.step(3); m.calc(2, 2, 7); m.at(4, 5, "left"); m.last(); m.calc(3, 1, 6, "difference") if 0 else m.near(2, m.B[1][3])
+i = Set("S8", "M", "exchange of two numbers", dict(kind="swap", key="value", rev=False), NP, 7, "in each step the next smallest number changes places with the number that stands in its place; the others do not move.", 4); i.step(2, 1); i.between(3, *rng.sample(i.it, 2)); i.count(3); i.calc(2, 4, 5); i.which(4)
+j = Set("S9", "M", "words by number of letters", dict(kind="left", key="length", rev=False), WP, 6, "in each step the next shortest word goes to the left, the others move on.", 4); j.step(3); j.at(2, 4, "left", 1); j.last(1); j.place(1, mid(j, 1), "right"); j.other(1, True)
+l = Set("S10", "M", "numbers by the sum of the digits", dict(kind="left", key="digits", rev=False), NP, 7, "in each step the number with the next smallest sum of digits goes to the left, the others move on.", 4); l.step(2, 2); l.near(3, mid(l, 3)); l.count(3); l.calc(4, 1, 6); l.which(3)
+m = Set("S11", "D", "two numbers a step with a change", dict(kind="both", key="value", rev=True, op1="plus1", op2="minus1"), NP, 8, "in each step the largest free number goes to the left end and 1 is added to it, the smallest free number goes to the right end and 1 is taken from it.", 4, 4); m.step(3); m.calc(2, 2, 7); m.at(4, 5, "left"); m.last(2); m.calc(3, 1, 6, "difference") if 0 else m.near(2, m.B[1][3])
 o = Set("S12", "D", "words left, turned numbers right", dict(kind="split", op2="turn"), MP, 8, "in each step the next word (A to Z) goes to the left end and the next largest number goes to the right end with its digits turned round.", 4, 4); o.step(2, 2); o.at(3, 3, "right", 1); o.near(1, o.B[0][4]); o.last(); o.between(3, o.B[2][1], o.B[2][5])
 SIM = "chars"
