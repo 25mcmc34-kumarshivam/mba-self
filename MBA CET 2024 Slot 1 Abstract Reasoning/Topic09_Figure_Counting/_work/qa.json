@@ -1,0 +1,33 @@
+{
+ "topic": "Figure Counting",
+ "slug": "Topic09_Figure_Counting",
+ "pdf": "Figure_Counting_60_Practice.pdf",
+ "pages": 20,
+ "n_questions": 60,
+ "n_keys": 60,
+ "fails": [],
+ "skeleton_max": 2,
+ "skeleton_over": [],
+ "sim_max": null,
+ "sim_over": [],
+ "key_counts": {
+  "A": 12,
+  "B": 12,
+  "C": 12,
+  "D": 12,
+  "E": 12
+ },
+ "diff_counts": {
+  "easy": 10,
+  "medium": 40,
+  "difficult": 10
+ },
+ "max_run": 2,
+ "min_option_difference": null,
+ "margins": [],
+ "g1": "60/60 match the key. The lines were read from the printed figure, pieces on one straight line were joined, and the figures were counted from the lines: three lines that meet in three places and cover the sides make a triangle, two pairs of parallel lines make a parallelogram, rectangle or square. The building program counts in another way, from corner points. Both counts agree in all questions",
+ "lim": "none; figure, question and options were read from the final page.",
+ "formats": {
+  "C": 60
+ }
+}

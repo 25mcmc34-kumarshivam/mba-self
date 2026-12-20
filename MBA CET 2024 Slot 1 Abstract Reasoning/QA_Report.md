@@ -176,3 +176,23 @@ Problems found and fixed during QA:
 - Seven shapes in one cell touched each other; their places were changed.
 - The easy flag questions had turns of 135°; now 45° or 90° only.
 - Clumsy rule sentences in the explanations were rewritten.
+
+## Topic09_Figure_Counting
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The lines were read from the printed figure, pieces on one straight line were joined, and the figures were counted from the lines: three lines that meet in three places and cover the sides make a triangle, two pairs of parallel lines make a parallelogram, rectangle or square. The building program counts in another way, from corner points. Both counts agree in all questions |
+| 2. Template check (by rule, because the wording is the same in every question) | max 2 questions per rule |
+| 3. Similarity to the PYQ questions of this type (by parts and changes) | this paper has no question of this type, so there is nothing to copy |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 20 pages viewed as images |
+
+Limit of gate 1: none; figure, question and options were read from the final page.
+
+This paper has no question of this type, so the set has no pattern from this paper. It uses the standard exam form: one line figure and five numbers.
+
+Problems found and fixed during QA:
+
+- Two questions had the same figure (drawn by two different recipes), and two more were nearly the same. Both were replaced, and the count by size is now different for every figure.
+- One medium figure (56 triangles) was too hard for 45 seconds and was made simpler.
+- Figures have no box around them, because a box could be counted as a square.

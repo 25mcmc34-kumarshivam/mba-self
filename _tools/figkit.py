@@ -136,10 +136,14 @@ def _prim(c, q):
     else: raise ValueError(t)
 
 
+FRAME = True   # False: no box round the cells (counting questions, where the box could be counted)
+
+
 def draw_figure(c, fig, x, y, size):
     c.saveState(); p = c.beginPath(); p.rect(x, y, size, size); c.clipPath(p, stroke=0, fill=0); c.translate(x, y); c.scale(size/100, size/100)
     for e in fig: draw(c, e)
-    c.restoreState(); c.saveState(); c.setStrokeColor(colors.black); c.setLineWidth(.8); c.rect(x, y, size, size); c.restoreState()
+    c.restoreState()
+    if FRAME: c.saveState(); c.setStrokeColor(colors.black); c.setLineWidth(.8); c.rect(x, y, size, size); c.restoreState()
 
 
 class Strip(Flowable):

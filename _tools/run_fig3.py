@@ -12,6 +12,7 @@ from topics_ar import BY_NAME
 from PIL import Image, ImageFilter
 HERE = os.path.dirname(os.path.abspath(__file__)); PAPER = os.path.join(HERE, "..", "MBA CET 2024 Slot 1 Abstract Reasoning"); LABEL = "MAH MBA CET 2024 Slot 1 AR"
 M = importlib.import_module(sys.argv[1]); SV = importlib.import_module(sys.argv[2]); T = BY_NAME[M.NAME]; seed = int(sys.argv[3]) if len(sys.argv) > 3 else 2024+7*T["no"]
+import figkit; figkit.FRAME = getattr(M, "FRAME", True)
 folder = os.path.join(PAPER, T["slug"]); W = os.path.join(folder, "_work"); os.makedirs(W, exist_ok=True)
 DIFF = {"E": "easy", "M": "medium", "D": "difficult"}; TIMES = getattr(M, "TIMES", {"easy": 25, "medium": 45, "difficult": 70})
 PAPERORDER = dict(zip("ABCDE", (2, 3, 1, 4, 5))); PLAIN = dict(zip("ABCDE", range(1, 6)))
