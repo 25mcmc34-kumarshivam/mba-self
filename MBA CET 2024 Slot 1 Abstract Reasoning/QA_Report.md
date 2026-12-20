@@ -156,3 +156,23 @@ Problems found and fixed during QA:
 - Only wrong figures had loose line ends, which gave them away; some correct figures now have one too.
 - The same outline was shown twice in the same position in a few pairs; the second one is now turned or mirrored.
 - Two outlines had too few close look-alikes for the second format and were used in the first format only.
+
+## Topic08_Figure_Matrix
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key read from the PDF. The eight printed cells were first compared with the stored figure data. Then every rule of a fixed list (same along a line, same three in each line, equal steps, first ± second, joined, common, cancelled, taken away; rows and columns) was tried on every attribute. In each question the rules that fit the two complete lines lead to one single figure, and it is the keyed one |
+| 2. Template check (by rule, because the wording is the same in every question) | max 2 questions per rule |
+| 3. Similarity to the PYQ questions of this type (by parts and changes) | this paper has no question of this type, so there is nothing to copy |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 22 pages viewed as images; smallest difference between two options 2.65 (Q45) |
+
+Limit of gate 1: the rules are tried on the stored data of the cells, after checking that the printed cells show that data. The rule list has the usual textbook rules; a reader could think of an unusual rule that is not on it.
+
+This paper has no question of this type, so the set has no pattern from this paper. It uses the paper's style of one problem figure with five answer figures and the option order 2, 3, 1, 4, 5.
+
+Problems found and fixed during QA:
+
+- Seven shapes in one cell touched each other; their places were changed.
+- The easy flag questions had turns of 135°; now 45° or 90° only.
+- Clumsy rule sentences in the explanations were rewritten.
