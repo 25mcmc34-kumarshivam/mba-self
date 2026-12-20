@@ -1,0 +1,40 @@
+# QA_Report: MBA CET 2024 Slot 1 Abstract Reasoning
+
+## PYQ transcription (Steps 1-2)
+
+- 25 questions, all scanned figures, read from enlarged page images. Adverts on pp. 2, 3 and 13 ignored.
+- Second solution (`_tools/verify_pyq_2024_s1_ar.py`): 25/25 match the official key. Mismatches: none.
+- How it was solved: Q3, Q4, Q9, Q10, Q13, Q22 and Q24 by flipping the scanned figure in code and comparing pixels with each option. Q11 was traced by eye only. Q20 was traced by eye and the outline tested on the pixels. The other 16 were read by eye, entered as data and solved by rule in code, so they depend on my reading of the figure.
+- Q10 is the closest pixel result (0.96 against 0.94); arrows and hatching confirm option (a).
+- The explanation pages belong to this paper. No unreadable parts.
+
+Printed explanations or directions that do not fit the figure (the key is still right):
+
+- Q2: Printed explanation says 'flipped top-bottom with shading reversed'. That describes Pair 5, not the keyed Pair 4. The figures show a 180° turn with shading reversed; the key is right.
+- Q11: The direction says fig. (X) is embedded in an alternative. The drawing is the other way round: alternative (c) is embedded in (X).
+- Q16: Printed explanation says the arrowhead of (a) stops short of the hatched line. In the scan it touches in every figure. The real difference is the position of the long tooth; the key is right.
+- Q19: Printed explanation says D is the mirror of A. That figure (flag on the right, semicircle on the left) is not among the options. The arm-by-arm rule gives Fig 1; the key is right.
+- Q20: Printed explanation says the shape is in (a) 'at the same size and angle'. It is the same size but turned 90° clockwise; the key is right.
+- Q21: Printed explanation says the element is turned 180°. It is turned 90° clockwise; the key is right.
+
+## Topic01_Figure_Series (trial)
+
+30 rules x 2 questions; 30 questions with four problem figures and 30 with five.
+
+| Gate | Result |
+|---|---|
+| 1. Re-solve | 60/60 match the key. The solver gets only the problem figures, finds the rule of every element, draws its own next figure and compares it with the five answer figures cut from the final PDF. Worst match to the key 0.04 (0 = identical); nearest wrong figure 1.46. If two simple rules gave different answers, the question would fail |
+| 2. Template check (by rule, because the wording is the same in every question) | max 2 questions per rule |
+| 3. Similarity to the PYQ series questions (by rules and elements, since stems are only directions) | max 0.29 (Q45 vs PYQ Q14); none over 0.60 |
+| 4. Counts | easy 10 · medium 40 · difficult 10; keys A 12 · B 12 · C 12 · D 12 · E 12; longest run 2 |
+| 5. Rendered pages checked | all 18 pages viewed as images; no cut-off text or wrong symbols. Every pair of answer figures differs visibly (smallest difference 2.26, Q41) |
+
+Limit of gate 1: the solver reads the stored data of the problem figures, not the printed picture of them. The answer figures are compared as printed.
+
+Problems found and fixed during QA:
+
+- Tail strokes on the arrow questions (Q41, Q48) were too small to tell apart; drawn larger.
+- In Q44 the triangle on the rod pointed in or out without any rule; it now always points outwards.
+- Nested shapes crossed each other (Q38) and the marker touched the polygon (Q60); sizes changed.
+- The line of choices stood directly under figures A-E and could be misread; it now starts with 'Choices:'.
+- In Q53 and Q58 a cycle of 3 and a cycle of 4 both fitted the shading of one symbol. The shading is fixed by the place in the stack, which leaves one answer; the solver now checks this link.

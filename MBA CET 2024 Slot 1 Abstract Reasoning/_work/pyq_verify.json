@@ -1,0 +1,177 @@
+[
+ {
+  "n": 1,
+  "got": "A",
+  "key": "A",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 2,
+  "got": "D",
+  "key": "D",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 3,
+  "got": "A",
+  "key": "A",
+  "ok": true,
+  "how": "pixel flip: (a) 0.10, (b) 0.97, (c) 0.09, (d) 0.73"
+ },
+ {
+  "n": 4,
+  "got": "B",
+  "key": "B",
+  "ok": true,
+  "how": "pixel flip: (a) 0.59, (b) 0.71, (c) 0.96, (d) 0.57"
+ },
+ {
+  "n": 5,
+  "got": "D",
+  "key": "D",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 6,
+  "got": "A",
+  "key": "A",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 7,
+  "got": "C",
+  "key": "C",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 8,
+  "got": "E",
+  "key": "E",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 9,
+  "got": "D",
+  "key": "D",
+  "ok": true,
+  "how": "pixel flip: (a) 0.56, (b) 0.76, (c) 0.53, (d) 0.97"
+ },
+ {
+  "n": 10,
+  "got": "C",
+  "key": "C",
+  "ok": true,
+  "how": "pixel flip: (a) 0.96, (b) 0.85, (c) 0.94, (d) 0.81"
+ },
+ {
+  "n": 11,
+  "got": "B",
+  "key": "B",
+  "ok": true,
+  "how": "traced vertex by vertex on the enlarged scan"
+ },
+ {
+  "n": 12,
+  "got": "C",
+  "key": "C",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 13,
+  "got": "A",
+  "key": "A",
+  "ok": true,
+  "how": "pixel flip: (a) 0.19, (b) 0.96, (c) 0.24, (d) 0.88"
+ },
+ {
+  "n": 14,
+  "got": "A",
+  "key": "A",
+  "ok": true,
+  "how": "rule (marker and end mark)"
+ },
+ {
+  "n": 15,
+  "got": "B",
+  "key": "B",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 16,
+  "got": "C",
+  "key": "C",
+  "ok": true,
+  "how": "rule (place of the long tooth from the pin)"
+ },
+ {
+  "n": 17,
+  "got": "B",
+  "key": "B",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 18,
+  "got": "E",
+  "key": "E",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 19,
+  "got": "C",
+  "key": "C",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 20,
+  "got": "C",
+  "key": "C",
+  "ok": true,
+  "how": "outline (turned 90°) lies on drawn lines along all 4 edges; edge lengths 178/166/50/95 vs 175/174/67/85 in (X)"
+ },
+ {
+  "n": 21,
+  "got": "E",
+  "key": "E",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 22,
+  "got": "C",
+  "key": "C",
+  "ok": true,
+  "how": "pixel flip: (a) 0.98, (b) 0.93, (c) -0.15, (d) -0.19"
+ },
+ {
+  "n": 23,
+  "got": "C",
+  "key": "C",
+  "ok": true,
+  "how": "rule"
+ },
+ {
+  "n": 24,
+  "got": "B",
+  "key": "B",
+  "ok": true,
+  "how": "pixel flip: (a) 0.89, (b) 0.86, (c) 0.92, (d) 0.77"
+ },
+ {
+  "n": 25,
+  "got": "A",
+  "key": "A",
+  "ok": true,
+  "how": "rule (side of the cap along the chord)"
+ }
+]

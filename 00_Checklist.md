@@ -10,7 +10,7 @@ Syllabus used: `MAH_MBA_CET_Syllabus.pdf` (this folder). Maths has 24 topics; 'M
 |---|---|---|---|
 | 1 | MBA CET 2024 Slot 1 Quantitative Aptitude (1).pdf | done (28 of 28 topic sets, QA passed; see QA_Report.md) | MBA CET 2024 Slot 1 Quantitative Aptitude (1)/ |
 | 2 | MBA CET 2024 Slot 1 Logical Reasoning (1).pdf | todo |  |
-| 3 | MBA CET 2024 Slot 1 Abstract Reasoning.pdf | todo |  |
+| 3 | MBA CET 2024 Slot 1 Abstract Reasoning.pdf | in progress (1 of 10 topic sets) | MBA CET 2024 Slot 1 Abstract Reasoning/ |
 | 4 | MBA CET 2024 Slot 1 Verbal Ability.pdf | todo |  |
 | 5 | MBA CET 2024 Slot 2 Quantitative Aptitude (1).pdf | todo |  |
 | 6 | MBA CET 2024 Slot 2 Logical Reasoning (1).pdf | todo |  |
@@ -108,6 +108,28 @@ Syllabus used: `MAH_MBA_CET_Syllabus.pdf` (this folder). Maths has 24 topics; 'M
 | Topic27_Probability | 2 | done, QA passed | 60 (10/40/10) | Topic27_Probability/Probability_60_Practice.pdf |
 | Topic28_Permutation_and_Combination | 1 | done, QA passed | 60 (10/40/10) | Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf |
 
+## MBA CET 2024 Slot 1 Abstract Reasoning.pdf
+
+| Step | Status | File |
+|---|---|---|
+| 1-2 Read, transcribe, verify (25/25 keys match) | done | 01_PYQ_Transcription.pdf |
+| 3 Analyse | done | 00_Analysis.pdf |
+
+Topics 1-7 are the figure types of this paper (the syllabus has one line, 'Abstract Reasoning'). Topics 8-10 are the other figure topics of the syllabus Reasoning list, so they need no set under Logical Reasoning.
+
+| Topic | PYQ count | Status | Questions | File |
+|---|---|---|---|---|
+| Topic01_Figure_Series | 5 | done (trial approved), QA passed | 60 (10/40/10) | Topic01_Figure_Series/Figure_Series_60_Practice.pdf |
+| Topic02_Figure_Analogy | 5 | todo |  |  |
+| Topic03_Odd_One_Out | 5 | todo |  |  |
+| Topic04_Mirror_Image | 3 | todo |  |  |
+| Topic05_Pattern_Completion | 3 | todo |  |  |
+| Topic06_Water_Image | 2 | todo |  |  |
+| Topic07_Embedded_Figure | 2 | todo |  |  |
+| Topic08_Figure_Matrix | 0 | todo |  |  |
+| Topic09_Figure_Counting | 0 | todo |  |  |
+| Topic10_Dice_and_Cube | 0 | todo |  |  |
+
 ## Resume point
 
-PDF #1 done 2026-12-18: all 28 topic sets built, rebuilt once with the final helpers, and QA passed (QA_Report.md has a section per topic). Next: PDF #2, MBA CET 2024 Slot 1 Logical Reasoning (1).pdf, starting with Steps 1-3 (transcription, analysis, topic list). Tools: _tools/go.sh builds and marks one topic; _tools/write_qa_report.py writes the report sections; run_topic.py supports FIXED option lists (used by DS).
+PDF #1 done. PDF #3 (Abstract Reasoning) was started before #2 at the user's request: Steps 1-3 and the trial set Topic01_Figure_Series are done. Next: after approval, build Topic02_Figure_Analogy, then Topics 03-10. PDF #2 (Logical Reasoning) is still todo. Tools for figures: _tools/figkit.py (drawing), _tools/gen_fseries.py (rules), _tools/run_fig_topic.py (build + QA, series format only so far), _tools/topics_ar.py, _tools/build_ar_docs.py. QA tools as before: go.sh, run_topic.py.

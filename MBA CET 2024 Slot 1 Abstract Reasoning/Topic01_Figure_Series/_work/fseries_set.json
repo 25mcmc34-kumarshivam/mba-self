@@ -1,0 +1,11859 @@
+[
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "count rises or falls by two",
+  "problem": [
+   [
+    {
+     "id": "g",
+     "k": "dots",
+     "n": 1,
+     "w2": 3,
+     "rows": 4,
+     "g": 20
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "dots",
+     "n": 3,
+     "w2": 3,
+     "rows": 4,
+     "g": 20
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "dots",
+     "n": 5,
+     "w2": 3,
+     "rows": 4,
+     "g": 20
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "dots",
+     "n": 7,
+     "w2": 3,
+     "rows": 4,
+     "g": 20
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "g",
+    "k": "dots",
+    "n": 9,
+    "w2": 3,
+    "rows": 4,
+    "g": 20
+   }
+  ],
+  "method": "Count the dots: 1, 3, 5, 7. Each step adds 2, so the answer has 9.",
+  "no": 1,
+  "key": "A",
+  "time": 25,
+  "opts": [
+   [
+    {
+     "id": "g",
+     "k": "dots",
+     "n": 8,
+     "w2": 3,
+     "rows": 4,
+     "g": 20
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "dots",
+     "n": 9,
+     "w2": 3,
+     "rows": 4,
+     "g": 20
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "dots",
+     "n": 11,
+     "w2": 3,
+     "rows": 4,
+     "g": 20
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "dots",
+     "n": 10,
+     "w2": 3,
+     "rows": 4,
+     "g": 20
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "dots",
+     "n": 7,
+     "w2": 3,
+     "rows": 4,
+     "g": 20
+    }
+   ]
+  ],
+  "why": {
+   "1": "8 dots: added 1 instead of 2",
+   "3": "11 dots: added 4, two steps at once",
+   "4": "10 dots: added 3 instead of 2",
+   "5": "7 dots: repeats figure D"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "number of sides changes by one",
+  "problem": [
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 8
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 7
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 6
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 5
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "g",
+    "k": "poly",
+    "s": 38,
+    "n": 4
+   },
+   {
+    "id": "c",
+    "k": "cir",
+    "f": 1,
+    "s": 6
+   }
+  ],
+  "method": "The sides are 8, 7, 6, 5, so the next figure has 4 sides. The dot stays.",
+  "no": 2,
+  "key": "E",
+  "time": 25,
+  "opts": [
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 3
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 6
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 4
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 5
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 4
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ]
+  ],
+  "why": {
+   "1": "3 sides: two steps at once",
+   "2": "6 sides: goes back to figure C",
+   "3": "right number of sides, but the dot became white",
+   "4": "still 5 sides, as in figure D"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "marker moves round the border by a fixed step",
+  "problem": [
+   [
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 4
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "c",
+    "k": "cross",
+    "s": 9
+   },
+   {
+    "id": "m",
+    "k": "sq",
+    "f": 1,
+    "s": 12,
+    "path": "sq8",
+    "p": 5
+   }
+  ],
+  "method": "Number the corners and mid-sides 1 to 8. The black square moves 3 places clockwise each time (one place = half a side).",
+  "no": 3,
+  "key": "C",
+  "time": 25,
+  "opts": [
+   [
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 5
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 4
+    }
+   ]
+  ],
+  "why": {
+   "2": "counted one place wrong on the other side",
+   "3": "moved anticlockwise",
+   "4": "repeats figure D",
+   "5": "counted one place wrong"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "shaded sector moves round a wheel",
+  "problem": [
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 3,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 1,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 7,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 5,
+     "f": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "w",
+    "k": "wheel",
+    "s": 40
+   },
+   {
+    "id": "b",
+    "k": "sector",
+    "s": 40,
+    "w": 3,
+    "f": 2
+   }
+  ],
+  "method": "The lined part moves 2 places anticlockwise at each step (each part is one eighth of the circle).",
+  "no": 4,
+  "key": "D",
+  "time": 25,
+  "opts": [
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 5,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 7,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 4,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 3,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 3,
+     "f": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "repeats figure D",
+   "2": "moved clockwise",
+   "3": "moved by a wrong number of parts",
+   "5": "right place, but the shading was changed"
+  }
+ },
+ {
+  "tid": "E4",
+  "diff": "easy",
+  "concept": "count rises or falls by two",
+  "problem": [
+   [
+    {
+     "id": "g",
+     "k": "bars",
+     "n": 9,
+     "s": 26,
+     "w2": 9,
+     "g": 9
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "bars",
+     "n": 7,
+     "s": 26,
+     "w2": 9,
+     "g": 9
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "bars",
+     "n": 5,
+     "s": 26,
+     "w2": 9,
+     "g": 9
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "bars",
+     "n": 3,
+     "s": 26,
+     "w2": 9,
+     "g": 9
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "g",
+    "k": "bars",
+    "n": 1,
+    "s": 26,
+    "w2": 9,
+    "g": 9
+   }
+  ],
+  "method": "Count the lines: 9, 7, 5, 3. Each step removes 2, so the answer has 1.",
+  "no": 5,
+  "key": "A",
+  "time": 25,
+  "opts": [
+   [
+    {
+     "id": "g",
+     "k": "bars",
+     "n": 2,
+     "s": 26,
+     "w2": 9,
+     "g": 9
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "bars",
+     "n": 1,
+     "s": 26,
+     "w2": 9,
+     "g": 9
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "bars",
+     "n": 5,
+     "s": 26,
+     "w2": 9,
+     "g": 9
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "bars",
+     "n": 3,
+     "s": 26,
+     "w2": 9,
+     "g": 9
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "bars",
+     "n": 4,
+     "s": 26,
+     "w2": 9,
+     "g": 9
+    }
+   ]
+  ],
+  "why": {
+   "1": "2 lines: removed 1 instead of 2",
+   "3": "5 lines: repeats figure C",
+   "4": "3 lines: repeats figure D",
+   "5": "4 lines: added 1 line"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "one element turns by a fixed angle",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 34,
+     "r": 6
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 34,
+     "r": 5
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 34,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 34,
+     "r": 3
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "pin",
+    "s": 34,
+    "r": 2
+   }
+  ],
+  "method": "The pin turns 45° anticlockwise at every step. Turn figure D once more by the same angle.",
+  "no": 6,
+  "key": "D",
+  "time": 25,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 34,
+     "r": 7
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 34,
+     "r": 3
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 34,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 34,
+     "r": 2
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 34,
+     "r": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "turned by a wrong angle (180°)",
+   "2": "repeats figure D; no turn was made",
+   "3": "turned clockwise instead of anticlockwise",
+   "5": "turned two steps instead of one"
+  }
+ },
+ {
+  "tid": "E5",
+  "diff": "easy",
+  "concept": "shaded sector moves round a wheel",
+  "problem": [
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 0,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 3,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 6,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 1,
+     "f": 1
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "w",
+    "k": "wheel",
+    "s": 40
+   },
+   {
+    "id": "b",
+    "k": "sector",
+    "s": 40,
+    "w": 4,
+    "f": 1
+   }
+  ],
+  "method": "The black part moves 3 places clockwise at each step (each part is one eighth of the circle).",
+  "no": 7,
+  "key": "E",
+  "time": 25,
+  "opts": [
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 1,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 6,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 4,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 5,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 40
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 40,
+     "w": 4,
+     "f": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "repeats figure D",
+   "2": "moved anticlockwise",
+   "3": "right place, but the shading was changed",
+   "4": "moved by a wrong number of parts"
+  }
+ },
+ {
+  "tid": "E2",
+  "diff": "easy",
+  "concept": "marker moves round the border by a fixed step",
+  "problem": [
+   [
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 4
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "c",
+    "k": "plus",
+    "s": 9
+   },
+   {
+    "id": "m",
+    "k": "cir",
+    "f": 1,
+    "s": 12,
+    "path": "sq8",
+    "p": 0
+   }
+  ],
+  "method": "Number the corners and mid-sides 1 to 8. The dot moves 2 places anticlockwise each time (one place = half a side).",
+  "no": 8,
+  "key": "D",
+  "time": 25,
+  "opts": [
+   [
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 4
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 9
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 12,
+     "path": "sq8",
+     "p": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "repeats figure D",
+   "2": "moved clockwise",
+   "3": "counted one place wrong",
+   "5": "counted one place wrong on the other side"
+  }
+ },
+ {
+  "tid": "E1",
+  "diff": "easy",
+  "concept": "one element turns by a fixed angle",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 34,
+     "r": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 34,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 34,
+     "r": 7
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 34,
+     "r": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "arrow",
+    "s": 34,
+    "r": 5
+   }
+  ],
+  "method": "The arrow turns 135° clockwise at every step. Turn figure D once more by the same angle.",
+  "no": 9,
+  "key": "A",
+  "time": 25,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 34,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 34,
+     "r": 5
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 34,
+     "r": 3
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 34,
+     "r": 2
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 34,
+     "r": 7
+    }
+   ]
+  ],
+  "why": {
+   "1": "turned two steps instead of one",
+   "3": "turned by a wrong angle (45°)",
+   "4": "repeats figure D; no turn was made",
+   "5": "turned anticlockwise instead of clockwise"
+  }
+ },
+ {
+  "tid": "E3",
+  "diff": "easy",
+  "concept": "number of sides changes by one",
+  "problem": [
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 3
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 4
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 5
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 6
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "g",
+    "k": "poly",
+    "s": 38,
+    "n": 7
+   },
+   {
+    "id": "c",
+    "k": "cir",
+    "f": 1,
+    "s": 6
+   }
+  ],
+  "method": "The sides are 3, 4, 5, 6, so the next figure has 7 sides. The dot stays.",
+  "no": 10,
+  "key": "C",
+  "time": 25,
+  "opts": [
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 7
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 8
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 5
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 6
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 38,
+     "n": 7
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 6
+    }
+   ]
+  ],
+  "why": {
+   "2": "8 sides: two steps at once",
+   "3": "5 sides: goes back to figure C",
+   "4": "still 6 sides, as in figure D",
+   "5": "right number of sides, but the dot became white"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "one part turns over while another goes to and fro",
+  "problem": [
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 1,
+     "s": 24,
+     "y": 66,
+     "r": 0
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "row3",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 1,
+     "s": 24,
+     "y": 66,
+     "r": 4
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "row3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 1,
+     "s": 24,
+     "y": 66,
+     "r": 0
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "row3",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 1,
+     "s": 24,
+     "y": 66,
+     "r": 4
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "row3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 1,
+     "s": 24,
+     "y": 66,
+     "r": 0
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "row3",
+     "p": 0
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "s",
+    "k": "semi",
+    "f": 1,
+    "s": 24,
+    "y": 66,
+    "r": 4
+   },
+   {
+    "id": "d",
+    "k": "cir",
+    "f": 0,
+    "s": 10,
+    "path": "row3",
+    "p": 1
+   }
+  ],
+  "method": "The semicircle turns over each time. The white circle goes left, centre, right, centre, left, so centre next.",
+  "no": 11,
+  "key": "B",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 1,
+     "s": 24,
+     "y": 66,
+     "r": 0
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "row3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 1,
+     "s": 24,
+     "y": 66,
+     "r": 4
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "row3",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 1,
+     "s": 24,
+     "y": 66,
+     "r": 4
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "row3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 1,
+     "s": 24,
+     "y": 66,
+     "r": 4
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "row3",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 1,
+     "s": 24,
+     "y": 66,
+     "r": 0
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "row3",
+     "p": 2
+    }
+   ]
+  ],
+  "why": {
+   "1": "the semicircle was not turned over",
+   "2": "the white circle did not move",
+   "4": "the white circle jumped to the right",
+   "5": "the semicircle was not turned over and the white circle is at the right"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "two different steps alternate",
+  "problem": [
+   [
+    {
+     "id": "c",
+     "k": "dia",
+     "s": 15
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 13,
+     "path": "sq8",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "dia",
+     "s": 15
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 13,
+     "path": "sq8",
+     "p": 3
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "dia",
+     "s": 15
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 13,
+     "path": "sq8",
+     "p": 4
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "dia",
+     "s": 15
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 13,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "dia",
+     "s": 15
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 13,
+     "path": "sq8",
+     "p": 0
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "c",
+    "k": "dia",
+    "s": 15
+   },
+   {
+    "id": "m",
+    "k": "tri",
+    "f": 1,
+    "s": 13,
+    "path": "sq8",
+    "p": 3
+   }
+  ],
+  "method": "The black triangle moves 3 places and 1 place clockwise in turn (3, 1, 3, 1), so the next move is 3 places.",
+  "no": 12,
+  "key": "E",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "c",
+     "k": "dia",
+     "s": 15
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 13,
+     "path": "sq8",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "dia",
+     "s": 15
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 13,
+     "path": "sq8",
+     "p": 5
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "dia",
+     "s": 15
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 13,
+     "path": "sq8",
+     "p": 4
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "dia",
+     "s": 15
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 13,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "dia",
+     "s": 15
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 13,
+     "path": "sq8",
+     "p": 3
+    }
+   ]
+  ],
+  "why": {
+   "1": "repeats figure E",
+   "2": "went anticlockwise",
+   "3": "made both steps at once",
+   "4": "repeats the last step instead of the other one"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "centre turns one way, marker moves the other way",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 22,
+     "r": 1
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 22,
+     "r": 3
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 22,
+     "r": 5
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 22,
+     "r": 7
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 7
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "arrow",
+    "s": 22,
+    "r": 1
+   },
+   {
+    "id": "m",
+    "k": "cir",
+    "f": 1,
+    "s": 10,
+    "path": "sq8",
+    "p": 6
+   }
+  ],
+  "method": "The arrow turns 90° clockwise; the dot moves 1 place anticlockwise.",
+  "no": 13,
+  "key": "B",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 22,
+     "r": 1
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 22,
+     "r": 7
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 22,
+     "r": 1
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 22,
+     "r": 1
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 22,
+     "r": 5
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 6
+    }
+   ]
+  ],
+  "why": {
+   "1": "the dot moved clockwise",
+   "2": "the arrow was not turned",
+   "4": "the dot was not moved",
+   "5": "the arrow points the opposite way"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "corner symbols change places while the centre turns",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 1
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 3
+    },
+    {
+     "id": "c",
+     "k": "flag",
+     "s": 20,
+     "r": 1,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 3
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "flag",
+     "s": 20,
+     "r": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 1
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 3
+    },
+    {
+     "id": "c",
+     "k": "flag",
+     "s": 20,
+     "r": 5,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 3
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "flag",
+     "s": 20,
+     "r": 3,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 1
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 3
+    },
+    {
+     "id": "c",
+     "k": "flag",
+     "s": 20,
+     "r": 1,
+     "f": 1
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "star",
+    "f": 1,
+    "s": 11,
+    "path": "sq4",
+    "p": 3
+   },
+   {
+    "id": "b",
+    "k": "cir",
+    "f": 0,
+    "s": 11,
+    "path": "sq4",
+    "p": 1
+   },
+   {
+    "id": "c",
+    "k": "flag",
+    "s": 20,
+    "r": 7,
+    "f": 1
+   }
+  ],
+  "method": "The two corner symbols change places each time. The flag turns 90° anticlockwise.",
+  "no": 14,
+  "key": "D",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 3
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "flag",
+     "s": 20,
+     "r": 3,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 1
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 3
+    },
+    {
+     "id": "c",
+     "k": "flag",
+     "s": 20,
+     "r": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 1
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 3
+    },
+    {
+     "id": "c",
+     "k": "flag",
+     "s": 20,
+     "r": 1,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 3
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "flag",
+     "s": 20,
+     "r": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 3
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "flag",
+     "s": 20,
+     "r": 1,
+     "f": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "the flag was turned clockwise",
+   "2": "the corner symbols did not change places",
+   "3": "repeats figure E",
+   "5": "the flag was not turned"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "the step itself grows",
+  "problem": [
+   [
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 17
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 17
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 17
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 3
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 17
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 6
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "c",
+    "k": "sq",
+    "s": 17
+   },
+   {
+    "id": "m",
+    "k": "cir",
+    "f": 1,
+    "s": 11,
+    "path": "sq8",
+    "p": 2
+   }
+  ],
+  "method": "The dot moves 1, 2, 3 places clockwise, so now 4 places.",
+  "no": 15,
+  "key": "C",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 17
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 17
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 3
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 17
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 17
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 17
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 1
+    }
+   ]
+  ],
+  "why": {
+   "2": "the step grew by two instead of one",
+   "3": "starts again with the first step (1 place)",
+   "4": "repeats figure D",
+   "5": "repeats the last step (3 places) instead of a larger one"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "petals are filled one by one while the centre alternates",
+  "problem": [
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 1
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 2
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 3
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 4
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 5
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "p",
+    "k": "petals",
+    "s": 44,
+    "n": 6
+   },
+   {
+    "id": "c",
+    "k": "cir",
+    "f": 1,
+    "s": 10
+   }
+  ],
+  "method": "Black petals: 1, 2, 3, 4, 5, so 6 next. The centre alternates white, black; the sixth is black.",
+  "no": 16,
+  "key": "B",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 5
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 5
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 6
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 6
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 7
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 1,
+     "s": 10
+    }
+   ]
+  ],
+  "why": {
+   "1": "repeats figure E",
+   "2": "5 black petals, as in figure E",
+   "4": "the centre is that of figure E",
+   "5": "7 black petals: two steps at once"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "one part changes at each step, in order",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 11,
+     "x": 14,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "s": 11,
+     "x": 38,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "s": 11,
+     "x": 62,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "d",
+     "k": "tri",
+     "s": 11,
+     "x": 86,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 11,
+     "x": 14,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "s": 11,
+     "x": 38,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "s": 11,
+     "x": 62,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "d",
+     "k": "tri",
+     "s": 11,
+     "x": 86,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 11,
+     "x": 14,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "s": 11,
+     "x": 38,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "s": 11,
+     "x": 62,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "d",
+     "k": "tri",
+     "s": 11,
+     "x": 86,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 11,
+     "x": 14,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "s": 11,
+     "x": 38,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "s": 11,
+     "x": 62,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "d",
+     "k": "tri",
+     "s": 11,
+     "x": 86,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "tri",
+    "s": 11,
+    "x": 14,
+    "y": 50,
+    "f": 1,
+    "r": 4
+   },
+   {
+    "id": "b",
+    "k": "tri",
+    "s": 11,
+    "x": 38,
+    "y": 50,
+    "f": 1,
+    "r": 0
+   },
+   {
+    "id": "c",
+    "k": "tri",
+    "s": 11,
+    "x": 62,
+    "y": 50,
+    "f": 1,
+    "r": 4
+   },
+   {
+    "id": "d",
+    "k": "tri",
+    "s": 11,
+    "x": 86,
+    "y": 50,
+    "f": 1,
+    "r": 0
+   }
+  ],
+  "method": "One triangle is turned over at each step, from left to right. Three are done; the fourth changes now.",
+  "no": 17,
+  "key": "B",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 11,
+     "x": 14,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "s": 11,
+     "x": 38,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "s": 11,
+     "x": 62,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "d",
+     "k": "tri",
+     "s": 11,
+     "x": 86,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 11,
+     "x": 14,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "s": 11,
+     "x": 38,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "s": 11,
+     "x": 62,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "d",
+     "k": "tri",
+     "s": 11,
+     "x": 86,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 11,
+     "x": 14,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "s": 11,
+     "x": 38,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "s": 11,
+     "x": 62,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "d",
+     "k": "tri",
+     "s": 11,
+     "x": 86,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 11,
+     "x": 14,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "s": 11,
+     "x": 38,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "s": 11,
+     "x": 62,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "d",
+     "k": "tri",
+     "s": 11,
+     "x": 86,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 11,
+     "x": 14,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "s": 11,
+     "x": 38,
+     "y": 50,
+     "f": 1,
+     "r": 0
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "s": 11,
+     "x": 62,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    },
+    {
+     "id": "d",
+     "k": "tri",
+     "s": 11,
+     "x": 86,
+     "y": 50,
+     "f": 1,
+     "r": 4
+    }
+   ]
+  ],
+  "why": {
+   "1": "the first triangle was changed back instead",
+   "2": "the fourth triangle is right but the third was changed back",
+   "4": "goes back to figure C",
+   "5": "repeats figure D; no triangle was turned over"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "outer outline grows while the inner count changes",
+  "problem": [
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 3
+    },
+    {
+     "id": "d",
+     "k": "dots",
+     "n": 5,
+     "s": 13,
+     "w2": 3,
+     "rows": 2,
+     "g": 15,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 4
+    },
+    {
+     "id": "d",
+     "k": "dots",
+     "n": 4,
+     "s": 13,
+     "w2": 3,
+     "rows": 2,
+     "g": 15,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 5
+    },
+    {
+     "id": "d",
+     "k": "dots",
+     "n": 3,
+     "s": 13,
+     "w2": 3,
+     "rows": 2,
+     "g": 15,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 6
+    },
+    {
+     "id": "d",
+     "k": "dots",
+     "n": 2,
+     "s": 13,
+     "w2": 3,
+     "rows": 2,
+     "g": 15,
+     "d": 5
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "o",
+    "k": "open",
+    "s": 43,
+    "n": 7
+   },
+   {
+    "id": "d",
+    "k": "dots",
+    "n": 1,
+    "s": 13,
+    "w2": 3,
+    "rows": 2,
+    "g": 15,
+    "d": 5
+   }
+  ],
+  "method": "The outline gains one side (3 to 6, so next 7); the inside loses one dot (next 1).",
+  "no": 18,
+  "key": "D",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 6
+    },
+    {
+     "id": "d",
+     "k": "dots",
+     "n": 3,
+     "s": 13,
+     "w2": 3,
+     "rows": 2,
+     "g": 15,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 7
+    },
+    {
+     "id": "d",
+     "k": "dots",
+     "n": 2,
+     "s": 13,
+     "w2": 3,
+     "rows": 2,
+     "g": 15,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 8
+    },
+    {
+     "id": "d",
+     "k": "dots",
+     "n": 1,
+     "s": 13,
+     "w2": 3,
+     "rows": 2,
+     "g": 15,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 7
+    },
+    {
+     "id": "d",
+     "k": "dots",
+     "n": 1,
+     "s": 13,
+     "w2": 3,
+     "rows": 2,
+     "g": 15,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 6
+    },
+    {
+     "id": "d",
+     "k": "dots",
+     "n": 1,
+     "s": 13,
+     "w2": 3,
+     "rows": 2,
+     "g": 15,
+     "d": 5
+    }
+   ]
+  ],
+  "why": {
+   "1": "the outline is that of figure D and the dots are those of figure C",
+   "2": "the number of dots is that of figure D",
+   "3": "two sides were added",
+   "5": "no side was added to the outline"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "stacked symbols shift by one place",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "cir",
+    "f": 1,
+    "s": 13,
+    "path": "col3",
+    "p": 2
+   },
+   {
+    "id": "b",
+    "k": "tri",
+    "f": 0,
+    "s": 13,
+    "path": "col3",
+    "p": 0
+   },
+   {
+    "id": "c",
+    "k": "plus",
+    "f": 1,
+    "s": 13,
+    "path": "col3",
+    "p": 1
+   }
+  ],
+  "method": "All three symbols move down one place; the lowest goes to the top. Figure F therefore has the same order as figure C.",
+  "no": 19,
+  "key": "C",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    }
+   ]
+  ],
+  "why": {
+   "2": "two of the symbols are exchanged",
+   "3": "moved up instead of down",
+   "4": "only one symbol is in its right place; the other two are exchanged",
+   "5": "repeats figure E"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "two shaded sectors move at different speeds",
+  "problem": [
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 0,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 2,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 5,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 3,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 2,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 4,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 7,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 5,
+     "f": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "w",
+    "k": "wheel",
+    "s": 42
+   },
+   {
+    "id": "b",
+    "k": "sector",
+    "s": 42,
+    "w": 4,
+    "f": 1
+   },
+   {
+    "id": "h",
+    "k": "sector",
+    "s": 42,
+    "w": 6,
+    "f": 2
+   }
+  ],
+  "method": "The black part moves 3 places anticlockwise, the lined part 1 place clockwise.",
+  "no": 20,
+  "key": "A",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 4,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 5,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 4,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 6,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 7,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 6,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 6,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 4,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 4,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 4,
+     "f": 2
+    }
+   ]
+  ],
+  "why": {
+   "1": "the lined part was not moved",
+   "3": "the black part was not moved",
+   "4": "black and lined parts are exchanged",
+   "5": "the lined part moved anticlockwise"
+  }
+ },
+ {
+  "tid": "M5",
+  "diff": "medium",
+  "concept": "one part changes at each step, in order",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 14,
+     "f": 1
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 38,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 62,
+     "f": 0
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 86,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 14,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 38,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 62,
+     "f": 0
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 86,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 14,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 38,
+     "f": 1
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 62,
+     "f": 0
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 86,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 14,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 38,
+     "f": 1
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 62,
+     "f": 1
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 86,
+     "f": 1
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "cir",
+    "s": 10,
+    "x": 50,
+    "y": 14,
+    "f": 0
+   },
+   {
+    "id": "b",
+    "k": "cir",
+    "s": 10,
+    "x": 50,
+    "y": 38,
+    "f": 1
+   },
+   {
+    "id": "c",
+    "k": "cir",
+    "s": 10,
+    "x": 50,
+    "y": 62,
+    "f": 1
+   },
+   {
+    "id": "d",
+    "k": "cir",
+    "s": 10,
+    "x": 50,
+    "y": 86,
+    "f": 0
+   }
+  ],
+  "method": "One circle is changed in colour at each step, from bottom to top. Three are done; the fourth changes now.",
+  "no": 21,
+  "key": "B",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 14,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 38,
+     "f": 1
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 62,
+     "f": 0
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 86,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 14,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 38,
+     "f": 1
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 62,
+     "f": 0
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 86,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 14,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 38,
+     "f": 1
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 62,
+     "f": 1
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 86,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 14,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 38,
+     "f": 1
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 62,
+     "f": 1
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 86,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 14,
+     "f": 1
+    },
+    {
+     "id": "b",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 38,
+     "f": 1
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 62,
+     "f": 1
+    },
+    {
+     "id": "d",
+     "k": "cir",
+     "s": 10,
+     "x": 50,
+     "y": 86,
+     "f": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "the fourth circle is right but the third was changed back",
+   "2": "goes back to figure C",
+   "4": "repeats figure D; no circle was changed in colour",
+   "5": "the first circle was changed back instead"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "two symbols move through a 3 × 3 grid",
+  "problem": [
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 7
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 6
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 5
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 4
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 4
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 6
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "g",
+    "k": "grid"
+   },
+   {
+    "id": "b",
+    "k": "tri",
+    "f": 1,
+    "s": 11,
+    "path": "g9",
+    "p": 3
+   },
+   {
+    "id": "c",
+    "k": "cir",
+    "f": 0,
+    "s": 10,
+    "path": "g9",
+    "p": 8
+   }
+  ],
+  "method": "Read the cells row by row. The black triangle moves 1 cell backward; the white circle moves 2 cells forward.",
+  "no": 22,
+  "key": "D",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 3
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 4
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 8
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 8
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 3
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 3
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 8
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 3
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "the circle was not moved",
+   "2": "the black triangle was not moved",
+   "3": "the two symbols are exchanged",
+   "5": "the circle was moved two steps"
+  }
+ },
+ {
+  "tid": "M3",
+  "diff": "medium",
+  "concept": "stacked symbols shift by one place",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "sq",
+     "f": 2,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "b",
+     "k": "star",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "dia",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "sq",
+     "f": 2,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "b",
+     "k": "star",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "c",
+     "k": "dia",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "sq",
+     "f": 2,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "b",
+     "k": "star",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "c",
+     "k": "dia",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "sq",
+     "f": 2,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "b",
+     "k": "star",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "dia",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "sq",
+     "f": 2,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "b",
+     "k": "star",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "c",
+     "k": "dia",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "sq",
+    "f": 2,
+    "s": 13,
+    "path": "col3",
+    "p": 1
+   },
+   {
+    "id": "b",
+    "k": "star",
+    "f": 1,
+    "s": 13,
+    "path": "col3",
+    "p": 2
+   },
+   {
+    "id": "c",
+    "k": "dia",
+    "f": 0,
+    "s": 13,
+    "path": "col3",
+    "p": 0
+   }
+  ],
+  "method": "All three symbols move up one place; the top one goes to the bottom. Figure F therefore has the same order as figure C.",
+  "no": 23,
+  "key": "B",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "sq",
+     "f": 2,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "b",
+     "k": "star",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "c",
+     "k": "dia",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "sq",
+     "f": 2,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "b",
+     "k": "star",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "dia",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "sq",
+     "f": 2,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "b",
+     "k": "star",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    },
+    {
+     "id": "c",
+     "k": "dia",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "sq",
+     "f": 2,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "b",
+     "k": "star",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "c",
+     "k": "dia",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "sq",
+     "f": 2,
+     "s": 13,
+     "path": "col3",
+     "p": 1
+    },
+    {
+     "id": "b",
+     "k": "star",
+     "f": 1,
+     "s": 13,
+     "path": "col3",
+     "p": 0
+    },
+    {
+     "id": "c",
+     "k": "dia",
+     "f": 0,
+     "s": 13,
+     "path": "col3",
+     "p": 2
+    }
+   ]
+  ],
+  "why": {
+   "1": "repeats figure E",
+   "2": "two of the symbols are exchanged",
+   "4": "moved down instead of up",
+   "5": "only one symbol is in its right place; the other two are exchanged"
+  }
+ },
+ {
+  "tid": "M11",
+  "diff": "medium",
+  "concept": "petals are filled one by one while the centre alternates",
+  "problem": [
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 7
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "f": 1,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 6
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "f": 1,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 5
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "f": 1,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 4
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "f": 1,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 3
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "f": 1,
+     "s": 10
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "p",
+    "k": "petals",
+    "s": 44,
+    "n": 2
+   },
+   {
+    "id": "c",
+    "k": "tri",
+    "f": 1,
+    "s": 10
+   }
+  ],
+  "method": "Black petals: 7, 6, 5, 4, 3, so 2 next. The centre alternates square, triangle; the sixth is a triangle.",
+  "no": 24,
+  "key": "E",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 1
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "f": 1,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 2
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "f": 1,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 3
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "f": 1,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 3
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "f": 1,
+     "s": 10
+    }
+   ],
+   [
+    {
+     "id": "p",
+     "k": "petals",
+     "s": 44,
+     "n": 2
+    },
+    {
+     "id": "c",
+     "k": "tri",
+     "f": 1,
+     "s": 10
+    }
+   ]
+  ],
+  "why": {
+   "1": "1 black petals: two steps at once",
+   "2": "the centre is that of figure E",
+   "3": "3 black petals, as in figure E",
+   "4": "repeats figure E"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "turning shape with shading in a cycle of 3",
+  "problem": [
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "s": 34,
+     "r": 1,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "s": 34,
+     "r": 7,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "s": 34,
+     "r": 5,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "s": 34,
+     "r": 3,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "s": 34,
+     "r": 1,
+     "f": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "m",
+    "k": "flag",
+    "s": 34,
+    "r": 7,
+    "f": 1
+   }
+  ],
+  "method": "The flag turns 90° anticlockwise. Its shading repeats white, lined, black; the sixth is black.",
+  "no": 25,
+  "key": "C",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "s": 34,
+     "r": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "s": 34,
+     "r": 3,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "s": 34,
+     "r": 7,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "s": 34,
+     "r": 1,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "s": 34,
+     "r": 7,
+     "f": 2
+    }
+   ]
+  ],
+  "why": {
+   "2": "the flag was turned clockwise",
+   "3": "one step too far in the shading order (white)",
+   "4": "the flag was not turned",
+   "5": "shading of figure E; it should be black"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "two hands turn at different speeds",
+  "problem": [
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 7
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 2
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 5
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 3
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 3
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 1
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 5
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "o",
+    "k": "ring",
+    "s": 43
+   },
+   {
+    "id": "h",
+    "k": "hand",
+    "s": 39,
+    "r": 7
+   },
+   {
+    "id": "c",
+    "k": "handc",
+    "s": 27,
+    "r": 6
+   }
+  ],
+  "method": "The arrow hand turns 90° anticlockwise; the ring-ended hand turns 45° clockwise.",
+  "no": 26,
+  "key": "B",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 1
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 6
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 7
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 7
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 6
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 7
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 2
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 6
+    }
+   ]
+  ],
+  "why": {
+   "1": "the arrow hand was not turned",
+   "2": "the ring-ended hand was not turned",
+   "4": "the ring-ended hand turned anticlockwise",
+   "5": "the arrow hand was turned by the angle of the other hand"
+  }
+ },
+ {
+  "tid": "M17",
+  "diff": "medium",
+  "concept": "one part turns over while another goes to and fro",
+  "problem": [
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 2,
+     "s": 24,
+     "x": 64,
+     "r": 2
+    },
+    {
+     "id": "d",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "side3",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 2,
+     "s": 24,
+     "x": 64,
+     "r": 6
+    },
+    {
+     "id": "d",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "side3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 2,
+     "s": 24,
+     "x": 64,
+     "r": 2
+    },
+    {
+     "id": "d",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "side3",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 2,
+     "s": 24,
+     "x": 64,
+     "r": 6
+    },
+    {
+     "id": "d",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "side3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 2,
+     "s": 24,
+     "x": 64,
+     "r": 2
+    },
+    {
+     "id": "d",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "side3",
+     "p": 0
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "s",
+    "k": "semi",
+    "f": 2,
+    "s": 24,
+    "x": 64,
+    "r": 6
+   },
+   {
+    "id": "d",
+    "k": "sq",
+    "f": 1,
+    "s": 11,
+    "path": "side3",
+    "p": 1
+   }
+  ],
+  "method": "The semicircle turns over each time. The black square goes top, middle, bottom, middle, top, so middle next.",
+  "no": 27,
+  "key": "A",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 2,
+     "s": 24,
+     "x": 64,
+     "r": 2
+    },
+    {
+     "id": "d",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "side3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 2,
+     "s": 24,
+     "x": 64,
+     "r": 6
+    },
+    {
+     "id": "d",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "side3",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 2,
+     "s": 24,
+     "x": 64,
+     "r": 2
+    },
+    {
+     "id": "d",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "side3",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 2,
+     "s": 24,
+     "x": 64,
+     "r": 6
+    },
+    {
+     "id": "d",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "side3",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "s",
+     "k": "semi",
+     "f": 2,
+     "s": 24,
+     "x": 64,
+     "r": 6
+    },
+    {
+     "id": "d",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "side3",
+     "p": 0
+    }
+   ]
+  ],
+  "why": {
+   "1": "the semicircle was not turned over",
+   "3": "the semicircle was not turned over and the black square is at the bottom",
+   "4": "the black square jumped to the bottom",
+   "5": "the black square did not move"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "the two flips alternate",
+  "problem": [
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "J",
+     "s": 40,
+     "fx": 0,
+     "fy": 0,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "J",
+     "s": 40,
+     "fx": 0,
+     "fy": 1,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "J",
+     "s": 40,
+     "fx": 1,
+     "fy": 1,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "J",
+     "s": 40,
+     "fx": 1,
+     "fy": 0,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "J",
+     "s": 40,
+     "fx": 0,
+     "fy": 0,
+     "r": 0
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "l",
+    "k": "letter",
+    "ch": "J",
+    "s": 40,
+    "fx": 0,
+    "fy": 1,
+    "r": 0
+   }
+  ],
+  "method": "The figure is flipped top-bottom, then left-right, and so on. The fifth change is a top-bottom flip of figure E.",
+  "no": 28,
+  "key": "C",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "J",
+     "s": 40,
+     "fx": 0,
+     "fy": 1,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "J",
+     "s": 40,
+     "fx": 1,
+     "fy": 0,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "J",
+     "s": 40,
+     "fx": 1,
+     "fy": 1,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "J",
+     "s": 40,
+     "fx": 0,
+     "fy": 0,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "J",
+     "s": 40,
+     "fx": 0,
+     "fy": 1,
+     "r": 2
+    }
+   ]
+  ],
+  "why": {
+   "2": "flipped left-right instead of top-bottom",
+   "3": "both flips were made at once (a half turn)",
+   "4": "repeats figure E",
+   "5": "the right flip, but the figure was also turned 90°"
+  }
+ },
+ {
+  "tid": "M4",
+  "diff": "medium",
+  "concept": "outer outline grows while the inner count changes",
+  "problem": [
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 2
+    },
+    {
+     "id": "d",
+     "k": "bars",
+     "n": 1,
+     "s": 13,
+     "w2": 5,
+     "rows": 2,
+     "g": 9,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 3
+    },
+    {
+     "id": "d",
+     "k": "bars",
+     "n": 2,
+     "s": 13,
+     "w2": 5,
+     "rows": 2,
+     "g": 9,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 4
+    },
+    {
+     "id": "d",
+     "k": "bars",
+     "n": 3,
+     "s": 13,
+     "w2": 5,
+     "rows": 2,
+     "g": 9,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 5
+    },
+    {
+     "id": "d",
+     "k": "bars",
+     "n": 4,
+     "s": 13,
+     "w2": 5,
+     "rows": 2,
+     "g": 9,
+     "d": 5
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "o",
+    "k": "open",
+    "s": 43,
+    "n": 6
+   },
+   {
+    "id": "d",
+    "k": "bars",
+    "n": 5,
+    "s": 13,
+    "w2": 5,
+    "rows": 2,
+    "g": 9,
+    "d": 5
+   }
+  ],
+  "method": "The outline gains one side (2 to 5, so next 6); the inside gains one line (next 5).",
+  "no": 29,
+  "key": "C",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 6
+    },
+    {
+     "id": "d",
+     "k": "bars",
+     "n": 5,
+     "s": 13,
+     "w2": 5,
+     "rows": 2,
+     "g": 9,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 7
+    },
+    {
+     "id": "d",
+     "k": "bars",
+     "n": 5,
+     "s": 13,
+     "w2": 5,
+     "rows": 2,
+     "g": 9,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 5
+    },
+    {
+     "id": "d",
+     "k": "bars",
+     "n": 3,
+     "s": 13,
+     "w2": 5,
+     "rows": 2,
+     "g": 9,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 6
+    },
+    {
+     "id": "d",
+     "k": "bars",
+     "n": 4,
+     "s": 13,
+     "w2": 5,
+     "rows": 2,
+     "g": 9,
+     "d": 5
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "open",
+     "s": 43,
+     "n": 5
+    },
+    {
+     "id": "d",
+     "k": "bars",
+     "n": 5,
+     "s": 13,
+     "w2": 5,
+     "rows": 2,
+     "g": 9,
+     "d": 5
+    }
+   ]
+  ],
+  "why": {
+   "2": "two sides were added",
+   "3": "the outline is that of figure D and the lines are those of figure C",
+   "4": "the number of lines is that of figure D",
+   "5": "no side was added to the outline"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "two counts change by different rules",
+  "problem": [
+   [
+    {
+     "id": "l",
+     "k": "lines",
+     "s": 14,
+     "x": 26,
+     "n": 1
+    },
+    {
+     "id": "r",
+     "k": "dots",
+     "w2": 1,
+     "rows": 5,
+     "g": 15,
+     "d": 5,
+     "x": 74,
+     "n": 5
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "lines",
+     "s": 14,
+     "x": 26,
+     "n": 2
+    },
+    {
+     "id": "r",
+     "k": "dots",
+     "w2": 1,
+     "rows": 5,
+     "g": 15,
+     "d": 5,
+     "x": 74,
+     "n": 4
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "lines",
+     "s": 14,
+     "x": 26,
+     "n": 3
+    },
+    {
+     "id": "r",
+     "k": "dots",
+     "w2": 1,
+     "rows": 5,
+     "g": 15,
+     "d": 5,
+     "x": 74,
+     "n": 3
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "lines",
+     "s": 14,
+     "x": 26,
+     "n": 4
+    },
+    {
+     "id": "r",
+     "k": "dots",
+     "w2": 1,
+     "rows": 5,
+     "g": 15,
+     "d": 5,
+     "x": 74,
+     "n": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "l",
+    "k": "lines",
+    "s": 14,
+    "x": 26,
+    "n": 5
+   },
+   {
+    "id": "r",
+    "k": "dots",
+    "w2": 1,
+    "rows": 5,
+    "g": 15,
+    "d": 5,
+    "x": 74,
+    "n": 1
+   }
+  ],
+  "method": "Lines on the left: 1, 2, 3, 4, then 5. Dots on the right: 5, 4, 3, 2, then 1.",
+  "no": 30,
+  "key": "D",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "l",
+     "k": "lines",
+     "s": 14,
+     "x": 26,
+     "n": 4
+    },
+    {
+     "id": "r",
+     "k": "dots",
+     "w2": 1,
+     "rows": 5,
+     "g": 15,
+     "d": 5,
+     "x": 74,
+     "n": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "lines",
+     "s": 14,
+     "x": 26,
+     "n": 4
+    },
+    {
+     "id": "r",
+     "k": "dots",
+     "w2": 1,
+     "rows": 5,
+     "g": 15,
+     "d": 5,
+     "x": 74,
+     "n": 3
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "lines",
+     "s": 14,
+     "x": 26,
+     "n": 5
+    },
+    {
+     "id": "r",
+     "k": "dots",
+     "w2": 1,
+     "rows": 5,
+     "g": 15,
+     "d": 5,
+     "x": 74,
+     "n": 2
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "lines",
+     "s": 14,
+     "x": 26,
+     "n": 5
+    },
+    {
+     "id": "r",
+     "k": "dots",
+     "w2": 1,
+     "rows": 5,
+     "g": 15,
+     "d": 5,
+     "x": 74,
+     "n": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "lines",
+     "s": 14,
+     "x": 26,
+     "n": 3
+    },
+    {
+     "id": "r",
+     "k": "dots",
+     "w2": 1,
+     "rows": 5,
+     "g": 15,
+     "d": 5,
+     "x": 74,
+     "n": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "the lines are those of figure D",
+   "2": "the lines did not change and a dot was added",
+   "3": "the dots are those of figure D",
+   "5": "a line was removed instead of added"
+  }
+ },
+ {
+  "tid": "M15",
+  "diff": "medium",
+  "concept": "two shaded sectors move at different speeds",
+  "problem": [
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 0,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 7,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 1,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 5,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 2,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 3,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 3,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 1,
+     "f": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "w",
+    "k": "wheel",
+    "s": 42
+   },
+   {
+    "id": "b",
+    "k": "sector",
+    "s": 42,
+    "w": 4,
+    "f": 1
+   },
+   {
+    "id": "h",
+    "k": "sector",
+    "s": 42,
+    "w": 7,
+    "f": 2
+   }
+  ],
+  "method": "The black part moves 1 place clockwise, the lined part 2 places anticlockwise.",
+  "no": 31,
+  "key": "E",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 4,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 3,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 4,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 1,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 3,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 7,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 7,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 4,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "w",
+     "k": "wheel",
+     "s": 42
+    },
+    {
+     "id": "b",
+     "k": "sector",
+     "s": 42,
+     "w": 4,
+     "f": 1
+    },
+    {
+     "id": "h",
+     "k": "sector",
+     "s": 42,
+     "w": 7,
+     "f": 2
+    }
+   ]
+  ],
+  "why": {
+   "1": "the lined part moved clockwise",
+   "2": "the lined part was not moved",
+   "3": "the black part was not moved",
+   "4": "black and lined parts are exchanged"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "outer shape in a cycle of 3, inner symbol in a cycle of 2",
+  "problem": [
+   [
+    {
+     "id": "o",
+     "k": "dia",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "semi",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "hex",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "semi",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "dia",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "hex",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "semi",
+     "s": 11,
+     "f": 1
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "o",
+    "k": "cir",
+    "s": 42
+   },
+   {
+    "id": "c",
+    "k": "cross",
+    "s": 11,
+    "f": 1
+   }
+  ],
+  "method": "Outer shapes repeat diamond, hexagon, circle; the sixth figure has the circle. Inner symbols alternate semicircle, cross; the sixth has the cross.",
+  "no": 32,
+  "key": "C",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "dia",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "hex",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "cross",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "dia",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "semi",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "semi",
+     "s": 11,
+     "f": 1
+    }
+   ]
+  ],
+  "why": {
+   "2": "outer shape should be the circle",
+   "3": "repeats the outer shape of figure E",
+   "4": "both parts are those of figure A",
+   "5": "inner symbol should be the cross"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "marker moves and changes shape while a letter turns",
+  "problem": [
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "R",
+     "s": 19,
+     "r": 0
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "R",
+     "s": 19,
+     "r": 6
+    },
+    {
+     "id": "m",
+     "k": "plus",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 3
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "R",
+     "s": 19,
+     "r": 4
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "R",
+     "s": 19,
+     "r": 2
+    },
+    {
+     "id": "m",
+     "k": "plus",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "R",
+     "s": 19,
+     "r": 0
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 4
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "l",
+    "k": "letter",
+    "ch": "R",
+    "s": 19,
+    "r": 6
+   },
+   {
+    "id": "m",
+    "k": "plus",
+    "f": 1,
+    "s": 11,
+    "path": "sq8",
+    "p": 7
+   }
+  ],
+  "method": "The marker moves 3 places clockwise and alternates square, plus sign. The letter R turns 90° anticlockwise.",
+  "no": 33,
+  "key": "E",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "R",
+     "s": 19,
+     "r": 2
+    },
+    {
+     "id": "m",
+     "k": "plus",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "R",
+     "s": 19,
+     "r": 6
+    },
+    {
+     "id": "m",
+     "k": "plus",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "R",
+     "s": 19,
+     "r": 0
+    },
+    {
+     "id": "m",
+     "k": "plus",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "R",
+     "s": 19,
+     "r": 6
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "R",
+     "s": 19,
+     "r": 6
+    },
+    {
+     "id": "m",
+     "k": "plus",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 7
+    }
+   ]
+  ],
+  "why": {
+   "1": "the letter was turned clockwise",
+   "2": "the marker moved anticlockwise",
+   "3": "the letter was not turned",
+   "4": "the marker should be a plus sign"
+  }
+ },
+ {
+  "tid": "M18",
+  "diff": "medium",
+  "concept": "turning shape with shading in a cycle of 3",
+  "problem": [
+   [
+    {
+     "id": "m",
+     "k": "semi",
+     "s": 34,
+     "r": 0,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "semi",
+     "s": 34,
+     "r": 1,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "semi",
+     "s": 34,
+     "r": 2,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "semi",
+     "s": 34,
+     "r": 3,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "semi",
+     "s": 34,
+     "r": 4,
+     "f": 0
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "m",
+    "k": "semi",
+    "s": 34,
+    "r": 5,
+    "f": 2
+   }
+  ],
+  "method": "The semicircle turns 45° clockwise. Its shading repeats black, white, lined; the sixth is lined.",
+  "no": 34,
+  "key": "A",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "m",
+     "k": "semi",
+     "s": 34,
+     "r": 3,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "semi",
+     "s": 34,
+     "r": 5,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "semi",
+     "s": 34,
+     "r": 4,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "semi",
+     "s": 34,
+     "r": 5,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "semi",
+     "s": 34,
+     "r": 5,
+     "f": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "the semicircle was turned anticlockwise",
+   "3": "the semicircle was not turned",
+   "4": "shading of figure E; it should be lined",
+   "5": "one step too far in the shading order (black)"
+  }
+ },
+ {
+  "tid": "M12",
+  "diff": "medium",
+  "concept": "corner symbols change places while the centre turns",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 0
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 2
+    },
+    {
+     "id": "c",
+     "k": "arrow",
+     "s": 20,
+     "r": 0,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 2
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 0
+    },
+    {
+     "id": "c",
+     "k": "arrow",
+     "s": 20,
+     "r": 1,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 0
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 2
+    },
+    {
+     "id": "c",
+     "k": "arrow",
+     "s": 20,
+     "r": 2,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 2
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 0
+    },
+    {
+     "id": "c",
+     "k": "arrow",
+     "s": 20,
+     "r": 3,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 0
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 2
+    },
+    {
+     "id": "c",
+     "k": "arrow",
+     "s": 20,
+     "r": 4,
+     "f": 1
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "cir",
+    "f": 1,
+    "s": 11,
+    "path": "sq4",
+    "p": 2
+   },
+   {
+    "id": "b",
+    "k": "sq",
+    "f": 0,
+    "s": 11,
+    "path": "sq4",
+    "p": 0
+   },
+   {
+    "id": "c",
+    "k": "arrow",
+    "s": 20,
+    "r": 5,
+    "f": 1
+   }
+  ],
+  "method": "The two corner symbols change places each time. The arrow turns 45° clockwise.",
+  "no": 35,
+  "key": "C",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 2
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 0
+    },
+    {
+     "id": "c",
+     "k": "arrow",
+     "s": 20,
+     "r": 5,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 2
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 0
+    },
+    {
+     "id": "c",
+     "k": "arrow",
+     "s": 20,
+     "r": 3,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 0
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 2
+    },
+    {
+     "id": "c",
+     "k": "arrow",
+     "s": 20,
+     "r": 4,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 2
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 0
+    },
+    {
+     "id": "c",
+     "k": "arrow",
+     "s": 20,
+     "r": 4,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq4",
+     "p": 0
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 0,
+     "s": 11,
+     "path": "sq4",
+     "p": 2
+    },
+    {
+     "id": "c",
+     "k": "arrow",
+     "s": 20,
+     "r": 5,
+     "f": 1
+    }
+   ]
+  ],
+  "why": {
+   "2": "the arrow was turned anticlockwise",
+   "3": "repeats figure E",
+   "4": "the arrow was not turned",
+   "5": "the corner symbols did not change places"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "nested shapes move one layer",
+  "problem": [
+   [
+    {
+     "id": "l",
+     "k": "dia",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "pent",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "cir",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "pent",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "dia",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "cir",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "dia",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "pent",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "dia",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "pent",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "cir",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "pent",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "dia",
+     "s": 7,
+     "f": 1
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "l",
+    "k": "cir",
+    "s": 45,
+    "f": 0
+   },
+   {
+    "id": "m",
+    "k": "dia",
+    "s": 17,
+    "f": 0
+   },
+   {
+    "id": "n",
+    "k": "pent",
+    "s": 7,
+    "f": 1
+   }
+  ],
+  "method": "Each shape moves one layer outwards and the outermost goes to the centre. The innermost is always black. The order repeats after three figures, so the sixth is like the third.",
+  "no": 36,
+  "key": "A",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "l",
+     "k": "pent",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "dia",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "cir",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "dia",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "pent",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "cir",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "pent",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "dia",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "dia",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "pent",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "cir",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "dia",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "pent",
+     "s": 7,
+     "f": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "repeats figure E",
+   "3": "outer shape is right, the two inner ones are exchanged",
+   "4": "moved inwards",
+   "5": "the two larger shapes are exchanged"
+  }
+ },
+ {
+  "tid": "M10",
+  "diff": "medium",
+  "concept": "marker moves and changes shape while a letter turns",
+  "problem": [
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 19,
+     "r": 0
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 3
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 19,
+     "r": 2
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 19,
+     "r": 4
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 19,
+     "r": 6
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 19,
+     "r": 0
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 7
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "l",
+    "k": "letter",
+    "ch": "F",
+    "s": 19,
+    "r": 2
+   },
+   {
+    "id": "m",
+    "k": "cir",
+    "f": 1,
+    "s": 11,
+    "path": "sq8",
+    "p": 6
+   }
+  ],
+  "method": "The marker moves 1 place anticlockwise and alternates triangle, circle. The letter F turns 90° clockwise.",
+  "no": 37,
+  "key": "E",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 19,
+     "r": 6
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 19,
+     "r": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 19,
+     "r": 2
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 19,
+     "r": 2
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 19,
+     "r": 2
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 6
+    }
+   ]
+  ],
+  "why": {
+   "1": "the letter was turned anticlockwise",
+   "2": "the letter was not turned",
+   "3": "the marker should be a circle",
+   "4": "the marker moved clockwise"
+  }
+ },
+ {
+  "tid": "M13",
+  "diff": "medium",
+  "concept": "nested shapes move one layer",
+  "problem": [
+   [
+    {
+     "id": "l",
+     "k": "sq",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "tri",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "tri",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "cir",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "cir",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "sq",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "sq",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "tri",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "tri",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "cir",
+     "s": 7,
+     "f": 1
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "l",
+    "k": "cir",
+    "s": 45,
+    "f": 0
+   },
+   {
+    "id": "m",
+    "k": "tri",
+    "s": 17,
+    "f": 0
+   },
+   {
+    "id": "n",
+    "k": "sq",
+    "s": 7,
+    "f": 1
+   }
+  ],
+  "method": "Each shape moves one layer inwards and the innermost comes outside. The innermost is always black. The order repeats after three figures, so the sixth is like the third.",
+  "no": 38,
+  "key": "C",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "l",
+     "k": "cir",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "tri",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "sq",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "cir",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "tri",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "tri",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "cir",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "tri",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "sq",
+     "s": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "sq",
+     "s": 45,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "s": 17,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "tri",
+     "s": 7,
+     "f": 1
+    }
+   ]
+  ],
+  "why": {
+   "2": "outer shape is right, the two inner ones are exchanged",
+   "3": "repeats figure E",
+   "4": "the two larger shapes are exchanged",
+   "5": "moved outwards"
+  }
+ },
+ {
+  "tid": "M6",
+  "diff": "medium",
+  "concept": "two hands turn at different speeds",
+  "problem": [
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 0
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 3
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 3
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 2
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 6
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 1
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 0
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "o",
+    "k": "ring",
+    "s": 43
+   },
+   {
+    "id": "h",
+    "k": "hand",
+    "s": 39,
+    "r": 4
+   },
+   {
+    "id": "c",
+    "k": "handc",
+    "s": 27,
+    "r": 7
+   }
+  ],
+  "method": "The arrow hand turns 135° clockwise; the ring-ended hand turns 45° anticlockwise.",
+  "no": 39,
+  "key": "A",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 4
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 4
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 7
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 4
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 1
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 7
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "ring",
+     "s": 43
+    },
+    {
+     "id": "h",
+     "k": "hand",
+     "s": 39,
+     "r": 0
+    },
+    {
+     "id": "c",
+     "k": "handc",
+     "s": 27,
+     "r": 7
+    }
+   ]
+  ],
+  "why": {
+   "1": "the ring-ended hand turned clockwise",
+   "3": "the ring-ended hand was not turned",
+   "4": "the arrow hand was not turned",
+   "5": "the arrow hand was turned by the angle of the other hand"
+  }
+ },
+ {
+  "tid": "M16",
+  "diff": "medium",
+  "concept": "two counts change by different rules",
+  "problem": [
+   [
+    {
+     "id": "l",
+     "k": "rowof",
+     "sub": "tri",
+     "s": 8,
+     "f": 1,
+     "y": 72,
+     "n": 1,
+     "g": 18
+    },
+    {
+     "id": "r",
+     "k": "rowof",
+     "sub": "sq",
+     "s": 8,
+     "f": 0,
+     "y": 28,
+     "n": 4,
+     "g": 18
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "rowof",
+     "sub": "tri",
+     "s": 8,
+     "f": 1,
+     "y": 72,
+     "n": 2,
+     "g": 18
+    },
+    {
+     "id": "r",
+     "k": "rowof",
+     "sub": "sq",
+     "s": 8,
+     "f": 0,
+     "y": 28,
+     "n": 2,
+     "g": 18
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "rowof",
+     "sub": "tri",
+     "s": 8,
+     "f": 1,
+     "y": 72,
+     "n": 3,
+     "g": 18
+    },
+    {
+     "id": "r",
+     "k": "rowof",
+     "sub": "sq",
+     "s": 8,
+     "f": 0,
+     "y": 28,
+     "n": 4,
+     "g": 18
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "rowof",
+     "sub": "tri",
+     "s": 8,
+     "f": 1,
+     "y": 72,
+     "n": 4,
+     "g": 18
+    },
+    {
+     "id": "r",
+     "k": "rowof",
+     "sub": "sq",
+     "s": 8,
+     "f": 0,
+     "y": 28,
+     "n": 2,
+     "g": 18
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "l",
+    "k": "rowof",
+    "sub": "tri",
+    "s": 8,
+    "f": 1,
+    "y": 72,
+    "n": 5,
+    "g": 18
+   },
+   {
+    "id": "r",
+    "k": "rowof",
+    "sub": "sq",
+    "s": 8,
+    "f": 0,
+    "y": 28,
+    "n": 4,
+    "g": 18
+   }
+  ],
+  "method": "Triangles: 1, 2, 3, 4, then 5. Squares alternate 4, 2, 4, 2, so the next has 4.",
+  "no": 40,
+  "key": "D",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "l",
+     "k": "rowof",
+     "sub": "tri",
+     "s": 8,
+     "f": 1,
+     "y": 72,
+     "n": 5,
+     "g": 18
+    },
+    {
+     "id": "r",
+     "k": "rowof",
+     "sub": "sq",
+     "s": 8,
+     "f": 0,
+     "y": 28,
+     "n": 3,
+     "g": 18
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "rowof",
+     "sub": "tri",
+     "s": 8,
+     "f": 1,
+     "y": 72,
+     "n": 5,
+     "g": 18
+    },
+    {
+     "id": "r",
+     "k": "rowof",
+     "sub": "sq",
+     "s": 8,
+     "f": 0,
+     "y": 28,
+     "n": 2,
+     "g": 18
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "rowof",
+     "sub": "tri",
+     "s": 8,
+     "f": 1,
+     "y": 72,
+     "n": 4,
+     "g": 18
+    },
+    {
+     "id": "r",
+     "k": "rowof",
+     "sub": "sq",
+     "s": 8,
+     "f": 0,
+     "y": 28,
+     "n": 2,
+     "g": 18
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "rowof",
+     "sub": "tri",
+     "s": 8,
+     "f": 1,
+     "y": 72,
+     "n": 5,
+     "g": 18
+    },
+    {
+     "id": "r",
+     "k": "rowof",
+     "sub": "sq",
+     "s": 8,
+     "f": 0,
+     "y": 28,
+     "n": 4,
+     "g": 18
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "rowof",
+     "sub": "tri",
+     "s": 8,
+     "f": 1,
+     "y": 72,
+     "n": 4,
+     "g": 18
+    },
+    {
+     "id": "r",
+     "k": "rowof",
+     "sub": "sq",
+     "s": 8,
+     "f": 0,
+     "y": 28,
+     "n": 4,
+     "g": 18
+    }
+   ]
+  ],
+  "why": {
+   "1": "3 squares never appear in the series",
+   "2": "the squares are those of figure D",
+   "3": "repeats figure D",
+   "5": "the triangles are those of figure D"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "arrow turns and its tail strokes change in number",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 5,
+     "r": 2
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 4,
+     "r": 7
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 3,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 2,
+     "r": 1
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "arrow",
+    "s": 38,
+    "n": 1,
+    "r": 6
+   }
+  ],
+  "method": "The arrow turns 135° anticlockwise and loses one tail stroke at each step; 1 stroke next.",
+  "no": 41,
+  "key": "D",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 1,
+     "r": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 1,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 3,
+     "r": 6
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 1,
+     "r": 6
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 2,
+     "r": 6
+    }
+   ]
+  ],
+  "why": {
+   "1": "the arrow was not turned",
+   "2": "the arrow was turned clockwise",
+   "3": "the strokes are those of figure C",
+   "5": "the strokes are those of figure D"
+  }
+ },
+ {
+  "tid": "M9",
+  "diff": "medium",
+  "concept": "two symbols move through a 3 × 3 grid",
+  "problem": [
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 0
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 8
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 2
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 4
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 6
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 5
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "g",
+    "k": "grid"
+   },
+   {
+    "id": "b",
+    "k": "sq",
+    "f": 1,
+    "s": 11,
+    "path": "g9",
+    "p": 8
+   },
+   {
+    "id": "c",
+    "k": "cir",
+    "f": 0,
+    "s": 10,
+    "path": "g9",
+    "p": 4
+   }
+  ],
+  "method": "Read the cells row by row. The black square moves 2 cells forward; the white circle moves 1 cell backward.",
+  "no": 42,
+  "key": "B",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 4
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 8
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 8
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 5
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 8
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 4
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 6
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 4
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "grid"
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "f": 1,
+     "s": 11,
+     "path": "g9",
+     "p": 8
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "f": 0,
+     "s": 10,
+     "path": "g9",
+     "p": 3
+    }
+   ]
+  ],
+  "why": {
+   "1": "the two symbols are exchanged",
+   "2": "the circle was not moved",
+   "4": "the black square was not moved",
+   "5": "the circle was moved two steps"
+  }
+ },
+ {
+  "tid": "M1",
+  "diff": "medium",
+  "concept": "centre turns one way, marker moves the other way",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 22,
+     "r": 0
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 22,
+     "r": 5
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 3
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 22,
+     "r": 2
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 5
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 22,
+     "r": 7
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 7
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "pin",
+    "s": 22,
+    "r": 4
+   },
+   {
+    "id": "m",
+    "k": "sq",
+    "f": 1,
+    "s": 10,
+    "path": "sq8",
+    "p": 1
+   }
+  ],
+  "method": "The pin turns 135° anticlockwise; the black square moves 2 places clockwise.",
+  "no": 43,
+  "key": "A",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 22,
+     "r": 0
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 22,
+     "r": 4
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 22,
+     "r": 7
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 22,
+     "r": 4
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 22,
+     "r": 4
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 10,
+     "path": "sq8",
+     "p": 5
+    }
+   ]
+  ],
+  "why": {
+   "1": "the pin points the opposite way",
+   "3": "the pin was not turned",
+   "4": "the black square was not moved",
+   "5": "the black square moved anticlockwise"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "rod turns and its end shapes change places",
+  "problem": [
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 2,
+     "e1": "cir",
+     "e2": "tri"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 7,
+     "e1": "tri",
+     "e2": "cir"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 4,
+     "e1": "cir",
+     "e2": "tri"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 1,
+     "e1": "tri",
+     "e2": "cir"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 6,
+     "e1": "cir",
+     "e2": "tri"
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "m",
+    "k": "dumb",
+    "s": 30,
+    "r": 3,
+    "e1": "tri",
+    "e2": "cir"
+   }
+  ],
+  "method": "The rod turns 135° anticlockwise, and the black dot and the white triangle change ends each time.",
+  "no": 44,
+  "key": "E",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 6,
+     "e1": "tri",
+     "e2": "cir"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 6,
+     "e1": "cir",
+     "e2": "tri"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 3,
+     "e1": "cir",
+     "e2": "tri"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 5,
+     "e1": "tri",
+     "e2": "cir"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 3,
+     "e1": "tri",
+     "e2": "cir"
+    }
+   ]
+  ],
+  "why": {
+   "1": "the rod was not turned",
+   "2": "repeats figure E",
+   "3": "the end shapes did not change places",
+   "4": "the rod was turned by a wrong angle"
+  }
+ },
+ {
+  "tid": "M2",
+  "diff": "medium",
+  "concept": "outer shape in a cycle of 3, inner symbol in a cycle of 2",
+  "problem": [
+   [
+    {
+     "id": "o",
+     "k": "sq",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "star",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "tri",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "star",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "sq",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "star",
+     "s": 11,
+     "f": 1
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "o",
+    "k": "tri",
+    "s": 42
+   },
+   {
+    "id": "c",
+    "k": "plus",
+    "s": 11,
+    "f": 1
+   }
+  ],
+  "method": "Outer shapes repeat square, circle, triangle; the sixth figure has the triangle. Inner symbols alternate star, plus sign; the sixth has the plus sign.",
+  "no": 45,
+  "key": "A",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "tri",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "sq",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "star",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "tri",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "star",
+     "s": 11,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "sq",
+     "s": 42
+    },
+    {
+     "id": "c",
+     "k": "plus",
+     "s": 11,
+     "f": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "repeats the outer shape of figure E",
+   "3": "both parts are those of figure A",
+   "4": "inner symbol should be the plus sign",
+   "5": "outer shape should be the triangle"
+  }
+ },
+ {
+  "tid": "M20",
+  "diff": "medium",
+  "concept": "rod turns and its end shapes change places",
+  "problem": [
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 0,
+     "e1": "cir",
+     "e2": "sq"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 1,
+     "e1": "sq",
+     "e2": "cir"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 2,
+     "e1": "cir",
+     "e2": "sq"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 3,
+     "e1": "sq",
+     "e2": "cir"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 4,
+     "e1": "cir",
+     "e2": "sq"
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "m",
+    "k": "dumb",
+    "s": 30,
+    "r": 5,
+    "e1": "sq",
+    "e2": "cir"
+   }
+  ],
+  "method": "The rod turns 45° clockwise, and the black dot and the white square change ends each time.",
+  "no": 46,
+  "key": "D",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 4,
+     "e1": "cir",
+     "e2": "sq"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 7,
+     "e1": "sq",
+     "e2": "cir"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 4,
+     "e1": "sq",
+     "e2": "cir"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 5,
+     "e1": "sq",
+     "e2": "cir"
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "dumb",
+     "s": 30,
+     "r": 5,
+     "e1": "cir",
+     "e2": "sq"
+    }
+   ]
+  ],
+  "why": {
+   "1": "repeats figure E",
+   "2": "the rod was turned by a wrong angle",
+   "3": "the rod was not turned",
+   "5": "the end shapes did not change places"
+  }
+ },
+ {
+  "tid": "M8",
+  "diff": "medium",
+  "concept": "two different steps alternate",
+  "problem": [
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 0,
+     "s": 33,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 0,
+     "s": 33,
+     "r": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 0,
+     "s": 33,
+     "r": 3
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 0,
+     "s": 33,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 0,
+     "s": 33,
+     "r": 6
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "m",
+    "k": "flag",
+    "f": 0,
+    "s": 33,
+    "r": 7
+   }
+  ],
+  "method": "The flag turns 45° and 90° clockwise in turn (45°, 90°, 45°, 90°), so the next turn is 45°.",
+  "no": 47,
+  "key": "C",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 0,
+     "s": 33,
+     "r": 7
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 0,
+     "s": 33,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 0,
+     "s": 33,
+     "r": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 0,
+     "s": 33,
+     "r": 6
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 0,
+     "s": 33,
+     "r": 5
+    }
+   ]
+  ],
+  "why": {
+   "2": "repeats the last step instead of the other one",
+   "3": "made both steps at once",
+   "4": "repeats figure E",
+   "5": "went anticlockwise"
+  }
+ },
+ {
+  "tid": "M14",
+  "diff": "medium",
+  "concept": "arrow turns and its tail strokes change in number",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 1,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 2,
+     "r": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 3,
+     "r": 2
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 4,
+     "r": 3
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "arrow",
+    "s": 38,
+    "n": 5,
+    "r": 4
+   }
+  ],
+  "method": "The arrow turns 45° clockwise and gains one tail stroke at each step; 5 strokes next.",
+  "no": 48,
+  "key": "B",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 3,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 5,
+     "r": 3
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 5,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 4,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 38,
+     "n": 5,
+     "r": 2
+    }
+   ]
+  ],
+  "why": {
+   "1": "the strokes are those of figure C",
+   "2": "the arrow was not turned",
+   "4": "the strokes are those of figure D",
+   "5": "the arrow was turned anticlockwise"
+  }
+ },
+ {
+  "tid": "M7",
+  "diff": "medium",
+  "concept": "the step itself grows",
+  "problem": [
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 1,
+     "s": 33,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 1,
+     "s": 33,
+     "r": 7
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 1,
+     "s": 33,
+     "r": 5
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 1,
+     "s": 33,
+     "r": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "m",
+    "k": "flag",
+    "f": 1,
+    "s": 33,
+    "r": 6
+   }
+  ],
+  "method": "The flag turns 45°, 90°, 135° anticlockwise, so now 180°.",
+  "no": 49,
+  "key": "E",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 1,
+     "s": 33,
+     "r": 5
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 1,
+     "s": 33,
+     "r": 2
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 1,
+     "s": 33,
+     "r": 7
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 1,
+     "s": 33,
+     "r": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "flag",
+     "f": 1,
+     "s": 33,
+     "r": 6
+    }
+   ]
+  ],
+  "why": {
+   "1": "the step grew by two instead of one",
+   "2": "repeats figure D",
+   "3": "repeats the last step (135°) instead of a larger one",
+   "4": "starts again with the first step (45°)"
+  }
+ },
+ {
+  "tid": "M19",
+  "diff": "medium",
+  "concept": "the two flips alternate",
+  "problem": [
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 40,
+     "fx": 0,
+     "fy": 0,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 40,
+     "fx": 1,
+     "fy": 0,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 40,
+     "fx": 1,
+     "fy": 1,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 40,
+     "fx": 0,
+     "fy": 1,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 40,
+     "fx": 0,
+     "fy": 0,
+     "r": 0
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "l",
+    "k": "letter",
+    "ch": "F",
+    "s": 40,
+    "fx": 1,
+    "fy": 0,
+    "r": 0
+   }
+  ],
+  "method": "The figure is flipped left-right, then top-bottom, and so on. The fifth change is a left-right flip of figure E.",
+  "no": 50,
+  "key": "D",
+  "time": 45,
+  "opts": [
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 40,
+     "fx": 1,
+     "fy": 0,
+     "r": 2
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 40,
+     "fx": 0,
+     "fy": 1,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 40,
+     "fx": 0,
+     "fy": 0,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 40,
+     "fx": 1,
+     "fy": 0,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "l",
+     "k": "letter",
+     "ch": "F",
+     "s": 40,
+     "fx": 1,
+     "fy": 1,
+     "r": 0
+    }
+   ]
+  ],
+  "why": {
+   "1": "the right flip, but the figure was also turned 90°",
+   "2": "flipped top-bottom instead of left-right",
+   "3": "repeats figure E",
+   "5": "both flips were made at once (a half turn)"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "growing step with alternating shading and a third element",
+  "problem": [
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 21,
+     "r": 0,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 8,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 21,
+     "r": 1,
+     "f": 1
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 8,
+     "path": "sq8",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 21,
+     "r": 3,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 8,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 21,
+     "r": 6,
+     "f": 1
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 8,
+     "path": "sq8",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 21,
+     "r": 2,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 8,
+     "path": "sq8",
+     "p": 5
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "g",
+    "k": "flag",
+    "s": 21,
+    "r": 7,
+    "f": 1
+   },
+   {
+    "id": "m",
+    "k": "cir",
+    "f": 1,
+    "s": 8,
+    "path": "sq8",
+    "p": 4
+   }
+  ],
+  "method": "The flag turns 45°, 90°, 135°, 180° clockwise, so now 225°. Its shading alternates white, black. The dot moves 1 place anticlockwise.",
+  "no": 51,
+  "key": "D",
+  "time": 70,
+  "opts": [
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 21,
+     "r": 7,
+     "f": 1
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 8,
+     "path": "sq8",
+     "p": 5
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 21,
+     "r": 7,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 8,
+     "path": "sq8",
+     "p": 4
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 21,
+     "r": 3,
+     "f": 1
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 8,
+     "path": "sq8",
+     "p": 4
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 21,
+     "r": 7,
+     "f": 1
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 8,
+     "path": "sq8",
+     "p": 4
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 21,
+     "r": 6,
+     "f": 1
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 8,
+     "path": "sq8",
+     "p": 4
+    }
+   ]
+  ],
+  "why": {
+   "1": "the dot was not moved",
+   "2": "the shading of the flag did not change",
+   "3": "the flag started again with the first turn (45°)",
+   "5": "the flag repeated the last turn (180°) instead of a larger one"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "growing move, changing sides and alternating shading",
+  "problem": [
+   [
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 2
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 7,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 3
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 6,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 5
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 5,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 0
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 4,
+     "f": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "m",
+    "k": "cir",
+    "f": 1,
+    "s": 9,
+    "path": "sq8",
+    "p": 4
+   },
+   {
+    "id": "g",
+    "k": "poly",
+    "s": 21,
+    "n": 3,
+    "f": 0
+   }
+  ],
+  "method": "The dot moves 1, 2, 3 places clockwise, so now 4. The polygon loses one side: 7, 6, 5, 4, then 3. White and lined alternate, so white.",
+  "no": 52,
+  "key": "B",
+  "time": 70,
+  "opts": [
+   [
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 4
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 4,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 3
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 4,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 4
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 3,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 3
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 3,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 4
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 3,
+     "f": 2
+    }
+   ]
+  ],
+  "why": {
+   "1": "the polygon has the number of sides of figure D",
+   "2": "the dot repeated the last step and the polygon did not change",
+   "4": "the dot repeated the last step (3 places)",
+   "5": "the shading did not change"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "shading belongs to the place, not to the symbol",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 2
+    },
+    {
+     "id": "b",
+     "k": "dia",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "dia",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 2
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "dia",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 2
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 2
+    },
+    {
+     "id": "b",
+     "k": "dia",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "dia",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 2
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 0
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "star",
+    "s": 13,
+    "path": "col3",
+    "p": 1,
+    "f": 0
+   },
+   {
+    "id": "b",
+    "k": "dia",
+    "s": 13,
+    "path": "col3",
+    "p": 2,
+    "f": 0
+   },
+   {
+    "id": "c",
+    "k": "sq",
+    "s": 13,
+    "path": "col3",
+    "p": 0,
+    "f": 2
+   }
+  ],
+  "method": "The symbols move up one place each time. The top place is always lined, whichever symbol is there.",
+  "no": 53,
+  "key": "E",
+  "time": 70,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 2
+    },
+    {
+     "id": "b",
+     "k": "dia",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 2
+    },
+    {
+     "id": "b",
+     "k": "dia",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "dia",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 2
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "dia",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 2
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "star",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "dia",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 2
+    }
+   ]
+  ],
+  "why": {
+   "1": "the symbols moved down",
+   "2": "the order is right, but the wrong place is lined",
+   "3": "repeats figure E",
+   "4": "the order is right, but the shading travelled with the symbol"
+  }
+ },
+ {
+  "tid": "D2",
+  "diff": "difficult",
+  "concept": "growing step with alternating shading and a third element",
+  "problem": [
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 13,
+     "path": "sq8",
+     "p": 0,
+     "f": 1
+    },
+    {
+     "id": "m",
+     "k": "arrow",
+     "s": 19,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 13,
+     "path": "sq8",
+     "p": 1,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "arrow",
+     "s": 19,
+     "r": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 13,
+     "path": "sq8",
+     "p": 3,
+     "f": 1
+    },
+    {
+     "id": "m",
+     "k": "arrow",
+     "s": 19,
+     "r": 4
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 13,
+     "path": "sq8",
+     "p": 6,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "arrow",
+     "s": 19,
+     "r": 2
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 13,
+     "path": "sq8",
+     "p": 2,
+     "f": 1
+    },
+    {
+     "id": "m",
+     "k": "arrow",
+     "s": 19,
+     "r": 0
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "g",
+    "k": "semi",
+    "s": 13,
+    "path": "sq8",
+    "p": 7,
+    "f": 0
+   },
+   {
+    "id": "m",
+    "k": "arrow",
+    "s": 19,
+    "r": 6
+   }
+  ],
+  "method": "The semicircle moves 1, 2, 3, 4 places clockwise, so now 5. Its shading alternates black, white. The arrow turns 90° anticlockwise.",
+  "no": 54,
+  "key": "A",
+  "time": 70,
+  "opts": [
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 13,
+     "path": "sq8",
+     "p": 7,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "arrow",
+     "s": 19,
+     "r": 0
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 13,
+     "path": "sq8",
+     "p": 7,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "arrow",
+     "s": 19,
+     "r": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 13,
+     "path": "sq8",
+     "p": 6,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "arrow",
+     "s": 19,
+     "r": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 13,
+     "path": "sq8",
+     "p": 7,
+     "f": 1
+    },
+    {
+     "id": "m",
+     "k": "arrow",
+     "s": 19,
+     "r": 6
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 13,
+     "path": "sq8",
+     "p": 3,
+     "f": 0
+    },
+    {
+     "id": "m",
+     "k": "arrow",
+     "s": 19,
+     "r": 6
+    }
+   ]
+  ],
+  "why": {
+   "1": "the arrow was not turned",
+   "3": "the semicircle repeated the last step (4 places) instead of a larger one",
+   "4": "the shading of the semicircle did not change",
+   "5": "the semicircle started again with the first step (1 place)"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "three elements, three rules",
+  "problem": [
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 14,
+     "r": 0
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq4",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "dia",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 14,
+     "r": 3
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq4",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "sq",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 14,
+     "r": 6
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq4",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 14,
+     "r": 1
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq4",
+     "p": 3
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "dia",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 14,
+     "r": 4
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq4",
+     "p": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "o",
+    "k": "sq",
+    "s": 27
+   },
+   {
+    "id": "a",
+    "k": "arrow",
+    "s": 14,
+    "r": 7
+   },
+   {
+    "id": "m",
+    "k": "cir",
+    "f": 1,
+    "s": 9,
+    "path": "sq4",
+    "p": 1
+   }
+  ],
+  "method": "The arrow turns 135° clockwise; the dot moves one corner anticlockwise; the frame repeats circle, diamond, square (next square).",
+  "no": 55,
+  "key": "E",
+  "time": 70,
+  "opts": [
+   [
+    {
+     "id": "o",
+     "k": "sq",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 14,
+     "r": 7
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq4",
+     "p": 3
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "sq",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 14,
+     "r": 4
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq4",
+     "p": 2
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 14,
+     "r": 7
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq4",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "sq",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 14,
+     "r": 1
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq4",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "sq",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "arrow",
+     "s": 14,
+     "r": 7
+    },
+    {
+     "id": "m",
+     "k": "cir",
+     "f": 1,
+     "s": 9,
+     "path": "sq4",
+     "p": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "the dot moved clockwise",
+   "2": "only the frame was changed; the arrow and the dot are those of figure E",
+   "3": "the frame should be the square",
+   "4": "the arrow was turned anticlockwise"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "alternating turns, a cycle of 3 and shading in pairs",
+  "problem": [
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 24,
+     "y": 62,
+     "r": 0,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 1
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 24,
+     "y": 62,
+     "r": 1,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 2
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 24,
+     "y": 62,
+     "r": 3,
+     "f": 1
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 3
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 24,
+     "y": 62,
+     "r": 4,
+     "f": 1
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 1
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 24,
+     "y": 62,
+     "r": 6,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "g",
+    "k": "flag",
+    "s": 24,
+    "y": 62,
+    "r": 7,
+    "f": 0
+   },
+   {
+    "id": "n",
+    "k": "dots",
+    "w2": 4,
+    "rows": 1,
+    "g": 18,
+    "d": 5,
+    "y": 14,
+    "n": 3
+   }
+  ],
+  "method": "The flag turns 45° and 90° clockwise in turn, so 45° now. Dots repeat 1, 2, 3, so 3. The shading changes after every two figures, so it stays white.",
+  "no": 56,
+  "key": "B",
+  "time": 70,
+  "opts": [
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 24,
+     "y": 62,
+     "r": 6,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 2
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 24,
+     "y": 62,
+     "r": 7,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 1
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 24,
+     "y": 62,
+     "r": 7,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 3
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 24,
+     "y": 62,
+     "r": 7,
+     "f": 1
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 3
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "flag",
+     "s": 24,
+     "y": 62,
+     "r": 0,
+     "f": 0
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 3
+    }
+   ]
+  ],
+  "why": {
+   "1": "repeats figure E",
+   "2": "the cycle of dots was started again too early",
+   "4": "the shading was changed one figure too early",
+   "5": "the flag repeated the last turn (90°)"
+  }
+ },
+ {
+  "tid": "D1",
+  "diff": "difficult",
+  "concept": "three elements, three rules",
+  "problem": [
+   [
+    {
+     "id": "o",
+     "k": "hex",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 14,
+     "r": 0
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 0
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "sq",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 14,
+     "r": 5
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 3
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 14,
+     "r": 2
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 6
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "hex",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 14,
+     "r": 7
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "sq",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 14,
+     "r": 4
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 4
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "o",
+    "k": "cir",
+    "s": 27
+   },
+   {
+    "id": "a",
+    "k": "pin",
+    "s": 14,
+    "r": 1
+   },
+   {
+    "id": "m",
+    "k": "sq",
+    "f": 1,
+    "s": 9,
+    "path": "sq8",
+    "p": 7
+   }
+  ],
+  "method": "The pin turns 135° anticlockwise; the black square moves 3 places clockwise; the frame repeats hexagon, square, circle (next circle).",
+  "no": 57,
+  "key": "E",
+  "time": 70,
+  "opts": [
+   [
+    {
+     "id": "o",
+     "k": "hex",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 14,
+     "r": 1
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 14,
+     "r": 4
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 4
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 14,
+     "r": 1
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 1
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 14,
+     "r": 7
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 7
+    }
+   ],
+   [
+    {
+     "id": "o",
+     "k": "cir",
+     "s": 27
+    },
+    {
+     "id": "a",
+     "k": "pin",
+     "s": 14,
+     "r": 1
+    },
+    {
+     "id": "m",
+     "k": "sq",
+     "f": 1,
+     "s": 9,
+     "path": "sq8",
+     "p": 7
+    }
+   ]
+  ],
+  "why": {
+   "1": "the frame should be the circle",
+   "2": "only the frame was changed; the pin and the black square are those of figure E",
+   "3": "the black square moved anticlockwise",
+   "4": "the pin was turned clockwise"
+  }
+ },
+ {
+  "tid": "D3",
+  "diff": "difficult",
+  "concept": "shading belongs to the place, not to the symbol",
+  "problem": [
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 1
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 1
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 1
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 1
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 0
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "a",
+    "k": "tri",
+    "s": 13,
+    "path": "col3",
+    "p": 2,
+    "f": 0
+   },
+   {
+    "id": "b",
+    "k": "sq",
+    "s": 13,
+    "path": "col3",
+    "p": 0,
+    "f": 0
+   },
+   {
+    "id": "c",
+    "k": "cir",
+    "s": 13,
+    "path": "col3",
+    "p": 1,
+    "f": 1
+   }
+  ],
+  "method": "The symbols move down one place each time. The middle place is always black, whichever symbol is there.",
+  "no": 58,
+  "key": "C",
+  "time": 70,
+  "opts": [
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 1
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 1
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 0
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 1
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "a",
+     "k": "tri",
+     "s": 13,
+     "path": "col3",
+     "p": 2,
+     "f": 0
+    },
+    {
+     "id": "b",
+     "k": "sq",
+     "s": 13,
+     "path": "col3",
+     "p": 0,
+     "f": 1
+    },
+    {
+     "id": "c",
+     "k": "cir",
+     "s": 13,
+     "path": "col3",
+     "p": 1,
+     "f": 0
+    }
+   ]
+  ],
+  "why": {
+   "2": "repeats figure E",
+   "3": "the order is right, but the shading travelled with the symbol",
+   "4": "the symbols moved up",
+   "5": "the order is right, but the wrong place is black"
+  }
+ },
+ {
+  "tid": "D5",
+  "diff": "difficult",
+  "concept": "alternating turns, a cycle of 3 and shading in pairs",
+  "problem": [
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 24,
+     "y": 62,
+     "r": 0,
+     "f": 1
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 4
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 24,
+     "y": 62,
+     "r": 7,
+     "f": 1
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 2
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 24,
+     "y": 62,
+     "r": 4,
+     "f": 2
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 3
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 24,
+     "y": 62,
+     "r": 3,
+     "f": 2
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 4
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 24,
+     "y": 62,
+     "r": 0,
+     "f": 1
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 2
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "g",
+    "k": "semi",
+    "s": 24,
+    "y": 62,
+    "r": 7,
+    "f": 1
+   },
+   {
+    "id": "n",
+    "k": "dots",
+    "w2": 4,
+    "rows": 1,
+    "g": 18,
+    "d": 5,
+    "y": 14,
+    "n": 3
+   }
+  ],
+  "method": "The semicircle turns 45° and 135° anticlockwise in turn, so 45° now. Dots repeat 4, 2, 3, so 3. The shading changes after every two figures, so it stays black.",
+  "no": 59,
+  "key": "B",
+  "time": 70,
+  "opts": [
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 24,
+     "y": 62,
+     "r": 7,
+     "f": 1
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 4
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 24,
+     "y": 62,
+     "r": 5,
+     "f": 1
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 3
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 24,
+     "y": 62,
+     "r": 7,
+     "f": 1
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 3
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 24,
+     "y": 62,
+     "r": 7,
+     "f": 2
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 3
+    }
+   ],
+   [
+    {
+     "id": "g",
+     "k": "semi",
+     "s": 24,
+     "y": 62,
+     "r": 0,
+     "f": 1
+    },
+    {
+     "id": "n",
+     "k": "dots",
+     "w2": 4,
+     "rows": 1,
+     "g": 18,
+     "d": 5,
+     "y": 14,
+     "n": 2
+    }
+   ]
+  ],
+  "why": {
+   "1": "the cycle of dots was started again too early",
+   "2": "the semicircle repeated the last turn (135°)",
+   "4": "the shading was changed one figure too early",
+   "5": "repeats figure E"
+  }
+ },
+ {
+  "tid": "D4",
+  "diff": "difficult",
+  "concept": "growing move, changing sides and alternating shading",
+  "problem": [
+   [
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 4
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 3,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 3
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 4,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 1
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 5,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 6
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 6,
+     "f": 0
+    }
+   ]
+  ],
+  "answer": [
+   {
+    "id": "m",
+    "k": "tri",
+    "f": 1,
+    "s": 11,
+    "path": "sq8",
+    "p": 2
+   },
+   {
+    "id": "g",
+    "k": "poly",
+    "s": 21,
+    "n": 7,
+    "f": 1
+   }
+  ],
+  "method": "The small triangle moves 1, 2, 3 places anticlockwise, so now 4. The polygon gains one side: 3, 4, 5, 6, then 7. Black and white alternate, so black.",
+  "no": 60,
+  "key": "A",
+  "time": 70,
+  "opts": [
+   [
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 2
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 7,
+     "f": 0
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 2
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 2
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 6,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 3
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 7,
+     "f": 1
+    }
+   ],
+   [
+    {
+     "id": "m",
+     "k": "tri",
+     "f": 1,
+     "s": 11,
+     "path": "sq8",
+     "p": 3
+    },
+    {
+     "id": "g",
+     "k": "poly",
+     "s": 21,
+     "n": 6,
+     "f": 1
+    }
+   ]
+  ],
+  "why": {
+   "1": "the shading did not change",
+   "3": "the polygon has the number of sides of figure D",
+   "4": "the small triangle repeated the last step (3 places)",
+   "5": "the small triangle repeated the last step and the polygon did not change"
+  }
+ }
+]
