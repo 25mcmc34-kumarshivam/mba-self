@@ -1,0 +1,527 @@
+[
+{
+"n": 1,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 2,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 3,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "facts"
+},
+{
+"n": 4,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 5,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 6,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 7,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "facts"
+},
+{
+"n": 8,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "facts"
+},
+{
+"n": 9,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 10,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 11,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 12,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 13,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 14,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 15,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 16,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 17,
+"ok": true,
+"mine": "E",
+"key": "E",
+"method": "code"
+},
+{
+"n": 18,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 19,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 20,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 21,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 22,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "facts"
+},
+{
+"n": 23,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 24,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 25,
+"ok": true,
+"mine": "E",
+"key": "E",
+"method": "code"
+},
+{
+"n": 26,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 27,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 28,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 29,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 30,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 31,
+"ok": true,
+"mine": "E",
+"key": "E",
+"method": "facts"
+},
+{
+"n": 32,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 33,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 34,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 35,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 36,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "facts"
+},
+{
+"n": 37,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 38,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 39,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 40,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 41,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 42,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 43,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 44,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 45,
+"ok": true,
+"mine": "E",
+"key": "E",
+"method": "facts"
+},
+{
+"n": 46,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 47,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 48,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 49,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 50,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 51,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 52,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "facts"
+},
+{
+"n": 53,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 54,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 55,
+"ok": true,
+"mine": "E",
+"key": "E",
+"method": "facts"
+},
+{
+"n": 56,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 57,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 58,
+"ok": true,
+"mine": "E",
+"key": "E",
+"method": "code"
+},
+{
+"n": 59,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 60,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 61,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 62,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 63,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 64,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 65,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 66,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 67,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 68,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 69,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 70,
+"ok": true,
+"mine": "A",
+"key": "A",
+"method": "code"
+},
+{
+"n": 71,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 72,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+},
+{
+"n": 73,
+"ok": true,
+"mine": "D",
+"key": "D",
+"method": "code"
+},
+{
+"n": 74,
+"ok": true,
+"mine": "B",
+"key": "B",
+"method": "code"
+},
+{
+"n": 75,
+"ok": true,
+"mine": "C",
+"key": "C",
+"method": "code"
+}
+]

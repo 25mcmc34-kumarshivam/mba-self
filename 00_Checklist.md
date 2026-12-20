@@ -9,7 +9,7 @@ Syllabus used: `MAH_MBA_CET_Syllabus.pdf` (this folder). Maths has 24 topics; 'M
 | # | PDF | Status | Output folder |
 |---|---|---|---|
 | 1 | MBA CET 2024 Slot 1 Quantitative Aptitude (1).pdf | done (28 of 28 topic sets, QA passed; see QA_Report.md) | MBA CET 2024 Slot 1 Quantitative Aptitude (1)/ |
-| 2 | MBA CET 2024 Slot 1 Logical Reasoning (1).pdf | todo |  |
+| 2 | MBA CET 2024 Slot 1 Logical Reasoning (1).pdf | in progress (Steps 1-3 done, 0 of 22 topic sets) | MBA CET 2024 Slot 1 Logical Reasoning (1)/ |
 | 3 | MBA CET 2024 Slot 1 Abstract Reasoning.pdf | done | MBA CET 2024 Slot 1 Abstract Reasoning/ |
 | 4 | MBA CET 2024 Slot 1 Verbal Ability.pdf | todo |  |
 | 5 | MBA CET 2024 Slot 2 Quantitative Aptitude (1).pdf | todo |  |
@@ -130,6 +130,40 @@ Topics 1-7 are the figure types of this paper (the syllabus has one line, 'Abstr
 | Topic09_Figure_Counting | 0 | done, QA passed | 60 (10/40/10) | Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf |
 | Topic10_Dice_and_Cube | 0 | done, QA passed | 60 (10/40/10) | Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf |
 
+## MBA CET 2024 Slot 1 Logical Reasoning (1).pdf
+
+| Step | Status | File |
+|---|---|---|
+| 1-2 Read, transcribe, verify (75/75 keys match) | done | 01_PYQ_Transcription.pdf |
+| 3 Analyse | done | 00_Analysis.pdf |
+
+Topics = the syllabus Reasoning list without the four figure topics, which were built under the Abstract Reasoning paper.
+
+| Topic | PYQ count | Status | Questions | File |
+|---|---|---|---|---|
+| Topic01_Order_and_Ranking | 4 | todo |  |  |
+| Topic02_Direction_and_Distance | 5 | todo |  |  |
+| Topic03_Inequality | 0 | todo |  |  |
+| Topic04_Alpha_Series | 1 | todo |  |  |
+| Topic05_Coding_Decoding | 5 | todo |  |  |
+| Topic06_Pair_Formation | 0 | todo |  |  |
+| Topic07_Syllogism | 5 | todo |  |  |
+| Topic08_Blood_Relation | 10 | todo |  |  |
+| Topic09_Seating_Arrangement | 5 | todo |  |  |
+| Topic10_Puzzles | 7 | todo |  |  |
+| Topic11_Input_Output | 0 | todo |  |  |
+| Topic12_Data_Sufficiency | 0 | todo |  |  |
+| Topic13_Critical_Reasoning | 0 | todo |  |  |
+| Topic14_Dictionary_and_Word_Formation | 5 | todo |  |  |
+| Topic15_Letter_Series | 2 | todo |  |  |
+| Topic16_Number_Series | 2 | todo |  |  |
+| Topic17_Analogy | 5 | todo |  |  |
+| Topic18_Odd_One_Out | 5 | todo |  |  |
+| Topic19_Character_Puzzle | 5 | todo |  |  |
+| Topic20_Sign_Replacement | 0 | todo |  |  |
+| Topic21_Logical_Venn_Diagram | 8 | todo |  |  |
+| Topic22_Clock_and_Calendar | 1 | todo |  |  |
+
 ## Resume point
 
-PDF #1 done. PDF #3 (Abstract Reasoning), started before #2 at the user's request: 10 of 10 topic sets done. Next: PDF #2, Logical Reasoning, Steps 1-3. PDF #2 (Logical Reasoning) is still todo. Each finished set is committed and pushed with ship.sh. Tools: _tools/figkit.py (drawing), gen_*.py (rules), run_fig_topic.py (series), run_fig2.py <gen> <solver> (analogy, odd one out), run_fig3.py <gen> <solver> (Topics 04-10), mark_ar.py <no> (report and checklist), topics_ar.py, build_ar_docs.py.
+PDF #1 and PDF #3 done. PDF #2 (Logical Reasoning): Steps 1-3 done, no topic set built yet. Next: the first LR topic set (Steps 4-6), then one at a time. LR tools: _tools/pyq_2024_s1_lr.py, verify_pyq_2024_s1_lr.py, topics_lr.py, build_lr_docs.py; set tools: qengine.py, run_topic.py, build_topic_pdf.py; a mark script for LR is still to be written (mark.py and mark_ar.py serve QA and AR).
