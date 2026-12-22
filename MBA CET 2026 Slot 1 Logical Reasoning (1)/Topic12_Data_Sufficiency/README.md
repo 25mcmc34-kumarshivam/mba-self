@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Logical Reasoning topics](../README.md) · [Previous: Input-Output](../Topic11_Input_Output/README.md)
+[All Logical Reasoning topics](../README.md) · [Previous: Input-Output](../Topic11_Input_Output/README.md) · [Next: Critical Reasoning](../Topic13_Critical_Reasoning/README.md)
