@@ -8,8 +8,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Logical Reasoning](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2024 Slot 1 | 22 | 1320 | [PDF](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/README.md) | 2024 Slot 1 | 10 | 600 | [PDF](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
 | [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
-| [Logical Reasoning](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 1 | 16 | 960 | [PDF](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
-| **Total** | | **104** | **6240** | |
+| [Logical Reasoning](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 1 | 20 | 1200 | [PDF](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
+| **Total** | | **108** | **6480** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -139,3 +139,7 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 16 |
 | 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 15 |
 | 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 15 |
+| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 16 |
+| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 15 |
+| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 24 |
+| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 16 |

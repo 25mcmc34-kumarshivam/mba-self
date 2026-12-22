@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Logical Reasoning topics](../README.md) · [Previous: Letter Series](../Topic15_Letter_Series/README.md)
+[All Logical Reasoning topics](../README.md) · [Previous: Letter Series](../Topic15_Letter_Series/README.md) · [Next: Analogy](../Topic17_Analogy/README.md)

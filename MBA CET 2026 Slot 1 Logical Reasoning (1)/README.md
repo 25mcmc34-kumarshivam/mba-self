@@ -1,6 +1,6 @@
 # Logical Reasoning: MAH MBA CET 2026 Slot 1
 
-16 topic sets, 960 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
+20 topic sets, 1200 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
 
 **[Paper analysis](00_Analysis.pdf)**: which topics the 2026 Slot 1 paper asked, and how often.
 
@@ -22,5 +22,9 @@
 | 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 16 |
 | 15 | Letter Series | [Letter_Series_60_Practice.pdf](Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 15 |
 | 16 | Number Series | [Number_Series_60_Practice.pdf](Topic16_Number_Series/Number_Series_60_Practice.pdf) | 15 |
+| 17 | Analogy | [Analogy_60_Practice.pdf](Topic17_Analogy/Analogy_60_Practice.pdf) | 16 |
+| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 15 |
+| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 24 |
+| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 16 |
 
 [Back to the main page](../README.md)
