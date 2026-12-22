@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Abstract Reasoning topics](../README.md) · [Next: Dice and Cube](../Topic10_Dice_and_Cube/README.md)
+[All Abstract Reasoning topics](../README.md) · [Previous: Odd One Out](../Topic03_Odd_One_Out/README.md) · [Next: Dice and Cube](../Topic10_Dice_and_Cube/README.md)
