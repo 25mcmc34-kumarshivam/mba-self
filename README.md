@@ -8,6 +8,7 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Logical Reasoning](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2024 Slot 1 | 22 | 1320 | [PDF](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/README.md) | 2024 Slot 1 | 10 | 600 | [PDF](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
 | [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
+| [Logical Reasoning](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 1 | not started | 0 | [PDF](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | **Total** | | **88** | **5280** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
