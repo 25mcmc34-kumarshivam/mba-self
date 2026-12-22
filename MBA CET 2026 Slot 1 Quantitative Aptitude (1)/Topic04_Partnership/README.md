@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Quantitative Aptitude topics](../README.md) · [Next: Average](../Topic10_Average/README.md)
+[All Quantitative Aptitude topics](../README.md) · [Previous: Ages](../Topic03_Ages/README.md) · [Next: Percentage](../Topic05_Percentage/README.md)
