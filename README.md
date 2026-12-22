@@ -7,9 +7,10 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Quantitative Aptitude](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2024 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2024 Slot 1 | 22 | 1320 | [PDF](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/README.md) | 2024 Slot 1 | 10 | 600 | [PDF](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
+| [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | not started | 0 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | **Total** | | **60** | **3600** | |
 
-## Quantitative Aptitude
+## Quantitative Aptitude (2024 Slot 1)
 
 | No. | Topic | Practice PDF | Pages |
 |---|---|---|---|
@@ -42,7 +43,7 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 15 |
 | 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 15 |
 
-## Logical Reasoning
+## Logical Reasoning (2024 Slot 1)
 
 | No. | Topic | Practice PDF | Pages |
 |---|---|---|---|
@@ -69,7 +70,7 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 20 |
 | 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 16 |
 
-## Abstract Reasoning
+## Abstract Reasoning (2024 Slot 1)
 
 | No. | Topic | Practice PDF | Pages |
 |---|---|---|---|
