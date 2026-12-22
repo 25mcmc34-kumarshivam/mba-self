@@ -8,8 +8,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Logical Reasoning](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2024 Slot 1 | 22 | 1320 | [PDF](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/README.md) | 2024 Slot 1 | 10 | 600 | [PDF](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
 | [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
-| [Logical Reasoning](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 1 | 8 | 480 | [PDF](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
-| **Total** | | **96** | **5760** | |
+| [Logical Reasoning](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 1 | 12 | 720 | [PDF](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
+| **Total** | | **100** | **6000** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -131,3 +131,7 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 16 |
 | 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 22 |
 | 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 19 |
+| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 18 |
+| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 17 |
+| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 25 |
+| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 23 |

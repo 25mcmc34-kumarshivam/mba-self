@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Logical Reasoning topics](../README.md) · [Previous: Syllogism](../Topic07_Syllogism/README.md)
+[All Logical Reasoning topics](../README.md) · [Previous: Syllogism](../Topic07_Syllogism/README.md) · [Next: Seating Arrangement](../Topic09_Seating_Arrangement/README.md)

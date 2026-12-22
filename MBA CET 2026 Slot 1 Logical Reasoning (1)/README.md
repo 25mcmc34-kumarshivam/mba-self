@@ -1,6 +1,6 @@
 # Logical Reasoning: MAH MBA CET 2026 Slot 1
 
-8 topic sets, 480 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
+12 topic sets, 720 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
 
 **[Paper analysis](00_Analysis.pdf)**: which topics the 2026 Slot 1 paper asked, and how often.
 
@@ -14,5 +14,9 @@
 | 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 16 |
 | 7 | Syllogism | [Syllogism_60_Practice.pdf](Topic07_Syllogism/Syllogism_60_Practice.pdf) | 22 |
 | 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 19 |
+| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 18 |
+| 10 | Puzzles | [Puzzles_60_Practice.pdf](Topic10_Puzzles/Puzzles_60_Practice.pdf) | 17 |
+| 11 | Input-Output | [Input_Output_60_Practice.pdf](Topic11_Input_Output/Input_Output_60_Practice.pdf) | 25 |
+| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 23 |
 
 [Back to the main page](../README.md)
