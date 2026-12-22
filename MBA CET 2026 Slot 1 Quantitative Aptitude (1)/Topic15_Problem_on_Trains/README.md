@@ -1,0 +1,12 @@
+# Topic 15: Problem on Trains
+
+**[Open the practice PDF](Problem_on_Trains_60_Practice.pdf)** (18 pages)
+
+| | |
+|---|---|
+| Subject | Quantitative Aptitude |
+| Covers | Crossing a pole, platform, another train; same and opposite directions. |
+| Questions | 60: 10 easy, 40 medium, 10 difficult |
+| Inside | Cover with method and tips, questions, answer key, explanations |
+
+[All Quantitative Aptitude topics](../README.md) · [Previous: Pipe & Cistern](../Topic13_Pipe_and_Cistern/README.md) · [Next: Clock](../Topic25_Clock/README.md)

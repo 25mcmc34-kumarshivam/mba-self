@@ -7,8 +7,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Quantitative Aptitude](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2024 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2024 Slot 1 | 22 | 1320 | [PDF](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/README.md) | 2024 Slot 1 | 10 | 600 | [PDF](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
-| [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | not started | 0 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
-| **Total** | | **60** | **3600** | |
+| [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 5 | 300 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
+| **Total** | | **65** | **3900** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -84,3 +84,13 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 22 |
 | 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 20 |
 | 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 20 |
+
+## Quantitative Aptitude (2026 Slot 1)
+
+| No. | Topic | Practice PDF | Pages |
+|---|---|---|---|
+| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 16 |
+| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 16 |
+| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 17 |
+| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 18 |
+| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 17 |

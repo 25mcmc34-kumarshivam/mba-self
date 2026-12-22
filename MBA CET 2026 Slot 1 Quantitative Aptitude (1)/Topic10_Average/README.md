@@ -1,0 +1,12 @@
+# Topic 10: Average
+
+**[Open the practice PDF](Average_60_Practice.pdf)** (16 pages)
+
+| | |
+|---|---|
+| Subject | Quantitative Aptitude |
+| Covers | Mean, weighted average, change of average on adding/removing/replacing. |
+| Questions | 60: 10 easy, 40 medium, 10 difficult |
+| Inside | Cover with method and tips, questions, answer key, explanations |
+
+[All Quantitative Aptitude topics](../README.md) · [Previous: Partnership](../Topic04_Partnership/README.md) · [Next: Pipe & Cistern](../Topic13_Pipe_and_Cistern/README.md)
