@@ -7,8 +7,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Quantitative Aptitude](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2024 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2024 Slot 1 | 22 | 1320 | [PDF](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/README.md) | 2024 Slot 1 | 10 | 600 | [PDF](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
-| [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 14 | 840 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
-| **Total** | | **74** | **4440** | |
+| [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 18 | 1080 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
+| **Total** | | **78** | **4680** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -89,12 +89,15 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 
 | No. | Topic | Practice PDF | Pages |
 |---|---|---|---|
+| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 15 |
 | 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 16 |
 | 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 16 |
 | 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 16 |
+| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 16 |
 | 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 16 |
 | 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 16 |
 | 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 16 |
+| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 16 |
 | 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 17 |
 | 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 18 |
 | 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 21 |
@@ -103,3 +106,4 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 17 |
 | 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 17 |
 | 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 15 |
+| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 16 |
