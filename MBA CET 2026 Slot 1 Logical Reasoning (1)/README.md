@@ -1,6 +1,6 @@
 # Logical Reasoning: MAH MBA CET 2026 Slot 1
 
-20 topic sets, 1200 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
+24 topic sets, 1440 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
 
 **[Paper analysis](00_Analysis.pdf)**: which topics the 2026 Slot 1 paper asked, and how often.
 
@@ -26,5 +26,9 @@
 | 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 15 |
 | 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 24 |
 | 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 16 |
+| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 30 |
+| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 16 |
+| 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 21 |
+| 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 15 |
 
 [Back to the main page](../README.md)
