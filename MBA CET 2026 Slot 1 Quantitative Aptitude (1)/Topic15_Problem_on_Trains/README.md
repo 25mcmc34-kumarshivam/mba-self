@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Quantitative Aptitude topics](../README.md) · [Previous: Pipe & Cistern](../Topic13_Pipe_and_Cistern/README.md) · [Next: DI](../Topic17_DI/README.md)
+[All Quantitative Aptitude topics](../README.md) · [Previous: Time Speed Distance](../Topic14_Time_Speed_Distance/README.md) · [Next: Boat & Stream](../Topic16_Boat_and_Stream/README.md)

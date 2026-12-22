@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Quantitative Aptitude topics](../README.md) · [Previous: DI](../Topic17_DI/README.md) · [Next: Algebra](../Topic20_Algebra/README.md)
+[All Quantitative Aptitude topics](../README.md) · [Previous: DS](../Topic18_DS/README.md) · [Next: Algebra](../Topic20_Algebra/README.md)

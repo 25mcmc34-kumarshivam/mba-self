@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Quantitative Aptitude topics](../README.md) · [Previous: Profit & Loss](../Topic06_Profit_and_Loss/README.md) · [Next: Average](../Topic10_Average/README.md)
+[All Quantitative Aptitude topics](../README.md) · [Previous: Profit & Loss](../Topic06_Profit_and_Loss/README.md) · [Next: Simple Interest](../Topic08_Simple_Interest/README.md)

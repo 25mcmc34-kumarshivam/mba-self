@@ -1,23 +1,29 @@
 # Quantitative Aptitude: MAH MBA CET 2026 Slot 1
 
-18 topic sets, 1080 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
+24 topic sets, 1440 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
 
 **[Paper analysis](00_Analysis.pdf)**: which topics the 2026 Slot 1 paper asked, and how often.
 
 | No. | Topic | Practice PDF | Pages |
 |---|---|---|---|
 | 1 | Simplification | [Simplification_60_Practice.pdf](Topic01_Simplification/Simplification_60_Practice.pdf) | 15 |
+| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 16 |
 | 3 | Ages | [Ages_60_Practice.pdf](Topic03_Ages/Ages_60_Practice.pdf) | 16 |
 | 4 | Partnership | [Partnership_60_Practice.pdf](Topic04_Partnership/Partnership_60_Practice.pdf) | 16 |
 | 5 | Percentage | [Percentage_60_Practice.pdf](Topic05_Percentage/Percentage_60_Practice.pdf) | 16 |
 | 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 16 |
 | 7 | Discount | [Discount_60_Practice.pdf](Topic07_Discount/Discount_60_Practice.pdf) | 16 |
+| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 16 |
+| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 16 |
 | 10 | Average | [Average_60_Practice.pdf](Topic10_Average/Average_60_Practice.pdf) | 16 |
 | 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 16 |
 | 12 | Time & Work | [Time_and_Work_60_Practice.pdf](Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 16 |
 | 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 17 |
+| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 17 |
 | 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 18 |
+| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 17 |
 | 17 | DI | [DI_60_Practice.pdf](Topic17_DI/DI_60_Practice.pdf) | 21 |
+| 18 | DS | [DS_60_Practice.pdf](Topic18_DS/DS_60_Practice.pdf) | 22 |
 | 19 | Number System | [Number_System_60_Practice.pdf](Topic19_Number_System/Number_System_60_Practice.pdf) | 15 |
 | 20 | Algebra | [Algebra_60_Practice.pdf](Topic20_Algebra/Algebra_60_Practice.pdf) | 15 |
 | 22 | Mensuration | [Mensuration_60_Practice.pdf](Topic22_Mensuration/Mensuration_60_Practice.pdf) | 17 |

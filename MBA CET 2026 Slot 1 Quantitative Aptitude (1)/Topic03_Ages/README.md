@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Quantitative Aptitude topics](../README.md) · [Previous: Simplification](../Topic01_Simplification/README.md) · [Next: Partnership](../Topic04_Partnership/README.md)
+[All Quantitative Aptitude topics](../README.md) · [Previous: Ratio & Proportion](../Topic02_Ratio_and_Proportion/README.md) · [Next: Partnership](../Topic04_Partnership/README.md)
