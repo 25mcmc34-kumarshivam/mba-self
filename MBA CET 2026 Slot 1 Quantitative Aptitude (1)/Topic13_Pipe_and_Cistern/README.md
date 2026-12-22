@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Quantitative Aptitude topics](../README.md) · [Previous: Average](../Topic10_Average/README.md) · [Next: Problem on Trains](../Topic15_Problem_on_Trains/README.md)
+[All Quantitative Aptitude topics](../README.md) · [Previous: Mixture & Alligation](../Topic11_Mixture_and_Alligation/README.md) · [Next: Problem on Trains](../Topic15_Problem_on_Trains/README.md)

@@ -1,0 +1,12 @@
+# Topic 19: Number System
+
+**[Open the practice PDF](Number_System_60_Practice.pdf)** (15 pages)
+
+| | |
+|---|---|
+| Subject | Quantitative Aptitude |
+| Covers | Divisibility, HCF and LCM, remainders, unit digits, factors, abcabc type numbers. |
+| Questions | 60: 10 easy, 40 medium, 10 difficult |
+| Inside | Cover with method and tips, questions, answer key, explanations |
+
+[All Quantitative Aptitude topics](../README.md) · [Previous: DI](../Topic17_DI/README.md) · [Next: Algebra](../Topic20_Algebra/README.md)
