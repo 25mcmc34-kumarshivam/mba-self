@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Abstract Reasoning topics](../README.md) · [Previous: Figure Series](../Topic01_Figure_Series/README.md) · [Next: Figure Counting](../Topic09_Figure_Counting/README.md)
+[All Abstract Reasoning topics](../README.md) · [Previous: Figure Analogy](../Topic02_Figure_Analogy/README.md) · [Next: Mirror Image](../Topic04_Mirror_Image/README.md)

@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Abstract Reasoning topics](../README.md) · [Next: Odd One Out](../Topic03_Odd_One_Out/README.md)
+[All Abstract Reasoning topics](../README.md) · [Next: Figure Analogy](../Topic02_Figure_Analogy/README.md)
