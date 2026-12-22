@@ -1,6 +1,6 @@
 # Quantitative Aptitude: MAH MBA CET 2026 Slot 1
 
-24 topic sets, 1440 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
+28 topic sets, 1680 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
 
 **[Paper analysis](00_Analysis.pdf)**: which topics the 2026 Slot 1 paper asked, and how often.
 
@@ -26,9 +26,13 @@
 | 18 | DS | [DS_60_Practice.pdf](Topic18_DS/DS_60_Practice.pdf) | 22 |
 | 19 | Number System | [Number_System_60_Practice.pdf](Topic19_Number_System/Number_System_60_Practice.pdf) | 15 |
 | 20 | Algebra | [Algebra_60_Practice.pdf](Topic20_Algebra/Algebra_60_Practice.pdf) | 15 |
+| 21 | Geometry | [Geometry_60_Practice.pdf](Topic21_Geometry/Geometry_60_Practice.pdf) | 16 |
 | 22 | Mensuration | [Mensuration_60_Practice.pdf](Topic22_Mensuration/Mensuration_60_Practice.pdf) | 17 |
+| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 15 |
+| 24 | Number Series | [Number_Series_60_Practice.pdf](Topic24_Number_Series/Number_Series_60_Practice.pdf) | 15 |
 | 25 | Clock | [Clock_60_Practice.pdf](Topic25_Clock/Clock_60_Practice.pdf) | 17 |
 | 26 | Calendar | [Calendar_60_Practice.pdf](Topic26_Calendar/Calendar_60_Practice.pdf) | 15 |
 | 27 | Probability | [Probability_60_Practice.pdf](Topic27_Probability/Probability_60_Practice.pdf) | 16 |
+| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 15 |
 
 [Back to the main page](../README.md)

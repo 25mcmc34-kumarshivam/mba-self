@@ -7,8 +7,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Quantitative Aptitude](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2024 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2024 Slot 1 | 22 | 1320 | [PDF](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/README.md) | 2024 Slot 1 | 10 | 600 | [PDF](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
-| [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 24 | 1440 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
-| **Total** | | **84** | **5040** | |
+| [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
+| **Total** | | **88** | **5280** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -109,7 +109,11 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 22 |
 | 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 15 |
 | 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 15 |
+| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 16 |
 | 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 17 |
+| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 15 |
+| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 15 |
 | 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 17 |
 | 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 15 |
 | 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 16 |
+| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 15 |

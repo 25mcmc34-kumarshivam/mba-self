@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Quantitative Aptitude topics](../README.md) · [Previous: Mensuration](../Topic22_Mensuration/README.md) · [Next: Calendar](../Topic26_Calendar/README.md)
+[All Quantitative Aptitude topics](../README.md) · [Previous: Number Series](../Topic24_Number_Series/README.md) · [Next: Calendar](../Topic26_Calendar/README.md)
