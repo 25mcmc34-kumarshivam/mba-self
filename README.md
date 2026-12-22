@@ -8,8 +8,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Logical Reasoning](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2024 Slot 1 | 22 | 1320 | [PDF](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/README.md) | 2024 Slot 1 | 10 | 600 | [PDF](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
 | [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
-| [Logical Reasoning](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 1 | 4 | 240 | [PDF](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
-| **Total** | | **92** | **5520** | |
+| [Logical Reasoning](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 1 | 8 | 480 | [PDF](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
+| **Total** | | **96** | **5760** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -127,3 +127,7 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 16 |
 | 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 20 |
 | 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 15 |
+| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 16 |
+| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 16 |
+| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 22 |
+| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 19 |
