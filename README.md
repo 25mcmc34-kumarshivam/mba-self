@@ -9,8 +9,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Abstract Reasoning](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/README.md) | 2024 Slot 1 | 10 | 600 | [PDF](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
 | [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 1 | 24 | 1440 | [PDF](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
-| [Abstract Reasoning](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/README.md) | 2026 Slot 1 | not started | 0 | [PDF](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
-| **Total** | | **112** | **6720** | |
+| [Abstract Reasoning](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/README.md) | 2026 Slot 1 | 2 | 120 | [PDF](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
+| **Total** | | **114** | **6840** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -148,3 +148,10 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 16 |
 | 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 21 |
 | 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 15 |
+
+## Abstract Reasoning (2026 Slot 1)
+
+| No. | Topic | Practice PDF | Pages |
+|---|---|---|---|
+| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 24 |
+| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 23 |
