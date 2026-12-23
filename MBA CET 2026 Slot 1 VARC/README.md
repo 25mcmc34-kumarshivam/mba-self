@@ -1,6 +1,6 @@
 # Verbal Ability and Reading Comprehension: MAH MBA CET 2026 Slot 1
 
-14 topic sets, 840 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
+18 topic sets, 1080 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
 
 **[Paper analysis](00_Analysis.pdf)**: which topics the 2026 Slot 1 paper asked, and how often.
 
@@ -19,6 +19,10 @@
 | 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 16 |
 | 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 16 |
 | 13 | Voices | [Voices_60_Practice.pdf](Topic13_Voices/Voices_60_Practice.pdf) | 17 |
+| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 17 |
+| 16 | Parajumble | [Parajumble_60_Practice.pdf](Topic16_Parajumble/Parajumble_60_Practice.pdf) | 21 |
 | 17 | Narration | [Narration_60_Practice.pdf](Topic17_Narration/Narration_60_Practice.pdf) | 19 |
+| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 17 |
+| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 16 |
 
 [Back to the main page](../README.md)

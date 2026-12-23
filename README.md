@@ -10,8 +10,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 1 | 24 | 1440 | [PDF](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/README.md) | 2026 Slot 1 | 11 | 660 | [PDF](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
-| [Verbal Ability and Reading Comprehension](MBA%20CET%202026%20Slot%201%20VARC/README.md) | 2026 Slot 1 | 14 | 840 | [PDF](MBA%20CET%202026%20Slot%201%20VARC/00_Analysis.pdf) |
-| **Total** | | **137** | **8220** | |
+| [Verbal Ability and Reading Comprehension](MBA%20CET%202026%20Slot%201%20VARC/README.md) | 2026 Slot 1 | 18 | 1080 | [PDF](MBA%20CET%202026%20Slot%201%20VARC/00_Analysis.pdf) |
+| **Total** | | **141** | **8460** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -183,4 +183,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 16 |
 | 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 16 |
 | 13 | Voices | [Voices_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic13_Voices/Voices_60_Practice.pdf) | 17 |
+| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 17 |
+| 16 | Parajumble | [Parajumble_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic16_Parajumble/Parajumble_60_Practice.pdf) | 21 |
 | 17 | Narration | [Narration_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic17_Narration/Narration_60_Practice.pdf) | 19 |
+| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 17 |
+| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 16 |
