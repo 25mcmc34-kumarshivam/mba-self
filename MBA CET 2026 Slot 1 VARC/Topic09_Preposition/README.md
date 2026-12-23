@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Verbal Ability and Reading Comprehension topics](../README.md) · [Previous: Subject Verb Agreement](../Topic08_Subject_Verb_Agreement/README.md)
+[All Verbal Ability and Reading Comprehension topics](../README.md) · [Previous: Subject Verb Agreement](../Topic08_Subject_Verb_Agreement/README.md) · [Next: Question Tags](../Topic10_Question_Tags/README.md)

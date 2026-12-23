@@ -1,6 +1,6 @@
 # Verbal Ability and Reading Comprehension: MAH MBA CET 2026 Slot 1
 
-9 topic sets, 540 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
+14 topic sets, 840 questions. Each set has 10 easy, 40 medium and 10 difficult questions with answer key and explanations.
 
 **[Paper analysis](00_Analysis.pdf)**: which topics the 2026 Slot 1 paper asked, and how often.
 
@@ -15,5 +15,10 @@
 | 7 | Articles | [Articles_60_Practice.pdf](Topic07_Articles/Articles_60_Practice.pdf) | 16 |
 | 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 16 |
 | 9 | Preposition | [Preposition_60_Practice.pdf](Topic09_Preposition/Preposition_60_Practice.pdf) | 16 |
+| 10 | Question Tags | [Question_Tags_60_Practice.pdf](Topic10_Question_Tags/Question_Tags_60_Practice.pdf) | 16 |
+| 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 16 |
+| 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 16 |
+| 13 | Voices | [Voices_60_Practice.pdf](Topic13_Voices/Voices_60_Practice.pdf) | 17 |
+| 17 | Narration | [Narration_60_Practice.pdf](Topic17_Narration/Narration_60_Practice.pdf) | 19 |
 
 [Back to the main page](../README.md)

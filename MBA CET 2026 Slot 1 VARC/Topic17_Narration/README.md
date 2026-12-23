@@ -1,0 +1,12 @@
+# Topic 17: Narration
+
+**[Open the practice PDF](Narration_60_Practice.pdf)** (19 pages)
+
+| | |
+|---|---|
+| Subject | Verbal Ability and Reading Comprehension |
+| Covers | Direct to indirect speech: statements, questions, orders, wishes; change of tense, person, time words. |
+| Questions | 60: 10 easy, 40 medium, 10 difficult |
+| Inside | Cover with method and tips, questions, answer key, explanations |
+
+[All Verbal Ability and Reading Comprehension topics](../README.md) · [Previous: Voices](../Topic13_Voices/README.md)
