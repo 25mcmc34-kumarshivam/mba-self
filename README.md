@@ -10,8 +10,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 1 | 24 | 1440 | [PDF](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/README.md) | 2026 Slot 1 | 11 | 660 | [PDF](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
-| [Verbal Ability and Reading Comprehension](MBA%20CET%202026%20Slot%201%20VARC/README.md) | 2026 Slot 1 | 4 | 240 | [PDF](MBA%20CET%202026%20Slot%201%20VARC/00_Analysis.pdf) |
-| **Total** | | **127** | **7620** | |
+| [Verbal Ability and Reading Comprehension](MBA%20CET%202026%20Slot%201%20VARC/README.md) | 2026 Slot 1 | 9 | 540 | [PDF](MBA%20CET%202026%20Slot%201%20VARC/00_Analysis.pdf) |
+| **Total** | | **132** | **7920** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -174,3 +174,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 16 |
 | 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic03_Adjective/Adjective_60_Practice.pdf) | 16 |
 | 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic04_Adverb/Adverb_60_Practice.pdf) | 16 |
+| 5 | Tense | [Tense_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic05_Tense/Tense_60_Practice.pdf) | 16 |
+| 6 | Conjunction | [Conjunction_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic06_Conjunction/Conjunction_60_Practice.pdf) | 16 |
+| 7 | Articles | [Articles_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic07_Articles/Articles_60_Practice.pdf) | 16 |
+| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 16 |
+| 9 | Preposition | [Preposition_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic09_Preposition/Preposition_60_Practice.pdf) | 16 |

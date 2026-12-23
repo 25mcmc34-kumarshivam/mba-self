@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Verbal Ability and Reading Comprehension topics](../README.md) · [Previous: Adjective](../Topic03_Adjective/README.md)
+[All Verbal Ability and Reading Comprehension topics](../README.md) · [Previous: Adjective](../Topic03_Adjective/README.md) · [Next: Tense](../Topic05_Tense/README.md)
