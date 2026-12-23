@@ -10,8 +10,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Quantitative Aptitude](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 1 | 28 | 1680 | [PDF](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 1 | 24 | 1440 | [PDF](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/README.md) | 2026 Slot 1 | 11 | 660 | [PDF](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
-| [Verbal Ability and Reading Comprehension](MBA%20CET%202026%20Slot%201%20VARC/README.md) | 2026 Slot 1 | not started | 0 | [PDF](MBA%20CET%202026%20Slot%201%20VARC/00_Analysis.pdf) |
-| **Total** | | **123** | **7380** | |
+| [Verbal Ability and Reading Comprehension](MBA%20CET%202026%20Slot%201%20VARC/README.md) | 2026 Slot 1 | 4 | 240 | [PDF](MBA%20CET%202026%20Slot%201%20VARC/00_Analysis.pdf) |
+| **Total** | | **127** | **7620** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -165,3 +165,12 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 24 |
 | 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 23 |
 | 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 36 |
+
+## Verbal Ability and Reading Comprehension (2026 Slot 1)
+
+| No. | Topic | Practice PDF | Pages |
+|---|---|---|---|
+| 1 | Noun | [Noun_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic01_Noun/Noun_60_Practice.pdf) | 16 |
+| 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 16 |
+| 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic03_Adjective/Adjective_60_Practice.pdf) | 16 |
+| 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic04_Adverb/Adverb_60_Practice.pdf) | 16 |
