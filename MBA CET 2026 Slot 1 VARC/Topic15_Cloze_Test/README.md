@@ -9,4 +9,4 @@
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
 | Inside | Cover with method and tips, questions, answer key, explanations |
 
-[All Verbal Ability and Reading Comprehension topics](../README.md) · [Previous: Voices](../Topic13_Voices/README.md) · [Next: Parajumble](../Topic16_Parajumble/README.md)
+[All Verbal Ability and Reading Comprehension topics](../README.md) · [Previous: Reading Comprehension](../Topic14_Reading_Comprehension/README.md) · [Next: Parajumble](../Topic16_Parajumble/README.md)
