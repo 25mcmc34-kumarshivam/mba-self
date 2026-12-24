@@ -17,6 +17,7 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Verbal Ability and Reading Comprehension](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/README.md) | 2026 Slot 2 | 20 | 1200 | [PDF](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/00_Analysis.pdf) |
 | [Quantitative Aptitude](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 3 | 28 | 1680 | [PDF](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 3 | 24 | 1440 | [PDF](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
+| [Abstract Reasoning](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/README.md) | 2026 Slot 3 | not started | 0 | [PDF](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/00_Analysis.pdf) |
 | **Total** | | **277** | **16620** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
