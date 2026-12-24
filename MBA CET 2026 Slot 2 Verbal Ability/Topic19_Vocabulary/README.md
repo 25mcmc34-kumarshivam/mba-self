@@ -1,0 +1,12 @@
+# Topic 19: Vocabulary
+
+**[Open the practice PDF](Vocabulary_60_Practice.pdf)** (18 pages)
+
+| | |
+|---|---|
+| Subject | Verbal Ability and Reading Comprehension |
+| Covers | Synonyms, antonyms, pair of synonym and antonym, correct use of a word, words that look alike. |
+| Questions | 60: 10 easy, 40 medium, 10 difficult |
+| Inside | Cover with method and tips, questions, answer key, explanations |
+
+[All Verbal Ability and Reading Comprehension topics](../README.md) · [Previous: Idioms and Phrases](../Topic18_Idioms_and_Phrases/README.md) · [Next: Figures of Speech](../Topic20_Figures_of_Speech/README.md)

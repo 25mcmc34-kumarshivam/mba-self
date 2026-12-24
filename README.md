@@ -14,8 +14,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Quantitative Aptitude](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 2 | 28 | 1680 | [PDF](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 2 | 24 | 1440 | [PDF](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/README.md) | 2026 Slot 2 | 11 | 660 | [PDF](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/00_Analysis.pdf) |
-| [Verbal Ability and Reading Comprehension](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/README.md) | 2026 Slot 2 | not started | 0 | [PDF](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/00_Analysis.pdf) |
-| **Total** | | **205** | **12300** | |
+| [Verbal Ability and Reading Comprehension](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/README.md) | 2026 Slot 2 | 20 | 1200 | [PDF](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/00_Analysis.pdf) |
+| **Total** | | **225** | **13500** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -271,3 +271,28 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 28 |
 | 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 25 |
 | 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 40 |
+
+## Verbal Ability and Reading Comprehension (2026 Slot 2)
+
+| No. | Topic | Practice PDF | Pages |
+|---|---|---|---|
+| 1 | Noun | [Noun_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic01_Noun/Noun_60_Practice.pdf) | 17 |
+| 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 17 |
+| 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic03_Adjective/Adjective_60_Practice.pdf) | 17 |
+| 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic04_Adverb/Adverb_60_Practice.pdf) | 17 |
+| 5 | Tense | [Tense_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic05_Tense/Tense_60_Practice.pdf) | 18 |
+| 6 | Conjunction | [Conjunction_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic06_Conjunction/Conjunction_60_Practice.pdf) | 18 |
+| 7 | Articles | [Articles_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic07_Articles/Articles_60_Practice.pdf) | 17 |
+| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 17 |
+| 9 | Preposition | [Preposition_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic09_Preposition/Preposition_60_Practice.pdf) | 18 |
+| 10 | Question Tags | [Question_Tags_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic10_Question_Tags/Question_Tags_60_Practice.pdf) | 16 |
+| 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 17 |
+| 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 18 |
+| 13 | Voices | [Voices_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic13_Voices/Voices_60_Practice.pdf) | 19 |
+| 14 | Reading Comprehension | [Reading_Comprehension_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic14_Reading_Comprehension/Reading_Comprehension_60_Practice.pdf) | 29 |
+| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 28 |
+| 16 | Parajumble | [Parajumble_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic16_Parajumble/Parajumble_60_Practice.pdf) | 27 |
+| 17 | Narration | [Narration_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic17_Narration/Narration_60_Practice.pdf) | 21 |
+| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 19 |
+| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 18 |
+| 20 | Figures of Speech | [Figures_of_Speech_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic20_Figures_of_Speech/Figures_of_Speech_60_Practice.pdf) | 19 |
