@@ -21,8 +21,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Verbal Ability and Reading Comprehension](MBA%20CET%202026%20Slot%203%20VARC/README.md) | 2026 Slot 3 | 20 | 1200 | [PDF](MBA%20CET%202026%20Slot%203%20VARC/00_Analysis.pdf) |
 | [Quantitative Aptitude](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/README.md) | 2026 Slot 4 | 28 | 1680 | [PDF](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 4 | 24 | 1440 | [PDF](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
-| [Abstract Reasoning](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/README.md) | 2026 Slot 4 | not started | 0 | [PDF](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/00_Analysis.pdf) |
-| **Total** | | **362** | **21720** | |
+| [Abstract Reasoning](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/README.md) | 2026 Slot 4 | 13 | 780 | [PDF](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/00_Analysis.pdf) |
+| **Total** | | **375** | **22500** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -470,3 +470,21 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 17 |
 | 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 24 |
 | 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 18 |
+
+## Abstract Reasoning (2026 Slot 4)
+
+| No. | Topic | Practice PDF | Pages |
+|---|---|---|---|
+| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 28 |
+| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 32 |
+| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 23 |
+| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 30 |
+| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 35 |
+| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 30 |
+| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 37 |
+| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 33 |
+| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 29 |
+| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 26 |
+| 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 38 |
+| 12 | Figure Grouping | [Figure_Grouping_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic12_Figure_Grouping/Figure_Grouping_60_Practice.pdf) | 29 |
+| 13 | Common Property | [Common_Property_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic13_Common_Property/Common_Property_60_Practice.pdf) | 30 |
