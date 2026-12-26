@@ -33,6 +33,7 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Sets have 60, 
 | [Verbal Ability and Reading Comprehension](MBA%20CET%202025%20Slot%201%20VARC/README.md) | 2025 Slot 1 | 21 | 870 | [PDF](MBA%20CET%202025%20Slot%201%20VARC/00_Analysis.pdf) |
 | [Quantitative Aptitude](MBA%20CET%202025%20Slot%202%20Quantitative%20Aptitude%20%281%29/README.md) | 2025 Slot 2 | 28 | 1120 | [PDF](MBA%20CET%202025%20Slot%202%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202025%20Slot%202%20Logical%20Reasoning%20%281%29/README.md) | 2025 Slot 2 | 24 | 960 | [PDF](MBA%20CET%202025%20Slot%202%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
+| [Abstract Reasoning](MBA%20CET%202025%20Slot%202%20Abstract%20Reasoning/README.md) | 2025 Slot 2 | not started | 0 | [PDF](MBA%20CET%202025%20Slot%202%20Abstract%20Reasoning/00_Analysis.pdf) |
 | **Total** | | **620** | **34480** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
