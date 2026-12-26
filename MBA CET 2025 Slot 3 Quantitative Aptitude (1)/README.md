@@ -1,0 +1,9 @@
+# Quantitative Aptitude: MAH MBA CET 2025 Slot 3
+
+ 
+
+**[Paper analysis](00_Analysis.pdf)**: which topics the 2025 Slot 3 paper asked, and how often.
+
+The topic sets for this paper are not built yet.
+
+[Back to the main page](../README.md)
