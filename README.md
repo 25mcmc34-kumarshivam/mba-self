@@ -29,8 +29,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Sets have 60, 
 | [Verbal Ability and Reading Comprehension](MBA%20CET%202026%20Slot%206%20VARC/README.md) | 2026 Slot 6 | 20 | 1200 | [PDF](MBA%20CET%202026%20Slot%206%20VARC/00_Analysis.pdf) |
 | [Quantitative Aptitude](MBA%20CET%202025%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2025 Slot 1 | 28 | 1120 | [PDF](MBA%20CET%202025%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202025%20Slot%201%20Logical%20Reasoning%20%281%29/README.md) | 2025 Slot 1 | 24 | 960 | [PDF](MBA%20CET%202025%20Slot%201%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
-| [Abstract Reasoning](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/README.md) | 2025 Slot 1 | not started | 0 | [PDF](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
-| **Total** | | **533** | **30940** | |
+| [Abstract Reasoning](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/README.md) | 2025 Slot 1 | 14 | 590 | [PDF](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/00_Analysis.pdf) |
+| **Total** | | **547** | **31530** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -689,3 +689,22 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Sets have 60, 
 | 22 | Clock & Calendar | [Clock_and_Calendar_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_40_Practice.pdf) | 40 | 13 |
 | 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_40_Practice.pdf) | 40 | 16 |
 | 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_40_Practice.pdf) | 40 | 15 |
+
+## Abstract Reasoning (2025 Slot 1)
+
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Figure Series | [Figure_Series_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic01_Figure_Series/Figure_Series_40_Practice.pdf) | 40 | 20 |
+| 2 | Figure Analogy | [Figure_Analogy_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic02_Figure_Analogy/Figure_Analogy_40_Practice.pdf) | 40 | 22 |
+| 3 | Odd One Out | [Odd_One_Out_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic03_Odd_One_Out/Odd_One_Out_40_Practice.pdf) | 40 | 17 |
+| 4 | Mirror Image | [Mirror_Image_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic04_Mirror_Image/Mirror_Image_40_Practice.pdf) | 40 | 21 |
+| 5 | Pattern Completion | [Pattern_Completion_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic05_Pattern_Completion/Pattern_Completion_40_Practice.pdf) | 40 | 23 |
+| 6 | Water Image | [Water_Image_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic06_Water_Image/Water_Image_40_Practice.pdf) | 40 | 22 |
+| 7 | Embedded Figure | [Embedded_Figure_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic07_Embedded_Figure/Embedded_Figure_40_Practice.pdf) | 40 | 27 |
+| 8 | Figure Matrix | [Figure_Matrix_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_40_Practice.pdf) | 40 | 24 |
+| 9 | Figure Counting | [Figure_Counting_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_40_Practice.pdf) | 40 | 23 |
+| 10 | Dice and Cube | [Dice_and_Cube_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_40_Practice.pdf) | 40 | 19 |
+| 11 | Figure Formation | [Figure_Formation_40_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic11_Figure_Formation/Figure_Formation_40_Practice.pdf) | 40 | 27 |
+| 12 | Figure Grouping | [Figure_Grouping_50_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic12_Figure_Grouping/Figure_Grouping_50_Practice.pdf) | 50 | 23 |
+| 13 | Common Property | [Common_Property_50_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic13_Common_Property/Common_Property_50_Practice.pdf) | 50 | 24 |
+| 14 | Venn Diagram Figures | [Venn_Diagram_Figures_50_Practice.pdf](MBA%20CET%202025%20Slot%201%20Abstract%20Reasoning/Topic14_Venn_Diagram_Figures/Venn_Diagram_Figures_50_Practice.pdf) | 50 | 24 |
