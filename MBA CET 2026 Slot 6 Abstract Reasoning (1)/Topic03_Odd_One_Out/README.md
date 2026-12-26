@@ -7,6 +7,6 @@
 | Subject | Abstract Reasoning |
 | Covers | Figures cut into equal parts and one with unequal parts; two odd figures in a series of six. |
 | Questions | 60: 10 easy, 40 medium, 10 difficult |
-| Inside | Cover with method and tips, questions, answer key, explanations |
+| Inside | Cover with method and tips, original questions of the paper with answers, practice questions, answer key, explanations |
 
 [All Abstract Reasoning topics](../README.md) · [Previous: Figure Analogy](../Topic02_Figure_Analogy/README.md) · [Next: Mirror Image](../Topic04_Mirror_Image/README.md)

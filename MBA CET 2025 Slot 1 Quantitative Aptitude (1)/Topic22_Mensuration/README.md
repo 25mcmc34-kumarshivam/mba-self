@@ -7,6 +7,6 @@
 | Subject | Quantitative Aptitude |
 | Covers | Area and perimeter, volume and surface area of solids, melting/recasting. |
 | Questions | 40: 7 easy, 26 medium, 7 difficult |
-| Inside | Cover with method and tips, questions, answer key, explanations |
+| Inside | Cover with method and tips, original questions of the paper with answers, practice questions, answer key, explanations |
 
 [All Quantitative Aptitude topics](../README.md) · [Previous: Geometry](../Topic21_Geometry/README.md) · [Next: Trigonometry](../Topic23_Trigonometry/README.md)

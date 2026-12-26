@@ -7,6 +7,6 @@
 | Subject | Quantitative Aptitude |
 | Covers | Wrong term / missing term: differences, ratios, alternating operations, squares/cubes. |
 | Questions | 40: 7 easy, 26 medium, 7 difficult |
-| Inside | Cover with method and tips, questions, answer key, explanations |
+| Inside | Cover with method and tips, original questions of the paper with answers, practice questions, answer key, explanations |
 
 [All Quantitative Aptitude topics](../README.md) · [Previous: Trigonometry](../Topic23_Trigonometry/README.md) · [Next: Clock](../Topic25_Clock/README.md)

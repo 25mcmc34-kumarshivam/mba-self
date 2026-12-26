@@ -6,13 +6,13 @@
 
 | No. | Topic | Practice PDF | Questions | Pages |
 |---|---|---|---|---|
-| 1 | Figure Series | [Figure_Series_60_Practice.pdf](Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 60 | 18 |
-| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 60 | 18 |
-| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 18 |
-| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 60 | 20 |
-| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 60 | 23 |
-| 6 | Water Image | [Water_Image_60_Practice.pdf](Topic06_Water_Image/Water_Image_60_Practice.pdf) | 60 | 20 |
-| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 60 | 26 |
+| 1 | Figure Series | [Figure_Series_60_Practice.pdf](Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 60 | 20 |
+| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 60 | 20 |
+| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 20 |
+| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 60 | 21 |
+| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 60 | 24 |
+| 6 | Water Image | [Water_Image_60_Practice.pdf](Topic06_Water_Image/Water_Image_60_Practice.pdf) | 60 | 21 |
+| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 60 | 27 |
 | 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 60 | 22 |
 | 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 60 | 20 |
 | 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 60 | 20 |
