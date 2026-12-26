@@ -1,6 +1,6 @@
 # MAH MBA CET practice sets
 
-Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 60 questions (10 easy, 40 medium, 10 difficult), an answer key, and an explanation for every question.
+Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Sets have 60, 50 or 40 questions; the file name shows the number. Every set has an answer key and an explanation for every question.
 
 | Subject | Based on | Topic sets | Questions | Paper analysis |
 |---|---|---|---|---|
@@ -27,600 +27,601 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Every set has 
 | [Logical Reasoning](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/README.md) | 2026 Slot 6 | 24 | 1440 | [PDF](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/README.md) | 2026 Slot 6 | 14 | 840 | [PDF](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Verbal Ability and Reading Comprehension](MBA%20CET%202026%20Slot%206%20VARC/README.md) | 2026 Slot 6 | 20 | 1200 | [PDF](MBA%20CET%202026%20Slot%206%20VARC/00_Analysis.pdf) |
+| [Quantitative Aptitude](MBA%20CET%202025%20Slot%201%20Quantitative%20Aptitude%20%281%29/README.md) | 2025 Slot 1 | not started | 0 | [PDF](MBA%20CET%202025%20Slot%201%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | **Total** | | **481** | **28860** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 15 |
-| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 16 |
-| 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 16 |
-| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 16 |
-| 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 16 |
-| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 16 |
-| 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 16 |
-| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 16 |
-| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 16 |
-| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 16 |
-| 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 16 |
-| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 16 |
-| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 16 |
-| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 16 |
-| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 16 |
-| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 16 |
-| 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 21 |
-| 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 22 |
-| 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 15 |
-| 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 16 |
-| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 16 |
-| 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 15 |
-| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 15 |
-| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 14 |
-| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 17 |
-| 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 16 |
-| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 15 |
-| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 15 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 60 | 15 |
+| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 60 | 16 |
+| 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 60 | 16 |
+| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 60 | 16 |
+| 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 60 | 16 |
+| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 60 | 16 |
+| 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 60 | 16 |
+| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 60 | 16 |
+| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 60 | 16 |
+| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 60 | 16 |
+| 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 60 | 16 |
+| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 60 | 16 |
+| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 60 | 16 |
+| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 60 | 16 |
+| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 60 | 16 |
+| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 60 | 16 |
+| 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 60 | 21 |
+| 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 60 | 22 |
+| 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 60 | 15 |
+| 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 60 | 16 |
+| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 60 | 16 |
+| 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 60 | 15 |
+| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 60 | 15 |
+| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 60 | 14 |
+| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 60 | 17 |
+| 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 60 | 16 |
+| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 60 | 15 |
+| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 60 | 15 |
 
 ## Logical Reasoning (2024 Slot 1)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Order & Ranking | [Order_and_Ranking_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic01_Order_and_Ranking/Order_and_Ranking_60_Practice.pdf) | 16 |
-| 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 16 |
-| 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 19 |
-| 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 17 |
-| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 15 |
-| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 16 |
-| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 18 |
-| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 22 |
-| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 21 |
-| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 20 |
-| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 22 |
-| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 26 |
-| 13 | Critical Reasoning | [Critical_Reasoning_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic13_Critical_Reasoning/Critical_Reasoning_60_Practice.pdf) | 25 |
-| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 16 |
-| 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 16 |
-| 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 16 |
-| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 15 |
-| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 16 |
-| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 24 |
-| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 16 |
-| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 20 |
-| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 16 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Order & Ranking | [Order_and_Ranking_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic01_Order_and_Ranking/Order_and_Ranking_60_Practice.pdf) | 60 | 16 |
+| 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 60 | 16 |
+| 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 60 | 19 |
+| 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 60 | 17 |
+| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 60 | 15 |
+| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 60 | 16 |
+| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 60 | 18 |
+| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 60 | 22 |
+| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 60 | 21 |
+| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 60 | 20 |
+| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 60 | 22 |
+| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 60 | 26 |
+| 13 | Critical Reasoning | [Critical_Reasoning_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic13_Critical_Reasoning/Critical_Reasoning_60_Practice.pdf) | 60 | 25 |
+| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 60 | 16 |
+| 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 60 | 16 |
+| 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 60 | 16 |
+| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 60 | 15 |
+| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 16 |
+| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 60 | 24 |
+| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 60 | 16 |
+| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 60 | 20 |
+| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 60 | 16 |
 
 ## Abstract Reasoning (2024 Slot 1)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 18 |
-| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 18 |
-| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 18 |
-| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 20 |
-| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 23 |
-| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 20 |
-| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 26 |
-| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 22 |
-| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 20 |
-| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 20 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 60 | 18 |
+| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 60 | 18 |
+| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 18 |
+| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 60 | 20 |
+| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 60 | 23 |
+| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 60 | 20 |
+| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 60 | 26 |
+| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 60 | 22 |
+| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 60 | 20 |
+| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 60 | 20 |
 
 ## Quantitative Aptitude (2026 Slot 1)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 15 |
-| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 16 |
-| 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 16 |
-| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 16 |
-| 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 16 |
-| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 16 |
-| 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 16 |
-| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 16 |
-| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 16 |
-| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 16 |
-| 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 16 |
-| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 16 |
-| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 17 |
-| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 17 |
-| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 18 |
-| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 17 |
-| 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 21 |
-| 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 22 |
-| 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 15 |
-| 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 15 |
-| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 16 |
-| 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 17 |
-| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 15 |
-| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 15 |
-| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 17 |
-| 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 15 |
-| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 16 |
-| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 15 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 60 | 15 |
+| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 60 | 16 |
+| 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 60 | 16 |
+| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 60 | 16 |
+| 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 60 | 16 |
+| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 60 | 16 |
+| 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 60 | 16 |
+| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 60 | 16 |
+| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 60 | 16 |
+| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 60 | 16 |
+| 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 60 | 16 |
+| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 60 | 16 |
+| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 60 | 17 |
+| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 60 | 17 |
+| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 60 | 18 |
+| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 60 | 17 |
+| 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 60 | 21 |
+| 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 60 | 22 |
+| 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 60 | 15 |
+| 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 60 | 15 |
+| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 60 | 16 |
+| 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 60 | 17 |
+| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 60 | 15 |
+| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 60 | 15 |
+| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 60 | 17 |
+| 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 60 | 15 |
+| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 60 | 16 |
+| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 60 | 15 |
 
 ## Logical Reasoning (2026 Slot 1)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Order & Ranking | [Order_and_Ranking_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic01_Order_and_Ranking/Order_and_Ranking_60_Practice.pdf) | 16 |
-| 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 16 |
-| 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 20 |
-| 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 15 |
-| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 16 |
-| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 16 |
-| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 22 |
-| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 19 |
-| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 18 |
-| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 17 |
-| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 25 |
-| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 23 |
-| 13 | Critical Reasoning | [Critical_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic13_Critical_Reasoning/Critical_Reasoning_60_Practice.pdf) | 25 |
-| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 16 |
-| 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 15 |
-| 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 15 |
-| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 16 |
-| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 15 |
-| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 24 |
-| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 16 |
-| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 30 |
-| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 16 |
-| 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 21 |
-| 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 15 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Order & Ranking | [Order_and_Ranking_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic01_Order_and_Ranking/Order_and_Ranking_60_Practice.pdf) | 60 | 16 |
+| 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 60 | 16 |
+| 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 60 | 20 |
+| 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 60 | 15 |
+| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 60 | 16 |
+| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 60 | 16 |
+| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 60 | 22 |
+| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 60 | 19 |
+| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 60 | 18 |
+| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 60 | 17 |
+| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 60 | 25 |
+| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 60 | 23 |
+| 13 | Critical Reasoning | [Critical_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic13_Critical_Reasoning/Critical_Reasoning_60_Practice.pdf) | 60 | 25 |
+| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 60 | 16 |
+| 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 60 | 15 |
+| 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 60 | 15 |
+| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 60 | 16 |
+| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 15 |
+| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 60 | 24 |
+| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 60 | 16 |
+| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 60 | 30 |
+| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 60 | 16 |
+| 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 60 | 21 |
+| 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 60 | 15 |
 
 ## Abstract Reasoning (2026 Slot 1)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 25 |
-| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 29 |
-| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 21 |
-| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 29 |
-| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 32 |
-| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 29 |
-| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 36 |
-| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 31 |
-| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 24 |
-| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 23 |
-| 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 36 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 60 | 25 |
+| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 60 | 29 |
+| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 21 |
+| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 60 | 29 |
+| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 60 | 32 |
+| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 60 | 29 |
+| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 60 | 36 |
+| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 60 | 31 |
+| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 60 | 24 |
+| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 60 | 23 |
+| 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20Abstract%20Reasoning/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 60 | 36 |
 
 ## Verbal Ability and Reading Comprehension (2026 Slot 1)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Noun | [Noun_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic01_Noun/Noun_60_Practice.pdf) | 16 |
-| 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 16 |
-| 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic03_Adjective/Adjective_60_Practice.pdf) | 16 |
-| 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic04_Adverb/Adverb_60_Practice.pdf) | 16 |
-| 5 | Tense | [Tense_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic05_Tense/Tense_60_Practice.pdf) | 16 |
-| 6 | Conjunction | [Conjunction_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic06_Conjunction/Conjunction_60_Practice.pdf) | 16 |
-| 7 | Articles | [Articles_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic07_Articles/Articles_60_Practice.pdf) | 16 |
-| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 16 |
-| 9 | Preposition | [Preposition_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic09_Preposition/Preposition_60_Practice.pdf) | 16 |
-| 10 | Question Tags | [Question_Tags_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic10_Question_Tags/Question_Tags_60_Practice.pdf) | 16 |
-| 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 16 |
-| 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 16 |
-| 13 | Voices | [Voices_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic13_Voices/Voices_60_Practice.pdf) | 17 |
-| 14 | Reading Comprehension | [Reading_Comprehension_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic14_Reading_Comprehension/Reading_Comprehension_60_Practice.pdf) | 27 |
-| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 17 |
-| 16 | Parajumble | [Parajumble_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic16_Parajumble/Parajumble_60_Practice.pdf) | 21 |
-| 17 | Narration | [Narration_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic17_Narration/Narration_60_Practice.pdf) | 19 |
-| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 17 |
-| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 16 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Noun | [Noun_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic01_Noun/Noun_60_Practice.pdf) | 60 | 16 |
+| 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 60 | 16 |
+| 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic03_Adjective/Adjective_60_Practice.pdf) | 60 | 16 |
+| 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic04_Adverb/Adverb_60_Practice.pdf) | 60 | 16 |
+| 5 | Tense | [Tense_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic05_Tense/Tense_60_Practice.pdf) | 60 | 16 |
+| 6 | Conjunction | [Conjunction_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic06_Conjunction/Conjunction_60_Practice.pdf) | 60 | 16 |
+| 7 | Articles | [Articles_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic07_Articles/Articles_60_Practice.pdf) | 60 | 16 |
+| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 60 | 16 |
+| 9 | Preposition | [Preposition_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic09_Preposition/Preposition_60_Practice.pdf) | 60 | 16 |
+| 10 | Question Tags | [Question_Tags_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic10_Question_Tags/Question_Tags_60_Practice.pdf) | 60 | 16 |
+| 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 60 | 16 |
+| 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 60 | 16 |
+| 13 | Voices | [Voices_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic13_Voices/Voices_60_Practice.pdf) | 60 | 17 |
+| 14 | Reading Comprehension | [Reading_Comprehension_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic14_Reading_Comprehension/Reading_Comprehension_60_Practice.pdf) | 60 | 27 |
+| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 60 | 17 |
+| 16 | Parajumble | [Parajumble_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic16_Parajumble/Parajumble_60_Practice.pdf) | 60 | 21 |
+| 17 | Narration | [Narration_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic17_Narration/Narration_60_Practice.pdf) | 60 | 19 |
+| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 60 | 17 |
+| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](MBA%20CET%202026%20Slot%201%20VARC/Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 60 | 16 |
 
 ## Quantitative Aptitude (2026 Slot 2)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 14 |
-| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 16 |
-| 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 16 |
-| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 16 |
-| 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 16 |
-| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 16 |
-| 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 16 |
-| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 16 |
-| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 16 |
-| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 16 |
-| 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 17 |
-| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 16 |
-| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 17 |
-| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 17 |
-| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 18 |
-| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 17 |
-| 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 21 |
-| 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 22 |
-| 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 15 |
-| 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 15 |
-| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 16 |
-| 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 16 |
-| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 15 |
-| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 15 |
-| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 18 |
-| 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 16 |
-| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 16 |
-| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 16 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 60 | 14 |
+| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 60 | 16 |
+| 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 60 | 16 |
+| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 60 | 16 |
+| 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 60 | 16 |
+| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 60 | 16 |
+| 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 60 | 16 |
+| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 60 | 16 |
+| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 60 | 16 |
+| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 60 | 16 |
+| 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 60 | 17 |
+| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 60 | 16 |
+| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 60 | 17 |
+| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 60 | 17 |
+| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 60 | 18 |
+| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 60 | 17 |
+| 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 60 | 21 |
+| 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 60 | 22 |
+| 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 60 | 15 |
+| 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 60 | 15 |
+| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 60 | 16 |
+| 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 60 | 16 |
+| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 60 | 15 |
+| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 60 | 15 |
+| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 60 | 18 |
+| 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 60 | 16 |
+| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 60 | 16 |
+| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 60 | 16 |
 
 ## Logical Reasoning (2026 Slot 2)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Order & Ranking | [Order_and_Ranking_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic01_Order_and_Ranking/Order_and_Ranking_60_Practice.pdf) | 20 |
-| 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 19 |
-| 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 20 |
-| 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 17 |
-| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 18 |
-| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 17 |
-| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 24 |
-| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 23 |
-| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 23 |
-| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 19 |
-| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 29 |
-| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 27 |
-| 13 | Critical Reasoning | [Critical_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic13_Critical_Reasoning/Critical_Reasoning_60_Practice.pdf) | 26 |
-| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 18 |
-| 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 17 |
-| 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 17 |
-| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 18 |
-| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 17 |
-| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 27 |
-| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 18 |
-| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 31 |
-| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 17 |
-| 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 23 |
-| 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 17 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Order & Ranking | [Order_and_Ranking_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic01_Order_and_Ranking/Order_and_Ranking_60_Practice.pdf) | 60 | 20 |
+| 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 60 | 19 |
+| 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 60 | 20 |
+| 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 60 | 17 |
+| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 60 | 18 |
+| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 60 | 17 |
+| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 60 | 24 |
+| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 60 | 23 |
+| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 60 | 23 |
+| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 60 | 19 |
+| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 60 | 29 |
+| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 60 | 27 |
+| 13 | Critical Reasoning | [Critical_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic13_Critical_Reasoning/Critical_Reasoning_60_Practice.pdf) | 60 | 26 |
+| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 60 | 18 |
+| 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 60 | 17 |
+| 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 60 | 17 |
+| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 60 | 18 |
+| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 17 |
+| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 60 | 27 |
+| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 60 | 18 |
+| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 60 | 31 |
+| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 60 | 17 |
+| 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 60 | 23 |
+| 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 60 | 17 |
 
 ## Abstract Reasoning (2026 Slot 2)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 27 |
-| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 33 |
-| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 22 |
-| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 30 |
-| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 33 |
-| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 31 |
-| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 37 |
-| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 34 |
-| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 28 |
-| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 25 |
-| 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 40 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 60 | 27 |
+| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 60 | 33 |
+| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 22 |
+| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 60 | 30 |
+| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 60 | 33 |
+| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 60 | 31 |
+| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 60 | 37 |
+| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 60 | 34 |
+| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 60 | 28 |
+| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 60 | 25 |
+| 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Abstract%20Reasoning/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 60 | 40 |
 
 ## Verbal Ability and Reading Comprehension (2026 Slot 2)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Noun | [Noun_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic01_Noun/Noun_60_Practice.pdf) | 17 |
-| 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 17 |
-| 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic03_Adjective/Adjective_60_Practice.pdf) | 17 |
-| 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic04_Adverb/Adverb_60_Practice.pdf) | 17 |
-| 5 | Tense | [Tense_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic05_Tense/Tense_60_Practice.pdf) | 18 |
-| 6 | Conjunction | [Conjunction_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic06_Conjunction/Conjunction_60_Practice.pdf) | 18 |
-| 7 | Articles | [Articles_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic07_Articles/Articles_60_Practice.pdf) | 17 |
-| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 17 |
-| 9 | Preposition | [Preposition_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic09_Preposition/Preposition_60_Practice.pdf) | 18 |
-| 10 | Question Tags | [Question_Tags_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic10_Question_Tags/Question_Tags_60_Practice.pdf) | 16 |
-| 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 17 |
-| 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 18 |
-| 13 | Voices | [Voices_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic13_Voices/Voices_60_Practice.pdf) | 19 |
-| 14 | Reading Comprehension | [Reading_Comprehension_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic14_Reading_Comprehension/Reading_Comprehension_60_Practice.pdf) | 29 |
-| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 28 |
-| 16 | Parajumble | [Parajumble_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic16_Parajumble/Parajumble_60_Practice.pdf) | 27 |
-| 17 | Narration | [Narration_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic17_Narration/Narration_60_Practice.pdf) | 21 |
-| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 19 |
-| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 18 |
-| 20 | Figures of Speech | [Figures_of_Speech_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic20_Figures_of_Speech/Figures_of_Speech_60_Practice.pdf) | 19 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Noun | [Noun_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic01_Noun/Noun_60_Practice.pdf) | 60 | 17 |
+| 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 60 | 17 |
+| 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic03_Adjective/Adjective_60_Practice.pdf) | 60 | 17 |
+| 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic04_Adverb/Adverb_60_Practice.pdf) | 60 | 17 |
+| 5 | Tense | [Tense_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic05_Tense/Tense_60_Practice.pdf) | 60 | 18 |
+| 6 | Conjunction | [Conjunction_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic06_Conjunction/Conjunction_60_Practice.pdf) | 60 | 18 |
+| 7 | Articles | [Articles_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic07_Articles/Articles_60_Practice.pdf) | 60 | 17 |
+| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 60 | 17 |
+| 9 | Preposition | [Preposition_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic09_Preposition/Preposition_60_Practice.pdf) | 60 | 18 |
+| 10 | Question Tags | [Question_Tags_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic10_Question_Tags/Question_Tags_60_Practice.pdf) | 60 | 16 |
+| 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 60 | 17 |
+| 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 60 | 18 |
+| 13 | Voices | [Voices_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic13_Voices/Voices_60_Practice.pdf) | 60 | 19 |
+| 14 | Reading Comprehension | [Reading_Comprehension_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic14_Reading_Comprehension/Reading_Comprehension_60_Practice.pdf) | 60 | 29 |
+| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 60 | 28 |
+| 16 | Parajumble | [Parajumble_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic16_Parajumble/Parajumble_60_Practice.pdf) | 60 | 27 |
+| 17 | Narration | [Narration_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic17_Narration/Narration_60_Practice.pdf) | 60 | 21 |
+| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 60 | 19 |
+| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 60 | 18 |
+| 20 | Figures of Speech | [Figures_of_Speech_60_Practice.pdf](MBA%20CET%202026%20Slot%202%20Verbal%20Ability/Topic20_Figures_of_Speech/Figures_of_Speech_60_Practice.pdf) | 60 | 19 |
 
 ## Quantitative Aptitude (2026 Slot 3)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 17 |
-| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 18 |
-| 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 18 |
-| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 17 |
-| 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 19 |
-| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 18 |
-| 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 17 |
-| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 18 |
-| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 18 |
-| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 18 |
-| 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 18 |
-| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 18 |
-| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 21 |
-| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 19 |
-| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 19 |
-| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 19 |
-| 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 26 |
-| 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 23 |
-| 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 18 |
-| 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 18 |
-| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 17 |
-| 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 18 |
-| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 17 |
-| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 18 |
-| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 19 |
-| 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 18 |
-| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 18 |
-| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 19 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 60 | 17 |
+| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 60 | 18 |
+| 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 60 | 18 |
+| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 60 | 17 |
+| 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 60 | 19 |
+| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 60 | 18 |
+| 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 60 | 17 |
+| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 60 | 18 |
+| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 60 | 18 |
+| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 60 | 18 |
+| 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 60 | 18 |
+| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 60 | 18 |
+| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 60 | 21 |
+| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 60 | 19 |
+| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 60 | 19 |
+| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 60 | 19 |
+| 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 60 | 26 |
+| 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 60 | 23 |
+| 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 60 | 18 |
+| 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 60 | 18 |
+| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 60 | 17 |
+| 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 60 | 18 |
+| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 60 | 17 |
+| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 60 | 18 |
+| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 60 | 19 |
+| 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 60 | 18 |
+| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 60 | 18 |
+| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 60 | 19 |
 
 ## Logical Reasoning (2026 Slot 3)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Order & Ranking | [Order_and_Ranking_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic01_Order_and_Ranking/Order_and_Ranking_60_Practice.pdf) | 20 |
-| 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 19 |
-| 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 21 |
-| 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 17 |
-| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 18 |
-| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 19 |
-| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 25 |
-| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 21 |
-| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 23 |
-| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 20 |
-| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 30 |
-| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 26 |
-| 13 | Critical Reasoning | [Critical_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic13_Critical_Reasoning/Critical_Reasoning_60_Practice.pdf) | 27 |
-| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 18 |
-| 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 18 |
-| 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 17 |
-| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 19 |
-| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 18 |
-| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 27 |
-| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 18 |
-| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 31 |
-| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 17 |
-| 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 24 |
-| 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 18 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Order & Ranking | [Order_and_Ranking_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic01_Order_and_Ranking/Order_and_Ranking_60_Practice.pdf) | 60 | 20 |
+| 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 60 | 19 |
+| 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 60 | 21 |
+| 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 60 | 17 |
+| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 60 | 18 |
+| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 60 | 19 |
+| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 60 | 25 |
+| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 60 | 21 |
+| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 60 | 23 |
+| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 60 | 20 |
+| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 60 | 30 |
+| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 60 | 26 |
+| 13 | Critical Reasoning | [Critical_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic13_Critical_Reasoning/Critical_Reasoning_60_Practice.pdf) | 60 | 27 |
+| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 60 | 18 |
+| 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 60 | 18 |
+| 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 60 | 17 |
+| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 60 | 19 |
+| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 18 |
+| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 60 | 27 |
+| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 60 | 18 |
+| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 60 | 31 |
+| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 60 | 17 |
+| 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 60 | 24 |
+| 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 60 | 18 |
 
 ## Abstract Reasoning (2026 Slot 3)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 27 |
-| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 32 |
-| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 23 |
-| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 30 |
-| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 33 |
-| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 30 |
-| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 36 |
-| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 33 |
-| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 30 |
-| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 24 |
-| 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 39 |
-| 12 | Figure Grouping | [Figure_Grouping_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic12_Figure_Grouping/Figure_Grouping_60_Practice.pdf) | 30 |
-| 13 | Common Property | [Common_Property_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic13_Common_Property/Common_Property_60_Practice.pdf) | 32 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 60 | 27 |
+| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 60 | 32 |
+| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 23 |
+| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 60 | 30 |
+| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 60 | 33 |
+| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 60 | 30 |
+| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 60 | 36 |
+| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 60 | 33 |
+| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 60 | 30 |
+| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 60 | 24 |
+| 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 60 | 39 |
+| 12 | Figure Grouping | [Figure_Grouping_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic12_Figure_Grouping/Figure_Grouping_60_Practice.pdf) | 60 | 30 |
+| 13 | Common Property | [Common_Property_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20Abstract%20Reasoning/Topic13_Common_Property/Common_Property_60_Practice.pdf) | 60 | 32 |
 
 ## Verbal Ability and Reading Comprehension (2026 Slot 3)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Noun | [Noun_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic01_Noun/Noun_60_Practice.pdf) | 18 |
-| 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 19 |
-| 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic03_Adjective/Adjective_60_Practice.pdf) | 19 |
-| 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic04_Adverb/Adverb_60_Practice.pdf) | 17 |
-| 5 | Tense | [Tense_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic05_Tense/Tense_60_Practice.pdf) | 19 |
-| 6 | Conjunction | [Conjunction_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic06_Conjunction/Conjunction_60_Practice.pdf) | 19 |
-| 7 | Articles | [Articles_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic07_Articles/Articles_60_Practice.pdf) | 18 |
-| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 19 |
-| 9 | Preposition | [Preposition_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic09_Preposition/Preposition_60_Practice.pdf) | 17 |
-| 10 | Question Tags | [Question_Tags_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic10_Question_Tags/Question_Tags_60_Practice.pdf) | 17 |
-| 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 18 |
-| 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 18 |
-| 13 | Voices | [Voices_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic13_Voices/Voices_60_Practice.pdf) | 20 |
-| 14 | Reading Comprehension | [Reading_Comprehension_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic14_Reading_Comprehension/Reading_Comprehension_60_Practice.pdf) | 30 |
-| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 18 |
-| 16 | Parajumble | [Parajumble_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic16_Parajumble/Parajumble_60_Practice.pdf) | 23 |
-| 17 | Narration | [Narration_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic17_Narration/Narration_60_Practice.pdf) | 20 |
-| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 19 |
-| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 17 |
-| 20 | Sentence Completion | [Sentence_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic20_Sentence_Completion/Sentence_Completion_60_Practice.pdf) | 18 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Noun | [Noun_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic01_Noun/Noun_60_Practice.pdf) | 60 | 18 |
+| 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 60 | 19 |
+| 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic03_Adjective/Adjective_60_Practice.pdf) | 60 | 19 |
+| 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic04_Adverb/Adverb_60_Practice.pdf) | 60 | 17 |
+| 5 | Tense | [Tense_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic05_Tense/Tense_60_Practice.pdf) | 60 | 19 |
+| 6 | Conjunction | [Conjunction_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic06_Conjunction/Conjunction_60_Practice.pdf) | 60 | 19 |
+| 7 | Articles | [Articles_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic07_Articles/Articles_60_Practice.pdf) | 60 | 18 |
+| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 60 | 19 |
+| 9 | Preposition | [Preposition_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic09_Preposition/Preposition_60_Practice.pdf) | 60 | 17 |
+| 10 | Question Tags | [Question_Tags_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic10_Question_Tags/Question_Tags_60_Practice.pdf) | 60 | 17 |
+| 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 60 | 18 |
+| 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 60 | 18 |
+| 13 | Voices | [Voices_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic13_Voices/Voices_60_Practice.pdf) | 60 | 20 |
+| 14 | Reading Comprehension | [Reading_Comprehension_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic14_Reading_Comprehension/Reading_Comprehension_60_Practice.pdf) | 60 | 30 |
+| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 60 | 18 |
+| 16 | Parajumble | [Parajumble_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic16_Parajumble/Parajumble_60_Practice.pdf) | 60 | 23 |
+| 17 | Narration | [Narration_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic17_Narration/Narration_60_Practice.pdf) | 60 | 20 |
+| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 60 | 19 |
+| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 60 | 17 |
+| 20 | Sentence Completion | [Sentence_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%203%20VARC/Topic20_Sentence_Completion/Sentence_Completion_60_Practice.pdf) | 60 | 18 |
 
 ## Quantitative Aptitude (2026 Slot 4)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 17 |
-| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 18 |
-| 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 18 |
-| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 18 |
-| 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 18 |
-| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 18 |
-| 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 17 |
-| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 18 |
-| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 18 |
-| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 18 |
-| 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 18 |
-| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 18 |
-| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 19 |
-| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 19 |
-| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 20 |
-| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 18 |
-| 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 24 |
-| 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 23 |
-| 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 18 |
-| 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 17 |
-| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 17 |
-| 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 18 |
-| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 17 |
-| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 17 |
-| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 18 |
-| 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 18 |
-| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 18 |
-| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 20 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 60 | 17 |
+| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 60 | 18 |
+| 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 60 | 18 |
+| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 60 | 18 |
+| 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 60 | 18 |
+| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 60 | 18 |
+| 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 60 | 17 |
+| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 60 | 18 |
+| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 60 | 18 |
+| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 60 | 18 |
+| 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 60 | 18 |
+| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 60 | 18 |
+| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 60 | 19 |
+| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 60 | 19 |
+| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 60 | 20 |
+| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 60 | 18 |
+| 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 60 | 24 |
+| 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 60 | 23 |
+| 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 60 | 18 |
+| 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 60 | 17 |
+| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 60 | 17 |
+| 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 60 | 18 |
+| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 60 | 17 |
+| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 60 | 17 |
+| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 60 | 18 |
+| 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 60 | 18 |
+| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 60 | 18 |
+| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 60 | 20 |
 
 ## Logical Reasoning (2026 Slot 4)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Order & Ranking | [Order_and_Ranking_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic01_Order_and_Ranking/Order_and_Ranking_60_Practice.pdf) | 19 |
-| 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 18 |
-| 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 19 |
-| 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 17 |
-| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 18 |
-| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 18 |
-| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 24 |
-| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 22 |
-| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 22 |
-| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 22 |
-| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 29 |
-| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 27 |
-| 13 | Critical Reasoning | [Critical_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic13_Critical_Reasoning/Critical_Reasoning_60_Practice.pdf) | 25 |
-| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 18 |
-| 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 17 |
-| 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 18 |
-| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 18 |
-| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 18 |
-| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 26 |
-| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 18 |
-| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 30 |
-| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 17 |
-| 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 24 |
-| 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 18 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Order & Ranking | [Order_and_Ranking_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic01_Order_and_Ranking/Order_and_Ranking_60_Practice.pdf) | 60 | 19 |
+| 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 60 | 18 |
+| 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 60 | 19 |
+| 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 60 | 17 |
+| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 60 | 18 |
+| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 60 | 18 |
+| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 60 | 24 |
+| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 60 | 22 |
+| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 60 | 22 |
+| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 60 | 22 |
+| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 60 | 29 |
+| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 60 | 27 |
+| 13 | Critical Reasoning | [Critical_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic13_Critical_Reasoning/Critical_Reasoning_60_Practice.pdf) | 60 | 25 |
+| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 60 | 18 |
+| 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 60 | 17 |
+| 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 60 | 18 |
+| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 60 | 18 |
+| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 18 |
+| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 60 | 26 |
+| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 60 | 18 |
+| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 60 | 30 |
+| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 60 | 17 |
+| 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 60 | 24 |
+| 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 60 | 18 |
 
 ## Abstract Reasoning (2026 Slot 4)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 28 |
-| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 32 |
-| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 23 |
-| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 30 |
-| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 35 |
-| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 30 |
-| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 37 |
-| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 33 |
-| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 29 |
-| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 26 |
-| 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 38 |
-| 12 | Figure Grouping | [Figure_Grouping_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic12_Figure_Grouping/Figure_Grouping_60_Practice.pdf) | 29 |
-| 13 | Common Property | [Common_Property_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic13_Common_Property/Common_Property_60_Practice.pdf) | 30 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 60 | 28 |
+| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 60 | 32 |
+| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 23 |
+| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 60 | 30 |
+| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 60 | 35 |
+| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 60 | 30 |
+| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 60 | 37 |
+| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 60 | 33 |
+| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 60 | 29 |
+| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 60 | 26 |
+| 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 60 | 38 |
+| 12 | Figure Grouping | [Figure_Grouping_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic12_Figure_Grouping/Figure_Grouping_60_Practice.pdf) | 60 | 29 |
+| 13 | Common Property | [Common_Property_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20Abstract%20Reasoning/Topic13_Common_Property/Common_Property_60_Practice.pdf) | 60 | 30 |
 
 ## Verbal Ability and Reading Comprehension (2026 Slot 4)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Noun | [Noun_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic01_Noun/Noun_60_Practice.pdf) | 17 |
-| 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 16 |
-| 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic03_Adjective/Adjective_60_Practice.pdf) | 16 |
-| 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic04_Adverb/Adverb_60_Practice.pdf) | 16 |
-| 5 | Tense | [Tense_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic05_Tense/Tense_60_Practice.pdf) | 17 |
-| 6 | Conjunction | [Conjunction_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic06_Conjunction/Conjunction_60_Practice.pdf) | 17 |
-| 7 | Articles | [Articles_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic07_Articles/Articles_60_Practice.pdf) | 18 |
-| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 16 |
-| 9 | Preposition | [Preposition_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic09_Preposition/Preposition_60_Practice.pdf) | 17 |
-| 10 | Question Tags | [Question_Tags_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic10_Question_Tags/Question_Tags_60_Practice.pdf) | 17 |
-| 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 16 |
-| 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 17 |
-| 13 | Voices | [Voices_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic13_Voices/Voices_60_Practice.pdf) | 20 |
-| 14 | Reading Comprehension | [Reading_Comprehension_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic14_Reading_Comprehension/Reading_Comprehension_60_Practice.pdf) | 28 |
-| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 18 |
-| 16 | Parajumble | [Parajumble_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic16_Parajumble/Parajumble_60_Practice.pdf) | 23 |
-| 17 | Narration | [Narration_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic17_Narration/Narration_60_Practice.pdf) | 21 |
-| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 21 |
-| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 18 |
-| 20 | Sentence Completion | [Sentence_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic20_Sentence_Completion/Sentence_Completion_60_Practice.pdf) | 17 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Noun | [Noun_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic01_Noun/Noun_60_Practice.pdf) | 60 | 17 |
+| 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 60 | 16 |
+| 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic03_Adjective/Adjective_60_Practice.pdf) | 60 | 16 |
+| 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic04_Adverb/Adverb_60_Practice.pdf) | 60 | 16 |
+| 5 | Tense | [Tense_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic05_Tense/Tense_60_Practice.pdf) | 60 | 17 |
+| 6 | Conjunction | [Conjunction_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic06_Conjunction/Conjunction_60_Practice.pdf) | 60 | 17 |
+| 7 | Articles | [Articles_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic07_Articles/Articles_60_Practice.pdf) | 60 | 18 |
+| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 60 | 16 |
+| 9 | Preposition | [Preposition_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic09_Preposition/Preposition_60_Practice.pdf) | 60 | 17 |
+| 10 | Question Tags | [Question_Tags_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic10_Question_Tags/Question_Tags_60_Practice.pdf) | 60 | 17 |
+| 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 60 | 16 |
+| 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 60 | 17 |
+| 13 | Voices | [Voices_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic13_Voices/Voices_60_Practice.pdf) | 60 | 20 |
+| 14 | Reading Comprehension | [Reading_Comprehension_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic14_Reading_Comprehension/Reading_Comprehension_60_Practice.pdf) | 60 | 28 |
+| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 60 | 18 |
+| 16 | Parajumble | [Parajumble_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic16_Parajumble/Parajumble_60_Practice.pdf) | 60 | 23 |
+| 17 | Narration | [Narration_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic17_Narration/Narration_60_Practice.pdf) | 60 | 21 |
+| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 60 | 21 |
+| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 60 | 18 |
+| 20 | Sentence Completion | [Sentence_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%204%20VARC/Topic20_Sentence_Completion/Sentence_Completion_60_Practice.pdf) | 60 | 17 |
 
 ## Quantitative Aptitude (2026 Slot 6)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 18 |
-| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 20 |
-| 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 18 |
-| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 19 |
-| 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 19 |
-| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 18 |
-| 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 17 |
-| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 17 |
-| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 18 |
-| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 19 |
-| 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 19 |
-| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 17 |
-| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 19 |
-| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 19 |
-| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 21 |
-| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 18 |
-| 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 25 |
-| 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 24 |
-| 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 18 |
-| 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 17 |
-| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 18 |
-| 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 19 |
-| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 17 |
-| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 18 |
-| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 18 |
-| 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 18 |
-| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 18 |
-| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 19 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Simplification | [Simplification_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_60_Practice.pdf) | 60 | 18 |
+| 2 | Ratio & Proportion | [Ratio_and_Proportion_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_60_Practice.pdf) | 60 | 20 |
+| 3 | Ages | [Ages_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_60_Practice.pdf) | 60 | 18 |
+| 4 | Partnership | [Partnership_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_60_Practice.pdf) | 60 | 19 |
+| 5 | Percentage | [Percentage_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_60_Practice.pdf) | 60 | 19 |
+| 6 | Profit & Loss | [Profit_and_Loss_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_60_Practice.pdf) | 60 | 18 |
+| 7 | Discount | [Discount_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_60_Practice.pdf) | 60 | 17 |
+| 8 | Simple Interest | [Simple_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_60_Practice.pdf) | 60 | 17 |
+| 9 | Compound Interest | [Compound_Interest_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_60_Practice.pdf) | 60 | 18 |
+| 10 | Average | [Average_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_60_Practice.pdf) | 60 | 19 |
+| 11 | Mixture & Alligation | [Mixture_and_Alligation_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_60_Practice.pdf) | 60 | 19 |
+| 12 | Time & Work | [Time_and_Work_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_60_Practice.pdf) | 60 | 17 |
+| 13 | Pipe & Cistern | [Pipe_and_Cistern_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_60_Practice.pdf) | 60 | 19 |
+| 14 | Time Speed Distance | [Time_Speed_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_60_Practice.pdf) | 60 | 19 |
+| 15 | Problem on Trains | [Problem_on_Trains_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_60_Practice.pdf) | 60 | 21 |
+| 16 | Boat & Stream | [Boat_and_Stream_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_60_Practice.pdf) | 60 | 18 |
+| 17 | DI | [DI_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_60_Practice.pdf) | 60 | 25 |
+| 18 | DS | [DS_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_60_Practice.pdf) | 60 | 24 |
+| 19 | Number System | [Number_System_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_60_Practice.pdf) | 60 | 18 |
+| 20 | Algebra | [Algebra_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_60_Practice.pdf) | 60 | 17 |
+| 21 | Geometry | [Geometry_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_60_Practice.pdf) | 60 | 18 |
+| 22 | Mensuration | [Mensuration_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_60_Practice.pdf) | 60 | 19 |
+| 23 | Trigonometry | [Trigonometry_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_60_Practice.pdf) | 60 | 17 |
+| 24 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_60_Practice.pdf) | 60 | 18 |
+| 25 | Clock | [Clock_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_60_Practice.pdf) | 60 | 18 |
+| 26 | Calendar | [Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_60_Practice.pdf) | 60 | 18 |
+| 27 | Probability | [Probability_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_60_Practice.pdf) | 60 | 18 |
+| 28 | Permutation & Combination | [Permutation_and_Combination_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_60_Practice.pdf) | 60 | 19 |
 
 ## Logical Reasoning (2026 Slot 6)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Order & Ranking | [Order_and_Ranking_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic01_Order_and_Ranking/Order_and_Ranking_60_Practice.pdf) | 19 |
-| 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 18 |
-| 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 20 |
-| 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 17 |
-| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 18 |
-| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 17 |
-| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 25 |
-| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 21 |
-| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 21 |
-| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 25 |
-| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 28 |
-| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 24 |
-| 13 | Critical Reasoning | [Critical_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic13_Critical_Reasoning/Critical_Reasoning_60_Practice.pdf) | 27 |
-| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 17 |
-| 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 18 |
-| 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 18 |
-| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 18 |
-| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 19 |
-| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 26 |
-| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 18 |
-| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 34 |
-| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 18 |
-| 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 23 |
-| 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 17 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Order & Ranking | [Order_and_Ranking_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic01_Order_and_Ranking/Order_and_Ranking_60_Practice.pdf) | 60 | 19 |
+| 2 | Direction & Distance | [Direction_and_Distance_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic02_Direction_and_Distance/Direction_and_Distance_60_Practice.pdf) | 60 | 18 |
+| 3 | Inequality | [Inequality_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic03_Inequality/Inequality_60_Practice.pdf) | 60 | 20 |
+| 4 | Alpha Series | [Alpha_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic04_Alpha_Series/Alpha_Series_60_Practice.pdf) | 60 | 17 |
+| 5 | Coding-Decoding | [Coding_Decoding_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic05_Coding_Decoding/Coding_Decoding_60_Practice.pdf) | 60 | 18 |
+| 6 | Pair Formation | [Pair_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic06_Pair_Formation/Pair_Formation_60_Practice.pdf) | 60 | 17 |
+| 7 | Syllogism | [Syllogism_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic07_Syllogism/Syllogism_60_Practice.pdf) | 60 | 25 |
+| 8 | Blood Relation | [Blood_Relation_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic08_Blood_Relation/Blood_Relation_60_Practice.pdf) | 60 | 21 |
+| 9 | Seating Arrangement | [Seating_Arrangement_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic09_Seating_Arrangement/Seating_Arrangement_60_Practice.pdf) | 60 | 21 |
+| 10 | Puzzles | [Puzzles_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic10_Puzzles/Puzzles_60_Practice.pdf) | 60 | 25 |
+| 11 | Input-Output | [Input_Output_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic11_Input_Output/Input_Output_60_Practice.pdf) | 60 | 28 |
+| 12 | Data Sufficiency | [Data_Sufficiency_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic12_Data_Sufficiency/Data_Sufficiency_60_Practice.pdf) | 60 | 24 |
+| 13 | Critical Reasoning | [Critical_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic13_Critical_Reasoning/Critical_Reasoning_60_Practice.pdf) | 60 | 27 |
+| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_60_Practice.pdf) | 60 | 17 |
+| 15 | Letter Series | [Letter_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic15_Letter_Series/Letter_Series_60_Practice.pdf) | 60 | 18 |
+| 16 | Number Series | [Number_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic16_Number_Series/Number_Series_60_Practice.pdf) | 60 | 18 |
+| 17 | Analogy | [Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic17_Analogy/Analogy_60_Practice.pdf) | 60 | 18 |
+| 18 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic18_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 19 |
+| 19 | Character Puzzle | [Character_Puzzle_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic19_Character_Puzzle/Character_Puzzle_60_Practice.pdf) | 60 | 26 |
+| 20 | Sign Replacement | [Sign_Replacement_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic20_Sign_Replacement/Sign_Replacement_60_Practice.pdf) | 60 | 18 |
+| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_60_Practice.pdf) | 60 | 34 |
+| 22 | Clock & Calendar | [Clock_and_Calendar_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic22_Clock_and_Calendar/Clock_and_Calendar_60_Practice.pdf) | 60 | 18 |
+| 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_60_Practice.pdf) | 60 | 23 |
+| 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Logical%20Reasoning%20%281%29/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_60_Practice.pdf) | 60 | 17 |
 
 ## Abstract Reasoning (2026 Slot 6)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 33 |
-| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 30 |
-| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 23 |
-| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 30 |
-| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 34 |
-| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 30 |
-| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 37 |
-| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 33 |
-| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 30 |
-| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 24 |
-| 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 38 |
-| 12 | Figure Grouping | [Figure_Grouping_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic12_Figure_Grouping/Figure_Grouping_60_Practice.pdf) | 28 |
-| 13 | Common Property | [Common_Property_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic13_Common_Property/Common_Property_60_Practice.pdf) | 30 |
-| 14 | Venn Diagram Figures | [Venn_Diagram_Figures_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic14_Venn_Diagram_Figures/Venn_Diagram_Figures_60_Practice.pdf) | 26 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Figure Series | [Figure_Series_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic01_Figure_Series/Figure_Series_60_Practice.pdf) | 60 | 33 |
+| 2 | Figure Analogy | [Figure_Analogy_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic02_Figure_Analogy/Figure_Analogy_60_Practice.pdf) | 60 | 30 |
+| 3 | Odd One Out | [Odd_One_Out_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic03_Odd_One_Out/Odd_One_Out_60_Practice.pdf) | 60 | 23 |
+| 4 | Mirror Image | [Mirror_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic04_Mirror_Image/Mirror_Image_60_Practice.pdf) | 60 | 30 |
+| 5 | Pattern Completion | [Pattern_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic05_Pattern_Completion/Pattern_Completion_60_Practice.pdf) | 60 | 34 |
+| 6 | Water Image | [Water_Image_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic06_Water_Image/Water_Image_60_Practice.pdf) | 60 | 30 |
+| 7 | Embedded Figure | [Embedded_Figure_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic07_Embedded_Figure/Embedded_Figure_60_Practice.pdf) | 60 | 37 |
+| 8 | Figure Matrix | [Figure_Matrix_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic08_Figure_Matrix/Figure_Matrix_60_Practice.pdf) | 60 | 33 |
+| 9 | Figure Counting | [Figure_Counting_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic09_Figure_Counting/Figure_Counting_60_Practice.pdf) | 60 | 30 |
+| 10 | Dice and Cube | [Dice_and_Cube_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic10_Dice_and_Cube/Dice_and_Cube_60_Practice.pdf) | 60 | 24 |
+| 11 | Figure Formation | [Figure_Formation_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic11_Figure_Formation/Figure_Formation_60_Practice.pdf) | 60 | 38 |
+| 12 | Figure Grouping | [Figure_Grouping_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic12_Figure_Grouping/Figure_Grouping_60_Practice.pdf) | 60 | 28 |
+| 13 | Common Property | [Common_Property_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic13_Common_Property/Common_Property_60_Practice.pdf) | 60 | 30 |
+| 14 | Venn Diagram Figures | [Venn_Diagram_Figures_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20Abstract%20Reasoning%20%281%29/Topic14_Venn_Diagram_Figures/Venn_Diagram_Figures_60_Practice.pdf) | 60 | 26 |
 
 ## Verbal Ability and Reading Comprehension (2026 Slot 6)
 
-| No. | Topic | Practice PDF | Pages |
-|---|---|---|---|
-| 1 | Noun | [Noun_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic01_Noun/Noun_60_Practice.pdf) | 18 |
-| 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 18 |
-| 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic03_Adjective/Adjective_60_Practice.pdf) | 18 |
-| 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic04_Adverb/Adverb_60_Practice.pdf) | 18 |
-| 5 | Tense | [Tense_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic05_Tense/Tense_60_Practice.pdf) | 19 |
-| 6 | Conjunction | [Conjunction_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic06_Conjunction/Conjunction_60_Practice.pdf) | 24 |
-| 7 | Articles | [Articles_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic07_Articles/Articles_60_Practice.pdf) | 18 |
-| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 19 |
-| 9 | Preposition | [Preposition_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic09_Preposition/Preposition_60_Practice.pdf) | 19 |
-| 10 | Question Tags | [Question_Tags_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic10_Question_Tags/Question_Tags_60_Practice.pdf) | 18 |
-| 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 18 |
-| 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 18 |
-| 13 | Voices | [Voices_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic13_Voices/Voices_60_Practice.pdf) | 19 |
-| 14 | Reading Comprehension | [Reading_Comprehension_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic14_Reading_Comprehension/Reading_Comprehension_60_Practice.pdf) | 31 |
-| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 19 |
-| 16 | Parajumble | [Parajumble_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic16_Parajumble/Parajumble_60_Practice.pdf) | 23 |
-| 17 | Narration | [Narration_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic17_Narration/Narration_60_Practice.pdf) | 20 |
-| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 25 |
-| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 19 |
-| 20 | Sentence Completion | [Sentence_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic20_Sentence_Completion/Sentence_Completion_60_Practice.pdf) | 21 |
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Noun | [Noun_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic01_Noun/Noun_60_Practice.pdf) | 60 | 18 |
+| 2 | Pronoun | [Pronoun_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic02_Pronoun/Pronoun_60_Practice.pdf) | 60 | 18 |
+| 3 | Adjective | [Adjective_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic03_Adjective/Adjective_60_Practice.pdf) | 60 | 18 |
+| 4 | Adverb | [Adverb_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic04_Adverb/Adverb_60_Practice.pdf) | 60 | 18 |
+| 5 | Tense | [Tense_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic05_Tense/Tense_60_Practice.pdf) | 60 | 19 |
+| 6 | Conjunction | [Conjunction_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic06_Conjunction/Conjunction_60_Practice.pdf) | 60 | 24 |
+| 7 | Articles | [Articles_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic07_Articles/Articles_60_Practice.pdf) | 60 | 18 |
+| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_60_Practice.pdf) | 60 | 19 |
+| 9 | Preposition | [Preposition_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic09_Preposition/Preposition_60_Practice.pdf) | 60 | 19 |
+| 10 | Question Tags | [Question_Tags_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic10_Question_Tags/Question_Tags_60_Practice.pdf) | 60 | 18 |
+| 11 | Modal Auxiliary | [Modal_Auxiliary_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic11_Modal_Auxiliary/Modal_Auxiliary_60_Practice.pdf) | 60 | 18 |
+| 12 | Verb Advance | [Verb_Advance_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic12_Verb_Advance/Verb_Advance_60_Practice.pdf) | 60 | 18 |
+| 13 | Voices | [Voices_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic13_Voices/Voices_60_Practice.pdf) | 60 | 19 |
+| 14 | Reading Comprehension | [Reading_Comprehension_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic14_Reading_Comprehension/Reading_Comprehension_60_Practice.pdf) | 60 | 31 |
+| 15 | Cloze Test | [Cloze_Test_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic15_Cloze_Test/Cloze_Test_60_Practice.pdf) | 60 | 19 |
+| 16 | Parajumble | [Parajumble_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic16_Parajumble/Parajumble_60_Practice.pdf) | 60 | 23 |
+| 17 | Narration | [Narration_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic17_Narration/Narration_60_Practice.pdf) | 60 | 20 |
+| 18 | Idioms and Phrases | [Idioms_and_Phrases_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_60_Practice.pdf) | 60 | 25 |
+| 19 | Vocabulary | [Vocabulary_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic19_Vocabulary/Vocabulary_60_Practice.pdf) | 60 | 19 |
+| 20 | Sentence Completion | [Sentence_Completion_60_Practice.pdf](MBA%20CET%202026%20Slot%206%20VARC/Topic20_Sentence_Completion/Sentence_Completion_60_Practice.pdf) | 60 | 21 |
