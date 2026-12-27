@@ -44,7 +44,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Sets have 60, 
 | [Abstract Reasoning](MBA%20CET%202025%20Slot%205%20Abstract%20Reasoning/README.md) | 2025 Slot 5 | 15 | 610 | [PDF](MBA%20CET%202025%20Slot%205%20Abstract%20Reasoning/00_Analysis.pdf) |
 | [Verbal Ability and Reading Comprehension](MBA%20CET%202025%20Slot%205%20VARC/README.md) | 2025 Slot 5 | 25 | 1060 | [PDF](MBA%20CET%202025%20Slot%205%20VARC/00_Analysis.pdf) |
 | [Quantitative Aptitude](MBA%20CET%202025%20Slot%206%20Quantitative%20Aptitude%20%281%29/README.md) | 2025 Slot 6 | 28 | 1120 | [PDF](MBA%20CET%202025%20Slot%206%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
-| **Total** | | **868** | **44610** | |
+| [Verbal Ability and Reading Comprehension](MBA%20CET%202025%20Slot%206%20VARC/README.md) | 2025 Slot 6 | 25 | 1040 | [PDF](MBA%20CET%202025%20Slot%206%20VARC/00_Analysis.pdf) |
+| **Total** | | **893** | **45650** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -1113,3 +1114,33 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Sets have 60, 
 | 26 | Calendar | [Calendar_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_40_Practice.pdf) | 40 | 13 |
 | 27 | Probability | [Probability_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_40_Practice.pdf) | 40 | 13 |
 | 28 | Permutation & Combination | [Permutation_and_Combination_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_40_Practice.pdf) | 40 | 14 |
+
+## Verbal Ability and Reading Comprehension (2025 Slot 6)
+
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Noun | [Noun_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic01_Noun/Noun_40_Practice.pdf) | 40 | 12 |
+| 2 | Pronoun | [Pronoun_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic02_Pronoun/Pronoun_40_Practice.pdf) | 40 | 13 |
+| 3 | Adjective | [Adjective_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic03_Adjective/Adjective_40_Practice.pdf) | 40 | 12 |
+| 4 | Adverb | [Adverb_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic04_Adverb/Adverb_40_Practice.pdf) | 40 | 12 |
+| 5 | Tense | [Tense_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic05_Tense/Tense_40_Practice.pdf) | 40 | 13 |
+| 6 | Conjunction | [Conjunction_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic06_Conjunction/Conjunction_40_Practice.pdf) | 40 | 13 |
+| 7 | Articles | [Articles_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic07_Articles/Articles_40_Practice.pdf) | 40 | 12 |
+| 8 | Subject Verb Agreement | [Subject_Verb_Agreement_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic08_Subject_Verb_Agreement/Subject_Verb_Agreement_40_Practice.pdf) | 40 | 13 |
+| 9 | Preposition | [Preposition_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic09_Preposition/Preposition_40_Practice.pdf) | 40 | 13 |
+| 10 | Question Tags | [Question_Tags_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic10_Question_Tags/Question_Tags_40_Practice.pdf) | 40 | 11 |
+| 11 | Modal Auxiliary | [Modal_Auxiliary_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic11_Modal_Auxiliary/Modal_Auxiliary_40_Practice.pdf) | 40 | 12 |
+| 12 | Verb Advance | [Verb_Advance_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic12_Verb_Advance/Verb_Advance_40_Practice.pdf) | 40 | 13 |
+| 13 | Voices | [Voices_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic13_Voices/Voices_40_Practice.pdf) | 40 | 13 |
+| 14 | Reading Comprehension | [Reading_Comprehension_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic14_Reading_Comprehension/Reading_Comprehension_40_Practice.pdf) | 40 | 23 |
+| 15 | Cloze Test | [Cloze_Test_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic15_Cloze_Test/Cloze_Test_40_Practice.pdf) | 40 | 12 |
+| 16 | Parajumble | [Parajumble_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic16_Parajumble/Parajumble_40_Practice.pdf) | 40 | 19 |
+| 17 | Narration | [Narration_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic17_Narration/Narration_40_Practice.pdf) | 40 | 15 |
+| 18 | Idioms and Phrases | [Idioms_and_Phrases_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic18_Idioms_and_Phrases/Idioms_and_Phrases_40_Practice.pdf) | 40 | 14 |
+| 19 | Vocabulary | [Vocabulary_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic19_Vocabulary/Vocabulary_40_Practice.pdf) | 40 | 11 |
+| 20 | Sentence Completion | [Sentence_Completion_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic20_Sentence_Completion/Sentence_Completion_40_Practice.pdf) | 40 | 12 |
+| 21 | Spelling | [Spelling_40_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic21_Spelling/Spelling_40_Practice.pdf) | 40 | 13 |
+| 22 | Word Analogy | [Word_Analogy_50_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic22_Word_Analogy/Word_Analogy_50_Practice.pdf) | 50 | 15 |
+| 23 | Mixed Grammar | [Mixed_Grammar_50_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic23_Mixed_Grammar/Mixed_Grammar_50_Practice.pdf) | 50 | 16 |
+| 24 | Sentence Improvement | [Sentence_Improvement_50_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic24_Sentence_Improvement/Sentence_Improvement_50_Practice.pdf) | 50 | 15 |
+| 25 | Parts of Speech | [Parts_of_Speech_50_Practice.pdf](MBA%20CET%202025%20Slot%206%20VARC/Topic25_Parts_of_Speech/Parts_of_Speech_50_Practice.pdf) | 50 | 14 |
