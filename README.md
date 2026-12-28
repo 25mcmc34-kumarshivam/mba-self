@@ -48,7 +48,8 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Sets have 60, 
 | [Abstract Reasoning](MBA%20CET%202025%20Slot%206%20Abstract%20Reasoning/README.md) | 2025 Slot 6 | 15 | 610 | [PDF](MBA%20CET%202025%20Slot%206%20Abstract%20Reasoning/00_Analysis.pdf) |
 | [Verbal Ability and Reading Comprehension](MBA%20CET%202025%20Slot%206%20VARC/README.md) | 2025 Slot 6 | 25 | 1040 | [PDF](MBA%20CET%202025%20Slot%206%20VARC/00_Analysis.pdf) |
 | [Verbal Ability and Reading Comprehension](MBA%20CET%202024%20Slot%201%20Verbal%20Ability/README.md) | 2024 Slot 1 | 26 | 1080 | [PDF](MBA%20CET%202024%20Slot%201%20Verbal%20Ability/00_Analysis.pdf) |
-| **Total** | | **958** | **48300** | |
+| [Quantitative Aptitude](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/README.md) | 2024 Slot 2 | 28 | 1120 | [PDF](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
+| **Total** | | **986** | **49420** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -1227,3 +1228,36 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Sets have 60, 
 | 24 | Sentence Improvement | [Sentence_Improvement_50_Practice.pdf](MBA%20CET%202024%20Slot%201%20Verbal%20Ability/Topic24_Sentence_Improvement/Sentence_Improvement_50_Practice.pdf) | 50 | 15 |
 | 25 | Parts of Speech | [Parts_of_Speech_50_Practice.pdf](MBA%20CET%202024%20Slot%201%20Verbal%20Ability/Topic25_Parts_of_Speech/Parts_of_Speech_50_Practice.pdf) | 50 | 14 |
 | 26 | One Word Substitution | [One_Word_Substitution_60_Practice.pdf](MBA%20CET%202024%20Slot%201%20Verbal%20Ability/Topic26_One_Word_Substitution/One_Word_Substitution_60_Practice.pdf) | 60 | 17 |
+
+## Quantitative Aptitude (2024 Slot 2)
+
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Simplification | [Simplification_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic01_Simplification/Simplification_40_Practice.pdf) | 40 | 12 |
+| 2 | Ratio & Proportion | [Ratio_and_Proportion_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic02_Ratio_and_Proportion/Ratio_and_Proportion_40_Practice.pdf) | 40 | 13 |
+| 3 | Ages | [Ages_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic03_Ages/Ages_40_Practice.pdf) | 40 | 13 |
+| 4 | Partnership | [Partnership_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic04_Partnership/Partnership_40_Practice.pdf) | 40 | 13 |
+| 5 | Percentage | [Percentage_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic05_Percentage/Percentage_40_Practice.pdf) | 40 | 13 |
+| 6 | Profit & Loss | [Profit_and_Loss_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic06_Profit_and_Loss/Profit_and_Loss_40_Practice.pdf) | 40 | 13 |
+| 7 | Discount | [Discount_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic07_Discount/Discount_40_Practice.pdf) | 40 | 13 |
+| 8 | Simple Interest | [Simple_Interest_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic08_Simple_Interest/Simple_Interest_40_Practice.pdf) | 40 | 12 |
+| 9 | Compound Interest | [Compound_Interest_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic09_Compound_Interest/Compound_Interest_40_Practice.pdf) | 40 | 12 |
+| 10 | Average | [Average_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic10_Average/Average_40_Practice.pdf) | 40 | 13 |
+| 11 | Mixture & Alligation | [Mixture_and_Alligation_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic11_Mixture_and_Alligation/Mixture_and_Alligation_40_Practice.pdf) | 40 | 13 |
+| 12 | Time & Work | [Time_and_Work_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic12_Time_and_Work/Time_and_Work_40_Practice.pdf) | 40 | 13 |
+| 13 | Pipe & Cistern | [Pipe_and_Cistern_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic13_Pipe_and_Cistern/Pipe_and_Cistern_40_Practice.pdf) | 40 | 14 |
+| 14 | Time Speed Distance | [Time_Speed_Distance_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic14_Time_Speed_Distance/Time_Speed_Distance_40_Practice.pdf) | 40 | 13 |
+| 15 | Problem on Trains | [Problem_on_Trains_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic15_Problem_on_Trains/Problem_on_Trains_40_Practice.pdf) | 40 | 14 |
+| 16 | Boat & Stream | [Boat_and_Stream_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic16_Boat_and_Stream/Boat_and_Stream_40_Practice.pdf) | 40 | 14 |
+| 17 | DI | [DI_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic17_DI/DI_40_Practice.pdf) | 40 | 17 |
+| 18 | DS | [DS_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic18_DS/DS_40_Practice.pdf) | 40 | 16 |
+| 19 | Number System | [Number_System_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic19_Number_System/Number_System_40_Practice.pdf) | 40 | 13 |
+| 20 | Algebra | [Algebra_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic20_Algebra/Algebra_40_Practice.pdf) | 40 | 13 |
+| 21 | Geometry | [Geometry_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic21_Geometry/Geometry_40_Practice.pdf) | 40 | 12 |
+| 22 | Mensuration | [Mensuration_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic22_Mensuration/Mensuration_40_Practice.pdf) | 40 | 13 |
+| 23 | Trigonometry | [Trigonometry_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic23_Trigonometry/Trigonometry_40_Practice.pdf) | 40 | 11 |
+| 24 | Number Series | [Number_Series_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic24_Number_Series/Number_Series_40_Practice.pdf) | 40 | 13 |
+| 25 | Clock | [Clock_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic25_Clock/Clock_40_Practice.pdf) | 40 | 15 |
+| 26 | Calendar | [Calendar_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic26_Calendar/Calendar_40_Practice.pdf) | 40 | 12 |
+| 27 | Probability | [Probability_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic27_Probability/Probability_40_Practice.pdf) | 40 | 13 |
+| 28 | Permutation & Combination | [Permutation_and_Combination_40_Practice.pdf](MBA%20CET%202024%20Slot%202%20Quantitative%20Aptitude%20%281%29/Topic28_Permutation_and_Combination/Permutation_and_Combination_40_Practice.pdf) | 40 | 13 |
