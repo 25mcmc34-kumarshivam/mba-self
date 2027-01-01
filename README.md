@@ -59,10 +59,11 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Sets have 60, 
 | [Quantitative Aptitude](MBA%20CET%202024%20Slot%204%20Quantitative%20Aptitude%20%281%29/README.md) | 2024 Slot 4 | 28 | 1120 | [PDF](MBA%20CET%202024%20Slot%204%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Quantitative Aptitude](MBA%20CET%202024%20Slot%206%20Quantitative%20Aptitude%20%281%29/README.md) | 2024 Slot 6 | same as 2024 Slot 4 | 0 | [PDF](MBA%20CET%202024%20Slot%206%20Quantitative%20Aptitude%20%281%29/00_Analysis.pdf) |
 | [Quantitative Aptitude](MBA%20CET%202023%20Slot%202%20Quantitative%20Aptitude/README.md) | 2023 Slot 2 | 31 | 1300 | [PDF](MBA%20CET%202023%20Slot%202%20Quantitative%20Aptitude/00_Analysis.pdf) |
+| [Logical Reasoning](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/README.md) | 2023 Slot 2 | 24 | 960 | [PDF](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/00_Analysis.pdf) |
 | [Logical Reasoning](MBA%20CET%202024%20Slot%204%20Logical%20Reasoning%20%281%29/README.md) | 2024 Slot 4 | 24 | 960 | [PDF](MBA%20CET%202024%20Slot%204%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202024%20Slot%204%20Abstract%20Reasoning/README.md) | 2024 Slot 4 | 15 | 600 | [PDF](MBA%20CET%202024%20Slot%204%20Abstract%20Reasoning/00_Analysis.pdf) |
 | [Verbal Ability and Reading Comprehension](MBA%20CET%202024%20Slot%204%20Verbal%20Ability/README.md) | 2024 Slot 4 | 27 | 1100 | [PDF](MBA%20CET%202024%20Slot%204%20Verbal%20Ability/00_Analysis.pdf) |
-| **Total** | | **1270** | **60920** | |
+| **Total** | | **1294** | **61880** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
 
@@ -1537,6 +1538,35 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Sets have 60, 
 | 29 | HCF & LCM | [HCF_and_LCM_60_Practice.pdf](MBA%20CET%202023%20Slot%202%20Quantitative%20Aptitude/Topic29_HCF_and_LCM/HCF_and_LCM_60_Practice.pdf) | 60 | 18 |
 | 30 | Matrices | [Matrices_60_Practice.pdf](MBA%20CET%202023%20Slot%202%20Quantitative%20Aptitude/Topic30_Matrices/Matrices_60_Practice.pdf) | 60 | 19 |
 | 31 | Coordinate Geometry | [Coordinate_Geometry_60_Practice.pdf](MBA%20CET%202023%20Slot%202%20Quantitative%20Aptitude/Topic31_Coordinate_Geometry/Coordinate_Geometry_60_Practice.pdf) | 60 | 18 |
+
+## Logical Reasoning (2023 Slot 2)
+
+| No. | Topic | Practice PDF | Questions | Pages |
+|---|---|---|---|---|
+| 1 | Order & Ranking | [Order_and_Ranking_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic01_Order_and_Ranking/Order_and_Ranking_40_Practice.pdf) | 40 | 16 |
+| 2 | Direction & Distance | [Direction_and_Distance_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic02_Direction_and_Distance/Direction_and_Distance_40_Practice.pdf) | 40 | 14 |
+| 3 | Inequality | [Inequality_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic03_Inequality/Inequality_40_Practice.pdf) | 40 | 14 |
+| 4 | Alpha Series | [Alpha_Series_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic04_Alpha_Series/Alpha_Series_40_Practice.pdf) | 40 | 13 |
+| 5 | Coding-Decoding | [Coding_Decoding_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic05_Coding_Decoding/Coding_Decoding_40_Practice.pdf) | 40 | 15 |
+| 6 | Pair Formation | [Pair_Formation_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic06_Pair_Formation/Pair_Formation_40_Practice.pdf) | 40 | 12 |
+| 7 | Syllogism | [Syllogism_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic07_Syllogism/Syllogism_40_Practice.pdf) | 40 | 18 |
+| 8 | Blood Relation | [Blood_Relation_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic08_Blood_Relation/Blood_Relation_40_Practice.pdf) | 40 | 17 |
+| 9 | Seating Arrangement | [Seating_Arrangement_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic09_Seating_Arrangement/Seating_Arrangement_40_Practice.pdf) | 40 | 15 |
+| 10 | Puzzles | [Puzzles_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic10_Puzzles/Puzzles_40_Practice.pdf) | 40 | 19 |
+| 11 | Input-Output | [Input_Output_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic11_Input_Output/Input_Output_40_Practice.pdf) | 40 | 18 |
+| 12 | Data Sufficiency | [Data_Sufficiency_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic12_Data_Sufficiency/Data_Sufficiency_40_Practice.pdf) | 40 | 20 |
+| 13 | Critical Reasoning | [Critical_Reasoning_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic13_Critical_Reasoning/Critical_Reasoning_40_Practice.pdf) | 40 | 20 |
+| 14 | Dictionary & Word Formation | [Dictionary_and_Word_Formation_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic14_Dictionary_and_Word_Formation/Dictionary_and_Word_Formation_40_Practice.pdf) | 40 | 13 |
+| 15 | Letter Series | [Letter_Series_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic15_Letter_Series/Letter_Series_40_Practice.pdf) | 40 | 12 |
+| 16 | Number Series | [Number_Series_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic16_Number_Series/Number_Series_40_Practice.pdf) | 40 | 12 |
+| 17 | Analogy | [Analogy_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic17_Analogy/Analogy_40_Practice.pdf) | 40 | 13 |
+| 18 | Odd One Out | [Odd_One_Out_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic18_Odd_One_Out/Odd_One_Out_40_Practice.pdf) | 40 | 13 |
+| 19 | Character Puzzle | [Character_Puzzle_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic19_Character_Puzzle/Character_Puzzle_40_Practice.pdf) | 40 | 17 |
+| 20 | Sign Replacement | [Sign_Replacement_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic20_Sign_Replacement/Sign_Replacement_40_Practice.pdf) | 40 | 12 |
+| 21 | Logical Venn-Diagram | [Logical_Venn_Diagram_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic21_Logical_Venn_Diagram/Logical_Venn_Diagram_40_Practice.pdf) | 40 | 18 |
+| 22 | Clock & Calendar | [Clock_and_Calendar_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic22_Clock_and_Calendar/Clock_and_Calendar_40_Practice.pdf) | 40 | 13 |
+| 23 | Logical Sequence of Words | [Logical_Sequence_of_Words_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic23_Logical_Sequence_of_Words/Logical_Sequence_of_Words_40_Practice.pdf) | 40 | 17 |
+| 24 | Arithmetic Reasoning | [Arithmetic_Reasoning_40_Practice.pdf](MBA%20CET%202023%20Slot%202%20Logical%20Reasoning/Topic24_Arithmetic_Reasoning/Arithmetic_Reasoning_40_Practice.pdf) | 40 | 13 |
 
 ## Logical Reasoning (2024 Slot 4)
 
