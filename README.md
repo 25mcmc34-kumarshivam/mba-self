@@ -65,6 +65,9 @@ Topic-wise practice PDFs modelled on previous MAH MBA CET papers. Sets have 60, 
 | [Logical Reasoning](MBA%20CET%202024%20Slot%204%20Logical%20Reasoning%20%281%29/README.md) | 2024 Slot 4 | 24 | 960 | [PDF](MBA%20CET%202024%20Slot%204%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
 | [Abstract Reasoning](MBA%20CET%202024%20Slot%204%20Abstract%20Reasoning/README.md) | 2024 Slot 4 | 15 | 600 | [PDF](MBA%20CET%202024%20Slot%204%20Abstract%20Reasoning/00_Analysis.pdf) |
 | [Verbal Ability and Reading Comprehension](MBA%20CET%202024%20Slot%204%20Verbal%20Ability/README.md) | 2024 Slot 4 | 27 | 1100 | [PDF](MBA%20CET%202024%20Slot%204%20Verbal%20Ability/00_Analysis.pdf) |
+| [Logical Reasoning](MBA%20CET%202024%20Slot%206%20Logical%20Reasoning%20%281%29/README.md) | 2024 Slot 6 | same as 2024 Slot 4 | 0 | [PDF](MBA%20CET%202024%20Slot%206%20Logical%20Reasoning%20%281%29/00_Analysis.pdf) |
+| [Abstract Reasoning](MBA%20CET%202024%20Slot%206%20Abstract%20Reasoning/README.md) | 2024 Slot 6 | same as 2024 Slot 4 | 0 | [PDF](MBA%20CET%202024%20Slot%206%20Abstract%20Reasoning/00_Analysis.pdf) |
+| [Verbal Ability and Reading Comprehension](MBA%20CET%202024%20Slot%206%20VARC/README.md) | 2024 Slot 6 | same as 2024 Slot 4 | 0 | [PDF](MBA%20CET%202024%20Slot%206%20VARC/00_Analysis.pdf) |
 | **Total** | | **1336** | **63560** | |
 
 ## Quantitative Aptitude (2024 Slot 1)
